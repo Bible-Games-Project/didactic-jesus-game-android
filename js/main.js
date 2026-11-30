@@ -21,6 +21,7 @@ const effekseerWasmUrl = "js/libs/effekseer.wasm";
 class Main {
     constructor() {
         this.xhrSucceeded = false;
+        this.xhrDone = null;
         this.loadCount = 0;
         this.error = null;
     }
@@ -48,10 +49,19 @@ class Main {
     }
 
     testXhr() {
-        const xhr = new XMLHttpRequest();
-        xhr.open("GET", document.currentScript.src);
-        xhr.onload = () => (this.xhrSucceeded = true);
-        xhr.send();
+        // Wait for the test request to finish before judging it, so a slow
+        // response on a web host isn't mistaken for "cannot read files".
+        this.xhrDone = new Promise(resolve => {
+            const xhr = new XMLHttpRequest();
+            xhr.open("GET", document.currentScript.src);
+            xhr.onload = () => {
+                this.xhrSucceeded = true;
+                resolve();
+            };
+            xhr.onerror = () => resolve();
+            xhr.onabort = () => resolve();
+            xhr.send();
+        });
     }
 
     loadMainScripts() {
@@ -102,6 +112,10 @@ class Main {
     }
 
     onWindowLoad() {
+        this.xhrDone.then(() => this.afterXhrTest());
+    }
+
+    afterXhrTest() {
         if (!this.xhrSucceeded) {
             const message = "Your browser does not allow to read local files.";
             this.printError("Error", message);
