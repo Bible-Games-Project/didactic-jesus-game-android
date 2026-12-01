@@ -1,0 +1,77 @@
+# Revisión del español, lote 2: Map001-003 (Juan el Bautista, las tentaciones)
+# Las citas bíblicas (Dios Habla Hoy) se mantienen palabra por palabra.
+
+@speaker:Cobrador impuestos
+Cobrador de impuestos
+
+@34154266
+Convertíos a Dios, confesad vuestros pecados y sed bautiz...
+
+@4a9a7c8b
+¿Seguro que quieres que te bautice?
+
+@c65c5917
+He visto al Espíritu Santo bajar del cielo como una paloma, y reposar sobre él. Yo aún no sabía quién era él, || pero el que me envió a bautizar con agua me dijo: ‘Aquel sobre quien veas que el Espíritu baja y reposa, es el que bautiza con Espíritu Santo.’ || Yo ya le he visto, y soy testigo de que es el Hijo de Dios.
+
+@445238fa
+\C[6]Después de esto, el Espíritu llevó a Jesús \C[18]al desierto (de Jericó). || \C[6]Allí vivió durante cuarenta días entre las fieras, y fue puesto a prueba por Satanás; y los ángeles le servían.
+
+@91862582
+¡Me han bautizado!
+
+@78cdef98
+Yo soy, como dijo el profeta Isaías, “Una voz que grita en el desierto: ¡Abrid un camino recto para el Señor! || Todo valle será rellenado, todo monte y colina será nivelado, los caminos torcidos serán enderezados y allanados los caminos escabrosos.”
+
+@b312a738
+\C[6]Juan iba vestido de ropa hecha de pelo de camello, que se sujetaba al cuerpo con un cinturón de cuero; su comida era langostas y miel del monte.
+
+@2040bf03
+\C[6]Gentes de Jerusalén, de toda la región de Judea y de toda la región cercana al Jordán salían a escucharle. || \C[6]Confesaban sus pecados y Juan los bautizaba en el río Jordán.
+
+@e9d54c03
+¡Raza de víboras!, ¿quién os ha dicho que vais a libraros del terrible castigo que se acerca? || Demostrad con vuestros actos que os habéis vuelto a Dios, y no os hagáis ilusiones diciéndoos: “Nosotros somos descendientes de Abraham”, || porque os aseguro que incluso de estas piedras puede Dios sacar descendientes a Abraham.
+
+@350e9edd
+\C[6]Jesús tenía unos treinta años cuando comenzó su actividad. Fue hijo, según se creía, de José. || \C[6]José fue hijo de Elí, que a su vez fue hijo de Matat, que fue hijo de Leví, que fue hijo de Melquí, que fue hijo de Janai, || \C[6]que fue hijo de José, que fue hijo de Matatías, que fue hijo de Amós, que fue hijo de Nahúm, que fue hijo de Eslí, que fue hijo de Nagai, que...
+
+@e567424e
+¡Has caído en la tentación! (Jesús nunca cayó en ninguna tentación). ¡Ahora lucha con mis demonios! Después búscame de nuevo por estas montañas.
+
+@40fe4999
+¡Maldición! Es listo... ¡Enfréntate a mis demonios! Después búscame de nuevo por estas montañas.
+
+@9c7b491d
+\C[6]Ten cuidado. ¡Los demonios se combaten con oración y fe! \C[18]Expulsa a todos los demonios. Objetivo: no caer en la tentación.
+
+@2ba2a163
+\I[128]No te ha hecho daño: estás protegido.
+
+@e213c274
+\C[6]Te aconsejo comprar un candelabro. ¡Qué miedo...!
+
+@d896a928
+Señor, he venido a servirte. Te devuelvo una vida.
+
+@dadb9359
+Señor, he venido a servirte. Te devuelvo dos vidas.
+
+@4e98f6f6
+Si de veras eres Hijo de Dios, échate abajo, porque la Escritura dice: ‘Dios mandará a sus ángeles que te cuiden. || Te levantarán con sus manos para que no tropieces con ninguna piedra.’
+
+@832f2b60
+¡Has caído en la tentación! ¡Ahora enfréntate a ella! Después ven a la cueva, a la última tentación.
+
+@9dfc347a
+¡Maldición! Es listo... Enfréntate a mis demonios. Después ven a la cueva, a la última tentación.
+
+@cacc8722
+No salgas: expulsa a los demonios. ¡Tú eres más fuerte!
+
+@91c6e8fe
+¡Has caído en la tentación! ¡Ahora enfréntate a ella! Lucha contra mi ejército.
+
+@cac2ca82
+Qué pesado... Ahora lucha contra mi ejército.
+
+@choice:\C[18]Ok!
+\C[18]¡De acuerdo!
