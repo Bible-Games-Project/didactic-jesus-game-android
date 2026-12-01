@@ -1,0 +1,605 @@
+# English, maps 044-067: Bible quotations and Gospel narration now follow the Berean Standard Bible (public domain), adapted minimally (lowercase pronouns for God and Jesus, a few words a teenager would not know).
+
+# Map044: John 7:11; John 9:1-8; John 10:1
+@dbfccf55
+\C[6]So the Jews were looking for him at the feast. || \C[18]Head to the Temple. \C[6]You can reach it by the stairs northeast of the lower city of Jerusalem.
+
+@ae926678
+\C[6]Now as Jesus was passing by, he saw a man blind from birth.
+
+@34d5b4e2
+Rabbi, who sinned, this man or his parents, that he was born blind?
+
+@29e13f71
+Neither this man nor his parents sinned, but this happened so that the works of God would be displayed in him.
+
+@f2f16f86
+While it is daytime, we must do the works of him who sent me. Night is coming, when no one can work. || While I am in the world, I am the light of the world.
+
+@c0cf6cdb
+\C[6]When Jesus had said this, he spit on the ground, made some mud, and applied it to the man's eyes. Then he told him:
+
+@360dd1b7
+Go, wash in the Pool of Siloam.
+
+@ce0c1f73
+\C[6]So the man went and washed, and came back seeing. || \C[6]At this, his neighbors and those who had formerly seen him begging began to ask, “Isn't this the man who used to sit and beg?”
+
+@6106f239
+Truly, truly, I tell you...
+
+# Map045: Matthew 2:13-18
+@516b763f
+Get up! Take the child and his mother and flee to Egypt. Stay there until I tell you, for Herod is going to search for the child to kill him.
+
+@bfb1b509
+\C[6]This fulfilled what the Lord had spoken through the prophet: “Out of Egypt I called my Son.”
+
+@6dafe82a
+\C[6]When Herod saw that he had been outwitted by the Magi, he was filled with rage.
+
+@10be9757
+\C[6]Sending orders, he put to death all the boys in Bethlehem and its vicinity who were two years old and under, according to the time he had learned from the Magi.
+
+@80df85e9
+\C[6]“A voice is heard in Ramah, weeping and great mourning, Rachel weeping for her children and refusing to be comforted, because they are no more.”
+
+# Map046, Map048: Matthew 2:19-23
+@56abdb5b
+\C[6]After Herod died, an angel of the Lord appeared in a dream to Joseph in Egypt:
+
+@437c0f88
+\C[6]“Get up! Take the child and his mother and go to the land of Israel, for those seeking the child's life are now dead.” || \C[6]So Joseph got up, took the child and his mother, and went to the land of Israel.
+
+@c6205b28
+\C[6]But when he learned that Archelaus was reigning in Judea in place of his father Herod, he was afraid to go there. || \C[6]And having been warned in a dream, he withdrew to the district of Galilee, and he went and lived in a town called Nazareth. || \C[6]So was fulfilled what was spoken through the prophets: “He will be called a Nazarene.”
+
+@9444ab15
+Get up! Take the child and his mother and go to the land of Israel, for those seeking the child's life are now dead.
+
+# Map049-051: John 3:22-30; Luke 3:18-20; John 4:1-3
+@bc763498
+\C[6]After this, Jesus and his disciples went into the Judean countryside, where he spent some time with them and baptized. \C[18](By the Jordan River.) Go there.
+
+@2860825f
+\C[6]Now John was also baptizing at Aenon near Salim, because the water was plentiful there, and people kept coming to be baptized.
+
+@6377f717
+\C[6]Then a dispute arose between John's disciples and a certain Jew over the issue of ceremonial washing.
+
+@b6605af8
+Look, Rabbi, the one who was with you beyond the Jordan, the one you testified about—he is baptizing, and everyone is going to him.
+
+@eb88e850
+A man can receive only what is given him from heaven. You yourselves can testify that I said, ‘I am not the Christ, but am sent ahead of him.’
+
+@e3465f1f
+The bride belongs to the bridegroom. The friend of the bridegroom stands and listens for him, and is overjoyed to hear the bridegroom's voice. || That joy is mine, and it is now complete. He must increase; I must decrease.
+
+@1882decb
+\C[6]With these and many other appeals, John proclaimed the good news to the people. Then Herod locked John up in prison.
+
+@8dd4d004
+\C[6]The Pharisees were aware that Jesus was gaining and baptizing more disciples than John (although it was not Jesus who baptized, but his disciples).
+
+@6dbeed85
+\C[6]When Jesus realized this, he left Judea and returned to Galilee.
+
+# Map052: John 4:6-44; Luke 17:12-19; John 4:46
+@dc0c385d
+\C[6]Since Jacob's well was there, Jesus, weary from his journey, sat down by the well. It was about noon.
+
+@fc21baaf
+\C[6]A Samaritan woman came to draw water. (His disciples had gone into the town to buy food.)
+
+@117cc4a8
+Give me a drink.
+
+@c0acd0c4
+\C[6]For Jews do not associate with Samaritans.
+
+@0bed8fea
+You are a Jew. How can you ask for a drink from me, a Samaritan woman?
+
+@8cee1eee
+If you knew the gift of God and who is asking you for a drink, you would have asked him, and he would have given you living water.
+
+@7c2fe8d4
+Sir, you have nothing to draw with and the well is deep. Where then will you get this living water? || Are you greater than our father Jacob, who gave us this well and drank from it himself, as did his sons and his livestock?
+
+@c4274cb8
+Everyone who drinks this water will be thirsty again. But whoever drinks the water I give him will never thirst.
+
+@f0903c46
+Indeed, the water I give him will become in him a fountain of water springing up to eternal life.
+
+@a68750c3
+Sir, give me this water so that I will not get thirsty and have to keep coming here to draw water.
+
+@5331775e
+Go, call your husband and come back.
+
+@60320bee
+I have no husband.
+
+@8755246f
+You are correct to say that you have no husband. In fact, you have had five husbands, and the man you now have is not your husband. You have spoken truthfully.
+
+@72d740b7
+Sir, I see that you are a prophet. Our fathers worshiped on this mountain, but you Jews say that the place where one must worship is in Jerusalem.
+
+@847a7b4d
+Believe me, woman, a time is coming when you will worship the Father neither on this mountain nor in Jerusalem. || You worship what you do not know; we worship what we do know, for salvation is from the Jews. || But a time is coming and has now come when the true worshipers will worship the Father in spirit and in truth, for the Father is seeking such as these to worship him. || God is Spirit, and his worshipers must worship him in spirit and in truth.
+
+@6fb9d76a
+I know that Messiah is coming. When he comes, he will explain everything to us.
+
+@e4d4c431
+I who speak to you am he.
+
+@afd3cdb7
+\C[6]Just then his disciples returned and were surprised that he was speaking with a woman. || \C[6]Then the woman left her water jar, went back into the town, and said to the people:
+
+@bb73b3f8
+Come, see a man who told me everything I ever did. Could this be the Christ?
+
+@a29166d0
+Rabbi, eat something.
+
+@636567aa
+Could someone have brought him food?
+
+@b4560af7
+\C[6]Many of the Samaritans from that town believed in Jesus because of the woman's testimony, “He told me everything I ever did.”
+
+@2a0b7b15
+\C[6]And Jesus stayed two days.
+
+@04344ffe
+\C[6]After two days, Jesus left for Galilee. Now he himself had testified that a prophet has no honor in his own hometown.
+
+@87cdd245
+\C[6]As he entered one of the villages, he was met by ten lepers. They stood at a distance and raised their voices, shouting:
+
+@2cb047cc
+Jesus, Master, have mercy on us!
+
+@6051d126
+Go, show yourselves to the priests.
+
+@c24bd50a
+\C[6]And as they were on their way, they were cleansed.
+
+@61ba3576
+\C[6]When one of them saw that he was healed, he came back, praising God in a loud voice. He fell facedown at Jesus' feet in thanksgiving to him—and he was a Samaritan.
+
+@6695e9e2
+Were not all ten cleansed? Where then are the other nine? Was no one found except this foreigner to return and give glory to God?
+
+@dcc07557
+Rise and go; your faith has made you well!
+
+@ffd31fac
+\C[6]So once again Jesus came to Cana in Galilee, where he had turned the water into wine.
+
+# Map053-054: Luke 5:1-11
+@3d8c87d5
+\C[6]On one occasion, Jesus was standing by the Lake of Gennesaret with the crowd pressing in on him to hear the word of God.
+
+@b78a5de6
+\C[6]He saw two boats at the edge of the lake. The fishermen had left them and were washing their nets. || \C[6]Jesus got into the boat belonging to Simon and asked him to put out a little from shore.
+
+@249db185
+\C[6]When they had done so, they caught such a large number of fish that their nets began to tear. So they signaled to their partners in the other boat to come and help them.
+
+@de6d8b22
+\C[6]They came and filled both boats so full that they began to sink. When Simon Peter saw this, he fell at Jesus' knees and said:
+
+@e0439213
+Go away from me, Lord, for I am a sinful man.
+
+@2724ced7
+\C[6]For he and his companions were astonished at the catch of fish they had taken, and so were his partners James and John, the sons of Zebedee. || \C[6]Jesus said to Simon:
+
+@2df48331
+Do not be afraid. From now on you will catch men.
+
+@863f61e1
+\C[6]And when they had brought their boats ashore, they left everything and followed him.
+
+# Map055: Matthew 4:12-17
+@85ea91bb
+\C[6]When Jesus heard that John had been imprisoned, he withdrew to Galilee. || \C[6]Leaving Nazareth, he went and lived in Capernaum, which is by the sea in the region of Zebulun and Naphtali.
+
+@6548d639
+\C[6]This was to fulfill what was spoken through the prophet Isaiah: “Land of Zebulun and land of Naphtali, the Way of the Sea, beyond the Jordan, Galilee of the Gentiles— || \C[6]the people living in darkness have seen a great light; on those living in the land of the shadow of death, a light has dawned.”
+
+@0d1f68ff
+\C[6]From that time on Jesus began to preach, “Repent, for the kingdom of heaven is near.”
+
+# Map057: Mark 1:21-29; Matthew 12:22-32; Mark 4:1-2; Mark 3:1-6; Matthew 12:15-16; John 6:37-41, 51; Matthew 11:25-30; Luke 10:17-29
+@99440f08
+\C[6]Then Jesus and his companions went to Capernaum, and right away Jesus entered the synagogue on the Sabbath and began to teach. \C[18](From the bimah.)
+
+@30578eb7
+\C[6]The people were astonished at his teaching, because he taught as one who had authority, and not as the scribes.
+
+@683cb5c0
+\C[6]Suddenly a man with an unclean spirit cried out in the synagogue:
+
+@e63ffdb6
+What do you want with us, Jesus of Nazareth? Have you come to destroy us? I know who you are—the Holy One of God!
+
+@1f73dfc9
+Be silent! Come out of him!
+
+@adbccaa0
+What is this? A new teaching with authority! He commands even the unclean spirits, and they obey him!
+
+@b83e334c
+\C[6]And the news about Jesus spread quickly through the whole region of Galilee.
+
+@05a8a721
+\C[6]As soon as Jesus and his companions had left the synagogue, they went with James and John to the home of Simon and Andrew. \C[18](In Capernaum.)
+
+@3dcf2abf
+Could this be the Son of David?
+
+@8cc680aa
+Only by Beelzebul, the prince of demons, does this man drive out demons.
+
+@3fd7cd0c
+Every kingdom divided against itself will be laid waste, and every city or household divided against itself will not stand. || If Satan drives out Satan, he is divided against himself. How then can his kingdom stand? || And if I drive out demons by Beelzebul, by whom do your followers drive them out? So then, they will be your judges. || But if I drive out demons by the Spirit of God, then the kingdom of God has come upon you.
+
+@45411b29
+He who is not with me is against me, and he who does not gather with me scatters.
+
+@5b1ad9b1
+Therefore I tell you, every sin and blasphemy will be forgiven men, but the blasphemy against the Spirit will not be forgiven. || Whoever speaks a word against the Son of Man will be forgiven, but whoever speaks against the Holy Spirit will not be forgiven, either in this age or in the one to come.
+
+@fb51464c
+\C[6]Once again Jesus began to teach beside the sea.
+
+@13b21962
+\C[6]Such a large crowd gathered around him that he got into a boat and sat in it, while all the people crowded along the shore. || \C[6]And he taught them many things in parables.
+
+@ee040378
+\C[6]A man with a withered hand was there. || \C[6]In order to accuse Jesus, they were watching to see if he would heal on the Sabbath.
+
+@31f83f24
+Stand up among us.
+
+@1dc64c53
+Which is lawful on the Sabbath: to do good or to do evil, to save life or to destroy it?
+
+@df355961
+\C[6]But they were silent. Jesus looked around at them with anger and sorrow at their hardness of heart. || \C[6]Then he said to the man:
+
+@e1b17c35
+\C[6]So he stretched it out, and it was restored.
+
+@b2ebce30
+\C[6]At this, the Pharisees went out and began plotting with the Herodians how they might kill Jesus.
+
+@ab316916
+\C[6]Aware of this, Jesus withdrew from that place. Large crowds followed him, and he healed them all, warning them not to make him known.
+
+@cef0e5c0
+\C[6]Then a demon-possessed man who was blind and mute was brought to Jesus, and he healed the man so that he could speak and see.
+
+@8224fbc6
+I am the living bread that came down from heaven. If anyone eats of this bread, he will live forever. || And this bread, which I will give for the life of the world, is my flesh.
+
+@82b9e5b2
+Everyone the Father gives me will come to me, and the one who comes to me I will never drive away. || For I have come down from heaven, not to do my own will, but to do the will of him who sent me.
+
+@a917fb5e
+And this is the will of him who sent me, that I shall lose none of those he has given me, but raise them up at the last day.
+
+@242d5834
+For it is my Father's will that everyone who looks to the Son and believes in him shall have eternal life, and I will raise him up at the last day.
+
+@8f666721
+\C[6]At this, the Jews began to grumble about Jesus.
+
+@bb055da6
+I praise you, Father, Lord of heaven and earth, because you have hidden these things from the wise and learned, and revealed them to little children.
+
+@a3199995
+Yes, Father, for this was well-pleasing in your sight. All things have been entrusted to me by my Father. || No one knows the Son except the Father, and no one knows the Father except the Son and those to whom the Son chooses to reveal him.
+
+@869291bf
+Come to me, all you who are weary and burdened, and I will give you rest. || Take my yoke upon you and learn from me, for I am gentle and humble in heart, and you will find rest for your souls. || For my yoke is easy and my burden is light.
+
+@09894038
+\C[6]The seventy-two returned with joy.
+
+@ce46c028
+Lord, even the demons submit to us in your name.
+
+@015599bd
+I saw Satan fall like lightning from heaven. || Behold, I have given you authority to tread on snakes and scorpions, and over all the power of the enemy. Nothing will harm you. || Nevertheless, do not rejoice that the spirits submit to you, but rejoice that your names are written in heaven.
+
+@8edfdcb6
+Yes, Father, for this was well-pleasing in your sight.
+
+@33034695
+Teacher, what must I do to inherit eternal life?
+
+@b7e61500
+What is written in the Law? How do you read it?
+
+@0d9dad0b
+‘Love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind’ and ‘Love your neighbor as yourself.’
+
+@8f37ace7
+You have answered correctly. Do this and you will live.
+
+@0d5e83ec
+And who is my neighbor?
+
+# Map058: Mark 1:40-45
+@f64d930d
+\C[6]Then a leper came to Jesus, begging on his knees:
+
+@fbf29057
+If you are willing, you can make me clean.
+
+@d4515e33
+\C[6]Moved with compassion, Jesus reached out his hand and touched the man.
+
+@74185d7e
+I am willing. Be clean!
+
+@dc8c641c
+\C[6]And immediately the leprosy left him, and the man was cleansed. Jesus promptly sent him away with a stern warning:
+
+@29e78ee4
+See that you don't tell anyone. But go, show yourself to the priest and present the offering Moses prescribed for your cleansing, as a testimony to them.
+
+@5a78f6ca
+\C[6]But the man went out and openly began to proclaim and spread the news. || \C[6]Consequently, Jesus could no longer enter a town in plain view, but he stayed out in solitary places. Yet people came to him from everywhere.
+
+# Map059: Matthew 9:10-13; Mark 3:1
+@888e935c
+\C[6]Later, as Jesus was dining at Matthew's house, many tax collectors and sinners came and ate with him and his disciples.
+
+@e95b8eb3
+Why does your teacher eat with tax collectors and sinners?
+
+@9069d91d
+It is not the healthy who need a doctor, but the sick. || But go and learn what this means: ‘I desire mercy, not sacrifice.’
+
+@749bf57d
+\C[6]Once again Jesus entered the synagogue.
+
+# Map060: Mark 4:37-41; Mark 5:1; Matthew 13:33-35; Mark 4:30-34
+@80196e1d
+\C[6]Soon a violent windstorm came up, and the waves were breaking over the boat, so that it was being swamped.
+
+@47f06910
+\C[6]But Jesus was in the stern, sleeping on the cushion.
+
+@286238df
+Teacher, don't you care that we are perishing?
+
+@3c7301de
+Silence! Be still!
+
+@413783ad
+Why are you so afraid? Do you still have no faith?
+
+@60d69d94
+Who is this, that even the wind and the sea obey him?
+
+@8a2020d5
+\C[6]On the other side of the sea, they arrived in the region of the Gerasenes.
+
+@d733304a
+\C[6]He told them still another parable:
+
+@7795d07a
+The kingdom of heaven is like yeast that a woman took and mixed into three measures of flour, until all of it was leavened.
+
+@e631ca2a
+\C[6]Jesus spoke all these things to the crowds in parables. He did not tell them anything without using a parable. So was fulfilled what was spoken through the prophet:
+
+@923e4063
+\C[6]“I will open my mouth in parables; I will utter things hidden since the foundation of the world.”
+
+@436c9298
+\C[6]Then Jesus asked:
+
+@27e2320f
+To what can we compare the kingdom of God? With what parable shall we present it? It is like a mustard seed, which is the smallest of all seeds sown upon the earth.
+
+@262eaaf0
+But after it is planted, it grows to be the largest of all garden plants and puts forth great branches, so that the birds of the air nest in its shade.
+
+@cd7f5f73
+\C[6]With many such parables Jesus spoke the word to them, to the extent that they could understand.
+
+@e1c81499
+\C[6]He did not tell them anything without using a parable. But privately he explained everything to his own disciples.
+
+# Map061: Matthew 13:3-13
+@659f90fe
+A farmer went out to sow his seed.
+
+@82682ce2
+And as he was sowing, some seed fell along the path, and the birds came and devoured it.
+
+@5cc8049e
+Some fell on rocky ground, where it did not have much soil. It sprang up quickly because the soil was shallow.
+
+@031afe36
+But when the sun rose, the seedlings were scorched, and they withered because they had no root.
+
+@943523fd
+Other seed fell among thorns.
+
+@05b2f664
+The thorns grew up and choked the seedlings.
+
+@b7a75456
+Still other seed fell on good soil and produced a crop—a hundredfold, sixtyfold, or thirtyfold.
+
+@5adcd502
+He who has ears, let him hear.
+
+@9b9592a8
+\C[6]Then the disciples came to Jesus and asked, “Why do you speak to the people in parables?”
+
+@738ea948
+The knowledge of the mysteries of the kingdom of heaven has been given to you, but not to them. || Whoever has will be given more, and he will have an abundance. Whoever does not have, even what he has will be taken away from him. || This is why I speak to them in parables: ‘Though seeing, they do not see; though hearing, they do not hear or understand.’
+
+# Map062: Matthew 13:24-30
+@fe136d8b
+The kingdom of heaven is like a man who sowed good seed in his field.
+
+@0fb614f2
+But while everyone was asleep, his enemy came and sowed weeds among the wheat, and slipped away.
+
+@dcfdc7b3
+When the wheat sprouted and bore grain, then the weeds also appeared.
+
+@2f554545
+The owner's servants came to him and said:
+
+@e9aa6053
+Sir, didn't you sow good seed in your field? Where then did the weeds come from?
+
+@c179ed63
+An enemy did this.
+
+@d3729867
+Do you want us to go and pull them up?
+
+@da0d613d
+No, if you pull the weeds now, you might uproot the wheat with them. Let both grow together until the harvest. || At that time I will tell the harvesters: First collect the weeds and tie them in bundles to be burned; then gather the wheat into my barn.
+
+# Map065: Matthew 13:44
+@4b50802c
+The kingdom of heaven is like treasure hidden in a field. || When a man found it, he hid it again, and in his joy he went and sold all he had and bought that field.
+
+# Map066: Mark 4:26-29
+@3e4da19f
+The kingdom of God is like a man who scatters seed on the ground.
+
+@8cf07a29
+Night and day he sleeps and wakes, and the seed sprouts and grows, though he does not know how.
+
+@a4adc0b7
+All by itself the earth produces a crop—first the stalk, then the head, then grain that ripens within.
+
+@ceac66c7
+And as soon as the grain is ripe, he swings the sickle, because the harvest has come.
+
+# Map067: Luke 3:32-38 (BSB spellings), and quiz options that quote a verse
+@af69744b
+\C[6]the son of Jesse, the son of Obed, the son of Boaz, the son of Sala, the son of Nahshon, the son of Amminadab, || \C[6]the son of Admin, the son of Arni, the son of Hezron, the son of Perez,
+
+@de89f682
+\C[6]the son of Mahalalel, the son of Cainan, the son of Enosh, the son of Seth, the son of Adam, the son of God.
+
+@choice:Don't be afraid. From now on you will be catching people.
+Do not be afraid. From now on you will catch men.
+
+@choice:Be quiet, and come out of this man!
+Be silent! Come out of him!
+
+@choice:Let's go to the nearby towns, so I can preach there too.
+Let us go on to the neighboring towns so I can preach there as well.
+
+@choice:Listen, don't tell anyone.
+See that you don't tell anyone.
+
+@choice:If your sheep fell into a well on the Sabbath, which of you would not pull it out?
+If one of you has a sheep and it falls into a pit on the Sabbath, will he not lift it out?
+
+@choice:Here is my servant, whom I have chosen, the one I love, with whom I am pleased.
+Here is my servant, whom I have chosen, my beloved, in whom my soul delights.
+
+@choice:People who are well do not need a doctor, but only those who are sick.
+It is not the healthy who need a doctor, but the sick.
+
+@choice:Anyone who is not for me is against me; anyone who does not help me gather scatters.
+He who is not with me is against me, and he who does not gather with me scatters.
+
+@choice:If someone slaps you on the right cheek, let them slap your left cheek too
+If someone slaps you on your right cheek, turn to him the other also
+
+@choice:I am sending you out just like sheep to a pack of wolves
+I am sending you out like sheep among wolves
+
+@choice:He bent down and started writing on the ground with his finger.
+He bent down and began to write on the ground with his finger.
+
+@choice:He told them: "Whichever one of you has committed no sin may throw the first stone at her."
+He told them: “Let him who is without sin among you be the first to cast a stone at her.”
+
+@choice:He told the woman: "Go, but do not sin again."
+He told the woman: “Now go and sin no more.”
+
+@choice:Take only a purse, a beggar's bag and shoes.
+Take only a purse, a bag and sandals.
+
+@choice:Whenever you go into a house, first say: "God bless you."
+Whatever house you enter, begin by saying: “God bless you.”
+
+@choice:Mary has chosen the worst part, and no one will take it away from her.
+Mary has chosen the worst portion, and it will not be taken away from her.
+
+@choice:Martha, Martha! You are worried and troubled over so many things, but just one is needed.
+Martha, Martha, you are worried and upset about many things. Only one thing is necessary.
+
+@choice:Whoever has no sin may throw the first stone.
+Let him who is without sin be the first to cast a stone.
+
+@choice:Because he beat his breast and said: "God, have pity on me, a sinner!"
+Because he beat his breast and said: “God, have mercy on me, a sinner!”
+
+@choice:Give money to your neighbors and bury your dead, and you will have riches in heaven.
+Give money to your neighbors and bury your dead, and you will have treasure in heaven.
+
+@choice:Sell all you have and give the money to the poor... Then come and follow me.
+Sell everything you own and give to the poor... Then come, follow me.
+
+@choice:Hurry down, Zacchaeus, because I must stay in your house today.
+Zacchaeus, hurry down, for I must stay at your house today.
+
+@choice:Salvation has come to this house today... The Son of Man came to seek and save the lost.
+Today salvation has come to this house... The Son of Man came to seek and to save the lost.
+
+@choice:The sorrow in my heart is so great that it almost crushes me.
+My soul is consumed with sorrow to the point of death.
+
+@choice:My Father, if it is possible, take this cup of suffering from me!
+My Father, if it is possible, let this cup pass from me.
+
+@choice:I came into the world to speak about the truth. Whoever belongs to the truth listens to me.
+I came to testify to the truth. Everyone who belongs to the truth listens to my voice.
+
+@choice:My God, my God, why did you abandon me?
+My God, my God, why have you forsaken me?
+
+@choice:Forgive them, Father! They don't know what they are doing.
+Father, forgive them, for they do not know what they are doing.
+
+@choice:What are you talking about to each other, as you walk along?
+What are you discussing so intently as you walk along?
+
+@choice:Peace to you!
+Peace be with you.
+
+@choice:How foolish you are, how slow you are to believe everything the prophets said!
+O foolish ones, and slow of heart to believe all that the prophets have spoken!
+
+@choice:I have been given all authority in heaven and on earth.
+All authority in heaven and on earth has been given to me.
+
+@choice:Go, then, to all peoples everywhere and make them my disciples.
+Therefore go and make disciples of all nations.
+
+@choice:And I will be with you always, to the end of the age.
+And surely I am with you always, even to the end of the age.

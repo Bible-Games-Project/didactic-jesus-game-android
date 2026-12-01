@@ -1,0 +1,509 @@
+# English batch 18 (BSB): Bible quotations and Gospel narration in Map068-Map091 now follow the
+# Berean Standard Bible (public domain), adapted minimally (lowercase pronouns for Jesus and God).
+
+@c6d6c895
+\C[6]One man there had been an invalid for thirty-eight years. Jesus saw him lying there and realized that he had spent a long time in this condition.
+
+@7fd7136f
+Sir, I have no one to help me into the pool when the water is stirred. While I am on my way, someone else goes in before me.
+
+@ed261b98
+\C[6]Immediately the man was made well, and he picked up his mat and began to walk.
+
+@51214db7
+\C[6]Now this happened on the Sabbath day, so the Jews said to the man who had been healed:
+
+@3102af40
+This is the Sabbath! It is unlawful for you to carry your mat.
+
+@d42ebb31
+The man who made me well told me, ‘Pick up your mat and walk.’
+
+@4bfc4438
+Who is this man who told you to pick it up and walk?
+
+@25ba1dcc
+\C[6]But the man who was healed did not know who it was, for Jesus had slipped away while the crowd was there.
+
+@9a0fb443
+You are the light of the world. A city on a hill cannot be hidden. || Neither do people light a lamp and put it under a basket. Instead, they set it on a stand, and it gives light to everyone in the house.
+
+@1f1ad664
+In the same way, let your light shine before men, that they may see your good deeds and glorify your Father in heaven.
+
+@ad7a31ef
+You are the salt of the earth.
+
+@e25e48fc
+But if the salt loses its savor, how can it be made salty again? It is no longer good for anything, except to be thrown out and trampled by men.
+
+@51666b79
+For I tell you that unless your righteousness exceeds that of the scribes and Pharisees, you will never enter the kingdom of heaven.
+
+@225dffb6
+You have heard that it was said to the ancients, ‘Do not murder’ and ‘Anyone who murders will be subject to judgment.’ || But I tell you that anyone who is angry with his brother will be subject to judgment. || Again, anyone who says to his brother, ‘You good-for-nothing,’ will be subject to the Sanhedrin. But anyone who says, ‘You fool!’ will be subject to the fire of hell.
+
+@dff640ca
+So if you are offering your gift at the altar and there remember that your brother has something against you, leave your gift there before the altar. || First go and be reconciled to your brother; then come and offer your gift.
+
+@54d044bd
+Do not think that I have come to abolish the Law or the Prophets. I have not come to abolish them, but to fulfill them. || For I tell you truly, until heaven and earth pass away, not the smallest letter, not a stroke of a pen, will disappear from the Law until everything is accomplished.
+
+@a0324f60
+So then, whoever breaks one of the least of these commandments and teaches others to do likewise will be called least in the kingdom of heaven.
+
+@c4abf64d
+But whoever practices and teaches them will be called great in the kingdom of heaven.
+
+@52562716
+Reconcile quickly with your adversary, while you are still on the way to court. || Otherwise, he may hand you over to the judge, and the judge may hand you over to the officer, and you may be thrown into prison. || Truly I tell you, you will not get out until you have paid the last penny.
+
+@7ef2dca5
+You have heard that it was said, ‘Do not commit adultery.’ || But I tell you that anyone who looks at a woman to lust after her has already committed adultery with her in his heart.
+
+@f158afa4
+If your right eye causes you to sin, gouge it out and throw it away. It is better for you to lose one part of your body than for your whole body to be thrown into hell.
+
+@59cef18d
+And if your right hand causes you to sin, cut it off and throw it away. It is better for you to lose one part of your body than for your whole body to depart into hell.
+
+@90f0ee14
+It has also been said, ‘Whoever divorces his wife must give her a certificate of divorce.’ || But I tell you that anyone who divorces his wife, except for sexual immorality, brings adultery upon her.
+
+@73ef0d8e
+And he who marries a divorced woman commits adultery.
+
+@dfd47e67
+Be careful not to perform your righteous acts before men to be seen by them. If you do, you will have no reward from your Father in heaven.
+
+@65241b2a
+So when you give to the needy, do not sound a trumpet before you, as the hypocrites do in the synagogues and on the streets...
+
+@86eb7348
+...to be honored by men.
+
+@6bfdcd9f
+But when you give to the needy, do not let your left hand know what your right hand is doing, so that your giving may be in secret. || And your Father, who sees what is done in secret, will reward you.
+
+@a2fc148f
+You have heard that it was said, ‘Love your neighbor’ and ‘Hate your enemy.’ || But I tell you, love your enemies and pray for those who persecute you, that you may be sons of your Father in heaven. || He causes his sun to rise on the evil and the good, and sends rain on the righteous and the unrighteous. || If you love those who love you, what reward will you get? Do not even tax collectors do the same? || And if you greet only your brothers, what are you doing more than others? Do not even Gentiles do the same?
+
+@1cac0296
+Be perfect, therefore, as your heavenly Father is perfect.
+
+@0632b324
+If someone wants to sue you and take your tunic, let him have your cloak as well; || and if someone forces you to go one mile, go with him two miles.
+
+@2906f8c0
+Give to the one who asks you, and do not turn away from the one who wants to borrow from you.
+
+@ed232559
+You have heard that it was said, ‘Eye for eye and tooth for tooth.’
+
+@5c8f8eed
+But I tell you not to resist an evil person. If someone slaps you on your right cheek, turn to him the other also.
+
+@b3022f14
+And when you pray, do not be like the hypocrites. For they love to pray standing in the synagogues and on the street corners to be seen by men.
+
+@c7c4f12e
+Truly I tell you, they already have their full reward.
+
+@c21fa285
+But when you pray, go into your inner room, shut your door, and pray to your Father, who is unseen. And your Father, who sees what is done in secret, will reward you.
+
+@ca233de0
+And when you pray, do not babble on like pagans, for they think that by their many words they will be heard.
+
+@a49462e2
+Do not be like them, for your Father knows what you need before you ask him.
+
+@b7731fff
+But store up for yourselves treasures in heaven, where moth and rust do not destroy, and where thieves do not break in and steal. || For where your treasure is, there your heart will be also.
+
+@83b34bcf
+The eye is the lamp of the body. If your eyes are good, your whole body will be full of light. || But if your eyes are bad, your whole body will be full of darkness. If then the light within you is darkness, how great is that darkness!
+
+@95c437d8
+No one can serve two masters: Either he will hate the one and love the other, or he will be devoted to the one and despise the other. || You cannot serve both God and money.
+
+@9be3547f
+Therefore I tell you, do not worry about your life, what you will eat or drink; or about your body, what you will wear. || Is not life more than food, and the body more than clothes?
+
+@f681e2db
+Look at the birds of the air: They do not sow or reap or gather into barns, and yet your heavenly Father feeds them.
+
+@ca32e74e
+Do not judge, or you will be judged. For with the same judgment you pronounce, you will be judged, and with the measure you use, it will be measured to you. || Why do you look at the speck in your brother's eye but fail to notice the beam in your own eye?
+
+@f85a4484
+How can you say to your brother, ‘Let me take the speck out of your eye,’ while there is still a beam in your own eye? You hypocrite!
+
+@d50628db
+First take the beam out of your own eye, and then you will see clearly to remove the speck from your brother's eye.
+
+@cd4e1e31
+Why are you bothering me, when you don't notice the beam in your own eye?
+
+@f256f5a9
+You hypocrite! First take the beam out of your own eye, and then you will see clearly to remove the speck from your brother's eye.
+
+@fe3e5c9a
+Do not give dogs what is holy; do not throw your pearls before swine. If you do, they may trample them under their feet, and then turn and tear you to pieces.
+
+@3ce3572b
+Ask, and it will be given to you; seek, and you will find; knock, and the door will be opened to you. For everyone who asks receives.
+
+@f91689d1
+In everything, then, do to others as you would have them do to you. For this is the essence of the Law and the Prophets.
+
+@71fcc6f2
+Beware of false prophets. They come to you in sheep's clothing, but inwardly they are ravenous wolves.
+
+@74668d7c
+By their fruit you will recognize them. Are grapes gathered from thornbushes, or figs from thistles? || Likewise, every good tree bears good fruit, but a bad tree bears bad fruit.
+
+@3fe12da6
+A good tree cannot bear bad fruit, and a bad tree cannot bear good fruit.
+
+@59943580
+Lord, Lord, did we not prophesy in your name, and in your name drive out demons and perform many miracles?
+
+@5dd3ebdc
+I never knew you; depart from me, you workers of lawlessness!
+
+@b71dda11
+Therefore everyone who hears these words of mine and acts on them is like a wise man who built his house on the rock.
+
+@44e4b319
+The rain fell, the torrents raged, and the winds blew and beat against that house; yet it did not fall, because its foundation was on the rock.
+
+@422bbe4d
+But everyone who hears these words of mine and does not act on them is like a foolish man who built his house on sand.
+
+@441621ae
+The rain fell, the torrents raged, and the winds blew and beat against that house, and it fell...
+
+@f0bb0146
+...and great was its collapse!
+
+@c6d09c0a
+\C[6]When Jesus had finished saying these things, the crowds were astonished at his teaching, because he taught as one who had authority, and not as their scribes.
+
+@d78ba29c
+\C[6]One Sabbath Jesus was passing through the grainfields, and his disciples began to pick the heads of grain as they walked along.
+
+@b8a206cf
+Look, why are they doing what is unlawful on the Sabbath?
+
+@b9764f57
+Have you never read what David did when he and his companions were hungry and in need? || During the high priesthood of Abiathar, he entered the house of God and ate the consecrated bread, which was lawful only for the priests. And he gave some to his companions as well.
+
+@522cb381
+The Sabbath was made for man, not man for the Sabbath. Therefore, the Son of Man is Lord even of the Sabbath.
+
+@52021770
+\C[6]Jesus withdrew with his disciples to the sea, accompanied by a large crowd...
+
+@2452b624
+\C[6]...from Galilee, Judea, Jerusalem, Idumea, the region beyond the Jordan, and the vicinity of Tyre and Sidon. || \C[6]The large crowd came to him when they heard what great things he was doing. || \C[6]Jesus asked his disciples to have a boat ready for him so that the crowd would not crush him.
+
+@beb8f002
+\C[6]When Jesus saw a large crowd around him, he gave orders to cross to the other side of the sea.
+
+@c9d58bb3
+\C[6]One of the scribes came to him.
+
+@c8c4d5f2
+Teacher, I will follow you wherever you go.
+
+@e09a7a6c
+Foxes have dens and birds of the air have nests, but the Son of Man has no place to lay his head.
+
+@e5e163a0
+\C[6]Another of his disciples said:
+
+@0e1a8de0
+Lord, first let me go and bury my father.
+
+@c9c98436
+\C[6]Then Jesus went up on the mountain and called for those he wanted.
+
+@choice:\C[18]The hill is north of Gergesea.
+\C[18]The mountain is north of Gergesea.
+
+@f691393f
+\C[6]They came to him, and he appointed twelve of them, whom he designated as apostles.
+
+@9aa09e84
+I have appointed you to be with me, to be sent out to preach, and to have authority to drive out demons.
+
+@5b0ca097
+Simon (whom he named Peter).
+
+@7e43abcc
+James son of Zebedee and his brother John (whom he named Boanerges, meaning “Sons of Thunder”).
+
+@ebe0afd8
+Thomas, James son of Alphaeus, Thaddaeus, Simon the Zealot, and Judas Iscariot, who betrayed Jesus.
+
+@e0317416
+\C[6]Then Jesus went home, and once again a crowd gathered, so that he and his disciples could not even eat.
+
+@74990fd0
+\C[6]When his family heard about this, they went out to take custody of him, saying, “He is out of his mind.”
+
+@04fae619
+\C[6]The scribes who had come down from Jerusalem were saying:
+
+@99c63444
+He is possessed by Beelzebul! By the prince of the demons he drives out demons.
+
+@56ae46bd
+\C[6]So Jesus called them together and began to speak to them in parables:
+
+@d8418205
+How can Satan drive out Satan? If a kingdom is divided against itself, it cannot stand. If a house is divided against itself, it cannot stand. || And if Satan is divided and rises against himself, he cannot stand; his end has come.
+
+@0b1d101a
+Indeed, no one can enter a strong man's house to steal his possessions unless he first ties up the strong man. Then he can plunder his house.
+
+@0512f394
+Truly I tell you, the sons of men will be forgiven all sins and blasphemies, as many as they utter.
+
+@86059d3f
+But whoever blasphemes against the Holy Spirit will never be forgiven; he is guilty of eternal sin.
+
+@bc50bbb9
+\C[6]Jesus made this statement because they were saying, “He has an unclean spirit.” Then Jesus' mother and brothers came and stood outside. || \C[6]They sent someone in to summon him, and a crowd was sitting around him. He was told:
+
+@f5ca5eb4
+Look, your mother and brothers are outside, asking for you.
+
+@e5ae2f2f
+Who are my mother and my brothers? || Here are my mother and my brothers! For whoever does the will of God is my brother and sister and mother.
+
+@8111145c
+\C[6]Jesus went throughout Galilee, teaching in their synagogues, preaching the gospel of the kingdom, and healing every disease and sickness among the people.
+
+@cfebb488
+\C[6]When Jesus saw the crowds, he went up on the mountain and sat down.
+
+@9561ceb4
+\C[6]His disciples came to him, and he began to teach them, saying:
+
+@d7ea33a3
+Blessed are the poor in spirit, for theirs is the kingdom of heaven. || Blessed are those who mourn, for they will be comforted. Blessed are the meek, for they will inherit the earth.
+
+@5b75b2c2
+Blessed are those who hunger and thirst for righteousness, for they will be filled. || Blessed are the merciful, for they will be shown mercy. Blessed are the pure in heart, for they will see God. || Blessed are the peacemakers, for they will be called sons of God.
+
+@8ec64a7c
+Blessed are those who are persecuted because of righteousness, for theirs is the kingdom of heaven.
+
+@dc68755a
+Blessed are you when people insult you, persecute you, and falsely say all kinds of evil against you because of me. || Rejoice and be glad, because great is your reward in heaven, for in the same way they persecuted the prophets before you.
+
+@de404170
+\C[6]Large crowds followed him, having come from Galilee, the Decapolis, Jerusalem, Judea, and beyond the Jordan.
+
+@a95d998a
+Again, you have heard that it was said to the ancients, ‘Do not break your oath, but fulfill your vows to the Lord.’
+
+@9beb2988
+But I tell you not to swear at all: either by heaven, for it is God's throne; or by the earth, for it is his footstool...
+
+@45f03360
+...or by Jerusalem, for it is the city of the great King. Nor should you swear by your head, for you cannot make a single hair white or black. || Simply let your ‘Yes’ be ‘Yes,’ and your ‘No,’ ‘No.’
+
+@9617bbd4
+Anything more comes from the evil one.
+
+@71c30987
+So then, this is how you should pray:
+
+@1506f3e6
+Our Father in heaven, hallowed be your name. Your kingdom come, your will be done, on earth as it is in heaven.
+
+@54aca912
+Give us this day our daily bread. And forgive us our debts, as we also have forgiven our debtors. || And lead us not into temptation, but deliver us from the evil one.
+
+@a16159ee
+For if you forgive men their trespasses, your heavenly Father will also forgive you.
+
+@615a88f0
+But if you do not forgive men their trespasses, neither will your Father forgive yours.
+
+@5ea3e1ca
+When you fast, do not be somber like the hypocrites, for they disfigure their faces to show men they are fasting.
+
+@309c1897
+But when you fast, anoint your head and wash your face, so that your fasting will not be obvious to men, but only to your Father, who is unseen.
+
+@9074826e
+And your Father, who sees what is done in secret, will reward you.
+
+@6a94f843
+Do not store up for yourselves treasures on earth, where moth and rust destroy, and where thieves break in and steal.
+
+@bc475054
+I tell you, my friends, do not be afraid of those who kill the body and after that can do no more.
+
+@4c898c4e
+But I will show you whom you should fear: Fear the One who, after you have been killed, has authority to throw you into hell. Yes, I tell you, fear him!
+
+@8a39cba9
+Are not five sparrows sold for two pennies? Yet not one of them is forgotten by God. And even the very hairs of your head are all numbered. || So do not be afraid; you are worth more than many sparrows.
+
+@8ca0c366
+I tell you, everyone who confesses me before men, the Son of Man will also confess him before the angels of God.
+
+@d19dd781
+But whoever denies me before men will be denied before the angels of God.
+
+@367775b8
+And everyone who speaks a word against the Son of Man will be forgiven, but whoever blasphemes against the Holy Spirit will not be forgiven.
+
+@0464bdd5
+Teacher, tell my brother to divide the inheritance with me.
+
+@085e96f6
+Man, who appointed me judge or executor between you? || Watch out! Guard yourselves against every form of greed, for one's life does not consist in the abundance of his possessions.
+
+@60396c1b
+\C[6]Then Jesus told them a parable:
+
+@2384fedd
+You fool! This very night your life will be required of you. Then who will own what you have accumulated?
+
+@0db3639e
+The ground of a certain rich man produced an abundance. So he thought to himself:
+
+@6baf21d2
+What shall I do, since I have nowhere to store my crops?
+
+@cb643096
+This is what I will do: I will tear down my barns and will build bigger ones, and there I will store up all my grain and my goods. || Then I will say to myself, “You have plenty of good things laid up for many years. Take it easy. Eat, drink, and be merry!”
+
+@784111cd
+\C[6]When Jesus had again crossed by boat to the other side, a large crowd gathered around him beside the sea.
+
+@804f0267
+\C[6]A synagogue leader named Jairus arrived, and seeing Jesus, he fell at his feet and pleaded with him urgently:
+
+@30e4efa5
+My little daughter is near death. Please come and place your hands on her, so that she will be healed and live.
+
+@e3a61843
+\C[6]So Jesus went with him, and a large crowd followed and pressed around him.
+
+@b9b86078
+Do not be afraid; just believe.
+
+@c82a0310
+Who touched my garments?
+
+@9932bd04
+You can see the crowd pressing in on you, and yet you ask, ‘Who touched me?’
+
+@dcca1545
+Daughter, your faith has healed you. Go in peace and be free of your affliction.
+
+@d1190df3
+\C[6]While Jesus was still speaking, messengers from the house of Jairus arrived and said, “Your daughter is dead; why bother the Teacher anymore?”
+
+@18545919
+\C[6]But Jesus overheard their conversation and said to Jairus, “Do not be afraid; just believe.” || \C[6]And he did not allow anyone to accompany him except Peter, James, and John the brother of James.
+
+@b0d5cae0
+\C[6]And a woman was there who had suffered from bleeding for twelve years. She had borne much agony under the care of many physicians and had spent all she had, but to no avail. || \C[6]Instead, her condition had only grown worse. When the woman heard about Jesus, she came up through the crowd behind him, for she kept saying:
+
+@44251ef4
+“If only I touch his garments, I will be healed.”
+
+@e7fa9ddc
+\C[6]But many people saw them leaving and recognized them. They ran together on foot from all the towns and arrived before them.
+
+@cc314439
+Talitha koum!
+
+@e8a9c73a
+\C[6]Which means, “Little girl, I say to you, get up!”
+
+@10fe1359
+Why all this commotion and weeping? The child is not dead, but asleep.
+
+@46ddee19
+\C[6]And they laughed at him. After he had put them all outside, he took the child's father and mother and his own companions, and went in to see the child.
+
+@2fc00a82
+\C[6]Soon afterward, Jesus went to a town called \C[18]Nain. \C[6]His disciples went with him, accompanied by a large crowd.
+
+@d3d25087
+But when they hand you over, do not worry about how to respond or what to say. In that hour you will be given what to say. || For it will not be you speaking, but the Spirit of your Father speaking through you.
+
+@47325b44
+Beware of men, for they will hand you over to their councils and flog you in their synagogues.
+
+@df050a01
+On my account you will be brought before governors and kings as witnesses to them and to the Gentiles.
+
+@02e2d96e
+Brother will betray brother to death, and a father his child; children will rise against their parents and have them put to death.
+
+@7d429307
+You will be hated by everyone because of my name, but the one who perseveres to the end will be saved. || When they persecute you in one town, flee to the next.
+
+@2a6ed3fc
+Truly I tell you, you will not reach all the towns of Israel before the Son of Man comes.
+
+@0255e596
+A disciple is not above his teacher, nor a servant above his master. It is enough for a disciple to be like his teacher, and a servant like his master.
+
+@c524e37f
+If the head of the house has been called Beelzebul, how much more the members of his household!
+
+@cdef15d8
+Are not two sparrows sold for a penny? Yet not one of them will fall to the ground apart from the will of your Father.
+
+@ffd8cab5
+And even the very hairs of your head are all numbered. So do not be afraid; you are worth more than many sparrows.
+
+@e6515bef
+Do not assume that I have come to bring peace to the earth; I have not come to bring peace, but a sword.
+
+@55ce75bb
+For I have come to turn ‘a man against his father, a daughter against her mother, a daughter-in-law against her mother-in-law. || A man's enemies will be the members of his own household.’
+
+@9d9e9501
+Jesus said: “Anyone who loves his father or mother more than me is not worthy of me; || anyone who loves his son or daughter more than me is not worthy of me.”
+
+@f24f40b9
+He also said: “Anyone who does not take up his cross and follow me is not worthy of me. || Whoever finds his life will lose it, and whoever loses his life for my sake will find it.”
+
+@5f8e56c2
+Are you still so dull? Do you not understand? Nothing that enters a man from the outside can defile him...
+
+@071d50df
+...because it does not enter his heart, but it goes into the stomach and then is eliminated.
+
+@22019cb3
+\C[6]Not wanting anyone to know he was there, he entered a house, but was unable to escape their notice.
+
+@4d5953d5
+\C[6]Then Jesus left the region of Tyre and went through Sidon to the Sea of Galilee and into the region of the Decapolis.
+
+@e8c3d2fc
+\C[6]A woman whose little daughter had an unclean spirit soon heard about Jesus, and she came and fell at his feet. || \C[6]Now she was a Greek woman of Syrophoenician origin.
+
+@91c811a9
+\C[6]She kept asking Jesus to drive the demon out of her daughter. But Jesus said:
+
+@f92bdf66
+First let the children have their fill. For it is not right to take the children's bread and toss it to the dogs.
+
+@f284c7e3
+Yes, Lord, even the dogs under the table eat the children's crumbs.
+
+@2881e799
+Because of this answer, you may go. The demon has left your daughter.

@@ -1,0 +1,751 @@
+# English batch 19 (Map092-Map165): Bible quotations and Gospel narration now follow the Berean Standard Bible (public domain), adapted minimally (lowercase pronouns for God and Jesus, a few words a teenager would not understand).
+
+# Map093: Mark 7:33-37; Matthew 15:29-39 (Mark 8:6)
+@a118df4c
+\C[6]And looking up to heaven, he sighed deeply and said to him:
+
+@cb566061
+Ephphatha! (which means, “Be opened!”)
+
+@e47250c7
+\C[6]Immediately the man’s ears were opened and his tongue was released, and he began to speak plainly. || \C[6]Jesus ordered them not to tell anyone. But the more he ordered them, the more widely they proclaimed it. || \C[6]The people were utterly astonished and said, “He has done all things well!”
+
+@3e5d36ce
+\C[6]Jesus went up on a mountain and sat down.
+
+@b5c07c7f
+\C[6]So Jesus took him aside privately, away from the crowd, and put his fingers into the man’s ears. Then he spit and touched the man’s tongue.
+
+@e6e20cf1
+\C[6]Large crowds came to him, bringing the lame, the blind, the crippled, the mute, and many others, and laid them at his feet, and he healed them.
+
+@5e3dcefd
+\C[6]The crowd was amazed when they saw the mute speaking, the crippled restored, the lame walking, and the blind seeing. And they glorified the God of Israel.
+
+@3de07885
+I have compassion for this crowd, because they have already been with me three days and have nothing to eat. || I do not want to send them away hungry, or they may faint along the way.
+
+@098ece63
+Where in this desolate place could we find enough bread to feed such a large crowd?
+
+@300fcb99
+How many loaves do you have?
+
+@f8711139
+Seven, and a few small fish.
+
+@d6bc702d
+\C[6]And Jesus instructed the crowd to sit down on the ground. Then he took the seven loaves and the fish.
+
+@0ca3c22f
+\C[6]He gave thanks and broke them. Then he gave them to the disciples, and the disciples gave them to the people.
+
+@6b8cfa68
+\C[6]They all ate and were satisfied, and the disciples picked up seven basketfuls of broken pieces that were left over. || \C[6]A total of four thousand men were fed, besides women and children.
+
+@274fa54d
+\C[6]After Jesus had dismissed the crowds, he got into the boat and went to the region of \C[18]Magadan. There you will find Pharisees and scribes.
+
+# Map094: Matthew 12:38-40
+@65b8aad3
+\C[6]Then some of the scribes and Pharisees said to him:
+
+@9d0ff340
+Teacher, we want to see a sign from you.
+
+@4bf07543
+A wicked and adulterous generation demands a sign, but none will be given it except the sign of the prophet Jonah.
+
+@b3de085d
+For as Jonah was three days and three nights in the belly of the great fish, so the Son of Man will be three days and three nights in the heart of the earth.
+
+# Map096: Mark 8:31-35
+@3819a01a
+\C[6]Then Jesus began to teach his disciples that the Son of Man must suffer many things and be rejected by the elders, chief priests, and scribes, || \C[6]and that he must be killed...
+
+@1fdeecd6
+\C[6]...and after three days rise again. He spoke this message quite frankly.
+
+@766a4c5e
+\C[6]Peter took him aside and began to rebuke him.
+
+@1e9ec4aa
+Get behind me, Satan! For you do not have in mind the things of God, but the things of men.
+
+@febff8bd
+If anyone wants to come after me, he must deny himself and take up his cross and follow me.
+
+@a8b9b562
+For whoever wants to save his life will lose it, but whoever loses his life for my sake and for the gospel will save it.
+
+# Map097: Mark 9:2-27; John 7:1-3
+@15291283
+\C[6]After six days Jesus took with him Peter, James, and John, and led them up a high mountain by themselves.
+
+@0abaaa6d
+\C[6]There he was transfigured before them.
+
+@029e5f8e
+\C[6]His clothes became radiantly white, brighter than any launderer on earth could bleach them.
+
+@7f4358fd
+\C[6]And Elijah and Moses appeared before them, talking with Jesus.
+
+@a9eaf3cf
+Rabbi, it is good for us to be here. Let us put up three shelters—one for you, one for Moses, and one for Elijah.
+
+@4b407e8a
+\C[6]For they were all so terrified that Peter did not know what else to say. Then a cloud appeared and enveloped them, and a voice came from the cloud:
+
+@0d12ac79
+This is my beloved Son. Listen to him!
+
+@27e5756f
+\C[6]Suddenly, when they looked around, they saw no one with them except Jesus.
+
+@e917b919
+\C[6]As they were coming down the mountain, Jesus admonished them not to tell anyone what they had seen until the Son of Man had risen from the dead.
+
+@56ece4c0
+Why do the scribes say that Elijah must come first?
+
+@857e825a
+Elijah does indeed come first, and he restores all things. Why then is it written that the Son of Man must suffer many things and be rejected?
+
+@35096f43
+But I tell you that Elijah has indeed come, and they have done to him whatever they wished, just as it is written about him.
+
+@c21b03fd
+\C[6]When they returned to the other disciples, they saw a large crowd around them, and scribes arguing with them.
+
+@d81de717
+\C[6]As soon as all the people saw Jesus, they were filled with awe and ran to greet him.
+
+@1485a278
+What are you disputing with them?
+
+@f6f3462b
+\C[6]Someone in the crowd replied:
+
+@a99dcdbc
+Teacher, I brought you my son, who has a spirit that makes him mute. || Whenever it seizes him, it throws him to the ground. He foams at the mouth...
+
+@3122c411
+...gnashes his teeth, and becomes rigid. I asked your disciples to drive it out, but they were unable.
+
+@8a17de5b
+O unbelieving generation! How long must I remain with you? How long must I put up with you? Bring the boy to me.
+
+@df4d46cd
+\C[6]So they brought him, and seeing Jesus, the spirit immediately threw the boy into a convulsion. He fell to the ground and rolled around, foaming at the mouth.
+
+@f88e1993
+\C[6]Jesus asked the boy’s father:
+
+@e3ebbfba
+How long has this been with him?
+
+@6d061e08
+From childhood. It often throws him into the fire or into the water, trying to kill him. || But if you can do anything, have compassion on us and help us.
+
+@efa1bc26
+If you can? All things are possible to him who believes!
+
+@8c1e8667
+I do believe; help my unbelief!
+
+@80e35ae9
+\C[6]When Jesus saw that a crowd had come running, he rebuked the unclean spirit.
+
+@8837c0fd
+You deaf and mute spirit, I command you to come out and never enter him again.
+
+@254dde5e
+\C[6]After shrieking and convulsing him violently, the spirit came out. The boy became like a corpse, so that many said, “He is dead.”
+
+@9d85ee5b
+\C[6]But Jesus took him by the hand and helped him to his feet, and he stood up.
+
+@a55a86a3
+\C[6]After this, Jesus traveled throughout Galilee. He did not want to travel in Judea, because the Jews there were trying to kill him.
+
+@ffdbc2b7
+\C[6]The Jewish Feast of Tabernacles was near, so Jesus’ brothers said to him:
+
+# Map132: Luke 19:7-11
+@6df2039d
+\C[6]And all who saw this began to grumble, saying, “He has gone to be the guest of a sinful man!” But Zacchaeus stood up and said to the Lord:
+
+@4d19a9af
+Look, Lord, half of my possessions I give to the poor, and if I have cheated anyone, I will repay it fourfold.
+
+@2dfb2770
+Today salvation has come to this house, because this man too is a son of Abraham. For the Son of Man came to seek and to save the lost.
+
+@81c1cc8c
+\C[6]While the people were listening to this, Jesus proceeded to tell them a parable, || \C[6]because he was near Jerusalem and they thought the kingdom of God would appear imminently.
+
+# Map147: Matthew 26:38-57
+@c4714713
+My soul is consumed with sorrow to the point of death. Stay here and keep watch with me.
+
+@9593c6dc
+Were you not able to keep watch with me for one hour? Watch and pray so that you will not enter into temptation. || For the spirit is willing, but the body is weak. Are you still sleeping and resting? || Look, the hour is near, and the Son of Man is betrayed into the hands of sinners. Rise, let us go! See, my betrayer is approaching!
+
+@f180754c
+\C[6]While Jesus was still speaking, Judas, one of the Twelve, arrived, accompanied by a large crowd armed with swords and clubs, || \C[6]sent from the chief priests and elders of the people. Now the betrayer had arranged a signal with them:
+
+@d765d9a3
+The one I kiss is the man; arrest him.
+
+@c91cd949
+Greetings, Rabbi!
+
+@2f36750d
+Friend, do what you came for.
+
+@8a6e7184
+\C[6]Then the men stepped forward, seized Jesus, and arrested him. At this, one of Jesus’ companions drew his sword and struck the servant of the high priest, cutting off his ear.
+
+@f34655dd
+Are you not aware that I can call on my Father, and he will at once put at my disposal more than twelve legions of angels?
+
+@607a6bf3
+But how then would the Scriptures be fulfilled that say it must happen this way?
+
+@79f947ef
+Have you come out with swords and clubs to arrest me as you would an outlaw? Every day I sat teaching in the temple courts, and you did not arrest me. || But this has all happened so that the writings of the prophets would be fulfilled.
+
+@e747f02d
+\C[6]Then all the disciples deserted him and fled.
+
+@6118310e
+My Father, if this cup cannot pass unless I drink it, may your will be done.
+
+@682aea4f
+\C[6]And again Jesus returned and found them sleeping, for their eyes were heavy.
+
+@860a5456
+\C[6]Those who had arrested Jesus led him away to the house of Caiaphas the high priest, where the scribes and elders had gathered.
+
+# Map148: John 10:1-6
+@eee6bf93
+Truly, truly, I tell you, whoever does not enter the sheepfold by the gate, but climbs in some other way, is a thief and a robber.
+
+@dff2b78a
+But the one who enters by the gate is the shepherd of the sheep.
+
+@a1bf241f
+The gatekeeper opens the gate for him, and the sheep listen for his voice.
+
+@98d9b57a
+He calls his own sheep by name and leads them out. \C[18]Lead the sheep out.
+
+@b5190ee5
+When he has brought out all his own, he goes on ahead of them, and his sheep follow him because they know his voice.
+
+@281faf7d
+But they will never follow a stranger; in fact, they will flee from him because they do not recognize his voice.
+
+@0cdceb62
+\C[6]Jesus spoke to them using this illustration, but they did not understand what he was telling them.
+
+# Map149: Matthew 18:12-14
+@6c9b8310
+In the same way, your Father in heaven is not willing that any of these little ones should perish.
+
+@1a1c3bdf
+What do you think? If a man has a hundred sheep and one of them goes astray, || will he not leave the ninety-nine on the hills and go out to search for the one that is lost?
+
+@1a11cd24
+And if he finds it, truly I tell you, he rejoices more over that one sheep than over the ninety-nine that did not go astray.
+
+# Map150: Matthew 18:23-35
+@846c5303
+The kingdom of heaven is like a king who wanted to settle accounts with his servants.
+
+@63182007
+As he began the settlements, a debtor owing ten thousand talents (an enormous fortune) was brought to him.
+
+@c1e9b9a3
+Since the man was unable to pay, the master ordered that he be sold to pay his debt, along with his wife and children and everything he owned.
+
+@ef2dbf20
+Then the servant fell on his knees before him.
+
+@53c50a72
+Have patience with me, and I will pay back everything.
+
+@22dde7f3
+His master had compassion on him, forgave his debt, and released him.
+
+@cc7465ba
+You wicked servant! I forgave all your debt because you begged me. Shouldn’t you have had mercy on your fellow servant, just as I had on you?
+
+@669ff6d0
+In anger his master turned him over to the jailers to be tortured, until he should repay all that he owed.
+
+@d6cba3e0
+That is how my heavenly Father will treat each of you unless you forgive your brother from your heart.
+
+@b12f337a
+But when that servant went out, he found one of his fellow servants who owed him a hundred denarii.
+
+@58f1662b
+He grabbed him and began to choke him.
+
+@0edc52aa
+So his fellow servant fell down and begged him:
+
+@fbdd24da
+Have patience with me, and I will pay you back.
+
+@b49b2b7a
+But he refused. Instead, he went and had the man thrown into prison until he could pay his debt.
+
+@37ce3e10
+When his fellow servants saw what had happened, they were greatly distressed, and they went and recounted all of this to their master.
+
+@b4bd4392
+Then the master summoned him.
+
+# Map151-152: Luke 10:30-37
+@8c8ceaad
+A man was going down from Jerusalem to Jericho...
+
+@113701f6
+...when he fell into the hands of robbers.
+
+@0ad9fd02
+They stripped him, beat him, and went away, leaving him half dead.
+
+@30836500
+Now by chance a priest was going down the same road.
+
+@34a19d69
+But when he saw him, he passed by on the other side.
+
+@cc4fa53f
+So too, when a Levite came to that spot and saw him, he passed by on the other side.
+
+@5f911544
+But a Samaritan on a journey came upon him, and when he saw him, he had compassion.
+
+@d21d1ac3
+He went to him and bandaged his wounds, pouring on oil and wine.
+
+@5b58b8e7
+Then he put him on his own animal, brought him to an inn, and took care of him.
+
+@8d88ce9f
+The next day he took out two denarii and gave them to the innkeeper.
+
+@e83c60b3
+Take care of him, and on my return I will repay you for any additional expense.
+
+@d90a7b83
+Which of these three do you think was a neighbor to the man who fell into the hands of robbers?
+
+@d46db7c3
+The one who showed him mercy.
+
+@78864454
+Go and do likewise.
+
+# Map153: Luke 13:1-5; John 10:22; John 11:17-35, 47; Luke 8:1-3; Luke 14:26-27; John 12:1
+@32a8a39f
+\C[6]At that time some of those present told Jesus about the Galileans whose blood Pilate had mixed with their sacrifices.
+
+@aaa18570
+\C[6]To this he replied:
+
+@fb215ba8
+Do you think that these Galileans were worse sinners than all the other Galileans, because they suffered this way? || No, I tell you. But unless you repent, you too will all perish.
+
+@671afe5f
+Or those eighteen who were killed when the tower of Siloam collapsed on them: || Do you think that they were more sinful...
+
+@69115457
+...than all the others living in Jerusalem? No, I tell you. But unless you repent, you too will all perish.
+
+@41c69360
+\C[6]At that time the Feast of Dedication took place in Jerusalem. It was winter.
+
+@bb33ef70
+\C[6]When Jesus arrived, he found that Lazarus had already spent four days in the tomb.
+
+@d07c604c
+\C[6]Now Bethany was near Jerusalem, a little less than two miles away, and many of the Jews had come to Martha and Mary to console them in the loss of their brother.
+
+@884a8cf7
+Lord, if you had been here, my brother would not have died. But even now I know that God will give you whatever you ask of him.
+
+@0004dab7
+Your brother will rise again.
+
+@e2065d4e
+I know that he will rise again in the resurrection at the last day.
+
+@2d0df976
+I am the resurrection and the life. Whoever believes in me will live, even though he dies. And everyone who lives and believes in me will never die. Do you believe this?
+
+@3d84f907
+Yes, Lord, I believe that you are the Christ, the Son of God, who was to come into the world.
+
+@5d3ef317
+\C[6]After Martha had said this, she went back and called her sister Mary aside.
+
+@01d81f8b
+\C[6]When the Jews who were in the house consoling Mary saw how quickly she got up and went out, they followed her, supposing she was going to the tomb to mourn there.
+
+@30f9bf74
+Lord, if you had been here, my brother would not have died.
+
+@d28c10a4
+Where have you put him?
+
+@a42c6221
+Then the chief priests and Pharisees convened the Sanhedrin and said:
+
+@e1bbe970
+\C[6]Soon afterward, Jesus traveled from one town and village to another, preaching and proclaiming the good news of the kingdom of God.
+
+@e12bc5ee
+\C[6]The Twelve were with him, as well as some women who had been healed of evil spirits and infirmities: || \C[6]Mary called Magdalene, from whom seven demons had gone out;
+
+@c04c6a12
+\C[6]Joanna the wife of Herod’s household manager Chuza, Susanna, and many others. These women were ministering to them out of their own means.
+
+@8cdd20f2
+If anyone comes to me and does not hate his father and mother and wife and children and brothers and sisters—yes, even his own life—he cannot be my disciple.
+
+@5c8c34f3
+And whoever does not carry his cross and follow me cannot be my disciple.
+
+@ef1927fd
+\C[6]Six days before the Passover, Jesus came to Bethany, the hometown of Lazarus, whom he had raised from the dead.
+
+# Map154: Luke 10:38-42; John 11:28-30; Luke 11:11-13; John 3:1-8; John 12:2-11; Mark 14:12-15
+@cda6bc3f
+\C[6]As they traveled along, Jesus entered a village where a woman named Martha welcomed him into her home.
+
+@26a5ff98
+\C[6]She had a sister named Mary, who sat at the Lord’s feet listening to his message.
+
+@9fc399a6
+\C[6]But Martha was distracted by all the preparations to be made. She came to Jesus and said:
+
+@2f72fb64
+Lord, do you not care that my sister has left me to serve alone? Tell her to help me!
+
+@45c30dd4
+Martha, Martha, you are worried and upset about many things. But only one thing is necessary. Mary has chosen the good portion, and it will not be taken away from her.
+
+@4d23da35
+The Teacher is here and is asking for you.
+
+@53bba5ea
+And when Mary heard this, she got up quickly and went to him.
+
+@1302d51f
+\C[6]Now Jesus had not yet entered the village, but was still at the place where Martha had met him.
+
+@f27c0dd6
+What father among you, if his son asks for a fish, will give him a snake instead?
+
+@d303cad2
+Or if he asks for an egg, will give him a scorpion?
+
+@3d17677d
+So if you who are evil know how to give good gifts to your children, how much more will your Father in heaven give the Holy Spirit to those who ask him!
+
+@1b586f8d
+\C[6]Now there was a man of the Pharisees named Nicodemus, a leader of the Jews. He came to Jesus at night and said:
+
+@12cc5390
+Rabbi, we know that you are a teacher who has come from God. For no one could perform the signs you are doing if God were not with him.
+
+@bf8da9b3
+Truly, truly, I tell you, no one can see the kingdom of God unless he is born again.
+
+@d19cd28c
+How can a man be born when he is old? Can he enter his mother’s womb a second time to be born?
+
+@c5bb6de2
+Truly, truly, I tell you, no one can enter the kingdom of God unless he is born of water and the Spirit. || Flesh is born of flesh, but spirit is born of the Spirit. Do not be amazed that I said, ‘You must be born again.’ || The wind blows where it wishes. You hear its sound, but you do not know where it comes from or where it is going. So it is with everyone born of the Spirit.
+
+@5398f288
+\C[6]So they hosted a dinner for Jesus there. Martha served, and Lazarus was among those reclining at the table with him.
+
+@688ea9a5
+\C[6]Then Mary took about a pint of expensive perfume, made of pure nard, and she anointed Jesus’ feet and wiped them with her hair. || \C[6]And the house was filled with the fragrance of the perfume.
+
+@26735343
+\C[6]But one of his disciples, Judas Iscariot, who was going to betray him, asked:
+
+@bc99153d
+Why wasn’t this perfume sold for three hundred denarii and the money given to the poor?
+
+@533534e4
+\C[6]Judas did not say this because he cared about the poor, but because he was a thief. As keeper of the money bag, he used to take from what was put into it.
+
+@8899f0f4
+Leave her alone. She has kept this perfume in preparation for the day of my burial. The poor you will always have with you, but you will not always have me.
+
+@3484bde2
+\C[6]Meanwhile a large crowd of Jews learned that Jesus was there. And they came not only because of him, but also to see Lazarus, whom he had raised from the dead.
+
+@a7f3bd28
+\C[6]So the chief priests made plans to kill Lazarus as well, for on account of him many of the Jews were deserting them and believing in Jesus.
+
+@d81902c3
+\C[6]On the first day of the Feast of Unleavened Bread, when the Passover lamb was to be sacrificed, Jesus’ disciples asked him:
+
+@18e68add
+Where do you want us to prepare for you to eat the Passover?
+
+@358e8c92
+\C[6]So he sent two of his disciples and told them:
+
+@27706f10
+Go into the city, and a man carrying a jug of water will meet you. || Follow him, and whichever house he enters, say to the owner:
+
+@8426a979
+‘The Teacher asks: Where is my guest room, where I may eat the Passover with my disciples?’ || And he will show you a large upper room, furnished and ready. Make preparations for us there.
+
+# Map155: Luke 11:5-10
+@49e0e893
+Suppose one of you goes to his friend...
+
+@f25b31a8
+...at midnight and says:
+
+@06237762
+Friend, lend me three loaves of bread, because a friend of mine has come to me on a journey, and I have nothing to set before him.
+
+@3c0e4c0d
+And suppose the one inside answers:
+
+@60c57ad2
+Do not bother me. My door is already shut, and my children and I are in bed. I cannot get up to give you anything.
+
+@5f712c22
+I tell you, even though he will not get up to provide for him because of his friendship, || yet because of the man’s persistence, he will get up and give him as much as he needs.
+
+@b521866f
+So I tell you: Ask, and it will be given to you; seek, and you will find; knock, and the door will be opened to you.
+
+@637df1a1
+For everyone who asks receives; he who seeks finds; and to him who knocks, the door will be opened.
+
+# Map156: Luke 13:6-9
+@220f64bb
+A man had a fig tree that was planted in his vineyard. He went to look for fruit on it...
+
+@dcc7bc08
+...but did not find any. So he said to the keeper of the vineyard:
+
+@35b55d1b
+Look, for the past three years I have come to search for fruit on this fig tree and haven’t found any. Therefore cut it down! Why should it use up the soil?
+
+@890e95a4
+Sir, leave it alone again this year, until I dig around it and fertilize it. || If it bears fruit next year, fine. But if not, you can cut it down.
+
+# Map158: Mark 10:1-9, 28-30
+@8c6ecc24
+\C[6]Again the crowds came to him and he taught them, as was his custom.
+
+@19030edb
+\C[6]Some Pharisees came to test him. “Is it lawful for a man to divorce his wife?” they inquired. Jesus replied:
+
+@a24ded40
+What did Moses command you?
+
+@c7d8058b
+Moses permitted a man to write his wife a certificate of divorce and send her away.
+
+@81dd9951
+Moses wrote this commandment for you because of your hardness of heart. However, from the beginning of creation, ‘God made them male and female.’
+
+@b77c9b36
+‘For this reason a man will leave his father and mother and be united to his wife, and the two will become one flesh.’ || So they are no longer two, but one flesh. Therefore what God has joined together, let man not separate.
+
+@dd98dec4
+Look, we have left everything and followed you.
+
+@46d6141e
+Truly I tell you, no one who has left home or brothers or sisters or mother or father or children or fields for my sake and for the gospel || will fail to receive a hundredfold in the present age...
+
+@ddb1f46a
+...houses and brothers and sisters and mothers and children and fields, along with persecutions—and in the age to come, eternal life.
+
+# Map159: Luke 13:10-17
+@fd93e599
+\C[6]One Sabbath Jesus was teaching in one of the synagogues.
+
+@c9155063
+\C[6]A woman there had been disabled by a spirit for eighteen years. She was hunched over and could not stand up straight.
+
+@eca69bec
+\C[6]When Jesus saw her, he called her over and said:
+
+@d9ad5073
+Woman, you are set free from your disability.
+
+@6da48a72
+\C[6]Then he placed his hands on her, and immediately she straightened up and began to glorify God.
+
+@114f55fe
+\C[6]But the synagogue leader was indignant that Jesus had healed on the Sabbath, and he told the crowd:
+
+@1a397b7e
+There are six days for work. So come and be healed on those days and not on the Sabbath.
+
+@05a7ffcf
+You hypocrites! Does not each of you on the Sabbath untie his ox or donkey from the stall and lead it to water?
+
+@6be60853
+Then should not this daughter of Abraham, whom Satan has kept bound for eighteen long years, be released from her bondage on the Sabbath day?
+
+@cd375a6a
+\C[6]When Jesus said this, all his adversaries were humiliated. And the whole crowd rejoiced at all the glorious things he was doing.
+
+# Map160-161: Luke 13:18-22
+@c7fdb980
+What is the kingdom of God like? To what can I compare it?
+
+@9ed1bcda
+It is like a mustard seed that a man tossed into his garden.
+
+@b26f083b
+It grew and became a tree, and the birds of the air nested in its branches.
+
+@f60c6eda
+To what can I compare the kingdom of God?
+
+@e0bcb26a
+It is like yeast that a woman took and mixed into three measures of flour...
+
+@a27c86e8
+...until all of it had risen.
+
+@c6c281a9
+\C[6]Then Jesus traveled throughout the towns and villages, teaching as he made his way toward Jerusalem.
+
+# Map162: Luke 13:25-28
+@c61427b1
+After the master of the house gets up and shuts the door...
+
+@0a7679ac
+...you will stand outside knocking and saying:
+
+@5b4c4175
+Lord, open the door for us.
+
+@c9546eab
+I do not know where you are from.
+
+@01978b15
+We ate and drank with you, and you taught in our streets.
+
+@a54513b8
+I tell you, I do not know where you are from. Depart from me, all you evildoers.
+
+@b6366853
+There will be weeping and gnashing of teeth when you see Abraham, Isaac, Jacob, and all the prophets in the kingdom of God, but you yourselves are thrown out.
+
+# Map163: Luke 14:15, 14:2-7
+@88fcfa43
+Blessed is everyone who will eat at the feast in the kingdom of God!
+
+@1fa9daf3
+\C[6]Right there before Jesus was a man whose body was swollen with fluid. So Jesus asked the experts in the law and the Pharisees:
+
+@a469c9d4
+Is it lawful to heal on the Sabbath or not?
+
+@4941ed22
+\C[6]But they remained silent. Then Jesus took hold of the man, healed him, and sent him on his way.
+
+@ad07479c
+Which of you whose son or ox falls into a pit on the Sabbath day will not immediately pull him out?
+
+@fd6b7922
+\C[6]And they were unable to answer these questions.
+
+@864d0333
+\C[6]When Jesus noticed how the guests chose the places of honor, he told them a parable:
+
+# Map164: Luke 14:8-11
+@e844cdca
+When you are invited to a wedding banquet, do not sit in the place of honor...
+
+@7183d059
+...in case someone more distinguished than you has been invited.
+
+@e1983897
+Then the host who invited both of you will come and tell you:
+
+@bca17d12
+Give this man your seat.
+
+@c2c996e9
+And in humiliation, you will have to take the last place.
+
+@98e4204f
+But when you are invited, go and sit in the last place...
+
+@11700362
+...so that your host will come and tell you:
+
+@465a92f4
+Friend, move up to a better place.
+
+@760c741a
+Then you will be honored in front of everyone at the table with you.
+
+@b3748a7b
+For everyone who exalts himself will be humbled, and the one who humbles himself will be exalted.
+
+# Map165: Luke 14:16-24
+@c5ed1924
+A certain man prepared a great banquet and invited many guests.
+
+@5087ea38
+When it was time for the banquet, he sent his servant to tell those who had been invited:
+
+@241aa65a
+Come, for everything is now ready.
+
+@8676e82e
+Then the owner of the house became angry and said to his servant:
+
+@e453c725
+Go out quickly into the streets and alleys of the city, and bring in the poor, the crippled, the blind, and the lame.
+
+@0d71d08e
+Sir, what you ordered has been done, and there is still room.
+
+@391ac87d
+Go out to the highways and hedges and compel them to come in, so that my house will be full. For I tell you, not one of those men who were invited will taste my banquet.
+
+@72517640
+But one after another they all began to make excuses. The first one said:
+
+@61b190c5
+I have bought a field, and I need to go see it. Please excuse me.
+
+@b0f414ab
+Another said:
+
+@f8f018bb
+I have bought five pairs of oxen, and I am going to try them out. Please excuse me.
+
+@95e62d3f
+I have married a wife, so I cannot come.
+
+@fc71bfe5
+The servant returned and reported all this to his master.
+
+@70228a1d
+The servant replied:

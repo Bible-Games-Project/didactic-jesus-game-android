@@ -1,0 +1,4 @@
+# Bible quotations (BSB): last layout fixes
+
+@bff7a925
+\C[6]Then Jesus began to teach his disciples that the Son of Man must suffer many things || \C[6]and be rejected by the elders, chief priests, and scribes, and that he must be killed...
