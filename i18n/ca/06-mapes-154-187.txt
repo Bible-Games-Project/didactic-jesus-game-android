@@ -1,0 +1,287 @@
+# Revisió del català, mapes 154-187 (Marta i Maria, paràboles, Passió, Resurrecció, final del capítol 6)
+# Les cites bíbliques (BCI) es mantenen; només s'hi corregeixen errades, accents diacrítics antics i talls entre caixes.
+
+@speaker:Martha
+Marta
+
+@speaker:Jesus
+Jesús
+
+@speaker:Caiaphas
+Caifàs
+
+@speaker:Pilate
+Pilat
+
+@speaker:\C[6]Maestra
+\C[6]Professora
+
+@81b2b294
+\C[6]Crec que hi ha gent que et ve a veure.
+
+@a2a1d0be
+\C[6]Llavors Maria va prendre una lliura de perfum de nard autèntic i molt costós, ungí els peus de Jesús i els hi va eixugar amb els cabells. || \C[6]Tota la casa s'omplí de la fragància del perfum.
+
+@28c1451c
+Aneu a la ciutat i vindrà a trobar-vos un home que duu una gerra d'aigua. || Seguiu-lo, i allà on entri digueu al cap de casa: "El Mestre diu: On tens la sala on haig de menjar el sopar pasqual amb els meus deixebles?"
+
+@47e0b1ef
+Ell us ensenyarà dalt la casa una sala gran, parada amb estores i coixins. Prepareu-nos allí el sopar.
+
+@11357df0
+\C[18]Dirigeix-te a l'oest de la Ciutat Alta de Jerusalem. Busca un home davant d'una casa, al costat d'una gerra d'aigua.
+
+@68f10a84
+\C[6]És de bona educació purificar-se abans d'entrar als llocs.
+
+@44d07bb1
+Amic, deixa'm tres pans, que un amic meu ha arribat de viatge, se m'ha presentat a casa i no tinc res per a donar-li.
+
+@7088f3b7
+I suposem que l'altre li respon de dins estant:
+
+@b2170b7f
+Us asseguro que, si no s'aixeca a donar-los-hi per fer un favor a l'amic, || la impertinència d'aquest l'obligarà a aixecar-se per donar-li tot el que necessita.
+
+@3d7905e4
+\I[128]No t'ha fet mal: estàs protegit.
+
+@05d6b0f7
+Moisès va escriure aquesta norma per la vostra duresa de cor. Però, des del principi de la creació, Déu els va fer home i dona.
+
+@59799c97
+Per això l'home deixa el pare i la mare per unir-se a la seva dona, i tots dos formen una sola carn. || Per tant, ja no són dos, sinó una sola carn. Allò que Déu ha unit, que l'home no ho separi.
+
+@0b7a987e
+Us ho asseguro: tothom qui per mi i per l'evangeli hagi deixat casa, germans, germanes, mare, pare, fills o camps, || rebrà, ja en el temps present, cent vegades més de cases, germans, germanes, mares, fills, camps, i també persecucions, i, en el món futur, la vida eterna.
+
+@070ab6d3
+Molts passaran de primers a darrers, i molts, de darrers a primers.
+
+@5b6438ae
+x0:\I[7]No té cap efecte, però està boníssim!
+
+@fb86a6ce
+Hola! Em dic Joan Sabé i soc el creador de "Bible Games Project". Encantat de conèixer-te i moltes gràcies per jugar al primer joc cristià que he creat.
+
+@c99c039b
+El meu objectiu és ajudar la gent a conèixer l'amor que Déu ens té. Déu és viu i ens estima. || Per això faig videojocs cristians: per donar a conèixer Jesús. Espero que aquest joc ajudi les persones a llegir l'Evangeli. || Sé que hi ha molta lletra, però... no creus que val la pena, ni que sigui una vegada a la vida, llegir l'Evangeli?
+
+@7294219a
+Em pots ajudar de diverses maneres. Te'n proposo algunes:
+
+@d77c25c0
+Dona'm el teu correu i t'avisaré quan creï nous videojocs. Confia en mi: no faré "spam". Fes-ho a través de la web: "www.biblegamesproject.com". || Vols fer-ho ara?
+
+@1631d68e
+Per crear aquest videojoc he gastat més de 700 euros i hi he dedicat més de 600 hores. || Els diners em poden ajudar a comprar millors recursos (música, personatges, programes, personal...). Ja he començat a treballar en el següent videojoc. No te'l perdis! || S'agraeix qualsevol aportació. Moltes gràcies per endavant! Ho pots fer a través de dues plataformes (a totes dues, els donatius poden ser periòdics o puntuals; tu tries):
+
+@72da11a3
+Vols saber gràcies a qui he fet el videojoc? Primer de tot, dono gràcies a Déu per estimar-me tant. Sense Ell no hauria fet res, i res del que he fet no tindria sentit. || En segon lloc, dono gràcies a la meva dona i als meus fills pel seu suport i per tot el temps que m'han deixat dedicar al joc (més de 600 hores!). || Gràcies a l'alumna M.O., que a les classes de religió em va donar la idea de fer un videojoc cristià. T'ho agraeixo moltíssim. || Gràcies a tota la meva família, als meus amics i als meus alumnes. Tots ells m'han fet ser qui soc ara. Sense ells, res no seria igual. || Gràcies a les persones que m'han donat suport econòmic: "Yorse i Diamond Kelley". Sobretot, gràcies per creure en mi i en aquest projecte. M'heu ajudat a somiar. || Finalment, vull donar les gràcies a les persones que han permès la traducció de la Bíblia:
+
+@choice:Envia'm suggerències, dubtes, peticions...
+Envia'm suggeriments, dubtes, peticions...
+
+@choice:Fes un donatiu per millorar els videjocs:
+Fes un donatiu per millorar els videojocs:
+
+@choice:\C[18]Ok!
+\C[18]D'acord!
+
+@356e925d
+\C[18]Convida gent al sopar.
+
+@d6a60440
+\C[18]Convida tres persones.
+
+@616ba815
+\C[6]Ves amb compte: l'aire que corre aquí és corrosiu.
+
+@0de08e23
+Més aviat, quan et conviden, ves a posar-te al darrer lloc.
+
+@choice:\C[18]Descansar a la posada de Efraïm
+\C[18]Descansar a la posada d'Efraïm
+
+@8f856d52
+\C[6]Els grans sacerdots i tot el Sanedrí buscaven una falsa declaració contra Jesús per condemnar-lo a mort, || \C[6]però no en van trobar cap, tot i que es van presentar molts falsos testimonis. Finalment se'n presentaren dos que van declarar:
+
+@706697e5
+\C[6]Llavors s'aixecà tota l'assemblea i conduïren Jesús davant Pilat.
+
+@ec2afc15
+\C[18]Acompanya Jesús a la Ciutat Nova (al nord de Jerusalem), fins a la Fortalesa Antònia (a l'est de la Ciutat Nova). D'acord?
+
+@93ab2f71
+Què fem amb aquestes monedes (les de Judes)? No és permès de tirar-les al tresor del temple, perquè són preu de sang.
+
+@585f9c9b
+\C[6]Així es va complir allò que havia anunciat el profeta Jeremies:
+
+@1e99cb4a
+\C[6]«Prengueren les trenta monedes, el preu d'aquell que alguns israelites havien avaluat, || \C[6]i les donaren a canvi del Camp del Terrisser, tal com m'havia ordenat el Senyor.»
+
+@37d9c5bd
+\C[6]Però Jesús es va girar i els renyà. I se n'anaren a un altre poble.
+
+@6a19c4af
+\C[6]Quan es complien els dies en què Jesús havia de ser endut al cel, resolgué de fer camí cap a Jerusalem. || \C[6]Va enviar missatgers davant seu, i ells, tot caminant, entraren en un poble de samaritans per preparar la seva arribada.
+
+@05f85832
+\C[6]Però no el volgueren acollir, perquè ell s'encaminava a Jerusalem. En veure-ho, els deixebles Jaume i Joan van dir-li:
+
+@2aa8883d
+Déu meu, et dono gràcies perquè no soc com els altres homes, lladres, injustos, adúlters, ni soc tampoc com aquest publicà.
+
+@8b3dcda2
+Déu meu, sigues-me propici, que soc un pecador.
+
+@a5a6570a
+\C[6]Jesús va sortir de Cafarnaüm i se'n va anar a la regió de Judea i a l'altra banda del Jordà.
+
+@f20873bf
+Ara pugem a Jerusalem, i el Fill de l'home serà entregat als grans sacerdots i als mestres de la Llei; el condemnaran a mort i el posaran en mans dels pagans.
+
+@12d38586
+L'escarniran, li escopiran, l'assotaran i el mataran; però al cap de tres dies ressuscitarà.
+
+@e32834f2
+Concedeix-nos de seure amb tu a la teva glòria, l'un a la teva dreta i l'altre a la teva esquerra.
+
+@88681de0
+Prou que beureu la copa que jo beuré i sereu batejats amb el baptisme amb què jo seré batejat; || però seure a la meva dreta o a la meva esquerra, no soc jo qui ho ha de concedir: hi seuran aquells per a qui Déu ho ha preparat.
+
+@6d1ea2b8
+Un home de família noble havia d'anar-se'n a un país llunyà per rebre-hi la dignitat reial i després tornar.
+
+@13871511
+Negocieu-hi mentre soc fora.
+
+@2c12df25
+Amb les teves mateixes paraules et condemno, servent dolent! Sabies que soc un home exigent, que reclamo allò que no he invertit i sego allò que no he sembrat.
+
+@c1d9f9c2
+Doncs per què no vas posar els meus diners al banc? Ara que he tornat, els hauria recobrat amb els interessos.
+
+@3ff1c01c
+Va tornar a sortir cap a mig matí i en veié d'altres que s'estaven a la plaça sense feina.
+
+@14d9838b
+Cap a migdia i cap a mitja tarda va sortir una altra vegada i va fer el mateix. Encara va sortir cap al final de la tarda i en va trobar d'altres.
+
+@0a779c52
+Company, jo no et faig cap injustícia. ¿No havíem fet tractes per un denari? Doncs pren el que és teu i ves-te'n.
+
+@09f7133d
+¿O és que tens enveja perquè jo soc generós?
+
+@09acabf7
+\C[6]Un fariseu va convidar Jesús a dinar, i Jesús va anar a casa seva. || \C[6]Ves a Betània i entra a casa de Simó el fariseu. D'acord?
+
+@7e730d98
+La teva fe t'ha salvat. Ves-te'n en pau.
+
+@3a25f192
+\C[6]Ells respongueren tal com Jesús els havia dit, i els van deixar fer.
+
+@d0dc4833
+x3:\I[278] Hortalisses
+
+@f332fbf9
+x0:\I[5]Necessites una falç per collir hortalisses.
+
+@869623fa
+\C[18]Dirigeix-te a Betània, a casa de Marta, Maria i Llàtzer. D'acord?
+
+@b6779301
+Jo soc el camí, la veritat i la vida. Ningú no arriba al Pare si no és per mi. Si m'heu conegut a mi, també coneixereu el meu Pare. I des d'ara ja el coneixeu i l'heu vist.
+
+@1e9b104c
+Senyor, mostra'ns el Pare, i no ens cal res més.
+
+@e5d3dffc
+Felip, fa tant de temps que estic amb vosaltres i encara no em coneixes? Qui m'ha vist a mi ha vist el Pare. Com pots dir que us mostri el Pare?
+
+@ad230424
+¿No creus que jo estic en el Pare i el Pare està en mi? Les paraules que jo us dic, no les dic pel meu compte. És el Pare qui, estant en mi, fa les seves obres.
+
+@d3be9c38
+No soc pas jo?
+
+@b7c116e5
+Mestre, no soc pas jo?
+
+@19bae82d
+\C[6]Al cap de vuit dies, els deixebles es trobaven altra vegada en aquell mateix lloc, i Tomàs també hi era. || \C[6]Estant tancades les portes, Jesús va arribar, es posà al mig i els digué:
+
+@65dbd30b
+Que potser soc jueu? Són el teu poble i els grans sacerdots els qui t'han posat a les meves mans. Què has fet?
+
+@fcabfdf6
+Tu ho dius: jo soc rei. Jo he nascut i he vingut al món per donar testimoni de la veritat. Tots els qui són de la veritat escolten la meva veu.
+
+@21fb697f
+\C[6]Llavors Pilat feu assotar Jesús. \C[18]Porta Jesús cap a la teva dreta: allà trobaràs el lloc on lligar-lo (un pal de fusta).
+
+@choice:\C[18]Agafa a Jesús i fes que l'assotin.
+\C[18]Agafa Jesús i fes que l'assotin.
+
+@dbc34338
+\C[6]En portaven també dos més, que eren criminals, per executar-los amb ell.
+
+@3c7a8ecf
+\C[6]Quan arribaren a l'indret anomenat la Calavera, hi van crucificar Jesús amb els criminals, l'un a la dreta i l'altre a l'esquerra.
+
+@a2006239
+\C[6]Per als jueus era el dia de la preparació, i els cossos no es podien quedar a la creu durant el repòs del dissabte, més quan aquell dissabte era una diada solemníssima.
+
+@46e7cfca
+\C[6]Per això els jueus van demanar a Pilat que trenquessin les cames dels crucificats i traguessin els seus cossos. || \C[6]Hi anaren, doncs, els soldats i van trencar les cames del primer i les de l'altre que havia estat crucificat amb Jesús.
+
+@d9ee11ba
+\C[6]Quan arribaren a Jesús, es van adonar que ja era mort.
+
+@883271d8
+\C[6]Hi havia un home bo i just que es deia Josep. Era membre del Sanedrí, però no havia donat suport a la seva decisió i actuació. || \C[6]Era natural d'Arimatea, una vila jueva, i esperava l'arribada del Regne de Déu.
+
+@c9cbc253
+\C[6]Aquest home anà a trobar Pilat per demanar-li el cos de Jesús. || \C[6]Va baixar-lo de la creu, l'embolcallà amb un llençol i el va dipositar en un sepulcre tallat a la roca, on encara no havien posat mai ningú.
+
+@9680ca60
+\C[6]Era el capvespre del dia de la preparació, a punt de començar el dissabte.
+
+@2099689b
+\C[6]Maria es va quedar plorant a fora, a la vora del sepulcre.
+
+@6048abc4
+\C[6]Mentre plorava, s'ajupí per mirar dins el sepulcre i veié dos àngels vestits de blanc, || \C[6]asseguts al lloc on havia estat posat el cos de Jesús, l'un al cap i l'altre als peus. Ells li diuen:
+
+@172d5f7d
+Deixa'm anar, que encara no he pujat al Pare. || Ves a trobar els meus germans i digues-los: "Pujo al meu Pare, que és el vostre Pare, al meu Déu, que és el vostre Déu."
+
+@a1e0cf76
+Senyor, ens hem recordat que aquell impostor, quan encara vivia, va dir: "Al cap de tres dies ressuscitaré." || Dóna ordre, doncs, que assegurin el sepulcre fins al tercer dia, no fos cas que els seus deixebles vinguessin a robar el cos || i després diguessin al poble: "Ha ressuscitat d'entre els morts." Seria una impostura pitjor que la primera.
+
+@51b2cf17
+\C[6]Aquell mateix dia, dos dels deixebles feien camí cap a un poble anomenat Emmaús, que es trobava a onze quilòmetres de Jerusalem, || \C[6]i conversaven entre ells de tot el que havia passat.
+
+@39776d2b
+\C[6]Mentre conversaven i discutien, Jesús mateix se'ls va acostar i es posà a caminar amb ells, però els seus ulls eren incapaços de reconèixer-lo. || \C[6]Jesús els preguntà:
+
+@307ddf79
+He rebut plena autoritat al cel i a la terra. || Aneu, doncs, a tots els pobles i feu-los deixebles meus, batejant-los en el nom del Pare i del Fill i de l'Esperit Sant || i ensenyant-los a guardar tot allò que us he manat. Jo soc amb vosaltres dia rere dia fins a la fi del món.
+
+@6d415ee5
+\N[23], ara et convido a reflexionar uns moments sobre el que hem vist en aquesta sessió. Anota aquestes preguntes al teu quadern:
+
+@809b0fd1
+1. Què és el que més admires de Jesús? 2. Quines qualitats cerques en una amistat? 3. T'agradaria anar a un grup de joves cristians? 4. Tens por de mostrar-te tal com ets amb els teus amics?
+
+@8a0910ad
+\C[6]Aquí he trobat un grup d'amics on no em sento jutjada per ser com soc.
+
+@47d848e8
+\C[6]M'encanta parlar de Jesús. Aviat faré una xerrada; si vols, agafa seient.
+
+@2b8d67e5
+\C[6]Uau! Quanta gent! Hi ha molt bon ambient. On serà l'Anne?

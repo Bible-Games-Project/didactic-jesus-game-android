@@ -1,0 +1,497 @@
+# Revisió del català, lot 5: Map072-153 (de Jaire i Naín a la Passió): ortografia, puntuació, castellanismes, frases tallades entre caixes i textos en castellà o anglès
+# Les cites bíbliques (BCI) es mantenen; només se'n corregeixen errates, accents antics i on es talla el text.
+
+@speaker:\C[6]Teacher
+\C[6]Professora
+
+@speaker:\C[6]Maestra
+\C[6]Professora
+
+@speaker:Policía
+Policia
+
+@speaker:\C[6]Policía
+\C[6]Policia
+
+@0b9f79b1
+M'has curat. Gràcies, Jesús!
+
+@cc176ed2
+Ara vés-te'n, i no parlis de mi en públic.
+
+@b9166bde
+\C[6]Jesús es retirà amb els seus deixebles cap al llac, i el va seguir una gran gentada de Galilea. || \C[6]També va anar a trobar-lo molta gent de Judea, de Jerusalem, d'Idumea, de l'altra banda del Jordà i dels voltants de Tir i de Sidó, || \C[6]que havien sentit a dir tot el que feia.
+
+@8122b866
+\C[6]Jesús digué als seus deixebles que li tinguessin a punt una barca perquè la gent no el masegués: || \C[6]n'havia curat tants, que els qui patien malalties se li tiraven al damunt per poder-lo tocar. || \C[6]Els esperits malignes, quan el veien, es prosternaven davant d'ell.
+
+@b74442c8
+\C[18]Objectiu: arriba a la barca abans que els deixebles se'n vagin sense tu. Vés amb compte amb la multitud: t'estima molt.
+
+@846e3979
+\C[6]Després Jesús va pujar a un turó i va cridar els qui li va semblar convenient.
+
+@d0dc4833
+x3:\I[278] Hortalisses
+
+@f332fbf9
+x0:\I[5]Necessites una falç per collir hortalisses.
+
+@cdff48d5
+\C[6]Quan els seus familiars sentiren dir el que passava, hi anaren per endur-se'l, perquè deien: «Ha perdut el seny!»
+
+@04471d26
+\C[6]Jesús va parlar així perquè deien d'ell que tenia un esperit maligne. || \C[6]Llavors arriben la mare i els germans de Jesús i, de fora estant, envien a buscar-lo. Hi havia molta gent asseguda al voltant d'ell. Li diuen:
+
+@5b6438ae
+x0:\I[7]No té cap efecte, però és boníssim.
+
+@68f10a84
+\C[6]És de bona educació purificar-se abans d'entrar.
+
+@16a29cd6
+Feliços els pobres en l'esperit: d'ells és el Regne del cel! Feliços els qui ploren: Déu els consolarà! || Feliços els humils: ells posseiran la terra! Feliços els qui tenen fam i set de ser justos: Déu els saciarà!
+
+@14aaee3c
+Feliços els compassius: Déu se'n compadirà! Feliços els nets de cor: ells veuran Déu! || Feliços els qui treballen per la pau: Déu els anomenarà fills seus! || Feliços els perseguits pel fet de ser justos: d'ells és el Regne del cel!
+
+@70e9ed8b
+Feliços vosaltres quan, per causa meva, us insultaran, us perseguiran i escamparan contra vosaltres tota mena de calúmnies! || Alegreu-vos-en i celebreu-ho, perquè la vostra recompensa és gran en el cel. També així van perseguir els profetes que us han precedit.
+
+@0b47554b
+També sabeu que es va dir als antics: «No trenquis els juraments», i encara: «Compleix allò que has jurat al Senyor.» Doncs jo us dic:
+
+@52448771
+No juris mai: ni pel cel, que és el tron de Déu, ni per la terra, que és l'escambell dels seus peus, ni per Jerusalem, que és la ciutat del gran rei.
+
+@5da37110
+Dóna'ns avui el nostre pa de cada dia; perdona les nostres ofenses, així com nosaltres perdonem els qui ens ofenen; || no permetis que caiguem en la temptació, i allibera'ns del mal.
+
+@b5f21065
+En canvi, tu, quan dejunis, perfuma't el cap i renta't la cara, perquè els altres no vegin que dejunes, || sinó tan sols el teu Pare, present en els llocs més amagats, i el teu Pare, que veu el que és amagat, t'ho recompensarà.
+
+@1a9fbf1d
+\C[6]Jesús, encara no has acabat el sermó de les benaurances.
+
+@23f68a0e
+A vosaltres, amics meus, us dic que no tingueu por dels qui maten el cos i després ja no poden fer res més.
+
+@c1338166
+Jo us faré veure qui heu de témer: temeu aquell qui, després de prendre la vida, té poder de tirar a l'infern. Us ho asseguro: a aquest sí que l'heu de témer.
+
+@2e8c6fb1
+Estic amb tu, Jesús. Crec en tot el que ens has ensenyat en aquest sermó.
+
+@9166bff1
+I jo us dic: a tot aquell qui em reconegui davant els homes, també el Fill de l'home el reconeixerà davant els àngels de Déu.
+
+@e0b70c5f
+\C[6]Finalment se'n va anar a Cafarnaüm i hi va entrar per la part oest de la població.
+
+@01d78bca
+Ja ho sé, què faré: tiraré a terra els meus graners, en construiré de més grans, hi guardaré tot el meu gra i els meus béns, || i em diré a mi mateix: «Tens molts béns en reserva per a molts anys; reposa, menja, beu i diverteix-te.»
+
+@f28294cd
+x0:\I[5]Necessites una xarxa per pescar.
+
+@aaa8d51c
+He estat jo, Jesús... Estava malalta i volia curar-me.
+
+@9c546239
+\C[6]Mentre Jesús encara parlava, en van arribar uns de casa del cap de la sinagoga a dir-li: «La teva filla s'ha mort. Què en trauràs, d'amoïnar el Mestre?»
+
+@e2582fe0
+\C[6]Hi havia una dona que patia d'hemorràgies des de feia dotze anys. || \C[6]Havia sofert molt en mans de metges i s'hi havia gastat tot el que tenia, però no havia obtingut cap millora, sinó que anava de mal en pitjor. || \C[6]Aquesta dona, que havia sentit parlar de Jesús, se li va acostar per darrere enmig de la gent i li tocà el mantell, perquè pensava:
+
+@06d7dcec
+\I[81]No t'ha robat: tens un cinturó protector.
+
+@3d7905e4
+\I[128]No t'ha fet mal: estàs protegit.
+
+@80aa43a9
+Si vols pescar, necessites el carnet de patró de barca. Només el pots aconseguir a la ciutat de Genesaret.
+
+@a8aecbf6
+Miracle! Estic viva!
+
+@126e7f08
+Talita, cum.
+
+@0bcc25bb
+\C[6]Ells se'n burlaven, però Jesús els treu tots fora, pren només el pare i la mare de la nena i els qui l'acompanyaven, i entra al lloc on era la nena.
+
+@c6f7238b
+\C[6]Després d'això, Jesús es va dirigir a un poble anomenat \C[18]Naín. \C[6]Anava acompanyat dels seus deixebles i de molta altra gent.
+
+@choice:\C[18]Anar a Nain.
+\C[18]Anar a Naín.
+
+@cd3daf3a
+\C[6]M'encanta l'escola. A tu no?
+
+@06196582
+\C[29]FELICITATS! HAS ARRIBAT AL FINAL DEL PRIMER CAPÍTOL DEL JOC.
+
+@a7989bed
+\N[23], ara et convido a reflexionar uns moments sobre el que hem vist en aquesta sessió. Anota les preguntes següents al teu quadern:
+
+@c824a1dd
+1. Què t'ha fet sentir la sessió d'avui? 2. Del que has vist, què et costa de creure i què no? 3. Creus que Jesús és Déu enviat per l'Esperit? 4. Quin paper té Jesús en el teu Nadal?
+
+@e5472ae2
+Segur que ja has acabat de reflexionar? Vols tornar a llegir les preguntes?
+
+@2c968e10
+\C[29]FELICITATS! HAS ARRIBAT AL FINAL DEL TERCER CAPÍTOL DEL JOC.
+
+@6d415ee5
+\N[23], ara et convido a reflexionar uns moments sobre el que hem vist en aquesta sessió. Anota les preguntes següents al teu quadern:
+
+@b9b1eb5b
+1. Què t'ha fet sentir la sessió d'avui? 2. Creus que Jesús va fer miracles, i que encara en fa? 3. Què podries fer per dedicar el teu temps als altres? 4. En quines situacions fas coses per aparentar?
+
+@a4f7f98d
+\C[6]Avui sento alguna cosa diferent dins meu.
+
+@choice:Anar al cole
+Anar a l'escola
+
+@68a5f16c
+\C[29]FELICITATS! HAS ARRIBAT AL FINAL DEL QUART CAPÍTOL DEL JOC.
+
+@fcabdf08
+\N[23], ara et convido a reflexionar uns moments sobre el que hem vist en aquesta sessió. Anota les preguntes següents al teu quadern:
+
+@a0b6a494
+1. Què t'ha fet sentir la sessió d'avui? 2. Què és el que més t'ha agradat del sermó de les benaurances? || 3. Com Joan Baptista, donaries la vida pels teus ideals? 4. Creus que Jesús et pot donar la vida eterna?
+
+@bcc837b8
+\C[6]Ahir el grup de joves cristians va ser especial. A veure com em va el dia d'avui.
+
+@c73889fc
+\C[6]Has d'anar al primer pis: és la classe de l'esquerra.
+
+@3faede0d
+\C[6]Més o menys... però sento un buit a dins, i no sé com omplir-lo.
+
+@daec7568
+\C[6]Al segon pis.
+
+@choice:\C[6]On està la meva classe?
+\C[6]On és la meva classe?
+
+@choice:\C[6]On està el menjador escolar?
+\C[6]On és el menjador escolar?
+
+@bf8a3d5c
+\C[6]Es pot saber per què no sou a classe? Jesús, a la vostra edat, no perdia el temps: l'aprofitava al màxim.
+
+@464e89e8
+\C[6]Perdona'm... faig tard.
+
+@a1c9879a
+\C[6]El menjar no és gaire bo...
+
+@fef38bfd
+\C[6]Avui el menjar no és gaire bo...
+
+@9d2e2750
+\C[6]Hola, Anne! Puc seure amb tu?
+
+@96bbb953
+\C[6]T'has colat a la cua. Això no està bé, i algú t'ho havia de dir.
+
+@1a88230f
+\C[6]Però alhora em sento feliç. Crec que estic aprenent a viure el Camí de Jesús.
+
+@de83a2dd
+\C[6]S'ha acabat l'hora de dinar.
+
+@0321a790
+\C[29]FELICITATS! HAS ARRIBAT AL FINAL DEL CINQUÈ CAPÍTOL DEL JOC.
+
+@395c7292
+\N[23], ara et convido a reflexionar uns moments sobre el que hem vist en aquesta sessió. Anota les preguntes següents al teu quadern:
+
+@9dd760a5
+1. Imagina't que veus la Transfiguració. Què sentiries? 2. Jesús deixa les 99 ovelles per buscar-te. Què et sembla? || 3. Què és el que més t'ha agradat d'aquesta sessió? 4. Li reses a Jesús? Creus que ho hauries de fer més sovint?
+
+@d0e8dffc
+Quan us hi portin, no us preocupeu del que haureu de dir ni de com parlareu: || en aquell moment direu allò que us serà inspirat, perquè no sereu vosaltres qui parlareu, sinó que l'Esperit del vostre Pare parlarà per mitjà vostre.
+
+@e063ce6d
+Aneu alerta amb la gent: per causa meva us portaran als tribunals i us assotaran a les sinagogues.
+
+@897c0155
+I us conduiran davant els governadors i els reis perquè doneu testimoni davant d'ells i davant els pagans.
+
+@b6e0682f
+Però el qui es mantindrà ferm fins a la fi se salvarà.
+
+@b7fa58ed
+Quan us persegueixin en una població, fugiu cap a una altra. Us asseguro que no acabareu de recórrer totes les poblacions d'Israel abans que vingui el Fill de l'home.
+
+@ec849fd3
+\C[6]Felicitats! Has completat la segona part de la instrucció de Jesús.
+
+@6835da33
+x0:\I[5]Necessites un tirallet per aconseguir llet.
+
+@d7beaec8
+Necessitem ajuda: per aquí hi ha esperits malignes que apareixen de nit. Podeu ajudar-nos?
+
+@e20e30e9
+Naturalment. Beneirem l'aigua del pou i, amb la pregària, els vencerem. Vosaltres, dejuneu.
+
+@b7652f49
+\C[6]Ho has aconseguit! Amb les teves oracions i exorcismes, els esperits malignes s'allunyen. Ara pots tornar amb el Mestre.
+
+@3982c4b8
+Beneeix, Senyor, aquesta aigua que farem servir per curar els cossos i expulsar els esperits malignes.
+
+@2ab3e276
+Filla meva, es pot saber on vas? No deus anar darrere d'aquests seguidors de Jesús, oi? M'enfadaré...
+
+@ba253df8
+Sou deixebles de Crist, oi?
+
+@2964e8bf
+Només allò que surt de l'home el fa impur. || Perquè de dintre el cor de l'home surten les intencions dolentes que el porten a relacions il·legítimes, robatoris, assassinats...
+
+@01f47a29
+Tadeu! Necessito dormir. Puc fer servir el teu llit?
+
+@choice:\C[18]Travessar Sidó, i seguir el camí.
+\C[18]Travessar Sidó i seguir el camí.
+
+@a72b6dcd
+\C[6]A l'instant se li van obrir les orelles, la llengua se li destravà i parlava perfectament. || \C[6]Jesús els prohibí que ho diguessin a ningú, però com més els ho prohibia, més ho pregonaven.
+
+@cebb2a5d
+\C[6]Llavors Jesús va manar que la gent s'assegués a terra.
+
+@5072efa0
+\C[6]Prengué els set pans i els peixos, digué l'acció de gràcies, els partí, en donava als deixebles, i els deixebles en donaven a la gent. || \C[6]Tots en van menjar i quedaren saciats.
+
+@085a99fd
+\C[6]Després d'acomiadar la gent, Jesús va pujar a la barca i se n'anà al territori de \C[18]Magadan. \C[6]Allà trobaràs fariseus i mestres de la Llei.
+
+@choice:\C[18]Anar a Magadan i parlar amb fariseus
+\C[18]Anar a Magadan i parlar amb els fariseus.
+
+@8f9ecde4
+\C[6]Hi ha maror. Val més no anar amb barca.
+
+@3dc2f0a0
+No entenc per què els soldats d'Herodes ens han de vigilar tant... Encara sort que avui els soldats de Roma no són per aquí.
+
+@b842a85f
+\C[6]Vés a casa de Natanael.
+
+@a9c88c37
+\C[6]Llavors començà a instruir-los dient: «Cal que el Fill de l'home pateixi molt.
+
+@a221d11f
+\C[6]Els notables, els grans sacerdots i els mestres de la Llei l'han de rebutjar, ha de ser mort, i al cap de tres dies ha de ressuscitar.»
+
+@370db79b
+Si algú vol venir amb mi, que es negui a ell mateix, que prengui la seva creu i que em segueixi.
+
+@7af88ee9
+Qui vulgui salvar la seva vida, la perdrà, però el qui la perdi per mi i per l'evangeli, la salvarà. || Què en treu l'home de guanyar tot el món si perd la vida? Què no donaria l'home a canvi de la seva vida?
+
+@15e95512
+\C[6]Sis dies després, Jesús va prendre amb ell Pere, Jaume i Joan, i se'ls endugué a part tots sols dalt d'una muntanya alta.
+
+@04fa378e
+Mestre, t'he portat el meu fill, posseït d'un esperit que el priva de parlar. || Quan se n'apodera, sigui on sigui, el tira per terra, i el noi treu bromera, cruix de dents i es queda rígid.
+
+@c733e317
+He dit als teus deixebles que l'hi traguessin, però no han pogut.
+
+@0546fc47
+\C[6]Oh, no! L'esperit que has expulsat et ve a buscar!
+
+@11a056c4
+\C[6]Ben fet! Ara ja te'n pots anar de la muntanya.
+
+@f04d50da
+Només pots passar si tens permís. Demana permís a la conserge de l'hospital.
+
+@9e754a1d
+Sí, però vigila de no fer soroll.
+
+@a8e0fa2c
+Si us plau, no diguis bajanades.
+
+@choice:Jesús està viu?
+Jesús és viu?
+
+@d9ae27c7
+No pots entrar en aquest edifici: és el de primària i infantil.
+
+@35c56723
+\C[6]Xxxt! No facis soroll. No vull anar a classe. Que no em vegin!
+
+@215f0551
+\C[6]Ningú no em passa la pilota...
+
+@2e28effa
+\C[6]Som la millor classe.
+
+@16290f47
+\C[6](Que estrany... He guanyat i no em sento millor. Serà per allò de Jesús amb la samaritana? Serà que és millor no tenir enemics?)
+
+@5749089f
+\C[6]Què fas aquí? Hauries d'estar a classe.
+
+@42f0dcb4
+\C[11]\N[23],\C[6] estem jugant la classe A contra la B. És la darrera jugada del partit i et necessitem! || \C[6]Has de portar la pilota a la porteria de l'esquerra, i així guanyarem.
+
+@choice:\C[18]Ok
+\C[18]D'acord
+
+@bf4ffc57
+Evidentment... que no.
+
+@279ccd73
+\C[6]No. Però només amb aquestes paraules ja em sento millor. Gràcies.
+
+@2cdd0815
+\C[6]Hola, Anne! Què fas aquí?
+
+@80dcfab0
+\C[6]M'has espantat! Hola, \N[23]. Estic visitant els malalts, com Jesús. Ell sempre estava atent a les necessitats de la gent, especialment dels malalts. I tu?
+
+@a212f6a8
+\C[6](Jo he vingut aquí a robar... i no em sento feliç. En canvi, veig l'Anne tan alegre...)
+
+@ceb8472e
+\C[6]És una sensació estranya... em sento molt feliç. Per què serà?
+
+@1435c575
+Obtens menjar per a gats!
+
+@1e4b241b
+\C[6]Hola, gatet... Tens gana? Menja això.
+
+@ff42ff03
+Aquest gat no em deixa concentrar en el sermó. Si el tranquil·litzes, et donaré una recompensa, \C[11]\N[23]\C[0]. Crec que té gana.
+
+@5aad75ce
+\C[6]Moltes gràcies, \N[23]! El premi és un aplaudiment de la nostra comunitat!
+
+@6ce9536c
+\C[6]L'Anne una altra vegada? Li preguntaré què fa aquí.
+
+@2313ada8
+\C[6]Hola, \N[23]! És una alegria veure't a l'església. Has vingut a resar?
+
+@7d8fedae
+\I[189]Obtens una Death Note!
+
+@8b296c1c
+\C[6]És una Death Note! Aquí hi ha escrit el nom de qui va fer les destrosses a la casa. És una prova del delicte.
+
+@choice:\C[18]Parlar amb la policía
+\C[18]Parlar amb la policia
+
+@c3b526c2
+\C[6]Hola, \C[23]aquesta no és la teva classe.
+
+@choice:També
+A mi també
+
+@5a0080e1
+\C[6]Hola, \N[23]. Què fas aquí?
+
+@a19d0d58
+"Es fa saber per ordre del rei Herodes que els propietaris d'aquesta casa queden condemnats a mort. El motiu és l'impagament reiterat dels impostos. Quedeu tots avisats. El rei Herodes"
+
+@9447674d
+Xxxt! No em parlis. El meu marit no em deixa parlar amb desconeguts... Em sento sotmesa a ell. En el futur, hi haurà igualtat entre l'home i la dona?
+
+@9566c9d7
+Soc una esclava. No parlis amb mi.
+
+@2f05d5ae
+\C[6]Tots els qui ho van veure murmuraven contra Jesús i deien: «Ha anat a allotjar-se a casa d'un pecador!» Però Zaqueu, dret davant el Senyor, li digué:
+
+@fb86a6ce
+Hola! Em dic Joan Sabé i soc el creador de Bible Games Project. Encantat de conèixer-te, i moltes gràcies per jugar al primer joc cristià que he creat.
+
+@c99c039b
+El meu objectiu és ajudar la gent a conèixer l'amor que Déu ens té. Déu és viu i ens estima! || Per això faig videojocs cristians: per donar a conèixer Jesús. Espero que aquest joc ajudi les persones a llegir l'Evangeli. || Sé que hi ha molta lletra, però... no creus que val la pena llegir l'Evangeli, ni que sigui una vegada a la vida?
+
+@7294219a
+Em pots ajudar de diverses maneres. Te'n proposo algunes:
+
+@8a2c9ac7
+Digues amb mi: «Jesús, et demanem que aquest no sigui un joc qualsevol, sinó que ens apropi més a tu. Ajuda'ns a conèixer-te, a estimar-te i a seguir-te. || T'ho demanem en el teu nom. Amén.»
+
+@d77c25c0
+Deixa'm el teu correu i t'avisaré quan faci nous videojocs. Confia en mi: no et faré spam. Ho pots fer a través del web www.biblegamesproject.com. || Vols fer-ho ara?
+
+@f5aab2b0
+Hauràs d'obrir el teu correu. La meva adreça és biblegamesproject@gmail.com.
+
+@1631d68e
+Per crear aquest videojoc he gastat més de 700 euros i hi he dedicat més de 600 hores. Els diners em poden ajudar a comprar millors recursos (música, personatges, programari, personal...). || Ja he començat a treballar en el pròxim videojoc. No te'l perdis! || Qualsevol aportació és benvinguda. Gràcies per endavant! Ho pots fer a través de dues plataformes (en totes dues, els donatius poden ser periòdics o puntuals; tu tries):
+
+@72da11a3
+Vols saber gràcies a qui he fet el videojoc? || Primer de tot, dono gràcies a Déu per estimar-me tant. Sense ell no hauria fet res, i res del que he fet no tindria sentit. || En segon lloc, dono gràcies a la meva dona i als meus fills pel seu suport i per tot el temps que m'han deixat treballar en el joc (calculo que més de 600 hores). || Gràcies a l'alumna M.O., que a les classes de religió em va donar la idea de fer un videojoc cristià. T'ho agraeixo moltíssim. || Gràcies a tota la meva família, als meus amics i als meus alumnes. Tots ells m'han fet ser qui soc ara, i res no seria el mateix sense ells. || Gràcies a les persones que m'han donat suport econòmic: Yorse i Diamond Kelley. Sobretot, gràcies per creure en mi i en aquest projecte. M'heu ajudat a somiar. || Finalment, cal donar les gràcies a les persones que han fet possible la traducció de la Bíblia:
+
+@choice:Envia'm suggerències, dubtes, peticions...
+Envia'm suggeriments, dubtes, peticions...
+
+@choice:Fes un donatiu per millorar els videjocs:
+Fes un donatiu per millorar els videojocs:
+
+@b3ab1e63
+Balisa guanyadora! Felicitats, has aprovat l'examen.
+
+@5f943d0d
+Gràcies, Pare...
+
+@dc9a35dc
+Així, doncs, ¿no heu estat capaços de vetllar una hora amb mi? Vetlleu i pregueu, per no caure en la temptació. L'esperit de l'home és prompte, però la seva carn és feble. || S'acosta l'hora, i el Fill de l'home serà entregat en mans dels pecadors. Aixequeu-vos, anem! El qui em traeix ja és aquí.
+
+@cf8d4a5f
+\C[6]Encara Jesús parlava quan va arribar Judes, un dels Dotze. || \C[6]L'acompanyava molta gent, armada amb espases i garrots, que venia de part dels grans sacerdots i dels notables del poble. || \C[6]El qui el traïa els havia donat aquest senyal:
+
+@3a01978c
+Us ho ben asseguro: el qui no entra per la porta al corral de les ovelles, sinó que salta per un altre indret, és un lladre i un bandoler.
+
+@28aa1de9
+I les ovelles escolten la seva veu; crida les que són seves, cada una pel seu nom, i les fa sortir. \C[18]Objectiu: treu-les empenyent-les.
+
+@2a73039a
+I si l'arriba a trobar, us asseguro que té més alegria per aquesta ovella que per les noranta-nou que no s'havien esgarriat.
+
+@b2e51e21
+\C[18]Vés a buscar l'ovella perduda i torna-la al ramat. \C[6]Compte amb els llops!
+
+@6e0df4d7
+\C[6]Aquell servidor ets tu. \C[18]Vés a parlar amb el rei, a veure si et perdona el deute.
+
+@0068c606
+Com que no tenia amb què pagar, aquell senyor va manar que, per a poder satisfer el deute, el venguessin com a esclau, || amb la seva dona, els seus fills i tots els seus béns.
+
+@b9e88585
+...i va caure en mans d'uns bandolers.
+
+@1565adac
+El despullaren, l'apallissaren i se n'anaren deixant-lo mig mort.
+
+@4538c0c3
+Jo soc la resurrecció i la vida. Qui creu en mi, encara que mori, viurà; i tot aquell qui viu i creu en mi, no morirà mai més. ¿Ho creus, això?
+
+@936fe6fb
+\C[18]Cerca el sepulcre que hi ha a Betània. Hauràs de moure la pedra.
+
+@3d708f1b
+\C[6]L'acompanyaven els Dotze i algunes dones que havien estat curades d'esperits malignes i de malalties: || \C[6]Maria, l'anomenada Magdalena, de la qual havien sortit set dimonis,
+
+@928a6227
+\C[6]Joana, muller de Cuses, administrador d'Herodes, Susanna i moltes altres, que els proveïen amb els seus béns.

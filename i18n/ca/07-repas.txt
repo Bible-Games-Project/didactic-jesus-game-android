@@ -1,0 +1,213 @@
+# Repàs final: treu ¿ i ¡ (el català no en fa servir), vés → ves, i tradueix l'última frase en castellà (Map044)
+
+@cbc86cbf
+No és el qui volien matar, aquest? Ara parla obertament, i no li diuen res.
+
+@74650b37
+És que les nostres autoritats l'han reconegut realment com el Messies? Quan arribarà el Messies, ningú no sabrà d'on és. D'aquest, en canvi, sí que ho sabem.
+
+@86b9456c
+Dona, on són? Ningú no t'ha condemnat?
+
+@52bfb00d
+Encara no tens cinquanta anys i has vist Abraham?
+
+@484f8e64
+No diu l'Escriptura: El meu temple serà anomenat "casa d'oració per a tots els pobles"? Però vosaltres n'heu fet una cova de lladres!
+
+@622fc011
+No són dotze les hores del dia? || Els qui caminen de dia no ensopeguen, perquè veuen la llum d'aquest món, però els qui caminen de nit sí que ensopeguen, perquè els manca la llum.
+
+@9066827c
+També vosaltres em voleu deixar?
+
+@66da85f5
+No us vaig escollir tots dotze? I un de vosaltres és un diable!
+
+@9fea45cb
+Professora] \C[6]Durant la festa, els jueus el buscaven. Però ningú no parlava d'ell obertament, per por dels jueus. || \C[18]Dirigeix-te al Temple. \C[6]Pots accedir amb les escales que trobaràs al nord-est de la ciutat baixa de Jerusalem.
+
+@8c8f77f6
+\C[6]Ell hi va anar, s'hi rentà i tornà veient-hi. Els veïns i els qui sempre l'havien vist captant comentaven: Aquest, no és el qui s'asseia a demanar caritat?
+
+@ab752774
+Senyor, no tens res per a pouar i aquest pou és fondo. D'on la trauràs, l'aigua viva? || El nostre pare Jacob ens va donar aquest pou, i en bevia tant ell com els seus fills i el seu bestiar. Que potser ets més gran que no pas ell?
+
+@6604b676
+No eren deu, els qui han quedat purs? On són els altres nou? No n'hi ha hagut cap que tornés per donar glòria a Déu fora d'aquest estranger?
+
+@f2b9fa8a
+Per què et fiques amb nosaltres, Jesús de Natzaret? Has vingut a destruir-nos? Ja sé prou qui ets: el Sant de Déu!
+
+@3599e2de
+Mestre, no et fa res que ens enfonsem?
+
+@6fb86fc8
+Senyor, no vas sembrar bona llavor en el teu camp? D'on ha sortit, doncs, el jull?
+
+@55c1f926
+Ja sabeu que es va dir: Estima els altres, però no estimis els enemics. Doncs jo us dic: Estimeu els vostres enemics, pregueu pels qui us persegueixen. || Així sereu fills del vostre Pare del cel, que fa sortir el sol sobre bons i dolents i fa ploure sobre justos i injustos. || Perquè, si estimeu els qui us estimen, quina recompensa mereixeu? No fan el mateix els publicans? || I, si només saludeu els vostres germans, què feu d'extraordinari? No fan el mateix els pagans? Sigueu perfectes com ho és el vostre Pare celestial.
+
+@2adfb41f
+Per això us dic: No us preocupeu per la vostra vida, pensant què menjareu o què beureu, ni pel vostre cos, pensant com us vestireu. No val més la vida que el menjar?
+
+@85d3da6f
+Mireu els ocells del cel: no sembren, ni seguen ni recullen en graners, i el vostre Pare celestial els alimenta. No valeu més vosaltres que no pas ells?
+
+@6e99e554
+Pels seus fruits els coneixereu. Que potser es cullen raïms dels espins o figues dels cards? Així, tot arbre bo dóna fruits bons, però l'arbre dolent dóna fruits dolents.
+
+@435a36ac
+Senyor, Senyor, no és cert que en nom teu vam profetitzar, i vam treure dimonis, i vam fer molts miracles?
+
+@1582ecb1
+No heu llegit mai què va fer David quan van tenir necessitat de menjar ell i els qui anaven amb ell? || Tal com es diu en el passatge del gran sacerdot Abiatar, David va entrar al temple de Déu, || va menjar els pans d'ofrena, que solament poden menjar els sacerdots, i en va donar també als qui l'acompanyaven.
+
+@dcbe09bf
+Ara ves-te'n, i no parlis de mi en públic.
+
+@2be35886
+\C[18]Objectiu: arriba a la barca abans que els deixebles se'n vagin sense tu. Ves amb compte amb la multitud: t'estima molt.
+
+@choice:\C[18]Vés a menjar.
+\C[18]Ves a menjar.
+
+@817d1fd8
+Home, qui m'ha manat que fos jutge o mediador entre vosaltres?
+
+@4062ea91
+Filla, la teva fe t'ha salvat. Ves-te'n en pau i queda guarida del mal que et turmentava.
+
+@choice:\C[18]Vés a casa del cap de la sinagoga
+\C[18]Ves a casa del cap de la sinagoga
+
+@0a44574a
+No es venen dos ocells per pocs diners? Doncs ni un de sol no cau a terra si no ho permet el vostre Pare.
+
+@fbf6c924
+Professora] \C[6]Ves amb compte. Els dimonis es combaten amb oració i fe!
+
+@414bd227
+Ja que has respost així, ves, que el dimoni ja ha sortit de la teva filla.
+
+@f55c1373
+Professora] \C[6]Ves a casa de Natanael.
+
+@c1f957f7
+Ves-te'n d'aquí, Satanàs! No veus les coses com Déu, sinó com els homes.
+
+@4f5a4238
+Professora] \C[6]En escalar, ves amb compte amb els ocells.
+
+@9b1b17d2
+Policia] \C[6]Què fas aquí? És una zona de malalts. Ves-te'n.
+
+@692b3b3e
+\C[6]No molestis i ves-te'n a l'escola.
+
+@5bac9721
+Ves amb compte! Et pots cremar...
+
+@72fcb269
+Així, doncs, no heu estat capaços de vetllar una hora amb mi? Vetlleu i pregueu, per no caure en la temptació. || L'esperit de l'home és prompte, però la seva carn és feble. || S'acosta l'hora, i el Fill de l'home serà entregat en mans dels pecadors. Aixequeu-vos, anem! El qui em traeix ja és aquí.
+
+@1a5da9b6
+Què us sembla? Si un home té cent ovelles i se li n'esgarria una, no deixa les noranta-nou a la muntanya i va a buscar l'esgarriada?
+
+@1963b574
+\C[18]Ves a buscar l'ovella perduda i torna-la al ramat. \C[6]Compte amb els llops!
+
+@07a855b2
+\C[6]Aquell servidor ets tu. \C[18]Ves a parlar amb el rei, a veure si et perdona el deute.
+
+@c48ecb20
+Ves, i tu fes igual.
+
+@8b46ec4a
+Jo soc la resurrecció i la vida. Qui creu en mi, encara que mori, viurà; i tot aquell qui viu i creu en mi, no morirà mai més. Ho creus, això?
+
+@628885ba
+Senyor, no et fa res que la meva germana m'hagi deixat tota sola a fer la feina? Digues-li que em vingui a ajudar.
+
+@46535efc
+I si li demana un ou, li donarà potser un escorpí?
+
+@118a6f4c
+Hipòcrites! No és veritat que també en dissabte tots deslligueu el bou i l'ase de l'estable i els porteu a l'abeurador?
+
+@0ae9fec6
+Si a un de vosaltres li caigués al pou en dissabte el fill, o tan sols el bou, no l'en trauria tot seguit?
+
+@7212bea0
+Vosaltres no enteneu res. No us adoneu que val més que un sol home mori pel poble, i no pas que es perdi tot el poble?
+
+@91ddd2be
+No contestes res? Què en dius, de les acusacions que aquests et fan?
+
+@ff8e47fa
+Senyor, vols que diguem que baixi foc del cel i els consumeixi?
+
+@b3157d2d
+Fixeu-vos què diu aquest jutge, que és injust. I Déu no farà justícia als seus elegits que clamen a ell de nit i de dia? Creieu que els tindrà esperant?
+
+@a677fc0a
+Us asseguro que els farà justícia molt aviat. Però el Fill de l'home, quan vingui, trobarà fe a la terra?
+
+@a6eb9e8b
+No sabeu què demaneu. Podeu beure la copa que jo beuré o ser batejats amb el baptisme amb què jo seré batejat?
+
+@8732d8e2
+Company, jo no et faig cap injustícia. No havíem fet tractes per un denari? Doncs pren el que és teu i ves-te'n.
+
+@c97079ce
+A aquest darrer li vull donar igual que a tu. Que no puc fer el que vull amb el que és meu?
+
+@b882ee66
+O és que tens enveja perquè jo soc generós?
+
+@89cb6f3f
+No creus que jo estic en el Pare i el Pare està en mi? Les paraules que jo us dic, no les dic pel meu compte. És el Pare qui, estant en mi, fa les seves obres.
+
+@08cf85a8
+Tu ets el rei dels jueus?
+
+@3cef35e0
+Surt de tu, això que em preguntes, o bé d'altres t'ho han dit de mi?
+
+@cebfce14
+Però ja que teniu per costum que us deixi lliure algú en ocasió de la Pasqua, voleu que us deixi lliure el rei dels jueus?
+
+@5f629a3d
+No ets el Messies? Doncs salva't a tu mateix i a nosaltres!
+
+@417af677
+Tu tampoc no tens temor de Déu, tu que tens la mateixa pena? || I nosaltres la sofrim justament, perquè rebem el que mereixen els nostres actes, però aquest no ha fet res de mal.
+
+@b5d7c895
+Eloí, Eloí, lemà sabactani? (Déu meu, Déu meu, per què m'has abandonat?)
+
+@b54db527
+Tu ets l'únic foraster dels que hi havia a Jerusalem que no saps el que hi ha passat aquests dies?
+
+@742d6767
+Feixucs d'enteniment i de cor per a creure tot el que havien anunciat els profetes! No calia que el Messies patís tot això abans d'entrar a la seva glòria?
+
+@65805418
+No és veritat que el nostre cor s'abrusava dins nostre mentre ens parlava pel camí i ens obria el sentit de les Escriptures?
+
+# Agraïments: sense la paraula «hores» sola en una caixa
+@e0f4cd8b
+Vols saber gràcies a qui he fet el videojoc? Primer de tot, dono gràcies a Déu, per estimar-me tant. Sense Ell no hauria fet res, i res del que he fet no tindria sentit. || En segon lloc, dono gràcies a la meva dona i als meus fills pel seu suport i pel temps que m'han deixat dedicar al joc (més de 600 hores). || Gràcies a l'alumna M.O., que a les classes de religió em va donar la idea de fer un videojoc cristià. T'ho agraeixo moltíssim. || Gràcies a tota la meva família, als meus amics i als meus alumnes. Tots ells m'han fet ser qui soc ara, i res no seria el mateix sense ells. || Gràcies a les persones que m'han donat suport econòmic: "Yorse, Diamond Kelley i Harknessgal". Gràcies per creure en mi i en aquest projecte. M'heu ajudat a somiar. || Finalment, vull donar les gràcies a les persones que han fet possible la traducció de la Bíblia:
+
+# Noms: minúscula als adjectius, com a la resta
+@speaker:Soldat Romà
+Soldat romà
+
+@speaker:Centurió Romà
+Centurió romà
+
+@speaker:Esperit Maligne
+Esperit maligne
+
+@speaker:Esperit Impur
+Esperit impur

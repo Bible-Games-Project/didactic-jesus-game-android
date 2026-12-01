@@ -1,0 +1,737 @@
+# Revisió del català, mapes 047-071 (Egipte, Joan Baptista, la samaritana, Cafarnaüm, paràboles, sermó de la muntanya, escola). Citacions de la BCI: mateixes paraules, accents actualitzats i talls entre caixes corregits.
+
+@speaker:Jesus
+Jesús
+
+@speaker:\C[6]Maestra
+\C[6]Professora
+
+# Map047
+
+@bc827d35
+Busquem un lloc per viure. Tenim diners per pagar. Ens hi quedarem una bona temporada (fins que mori Herodes i deixin de perseguir-nos).
+
+@2151defe
+Mmm... Ens queda una habitació lliure. Cobrem per endavant: seran 70 denaris. Si us hi quedeu molt de temps, us cobrarem un suplement. || Voleu quedar-vos?
+
+@8d5c4c41
+\C[6]La vostra habitació és al soterrani: és la del fons a l'esquerra.
+
+@ac74cba5
+No tens prou diners.
+
+@9566c9d7
+Soc una esclava. No parlis amb mi.
+
+@06d7dcec
+\I[81]No t'ha robat res: tens un cinturó protector.
+
+# Map048
+
+@da56dbb8
+Gràcies, Senyor, per tenir cura de la nostra família.
+
+@5b6438ae
+x0:\I[7]No té cap efecte, però és boníssim.
+
+@3d7905e4
+\I[128]No t'ha fet mal: estàs protegit.
+
+# Map049
+
+@dca0e383
+\C[6]Després d'això, Jesús va anar amb els seus deixebles a la regió de Judea, on va passar algun temps amb ells, batejant. \C[18](Vora el riu Jordà.) Ves-hi.
+
+@68f10a84
+\C[6]És de bona educació purificar-se abans d'entrar als llocs.
+
+# Map050
+
+@ffb093b6
+Jesús! Vull ser batejat!
+
+@8b1693da
+Felicitats! Has estat batejat.
+
+# Map051
+
+@d8a889f3
+Ningú no pot aconseguir res si no li ho donen des del cel. || Vosaltres mateixos sou testimonis del que vaig declarar: «Jo no soc pas el Messies, sinó que he estat enviat davant d'ell.»
+
+@d05f65a5
+\C[6]D'aquesta manera, i amb molts altres consells, Joan anunciava la bona notícia a la gent. Però Herodes va fer tancar Joan a la presó.
+
+@c7ce0ab0
+\C[6]Els fariseus van sentir dir que Jesús tenia més seguidors i batejava més que Joan (encara que en realitat no era Jesús qui batejava, sinó els seus deixebles). || \C[6]Quan Jesús se'n va assabentar, va sortir de Judea per tornar a Galilea.
+
+@choice:\C[18]Passa per Sicar (Samaria), però vés amb compte.
+\C[18]Passa per Sicar (Samaria), però ves amb compte.
+
+# Map052
+
+@8132bc6a
+Com és que tu, que ets jueu, em demanes aigua a mi, que soc samaritana?
+
+@f6d469fb
+Tots els qui beuen aigua d'aquesta tornen a tenir set. || Però el qui begui de l'aigua que jo li donaré, mai més no tindrà set:
+
+@79e14b5d
+l'aigua que jo li donaré es convertirà dintre d'ell en una font d'on brollarà vida eterna.
+
+@a20bc2fd
+Ves a cridar el teu marit i torna.
+
+@e6302e64
+Soc jo, el qui et parla.
+
+@4d7be1b6
+\C[6]En aquell moment arribaren els deixebles. S'estranyaren que parlés amb una dona, però cap d'ells no gosà preguntar-li què volia o per què parlava amb ella. || \C[6]Llavors la dona deixà la gerra i se'n va anar al poble a dir a la gent:
+
+@5ad2ff91
+\C[6]Compte amb la gent de Samaria: no es porten bé amb els jueus. Allunya't d'ells.
+
+@fd8531a9
+\C[6]Dos dies més tard, Jesús va sortir de Samaria i va continuar el seu viatge cap a Galilea, || \C[6]perquè, com ell mateix afirmava, a cap profeta no l'honoren a la seva pròpia terra.
+
+@15811b5d
+\C[18]Jesús va tornar a Canà de Galilea (pel sud), on havia convertit l'aigua en vi.
+
+@a02684ee
+\C[6]Un d'ells, quan s'adonà que havia estat guarit, va tornar enrere glorificant Déu amb grans crits, || \C[6]es prosternà als peus de Jesús amb el front fins a terra i li donava gràcies.
+
+@10876471
+Aixeca't i ves-te'n: la teva fe t'ha salvat.
+
+@d1be39a3
+\C[18]Dirigeix-te a Cafarnaüm. Allà, ves a la vora del mar i parla amb un grup de nens que volen que els expliquis alguna paràbola més.
+
+@choice:\C[18]Vés a Canà, pel sud.
+\C[18]Ves a Canà, pel sud.
+
+@6835da33
+x0:\I[5]Necessites un tirallets per aconseguir llet.
+
+# Map053
+
+@ddb4d593
+\C[6]En una ocasió, Jesús es trobava vora el llac de Genesaret, i la gent s'apinyava al seu voltant per escoltar la paraula de Déu.
+
+@96a8da5f
+\C[6]Llavors veié dues barques amarrades vora l'aigua; els pescadors n'havien baixat i rentaven les xarxes. || \C[6]Pujà en una de les barques, que era de Simó, i li demanà que l'apartés una mica de terra.
+
+@815490ce
+Penedeix-te dels teus pecats i seràs salvat.
+
+@0e661906
+\C[6]Ben fet, \C[11]\N[23]! \C[6]Evangelitzes molt bé.
+
+@f28294cd
+x0:\I[5]Necessites una xarxa per pescar.
+
+@fc2e19a1
+\C[18]Missió: predica a la gent de Genesaret i converteix tantes persones com puguis.
+
+@choice:\C[18]Converteix a 5 persones.
+\C[18]Converteix 5 persones.
+
+@fb86a6ce
+Hola! Em dic Joan Sabé i soc el creador de "Bible Games Project". Encantat de conèixer-te, i moltes gràcies per jugar al primer joc cristià que he creat.
+
+@c99c039b
+El meu objectiu és ajudar la gent a conèixer l'amor que Déu ens té. Déu és viu i ens estima. || Per això faig videojocs cristians: per donar a conèixer Jesús. Espero que aquest joc ajudi les persones a llegir l'Evangeli. || Sé que hi ha molt de text, però... no creus que val la pena, ni que sigui una vegada a la vida, llegir l'Evangeli?
+
+@7294219a
+Em pots ajudar de diverses maneres. Te'n proposo algunes:
+
+@d77c25c0
+Passa'm el teu correu i t'avisaré quan creï nous videojocs. Confia en mi: no faré "spam". Fes-ho a través de la web: "www.biblegamesproject.com". || Vols fer-ho ara?
+
+@1631d68e
+Per crear aquest videojoc he gastat més de 700 € i hi he dedicat més de 600 hores. || Els diners em poden ajudar a comprar millors "assets" (música, personatges, programes, personal...). Ja he començat a treballar en el pròxim videojoc. No te'l perdis! || S'agraeix qualsevol aportació. Gràcies per endavant! Ho pots fer a través de dues plataformes (en totes dues els donatius poden ser periòdics o esporàdics; tu tries):
+
+@72da11a3
+Vols saber gràcies a qui he fet el videojoc? Primer de tot, dono gràcies a Déu per estimar-me tant. Sense Ell no hauria fet res, i res del que he fet no tindria sentit. || En segon lloc, dono gràcies a la meva dona i als meus fills pel seu suport i per tot el temps que m'han deixat treballar en el joc (calculo que hi he dedicat més de 600 hores). || Gràcies a l'alumna M.O., que a les classes de religió em va donar la idea de fer un videojoc cristià. T'ho agraeixo moltíssim. || Gràcies a tota la meva família, als meus amics i als meus alumnes. Tots ells m'han fet ser qui soc ara. Res no seria el mateix sense ells. || Gràcies a les persones que m'han donat suport econòmic: Yorse i Diamond Kelley. Sobretot, gràcies per creure en mi i en aquest projecte. M'heu ajudat a somiar. || Finalment, cal donar les gràcies a les persones que han fet possible la traducció de la Bíblia:
+
+@choice:Envia'm suggerències, dubtes, peticions...
+Envia'm suggeriments, dubtes, peticions...
+
+@choice:Fes un donatiu per millorar els videjocs:
+Fes un donatiu per millorar els videojocs:
+
+@f332fbf9
+x0:\I[5]Necessites una falç per collir hortalisses.
+
+@e56b8f52
+Si vols pescar, necessites el carnet de patró de barca. Te'l vols treure? Ves cap a la teva dreta.
+
+@choice:\C[18]Ok!
+\C[18]D'acord!
+
+@439d223d
+Si vols pescar, necessites el carnet de patró de barca. Te'l vols treure? Són 30 denaris per cada intent a l'examen.
+
+# Map054
+
+@115da376
+Que no confia en nosaltres...?
+
+@7fba813c
+\C[6]Ho feren així, i van arreplegar tant i tant de peix que les xarxes se'ls esquinçaven. Llavors van fer senyal als companys de l'altra barca que vinguessin a ajudar-los. || \C[6]Ells hi anaren, i ompliren tant les dues barques que quasi s'enfonsaven. Simó Pere, en veure-ho, es llançà als genolls de Jesús dient:
+
+@5b7787b9
+Aparta't de mi, Senyor, que soc un pecador!
+
+# Map055
+
+@e89026df
+Mestre, el teu cosí Joan Baptista és a la presó.
+
+@92d8b76a
+\C[6]Quan Jesús va saber que Joan havia estat empresonat, es retirà a Galilea; || \C[6]però va deixar Natzaret i se n'anà a viure a Cafarnaüm, vora el llac, en els territoris de Zabuló i de Neftalí.
+
+@22545205
+\C[6]Així es va complir allò que havia anunciat el profeta Isaïes: «Terra de Zabuló i de Neftalí, camí del mar, l'altra banda del Jordà, Galilea dels pagans: || \C[6]el poble que vivia en la fosca ha vist una gran llum; una llum ha resplendit per als qui vivien al país de mort i de tenebra.»
+
+@5c6c8584
+\C[6]Des d'aleshores Jesús començà a predicar. Deia: «Convertiu-vos, que el Regne del cel és a prop.»
+
+# Map057
+
+@a35e1bf0
+Qui no està amb mi, està contra mi. Qui amb mi no recull, escampa.
+
+@65668184
+Per això us dic: els homes obtindran el perdó per tots els pecats i per totes les blasfèmies, però la blasfèmia contra l'Esperit no serà perdonada. || El qui parli contra el Fill de l'home serà perdonat, però el qui parli contra l'Esperit Sant no serà perdonat ni en aquest món ni en l'altre.
+
+@a7916451
+Mala persona... Vine, que t'ensenyarem una cosa.
+
+@2d7d45e6
+\C[6]Ves a l'ambó i parla des d'allà.
+
+@b64f7fc6
+Jo soc el pa de vida: qui ve a mi no passarà fam i qui creu en mi no tindrà mai set. Però ja us ho he dit: vosaltres m'heu vist i encara no creieu.
+
+@8f201033
+Tots els qui el meu Pare em dóna vindran a mi, i jo no trauré pas fora ningú que vingui a mi, || perquè no he baixat del cel per fer la meva voluntat, sinó la voluntat del qui m'ha enviat.
+
+@10b54994
+I la voluntat del qui m'ha enviat és aquesta: que jo no perdi res d'allò que ell m'ha donat, sinó que ho ressusciti el darrer dia.
+
+@c8ca2029
+Perquè aquesta és la voluntat del meu Pare: que tots els qui veuen el Fill i creuen en ell tinguin vida eterna. I jo els ressuscitaré el darrer dia.
+
+@9063f920
+Veniu a mi tots els qui esteu cansats i afeixugats, i jo us faré reposar. || Accepteu el meu jou i feu-vos deixebles meus, que soc benèvol i humil de cor, i trobareu el repòs, perquè el meu jou és suau, i la meva càrrega, lleugera.
+
+@b5db7bbf
+Feliços els ulls que veuen el que vosaltres veieu!
+
+@ac07d507
+Us asseguro que molts profetes i reis van voler veure el que vosaltres veieu, però no ho veieren, i sentir el que vosaltres sentiu, però no ho sentiren.
+
+# Map058
+
+@bb5d8591
+Vigila de no dir res a ningú. Ves a fer-te examinar pel sacerdot i ofereix per la teva purificació el que va ordenar Moisès: això els servirà de prova.
+
+@8583c891
+\C[6]Però ell, així que se n'anà, començà de pregonar la nova i escampar-la pertot arreu, || \C[6]de manera que Jesús ja no podia entrar obertament en cap població, sinó que es quedava a fora en llocs despoblats. Però la gent venia a trobar-lo de tot arreu.
+
+@0eb2f019
+\C[18]Ves una altra vegada a Cafarnaüm, a casa de la sogra de Simó.
+
+@c7557570
+\C[6]Compte amb la lepra! S'encomana per l'aire. Pots comprar-te una mascareta: és la covid de fa 2.000 anys. Entesos?
+
+@295a6ad7
+\C[6]No toquis els leprosos: no te'n pots protegir, ni tan sols amb mascareta!
+
+# Map060
+
+@e302a032
+\C[6]Jesús va acomiadar la gent i \C[18]va entrar a la casa de la sogra de Simó (a Cafarnaüm).
+
+@choice:\C[18]Inmediatament!
+\C[18]Immediatament!
+
+@7e616696
+A què compararem el Regne de Déu? Amb quina paràbola en podríem parlar?
+
+@5ea16e84
+És com quan sembren un gra de mostassa, que és la més petita de totes les llavors de la terra; || però, un cop sembrada, va creixent i arriba a fer-se més gran que totes les hortalisses, amb unes branques tan grosses que els ocells del cel fan niu a la seva ombra.
+
+@e29c257c
+\C[6]Amb moltes paràboles semblants, Jesús anunciava la paraula a la gent, de la manera que ells eren capaços d'escoltar-la.
+
+@f836910d
+\C[6]No els deia res sense paràboles, però en privat ho explicava tot als seus deixebles.
+
+# Map061
+
+@db563dd9
+Els cards van créixer i les ofegaren.
+
+@e58fc9af
+Ho has entès, \C[11]\N[23]?
+
+@f63137a2
+\C[6]Si encertes el significat de la paràbola, guanyaràs 20 denaris.
+
+@choice:Significa que molts escolten el missatge i no ho segueixen, i per això no donen fruit.
+Significa que molts escolten el missatge però no el segueixen, i per això no donen fruit.
+
+# Map062
+
+@9ba65112
+Però, mentre tothom dormia, vingué el seu enemic, va sembrar jull enmig del blat i se'n va anar.
+
+@8c7d9bbc
+No ho feu pas, no fos cas que, arrencant el jull, arrenquéssiu també el blat. || Deixeu que creixin junts fins al temps de la sega, i llavors diré als segadors: || «Arrenqueu primer el jull i feu-ne feixos per cremar-lo; el blat, en canvi, arreplegueu-lo i porteu-lo al meu graner.»
+
+# Map065
+
+@3914730a
+No m'hi puc negar... És teu.
+
+@926bd190
+Un tresor! Vendré tot el que tinc per comprar aquest camp; així el tresor serà meu.
+
+# Map067
+
+@67206736
+\C[6]Hola, \C[11]\N[23], \C[6]no em facis la pilota.
+
+@07b09223
+\C[6]Estimats alumnes, avui tenim un alumne nou entre nosaltres.
+
+@4c7c0ab0
+\C[6]Un plaer, \C[11]\N[23].
+
+@e4292ad8
+\C[6]On és la Bíblia?
+
+@0e3d222f
+\C[6]Ja hi som tots. Benvinguts de nou! Espero que les festes de Nadal hagin estat profitoses, però, sobretot, que hàgiu entès que un Nadal sense Crist... || \C[6]... és com una festa d'aniversari sense la persona que fa anys.
+
+@90738281
+\C[6]Comencem la sessió 2.
+
+@1166924f
+FELICITATS, \C[11]\N[23]\C[0]! HAS ARRIBAT AL FINAL DEL 3R CAPÍTOL DEL JOC!
+
+@51947cd4
+\N[23], ara et convido a reflexionar uns moments sobre el que hem vist en aquesta sessió. Et proposo que anotis les preguntes següents en un quadern:
+
+@d32ebc24
+\C[6]Comencem la sessió 3.
+
+@0f77afc7
+\C[6]A veure, mestra, m'estàs dient que Maria va entrar en una cova plena de llops?
+
+@59b75fd6
+\C[6]Perdó, m'he emocionat. || \C[6]La veritat és que no hi va haver cap cova, però representa el patiment de Maria quan va saber que estava embarassada i que ningú no ho entendria.
+
+@79f10298
+\C[6]La classe està a punt d'acabar. És moment de veure què heu après. Us faré preguntes de 5 punts (que sumen o resten).
+
+@74039cda
+\C[6]Primera pregunta: per què Jesús, amb 12 anys, es va perdre i es va quedar al temple?
+
+@13316ca3
+\C[6]Segona pregunta: després de ser batejat i amb la força de l'Esperit, Jesús s'enfronta a 3 temptacions. Quina d'aquestes no va ser una de les temptacions?
+
+@2d103fe4
+\C[6]La tercera pregunta és: com es deien els 4 primers deixebles que va cridar Jesús?
+
+@1719f2aa
+\C[6]La quarta pregunta és: per què Jesús fa el seu primer miracle a Canà de Galilea?
+
+@58fb60a5
+\C[6]L'última: els jueus no es porten bé amb...?
+
+@648c830c
+\C[6]És l'hora de l'esbarjo. Ens veiem després. \C[11]\N[23]\C[6], juga a pilota amb els altres. Així t'integraràs una mica més. D'acord?
+
+@choice:Perquè havia d'estar per les coses del seu pare del Cel.
+Perquè havia d'ocupar-se de les coses del seu Pare del cel.
+
+@choice:Pere, Felip, Natanael, Andréu.
+Pere, Felip, Natanael, Andreu.
+
+@choice:Simó, Joan, Andréu, Jaume.
+Simó, Joan, Andreu, Jaume.
+
+@choice:Perquè la seva mare li va demanar.
+Perquè la seva mare li ho va demanar.
+
+@choice:Perquè els criats li demanen.
+Perquè els criats li ho demanen.
+
+@061b6e3d
+\C[6]Primera pregunta: per què Déu Pare envia el seu Fill, Jesús, a la terra?
+
+@8a12be29
+\C[6]Segona pregunta: Déu va enviar l'àngel Gabriel a anunciar dues coses. Quines?
+
+@63edc2b5
+\C[6]A veure... una altra pregunta... Ah, sí! Una de geografia. Tercera pregunta: on van néixer Jesús i el seu cosí Joan?
+
+@005c8d4a
+\C[6]I aquí ve l'última pregunta. Jesús, Josep i Maria van fugir a Egipte. Per què ho van fer?
+
+@61c5705c
+\C[6]Molt bé, estimats alumnes, això és tot per ara. Tanqueu els ordinadors.
+
+@choice:Jesús naixerà per obra de l'Esperit Sant + la seva cosina Elisabeth tindrà un fill a la seva vellesa.
+Jesús naixerà per obra de l'Esperit Sant + la seva cosina Elisabet tindrà un fill ja gran.
+
+@choice:Jesús naixerà a Natzaret + Isabel tindrà un fill que es dirà Zacaries.
+Jesús naixerà a Natzaret + Elisabet tindrà un fill que es dirà Zacaries.
+
+@choice:Jesús: Nazaret. Joan: Cafarnaüm.
+Jesús: Natzaret. Joan: Cafarnaüm.
+
+@choice:Jesús: Nazaret. Joan: Hebron.
+Jesús: Natzaret. Joan: Hebron.
+
+@choice:Herodes volia conèixer Jesús, però la família de Jesús no volia relacionar-se amb la reialesa.
+Herodes volia conèixer Jesús, però la seva família no volia tractes amb la reialesa.
+
+@choice:Herodes va fer matar tots els nens menors de dos anys que vivien a Betlem i els seus voltants.
+Herodes va fer matar tots els nens de menys de dos anys de Betlem i dels voltants.
+
+@choice:Els savis d'orient li van dir a Herodes on es trobava Jesús, per així poder matar-lo i Herodes els donaria una recompensa.
+Els savis d'Orient van dir a Herodes on era Jesús perquè el matés, a canvi d'una recompensa.
+
+@7b02fccf
+\C[6]Si us plau, mestra, quina llista de noms tan llarga! M'adormiré.
+
+@3a3f9508
+\C[6]Aquesta llista és molt llarga. Vols continuar llegint-la? Al final et faré una pregunta de 5 punts.
+
+@26915fba
+\C[6]fill de Màat, fill de Mataties, fill de Semeín, fill de Josec, fill de Jodà, fill de Joanan, fill de Resà, || \C[6]fill de Zorobabel, fill de Salatiel, fill de Nerí, fill de Melquí,
+
+@120e24ce
+\C[6]fill d'Adí, fill de Cosam, fill d'Elmadam, fill d'Er, fill de Jesús, fill d'Elièzer, fill de Jorim, || \C[6]fill de Matat, fill de Leví, fill de Simeó, fill de Judà, fill de Josef,
+
+@94a9cb32
+\C[6]fill de Jonam, fill d'Eliaquim, fill de Meleà, fill de Mennà, fill de Matatà, fill de Natan, || \C[6]fill de David, fill de Jessè, fill d'Obed, fill de Booz, fill de Salà, fill de Naasson,
+
+@28019a97
+\C[6]fill d'Amminadab, fill d'Admín, fill d'Arní, fill d'Hesron, fill de Fares, fill de Judà, fill de Jacob, || \C[6]fill d'Isaac, fill d'Abraham, fill de Tèrah, fill de Nahor, fill de Serug, fill de Ragaú, fill de Fàlec, || \C[6]fill d'Éber, fill de Xèlah, fill de Cainam, fill d'Arfaxad, fill de Sem, fill de Noè, fill de Lèmec, || \C[6]fill de Matusalem, fill d'Henoc, fill de Jèred,
+
+@a0222d4f
+\C[6]fill de Maleleel, fill de Quenan, fill d'Enoix, fill de Set, fill d'Adam, fill de Déu.
+
+@choice:Matusalemn (fill de Noè) / Samsó (fill d'Abraham) / Isaac (fill de David)
+Matusalem (fill de Noè) / Samsó (fill d'Abraham) / Isaac (fill de David)
+
+@c63d6edc
+\C[6]L'endemà...
+
+@630f127b
+\C[6]Pregunta 1: després de la pesca miraculosa, què diu Jesús a Pere?
+
+@6075bdb0
+\C[6]Pregunta 2: quan Jesús guareix el paralític, què li diu?
+
+@0634fee2
+\C[6]Pregunta 3: uns fariseus van preguntar: «Com és que el vostre mestre menja amb els cobradors d'impostos i els pecadors?» Què els respon Jesús?
+
+@b0166b56
+\C[6]Pregunta 4: Jesús ensenyava per mitjà de paràboles. A què va comparar el Regne del cel?
+
+@28b15c17
+\C[6]Pregunta 5: a Gerasa, Jesús allibera un home d'un esperit impur. Com s'anomena l'esperit?
+
+@choice:Els teus pecats et son perdonats
+Els teus pecats et són perdonats
+
+@9fc8add8
+\C[6]Pregunta 3: quan Jesús predica a la seva terra natal, què passa?
+
+@f1e88cbc
+\C[6]Pregunta 4: Jesús envia els Dotze a predicar. Quin missatge els dóna?
+
+@a0a1402b
+\C[6]Pregunta 5: per què Herodes decideix decapitar Joan Baptista?
+
+@e4aa3513
+\C[6]Oh, no! Això és terrible. Pobra casa! El seguiré. Crec que han dit que \C[18]la casa vella és davant de l'escola.
+
+@choice:Si algú et pega en una galta, para-li l'altre
+Si algú et pega en una galta, para-li l'altra
+
+@choice:Herodes no soportaba a Juan
+Herodes no suportava Joan
+
+@choice:La mujer de Herodes se había enamorado de Juan
+La dona d'Herodes s'havia enamorat de Joan
+
+@choice:Para cumplir una promesa hecha a su hija
+Per complir una promesa feta a la seva filla
+
+@choice:Ninguna es correcta
+Cap no és correcta
+
+@c41ce1c9
+\C[6]Pregunta 1: Jesús es transfigura (el seu aspecte canvia i els seus vestits es tornen blancs i resplendents). Quines dues persones del passat parlen amb ell?
+
+@aef9f19c
+\C[6]Oh! T'has equivocat...
+
+@f9f99061
+\C[6]Pregunta 2: uns fariseus van portar a Jesús una dona adúltera per matar-la a cops de pedra. Què va fer Jesús?
+
+@f2f26fcc
+\C[6]Pregunta 3: per pagar l'impost anual del temple, on troba Jesús els diners?
+
+@fdd93eed
+\C[6]Pregunta 4: a la paràbola de l'ovella perduda, què fa el pastor (que representa Jesús)?
+
+@756773c7
+\C[6]Pregunta 5: Jesús envia 72 deixebles a evangelitzar. Què els diu?
+
+@310837c3
+\C[6]Ja veieu que Jesús s'enfrontava a tota mena de problemes. Ell no va ser estimat a la seva pròpia terra, però sempre perdonava i estimava a tothom. És hora de dinar. Bon profit!
+
+@choice:Moisès i Elíes
+Moisès i Elies
+
+@choice:Va dir als fariseus: “El qui de vosaltres estigui sense pecat, que li llenci la primera pedra”.
+Va dir als fariseus: «Qui de vosaltres estigui sense pecat, que li llanci la primera pedra.»
+
+@choice:Va dir a l'adúltera: “Vés-te'n i no tornis a pecar”
+Va dir a l'adúltera: «Ves-te'n i no tornis a pecar.»
+
+@choice:Deixa les 99 ovelles i va a buscar la pèrdua.
+Deixa les 99 ovelles i va a buscar la que s'ha perdut.
+
+@c27457a6
+\C[6]Pregunta 1: a Betània, la Marta es queixa que la Maria no l'ajuda a servir. Jesús li diu:
+
+@ac572a5e
+\C[6]Pregunta 2: de camí a Jerusalem, Jesús es troba amb 10 leprosos. Què passa després?
+
+@5a27299b
+\C[6]Pregunta 3: a la paràbola del fariseu i el publicà, per què Déu perdona el publicà?
+
+@d7f7f719
+\C[6]Pregunta 4: Jesús es troba amb un jove ric que compleix tots els manaments. Aquest li pregunta què ha de fer per obtenir la vida eterna. Jesús li diu:
+
+@7e9d0edb
+\C[6]Pregunta 5: quan Jesús es troba amb Zaqueu a Jericó, què li diu?
+
+@choice:Jesús els mira amb tristesa, i se'n compadeix alguns.
+Jesús els mira amb tristesa i es compadeix d'alguns.
+
+@choice:Jesús els guareix, i se li organitza una festa.
+Jesús els guareix, i li organitzen una festa.
+
+@choice:Perquè es copejava el pit i deia: 'Oh Déu, tingues compassió de mil que sóc pecador!'.
+Perquè es copejava el pit i deia: «Oh Déu, tingues compassió de mi, que soc pecador!»
+
+@choice:Dóna almoina als teus veïns, enterra els teus morts, i tindràs un tresor al cel.
+Dóna almoina als teus veïns, enterra els teus morts i tindràs un tresor al cel.
+
+@choice:Vés, ven tot el que tens i dóna-ho als pobres. Així tindràs riqueses al cel. Després, vine i segueix-me.
+Ven-ho tot i dóna-ho als pobres; així tindràs riqueses al cel. Després, vine i segueix-me.
+
+@choice:Avui ha arribat la salvació a aquesta casa perquè aquest home també és descendent d'Abraham. Doncs el Fill de l'home ha vingut a cercar i salvar allò que s'havia perdut.
+La salvació ha arribat a aquesta casa: el Fill de l'home ha vingut a salvar els perduts.
+
+@choice:Li va explicar a ell i a la gent que escoltava, la paràbola dels talents.
+Els va explicar, a ell i a la gent que escoltava, la paràbola dels talents.
+
+@e58f19ed
+\C[6]Bon dia! Avui és l'última classe de reli.
+
+@2aab2030
+\C[6]Preparats per a una última aventura?
+
+@4a0a758f
+\C[6]Pregunta 1: què diu Jesús quan prega a l'hort de Getsemaní?
+
+@7bc8dde9
+\C[6]Pregunta 2: què diu Jesús a Ponç Pilat?
+
+@1e75354a
+\C[6]Pregunta 3: què diu Jesús a la creu?
+
+@bf98647c
+\C[6]Pregunta 4: quan Jesús ressuscitat s'apareix als onze deixebles, què els diu?
+
+@406ae353
+\C[6]Pregunta 5: què els diu Jesús abans de pujar al cel?
+
+@a51b65bd
+\C[6]S'han acabat les classes de religió. Quina pena! Espero que hàgiu conegut l'amor que Jesús ens té a tots. Us trobaré a faltar. Fins aviat!
+
+@choice:Déu m'ha donat tota autoritat al cel ia la terra.
+Déu m'ha donat tota autoritat al cel i a la terra.
+
+@choice:Aneu, doncs, i feu els meus deixebles a tots els habitants del món.
+Aneu, doncs, i feu deixebles meus tots els habitants del món.
+
+# Map068
+
+@choice:\C[18]Anar al Temple i parlar amb el sanat
+\C[18]Anar al temple i parlar amb l'home guarit
+
+# Map069
+
+@cccad7d2
+\C[6]Si comences la partida a la sessió 2, la teva nota inicial serà de 10 punts. Si vols començar amb la nota que tenies, torna enrere i continua la partida que tenies desada.
+
+@de8b94e5
+\C[6]Si comences la partida a la sessió 3, la teva nota inicial serà de 10 punts. Si vols començar amb la nota que tenies, torna enrere i continua la partida que tenies desada.
+
+@46fdd96d
+\C[6]Si comences la partida a la sessió 4, la teva nota inicial serà de 10 punts. Si vols començar amb la nota que tenies, torna enrere i continua la partida que tenies desada.
+
+@f302d0cc
+\C[6]Si comences la partida a la sessió 5, la teva nota inicial serà de 10 punts. Si vols començar amb la nota que tenies, torna enrere i continua la partida que tenies desada.
+
+@70b7ddb5
+\C[6]Si comences la partida a la sessió 6, la teva nota inicial serà de 10 punts. Si vols començar amb la nota que tenies, torna enrere i continua la partida que tenies desada.
+
+@e4979678
+\C[6]Si comences la partida a la sessió 7, la teva nota inicial serà de 10 punts. Si vols començar amb la nota que tenies, torna enrere i continua la partida que tenies desada.
+
+@e928ae79
+Tria el personatge:
+
+@7ab3f42a
+\C[6]Com et dius? (En realitat ja ho sé: soc Déu, ho sé tot.)
+
+@choice:Sessió 2: (1r any vida pública) Bateig, Temptacions, 1r miracle, deixebles
+Sessió 2: (1r any) Bateig, Temptacions, 1r miracle, deixebles
+
+@choice:Sessió 4: (2n any vida pública) Jerusalem, 12 apòstols, benaurances, miracles, instrucció, mort Joan B.
+Sessió 4: (2n any) Jerusalem, 12 apòstols, benaurances, miracles, instrucció, mort Joan B.
+
+@choice:Sessió 5: (3r any vida pública) sanacions, Transfiguració, festa Tabernacles, adúltera, paràboles, oració
+Sessió 5: (3r any) sanacions, Transfiguració, Tabernacles, adúltera, paràboles, oració
+
+@choice:Sessió 6: Betania, Festa Dedicació Temple, sanacions i paràboles, mort Llàtzer, Zaqueu i Bartimeu
+Sessió 6: Betània, Dedicació Temple, sanacions, paràboles, mort Llàtzer, Zaqueu, Bartimeu
+
+@choice:Sessió 3: estada a Cafarnaum, miracles, paràboles, exorcismes
+Sessió 3: estada a Cafarnaüm, miracles, paràboles, exorcismes
+
+@choice:Sessió 7: Sopar Pasqual, Passió, Resurrecció, Ascenssió
+Sessió 7: Sopar Pasqual, Passió, Resurrecció, Ascensió
+
+# Map070
+
+@a6985b94
+\C[6]T'han trepitjat. Sembla que no has entès això de la sal. Jesús volia dir que no ens hem de deixar portar per la gent dolenta.
+
+@b8171eb7
+Per això, si en el moment de presentar la teva ofrena a l'altar, allí et recordes que el teu germà té alguna cosa contra tu, || deixa allí mateix, davant l'altar, la teva ofrena i ves primer a fer les paus amb el teu germà; ja tornaràs després a presentar la teva ofrena.
+
+@844aa426
+\C[11]\N[23], \C[6]creus que aquest és el següent manament?
+
+@da7ae806
+\C[6]T'has equivocat... Ara perds 10 denaris del joc. Però, com que ja t'he dit la resposta, recull els pergamins igualment.
+
+@bb5ee15c
+Estimaràs Déu sobre totes les coses.
+
+@ae880b4e
+\C[11]\N[23], \C[6]creus que aquest és el primer manament?
+
+@e4be0eac
+Honraràs pare i mare.
+
+@6819741a
+No us penseu que he vingut a anul·lar els llibres de la Llei o dels Profetes; no he vingut a anul·lar-los sinó a dur-los a la plenitud. || Us ho asseguro: mentre durin el cel i la terra, no passarà ni un punt ni una coma de la Llei. Tot arribarà a la plenitud.
+
+@70c3a5ad
+Per tant, aquell qui deixi de complir un dels manaments més petits i ensenyi als altres a fer el mateix, serà tingut pel més petit en el Regne del cel, || però aquell qui els compleixi i ensenyi a complir-los, serà tingut per gran en el Regne del cel.
+
+@3f514930
+Jo us dic que, si no sou més justos que els mestres de la Llei i els fariseus, no entrareu pas al Regne del cel.
+
+@810892ee
+Afanya't a arribar a un acord amb el qui et vol denunciar, mentre vas amb ell camí del tribunal, || no sigui cas que et posi en mans del jutge, i el jutge en mans dels guardes, i et tanquin a la presó. T'ho asseguro: no en sortiràs que no hagis pagat fins l'últim cèntim.
+
+@ef9351a3
+\C[6]Mirar la gent amb desig sexual és pecat, ja sigui a internet o pel carrer. Aquí tens un repte:
+
+@edf0b91f
+Has comès adulteri. Jesús diu que qui es casa amb una persona separada comet adulteri. Paga 20 denaris per no haver entès la Paraula de Déu.
+
+@8304a524
+Mireu que bo que soc! Donaré diners a aquesta dona que els necessita.
+
+@1dcfd13a
+En canvi, tu, quan facis almoina, mira que la mà esquerra no sàpiga què fa la dreta, || perquè el teu gest quedi amagat, i el teu Pare, que veu el que és amagat, t'ho recompensarà.
+
+@choice:\C[18]Compra-li una mica de pa a l'altre necessitat.
+\C[18]Compra una mica de pa per a l'altre necessitat.
+
+@2b33a0f9
+Ja sabeu que es va dir: Estima els altres, però no estimis els enemics. Doncs jo us dic: Estimeu els vostres enemics, pregueu pels qui us persegueixen. || Així sereu fills del vostre Pare del cel, que fa sortir el sol sobre bons i dolents i fa ploure sobre justos i injustos. || Perquè, si estimeu els qui us estimen, quina recompensa mereixeu? ¿No fan el mateix els publicans? || I, si només saludeu els vostres germans, què feu d'extraordinari? ¿No fan el mateix els pagans? Sigueu perfectes com ho és el vostre Pare celestial.
+
+@f1cf74e5
+Perdoneu, germans... Jesús m'ha fet entendre que la violència no és el camí correcte.
+
+@57164f2c
+Jesús vol que siguem perfectes i que donem coses bones als qui ens ofenen... No sé si estic a l'altura.
+
+@3331326d
+Ja sabeu que es va dir: Ull per ull i dent per dent.
+
+@697480fb
+Crec que no estic actuant com vol Jesús. De fet, cada vegada que faig mal a algú, perdo la pau del cor...
+
+@b569f413
+En canvi, tu, quan preguis, entra a la cambra més retirada, tanca-t'hi amb pany i clau i prega al teu Pare, present en els llocs més amagats, || i el teu Pare, que veu el que és amagat, t'ho recompensarà.
+
+@c829c6fb
+Jo soc el camí de la felicitat i de l'amor. Has triat bé. Ara ves i passa a la següent lliçó del meu Fill.
+
+@138adfb0
+Compte amb la temptació dels diners.
+
+@3af8124f
+\C[18]Recull la fruita que Déu Pare dóna als ocells per alimentar-los. Però ves amb compte que no et mengin els mussols.
+
+@05bb89d8
+No judiqueu, i no sereu judicats. Perquè tal com judiqueu sereu judicats, i tal com mesureu sereu mesurats. || Com és que veus la brossa a l'ull del teu germà i no t'adones de la biga que hi ha en el teu? || Com pots dir al teu germà: "Deixa'm que et tregui la brossa de l'ull", si tu tens una biga en el teu?
+
+@60631e38
+Hipòcrita, treu primer la biga del teu ull i llavors hi veuràs prou clar per a treure la brossa de l'ull del teu germà.
+
+@ed63d446
+Per tant, tot allò que voldríeu que els altres us fessin, feu-ho també vosaltres a ells. Això és el que ensenyen la Llei i els Profetes.
+
+@11c69a0b
+Entreu per la porta estreta. || És ample i espaiós el camí que porta a la perdició, i són molts els qui hi entren. || Que n'és, d'estreta, la porta, i que n'és, d'estret, el camí que porta a la vida! I que pocs que són els qui el troben!
+
+@98c94dda
+Guardeu-vos dels falsos profetes, que vénen a vosaltres disfressats d'ovelles, però per dintre són llops rapaços.
+
+@d8305d1a
+Pels seus fruits els coneixereu. ¿Que potser es cullen raïms dels espins o figues dels cards? Així, tot arbre bo dóna fruits bons, però l'arbre dolent dóna fruits dolents.
+
+@097ffb96
+Un arbre bo no pot donar fruits dolents, ni un arbre dolent no pot donar fruits bons. Tot arbre que no dóna bon fruit és tallat i llençat al foc. || Per tant, pels seus fruits els coneixereu.
+
+@f5985a60
+\C[18]Recull els fruits bons dels arbres bons. Però ves amb compte amb els falsos profetes: en realitat són llops.
+
+@9b2295e8
+\C[6]Quan Jesús hagué acabat aquests ensenyaments, la gent va quedar admirada de la seva doctrina, || \C[6]perquè els ensenyava amb autoritat i no com ho feien els mestres de la Llei.
+
+@choice:\C[18]Vés a Cafarnaüm
+\C[18]Ves a Cafarnaüm
+
+# Map071
+
+@b36f2b30
+¿No heu llegit mai què va fer David quan van tenir necessitat de menjar ell i els qui anaven amb ell? || Tal com es diu en el passatge del gran sacerdot Abiatar, David va entrar al temple de Déu, || va menjar els pans d'ofrena, que solament poden menjar els sacerdots, i en va donar també als qui l'acompanyaven.

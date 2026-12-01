@@ -1,0 +1,473 @@
+# Revisió del català, mapes 032-046 (infància de Jesús, Joan Baptista, Jerusalem, Cafarnaüm): ortografia, apòstrofs i guionets, accents de la norma del 2017, castellanismes, talls de frase entre caixes i textos en castellà o anglès. Les cites de la BCI es mantenen.
+
+@speaker:\C[6]Maestra
+\C[6]Professora
+
+@speaker:\C[6]Mestra
+\C[6]Professora
+
+@speaker:Elisabeth
+Elisabet
+
+@speaker:María
+Maria
+
+@speaker:María Magdalena
+Maria Magdalena
+
+@speaker:Teacher of Law
+Mestre de la Llei
+
+@speaker:Mestre de la llei
+Mestre de la Llei
+
+@choice:\C[18]Ok!
+\C[18]D'acord!
+
+@choice:\C[18]Pasar la nit a l'hostal de Cafernaüm.
+\C[18]Passar la nit a l'hostal de Cafarnaüm.
+
+@choice:\C[18]Anar a veure a Jesús a l'estable.
+\C[18]Anar a veure Jesús a l'estable.
+
+@choice:\C[18]Anar a comprar 2 tórtoles o colomins (en el mercat del Temple)
+\C[18]Anar a comprar 2 tórtores o colomins (al mercat del Temple)
+
+@choice:De acuerdo
+D'acord
+
+@choice:No me apetece
+No em ve de gust
+
+@choice:\C[18]Predicar als mestres de la Lley
+\C[18]Predicar als mestres de la Llei
+
+@choice:\C[18]Ves al camí entre Jerusalem i Samaria. Trobareu un fariseu que us espia.
+\C[18]Ves al camí entre Jerusalem i Samaria. Hi trobaràs un fariseu que us espia.
+
+@choice:Envia'm suggerències, dubtes, peticions...
+Envia'm suggeriments, dubtes, peticions...
+
+@choice:Fes un donatiu per millorar els videjocs:
+Fes un donatiu per millorar els videojocs:
+
+@choice:\C[18]Go to the Mount of Olives (Gethsemane)
+\C[18]Anar a la muntanya de les Oliveres (Getsemaní)
+
+@choice:\C[18]Anar a Betània (a casa de María, Marta i Llàtzer)
+\C[18]Anar a Betània (a casa de Maria, Marta i Llàtzer)
+
+@choice:\C[18]Anar al nort
+\C[18]Anar al nord
+
+@choice:Gràcies Leví
+Gràcies, Leví
+
+@choice:Gràcies Mateo
+Gràcies, Mateu
+
+# Map032
+
+@f012521a
+Maria, baixa, si us plau.
+
+@3c35bf51
+\C[6]L'infant creixia i s'enfortia, ple d'enteniment; i Déu li havia donat el seu favor.
+
+# Map033
+
+@81921b7a
+Maria, filla estimada, podries anar al sud-oest del poble (Natzaret) a buscar una mica d'aigua al pou?
+
+@17322baf
+Gràcies. Agafa aquests 50 denaris; mai se sap quan els necessitaràs.
+
+@75a48e82
+Recorda que, si pel camí et fas mal, pots recuperar-te dormint en una posada.
+
+@63a898f3
+Maria, hem d'anar a Betlem. La llei diu que ens hem d'inscriure al cens.
+
+@049250d7
+Què feu a casa meva? Ara us les veureu amb mi!
+
+@5b6438ae
+x0:\I[7]No té cap efecte, però és boníssim.
+
+@68f10a84
+\C[6]És de bona educació purificar-se abans d'entrar als llocs.
+
+# Map034, Map043 (objectes)
+
+@f332fbf9
+x0:\I[5]Necessites una falç per collir verdura.
+
+@06d7dcec
+\I[81]No t'ha robat res: tens un cinturó protector.
+
+@6835da33
+x0:\I[5]Necessites un extractor de llet per aconseguir llet.
+
+@a6cbdf72
+Si vols pescar, necessites el permís de navegació. Només el pots aconseguir a la costa de Genesaret.
+
+@37e7685d
+x1:\I[260] Peix x4:\I[314] Dracma
+
+@3d7905e4
+\I[128]No t'ha fet mal: estàs protegit.
+
+# Map035
+
+@c74c6040
+Hola, família!
+
+@84ad6b28
+Ets beneïda entre totes les dones i és beneït el fruit de les teves entranyes! Qui soc jo perquè la mare del meu Senyor em vingui a visitar? || Tan bon punt he sentit la teva salutació, l'infant ha saltat de joia dins les meves entranyes. Feliç tu que has cregut: allò que el Senyor t'ha anunciat es complirà!
+
+@e9cd060b
+La meva ànima magnifica el Senyor, el meu esperit celebra Déu que em salva, perquè ha mirat la petitesa de la seva serventa. || Des d'ara totes les generacions em diran benaurada, || perquè el Totpoderós obra en mi meravelles: el seu nom és sant, i l'amor que té als qui creuen en ell s'estén de generació en generació.
+
+@5fb82ab1
+Les obres del seu braç són potents: dispersa els homes de cor altiu, derroca els poderosos del soli i exalta els humils; || omple de béns els pobres, i els rics se'n tornen sense res. || Ha protegit Israel, el seu servent, com havia promès als nostres pares; s'ha recordat del seu amor a Abraham i a la seva descendència per sempre.
+
+@1e8a051e
+\C[6]Maria es va quedar uns tres mesos amb ella, i després se'n tornà a casa seva. Quan se li va complir el temps, Elisabet tingué un fill.
+
+@42606e98
+\C[6]Els veïns i els parents sentiren a dir que el Senyor li havia mostrat el seu amor, i tots la felicitaven. Al cap de vuit dies es reuniren per circumcidar l'infant i volien que es digués Zacaries, com el seu pare.
+
+@a2e2439e
+Vull assistir a la circumcisió. Deuen haver anat a casa d'un amic, aquí a Hebron.
+
+@93454775
+Aquesta nina fa una mica de por...
+
+# Map036
+
+@c378a53c
+Però si no hi ha ningú a la teva família que es digui així! Zacaries, tu què en penses?
+
+@e7b2e4b3
+Beneït sigui el Senyor, Déu d'Israel: ha visitat el seu poble i l'ha redimit; fa que s'aixequi un salvador poderós a la casa de David, el seu servent, || com havia anunciat de temps antic per boca dels seus sants profetes. Així ens salva, alliberant-nos dels enemics, de les mans dels qui ens volen mal, || mogut pel seu amor als nostres pares i pel record de l'aliança santa que jurà al nostre pare Abraham, || prometent de concedir-nos que, sense por, lliures dels enemics, li donem culte, amb santedat i justícia, tota la vida. || I a tu, infant, et diran profeta de l'Altíssim, perquè aniràs al davant del Senyor a preparar els seus camins; || faràs saber al poble que li ve la salvació, el perdó dels seus pecats. || Per l'amor entranyable del nostre Déu, ens visitarà un sol que ve del cel, || per il·luminar els qui viuen a la fosca, a les ombres de la mort, i guiar els nostres passos per camins de pau.
+
+@4227c03b
+\C[6]I així Maria es va quedar amb Elisabet uns tres mesos, i després va tornar a casa seva, a Natzaret.
+
+# Map037
+
+@fdbb6204
+Josep, fill de David, no tinguis por de prendre Maria, la teva esposa, a casa teva: el fruit que ella ha concebut ve de l'Esperit Sant.
+
+@fe82308e
+Tindrà un fill, i li posaràs el nom de Jesús, perquè ell salvarà dels pecats el seu poble.
+
+@bd108cad
+\C[6]Tot això va succeir perquè es complís allò que el Senyor havia anunciat pel profeta: || \C[6]La verge concebrà i tindrà un fill, i li posaran el nom d'Emmanuel, que vol dir «Déu amb nosaltres».
+
+@11dce7fe
+\C[6]Per aquells dies sortí un edicte de Cèsar August ordenant que es fes el cens de tot l'imperi. Aquest cens va ser anterior al que es feu quan Quirini era governador de Síria.
+
+@913a13be
+\C[6]Tothom anava a inscriure's a la seva població d'origen. || \C[6]També Josep va pujar de Galilea, del poble de Natzaret, a Judea, al poble de David, que es diu Betlem, perquè era de la família i descendència de David.
+
+@0ee79cf5
+\C[6]Josep havia d'inscriure's juntament amb Maria, la seva esposa. Maria esperava un fill.
+
+@bacbc0dc
+\C[6]He d'anar a buscar la Maria a casa seva. Després anirem a Betlem. \C[6]Ho has entès, \C[11]\N[23]\C[6]?
+
+# Map038
+
+@67c4e472
+Disculpi, senyor. Seria tan amable de donar-nos un lloc per dormir?
+
+@d84bcb89
+Tinc la casa plena. L'únic que us puc oferir és l'estable de dalt.
+
+@4bafb67d
+Gràcies, senyor.
+
+@8d837601
+\C[6]Mentre eren allà, se li van complir els dies i va néixer el seu fill primogènit: || \C[6]ella el va faixar amb bolquers i el posà en una menjadora, perquè no havien trobat lloc on hostatjar-se.
+
+@01334bcc
+\C[6]Hi anaren, doncs, de pressa i trobaren Maria i Josep, amb el nen posat a la menjadora. En veure-ho, van contar el que els havien anunciat d'aquell infant. || \C[6]Tothom qui ho sentia quedava meravellat del que deien els pastors. Maria guardava tot això en el seu cor i ho meditava.
+
+@da9bdd3d
+Cada home ha de registrar la seva família al lloc on va néixer. || Vol registrar-se?
+
+@8cab10b1
+\C[6]Després van obrir les seves arquetes i li oferiren presents: or, encens i mirra. || \C[6]I, advertits en somnis que no anessin a veure Herodes, se'n tornaren al seu país per un altre camí.
+
+@9df62062
+\C[6]Quan van complir-se els vuit dies i hagueren de circumcidar l'infant, li van posar el nom de Jesús; era el nom que havia indicat l'àngel abans que el concebés la seva mare. || \C[6]Quan van complir-se els dies que manava la Llei de Moisès referent a la purificació, portaren Jesús a Jerusalem per presentar-lo al Senyor. || \C[6]Així ho prescriu la Llei del Senyor: Tot primogènit mascle serà consagrat al Senyor. || \C[6]Havien d'oferir en sacrifici, tal com diu la Llei del Senyor, un parell de tórtores o dos colomins.
+
+# Map040
+
+@ba7f7227
+On ha de néixer el Messies?
+
+@2625d262
+A Betlem de Judea. Així ho ha escrit el profeta: || «I tu, Betlem, terra de Judà, no ets de cap manera la més petita de les principals viles de Judà, perquè de tu sortirà un príncep que pasturarà Israel, el meu poble.»
+
+@f6fcd91c
+\C[6]Després de sentir aquestes paraules del rei, es posaren en camí. || \C[6]Llavors l'estrella que havien vist sortir començà a avançar davant d'ells, fins que s'aturà damunt el lloc on era l'infant. L'alegria que tingueren en veure l'estrella va ser immensa.
+
+@46b9a6d0
+\C[6]Herodies odiava Joan i el volia fer matar, però no podia, perquè Herodes, sabent que Joan era un home just i sant, el respectava i el protegia.
+
+@d77fe118
+\C[6]Quan el sentia, quedava molt perplex, però l'escoltava de bon grat.
+
+@29aaacd1
+\C[6]I li feu aquest jurament: "Et donaré el que em demanis, ni que sigui la meitat del meu regne."
+
+@0be7d657
+\C[6]El guarda va anar a la presó i el va decapitar. Després dugué el cap en una safata, el donà a la noia, i la noia el donà a la seva mare. || \C[6]Quan els deixebles de Joan ho van saber, anaren a endur-se el seu cos i li donaren sepultura.
+
+# Map041
+
+@ccadd7fc
+\C[6]Quan es van acabar els dies del seu servei sacerdotal, Zacaries se'n tornà a casa seva. Al cap de poc temps, la seva muller Elisabet va quedar embarassada.
+
+@c48baed5
+\C[6]Durant cinc mesos ella no sortia de casa, i pensava:
+
+@254846f6
+\C[6]El sisè mes, Déu envià l'àngel Gabriel a un poble de Galilea anomenat Natzaret, || \C[6]a una noia verge, unida per acord matrimonial amb un home que es deia Josep i era descendent de David.
+
+@6377c131
+\C[6]En temps d'Herodes, rei de Judea, hi havia un sacerdot del torn d'Abià que es deia Zacaries. La seva muller, descendent d'Aaron, es deia Elisabet.
+
+@dfe75015
+\C[6]Tots dos eren justos davant de Déu i irreprensibles en el compliment de tots els manaments i les observances del Senyor. Però no tenien fills, perquè Elisabet era estèril i tots dos eren ja d'edat avançada.
+
+@f38181c4
+\C[6]Davant d'això, els jueus, amb més afany, buscaven de matar-lo, || \C[6]perquè veien que, a més de violar el repòs del dissabte, afirmava que Déu era el seu Pare i es feia així igual a Déu.
+
+@3bd48228
+Adonai (Déu), avui t'oferim la vida d'aquest xai com a ofrena per la família que ens l'ha portat. Beneeix-la.
+
+@5051542f
+\C[6]El prengué en braços i beneí Déu dient:
+
+@0850395c
+Ara, Senyor, deixa que el teu servent se'n vagi en pau, com li havies promès. || Els meus ulls han vist el Salvador, que preparaves per presentar-lo a tots els pobles: llum que es reveli a les nacions, glòria d'Israel, el teu poble.
+
+@14f310a2
+\C[6]Hi havia també una profetessa, Anna, filla de Fanuel, de la tribu d'Aser. || \C[6]Era d'edat molt avançada: havia viscut set anys amb el seu marit, però havia quedat viuda, i ara ja tenia vuitanta-quatre anys.
+
+@493fbafc
+\C[6]Mai no es movia del temple i donava culte a Déu nit i dia amb dejunis i pregàries.
+
+@866271db
+Gràcies, Déu meu, per aquest infant!
+
+@0a1e8324
+Veig que ja els heu comprat. Ara he de fer el sacrifici; ja us en podeu anar.
+
+@aa02087a
+\C[18]Maria, Josep i Jesús van tornar a Betlem. Aquesta vegada van descansar a la casa de l'home que els havia deixat l'estable. \C[6]D'acord?
+
+@13a74c86
+Pare, mare, vaig a fer una volta pel Temple.
+
+@d5790a72
+D'acord, fill. Ves amb compte.
+
+@2216137f
+\C[6]Acabats els dies de la celebració, quan se'n tornaven, el noi es quedà a Jerusalem sense que els seus pares se n'adonessin.
+
+@be12697e
+\C[6]Pensant que era a la caravana, van fer una jornada de camí abans de començar a buscar-lo entre els parents i coneguts; || \C[6]com que no el trobaven, van tornar a Jerusalem a buscar-lo.
+
+@eebd8cd3
+Predicaré la Bona Nova als mestres de la Llei! \C[11]\N[23]\C[18], m'ajudes? Parla amb tots els que trobis, però ves amb compte...
+
+@ccd9e6e2
+Hola, mestre de la Llei. Em deixes que t'expliqui el significat de les Escriptures?
+
+@4d151927
+Així aprendràs!
+
+@979d7a63
+Hola, mestres. Sabeu què? Les Sagrades Escriptures ens parlen d'un Messies, i aquest temps ha arribat. || A Osees 11,1 està escrit: "Quan Israel era noi, jo el vaig estimar, i d'Egipte vaig cridar el meu fill." Quan vaig néixer, Déu va guiar la meva família a Egipte. || Què en penseu?
+
+@c138dde5
+A veure, continua explicant-nos-ho.
+
+@4a60b370
+\C[6]Al cap de tres dies el van trobar al temple, assegut entre els mestres de la Llei, escoltant-los i fent-los preguntes.
+
+@1e734e3c
+\C[6]Tots els qui el sentien es meravellaven de la seva intel·ligència i de les seves respostes.
+
+@d7661361
+\C[6]Però ells no comprengueren aquesta resposta. Després baixà amb ells a Natzaret i els era obedient. La seva mare conservava tot això en el seu cor. || \C[6]Jesús es feia gran, avançava en enteniment i tenia el favor de Déu i dels homes.
+
+@6c103712
+\C[6]Divuit anys després, al riu Jordà...
+
+@3ecf07df
+Hola, mestre de la Llei. Em deixes que t'expliqui les Sagrades Escriptures? A Isaïes 7,14 està escrit: || La verge concebrà i tindrà un fill, i li posaran el nom d'Emmanuel, que vol dir «Déu amb nosaltres». || La meva mare em va concebre per obra de l'Esperit.
+
+@f43334ff
+Hola, mestre de la Llei. Coneixes Jeremies 31,15? Diu així: «Això diu el Senyor: || A Ramà se sent un crit, un plany, un plor amarg: és Raquel que plora els seus fills i no vol que la consolin, perquè els seus fills ja no hi són.» || Es refereix a quan Herodes va fer matar tots els nens menors de dos anys, a Betlem.
+
+@a938e254
+Hola, mestre de la Llei. Saps interpretar el llibre de Miquees? || A Miquees 5,1 està escrit: "I tu, Betlem Efrata, ets petita per a ser comptada entre els clans de Judà, però de tu sortirà el qui ha de governar Israel. || Els seus orígens vénen d'antic, vénen de l'eternitat." Jo vaig néixer a Betlem.
+
+@22fb9db6
+Mocós... vols problemes? || No continuïs per aquí. No saps que et podrien condemnar per blasfèmia?
+
+# Joan Sabé (Map041, Map042, Map043, Map044)
+
+@fb86a6ce
+Hola! Em dic Joan Sabé i soc el creador de "Bible Games Project". Encantat de conèixer-te, i moltes gràcies per jugar al primer joc cristià que he creat.
+
+@c99c039b
+El meu objectiu és ajudar la gent a conèixer l'amor que Déu ens té. Déu és viu i ens estima. || Per això faig videojocs cristians: per donar a conèixer Jesús. Espero que aquest joc ajudi les persones a llegir l'Evangeli. || Sé que hi ha molt de text, però... no creus que val la pena, ni que sigui una vegada a la vida, llegir l'Evangeli?
+
+@7294219a
+Em pots ajudar de diverses maneres. Te'n proposo algunes:
+
+@d77c25c0
+Deixa'm el teu correu i t'avisaré quan creï nous videojocs. Confia en mi: no faré "spam". Fes-ho a través de la web: "www.biblegamesproject.com". || Vols fer-ho ara?
+
+@1631d68e
+Per crear aquest videojoc he gastat més de 700 € i hi he dedicat més de 600 hores. || Els diners em poden ajudar a comprar millors recursos (música, personatges, programari, personal...). Ja he començat a treballar en el videojoc següent. No te'l perdis! || S'agraeix qualsevol aportació. Gràcies per endavant. Ho pots fer a través de dues plataformes (en totes dues, els donatius poden ser periòdics o esporàdics; tu tries):
+
+@72da11a3
+Vols saber gràcies a qui he fet el videojoc? Primer de tot, dono gràcies a Déu, per estimar-me tant. Sense Ell no hauria fet res, i res del que he fet no tindria sentit. || En segon lloc, dono gràcies a la meva dona i als meus fills pel seu suport i per tot el temps que m'han permès dedicar al joc (calculo que hi he dedicat més de 600 hores). || Gràcies a l'alumna M.O., que a les classes de religió em va donar la idea de fer un videojoc cristià. T'ho agraeixo moltíssim. || Gràcies a tota la meva família, als meus amics i als meus alumnes. Tots ells m'han fet ser qui soc ara, i res no seria el mateix sense ells. || Gràcies a les persones que m'han donat suport econòmic: "Yorse i Diamond Kelley". Sobretot, gràcies per creure en mi i en aquest projecte. M'heu ajudat a somiar. || Finalment, vull donar les gràcies a les persones que han fet possible la traducció de la Bíblia:
+
+@7a5d97e5
+Vols saber gràcies a qui he fet el videojoc? Primer de tot, dono gràcies a Déu, per estimar-me tant. Sense Ell no hauria fet res, i res del que he fet no tindria sentit. || En segon lloc, dono gràcies a la meva dona i als meus fills pel seu suport i per tot el temps que m'han permès dedicar al joc (calculo que hi he dedicat més de 600 hores). || Gràcies a l'alumna M.O., que a les classes de religió em va donar la idea de fer un videojoc cristià. T'ho agraeixo moltíssim. || Gràcies a tota la meva família, als meus amics i als meus alumnes. Tots ells m'han fet ser qui soc ara, i res no seria el mateix sense ells. || Gràcies a les persones que m'han donat suport econòmic: "Yorse, Diamond Kelley i Harknessgal". Gràcies per creure en mi i en aquest projecte. M'heu ajudat a somiar. || Finalment, vull donar les gràcies a les persones que han fet possible la traducció de la Bíblia:
+
+# Map041 (festa de les Tendes, la dona adúltera)
+
+@9659187d
+És cert que em coneixeu i sabeu d'on soc, però jo no he vingut per mi mateix. El qui m'ha enviat és digne de crèdit, però vosaltres no el coneixeu.
+
+@f1972eb0
+Per poc temps encara soc amb vosaltres, però me'n vaig al qui m'ha enviat. Em buscareu i no em trobareu. Allà on soc, vosaltres no hi podeu venir.
+
+@250e00fc
+\C[6]Deia això referint-se a l'Esperit que havien de rebre els qui creurien en ell. Llavors encara no havien rebut l'Esperit, perquè Jesús encara no havia estat glorificat. || \C[11]\N[23], \C[6]dirigeix-te a la muntanya de les Oliveres (a l'est de Jerusalem).
+
+@29f5d467
+\C[6]Has de parlar amb una jueva rossa que es troba al mercat del Temple, a la part de dalt.
+
+@42bfe81b
+Us ho ben asseguro: des d'abans que Abraham nasqués, jo soc.
+
+@667f8d35
+\C[6]Ben fet! \C[18]Ara dirigeix-te a la piscina de Siloè, \C[6]que es troba \C[18]al sud de la ciutat baixa de Jerusalem.
+
+@b8182fa9
+\C[6]Va tornar Jesús al costat oriental del Jordà, i es va quedar allà, al lloc on Joan havia estat abans batejant. || \C[6]Repara el pont situat al sud del riu Jordà, on et van batejar. Després travessa la cova, i així arribaràs a la sinagoga de la regió de Perea.
+
+@9d7324cf
+\C[6]Quan arribaren a Jerusalem, Jesús va entrar al recinte del temple i es posà a treure els qui hi compraven i venien, || \C[6]va bolcar les taules dels canvistes i les parades dels venedors.
+
+@75d6d180
+Aquest home acull els pecadors i menja amb ells.
+
+# Map042
+
+@a1616396
+Aquí, i a mig món, manem nosaltres.
+
+@45ee4a3c
+Diuen que ha arribat el Messies. Si el veus, avisa'm.
+
+# Map043
+
+@308981e2
+\C[6]El criat d'un centurió estava malalt, a punt de morir. || \C[6]El centurió l'apreciava molt i, quan sentí parlar de Jesús, li va enviar alguns notables dels jueus a demanar-li que vingués a salvar el seu criat. || \C[6]Quan arribaren on era Jesús, el suplicaven amb insistència dient:
+
+@749de91e
+Senyor, no et molestis: jo no soc digne que entris a casa meva, i per això ni tan sols m'he considerat digne de venir a trobar-te; || digues una paraula i el meu criat es posarà bo. || Perquè jo mateix, que estic sota les ordres d'un altre, tinc soldats a les meves ordres. I a un li dic: "Ves-te'n", i se'n va, i a un altre: "Vine", i ve.
+
+@f2abf4e6
+\C[6]Jesús prengué els cinc pans i els dos peixos, alçà els ulls al cel, digué la benedicció, || \C[6]partí els pans i en donava als seus deixebles perquè els servissin a la gent.
+
+@589cc5db
+\C[6]Tot seguit, Jesús va fer pujar els seus deixebles a la barca || \C[6]i els manà que passessin al davant cap a l'altra riba, en direcció a Betsaida, mentre ell acomiadava la gent.
+
+@c2c68c06
+\C[6]Quan Pere va entrar a casa, Jesús li va parlar.
+
+@a847a1cb
+Aquí ho teniu, de part del Mestre i meva.
+
+@84b80724
+\C[18]Dirigeix-te a la sinagoga d'aquest poble. Un cop allà, ves a la zona anomenada "arca", on es guarden els rotlles de la Torà. Ho has entès?
+
+@f71d79f3
+No menyspreeu cap d'aquests petits, perquè us dic que els seus àngels al cel contemplen sempre el rostre del meu Pare celestial.
+
+# Map044
+
+@4180dc70
+\C[6]Durant la festa, els jueus el buscaven. Però ningú no parlava d'ell obertament, per por dels jueus.
+
+@fb399144
+No ha estat per cap pecat, ni d'ell ni dels seus pares, sinó perquè es manifestin en ell les obres de Déu.
+
+@99f2971f
+Mentre és de dia, nosaltres hem de fer les obres del qui m'ha enviat: però ara s'acosta la nit, quan ningú no pot treballar. Mentre soc al món, soc la llum del món.
+
+@838b4b8f
+\C[6]Ara pots anar a parlar amb \C[18]un grup de jueus \C[6]que tenen dubtes. Es troben a l'\C[18]oest de l'hipòdrom de la ciutat baixa de Jerusalem.
+
+@c5754ccb
+En veritat us dic...
+
+# Map045
+
+@f0144701
+Maria, desperta't! Marxem a Egipte (al sud-oest d'Israel). Herodes vol matar Jesús.
+
+@d3613bad
+\C[6]Quan Herodes es veié burlat pels savis, es va indignar molt, || \C[6]i ordenà que a Betlem i a la seva rodalia matessin tots els nens de dos anys en avall, l'edat que calculava pel que li havien dit els savis.
+
+@19836edb
+\C[6]Així es va complir allò que havia anunciat el profeta Jeremies:
+
+@4e670b3e
+\C[6]De pressa! Els soldats et venen a buscar! Fuig a Egipte.
+
+# Map046
+
+@a3978af0
+\C[6]Després de la mort d'Herodes, un àngel del Senyor es va aparèixer en somnis a Josep, a Egipte, i li digué:
+
+@39c855b0
+\C[6]"Lleva't, pren el nen i la seva mare i ves-te'n al país d'Israel, que ja són morts els qui volien matar l'infant."
+
+@ff790be0
+\C[6]Però quan va sentir a dir que Arquelau regnava a Judea en lloc del seu pare Herodes, tingué por d'anar-hi.
+
+@0c4f4923
+\C[6]Advertit en somnis, es retirà a la regió de Galilea i se n'anà a viure en un poble anomenat Natzaret. Així es va complir allò que havien anunciat els profetes: «Li diran Natzarè.»
+
+@c3716985
+\C[6]Ves a Natzaret i, un cop allà, ves a casa teva.
+
+# Accent de "ves" (norma del 2017)
+
+@choice:\C[18]Puja al vaixell i vés a Tiberíades pel mar.
+\C[18]Puja al vaixell i ves a Tiberíades pel mar.
+
+@2945405f
+Maria, ves a la cambra de convidats a descansar, que ja és molt tard. D'acord?
+
+@5458f8f8
+Jo tampoc no et condemno. Ves-te'n, i d'ara endavant no pequis més.
+
+@82fb1a2e
+Ves-te'n a casa teva i que es faci tal com has cregut.
+
+@d9dbdf3c
+Ves a rentar-te a la piscina de Siloè —que vol dir «enviat».
