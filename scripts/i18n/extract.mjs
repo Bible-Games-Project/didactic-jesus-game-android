@@ -1,7 +1,7 @@
 // Prints the dialogue of a language, one run (consecutive boxes of one speaker) per entry,
 // to review it: node scripts/i18n/extract.mjs en Map016.json [more files]
-// "||" marks where the original splits into another box. Each entry starts with its id.
-import { eventFiles, readData, lists, runs, runText, langOf, idOf } from "./lib.mjs";
+// "!" after F/- marks a run whose boxes overflow. "||" marks where the original splits into another box. Each entry starts with its id.
+import { eventFiles, readData, lists, runs, runText, langOf, idOf, fits } from "./lib.mjs";
 const [lang = "en", ...files] = process.argv.slice(2);
 const seen = new Set();
 for (const f of files.length ? files : eventFiles()) {
@@ -13,7 +13,7 @@ for (const f of files.length ? files : eventFiles()) {
       if (seen.has(t)) continue;
       seen.add(t);
       const [face, , , , speaker] = r.params;
-      console.log(`@${idOf(t)} [${face ? "F" : "-"}${speaker ? " " + speaker : ""}] ${t}`);
+      console.log(`@${idOf(t)} [${face ? "F" : "-"}${fits(r.boxes, !!face) ? "" : "!"}${speaker ? " " + speaker : ""}] ${t}`);
     }
     const langs = langOf(list);
     list.forEach((c, i) => { if (c.code === 102 && langs[i] === lang) for (const o of c.parameters[0]) if (!seen.has("c" + o)) { seen.add("c" + o); console.log(`@choice:${o}`); } });

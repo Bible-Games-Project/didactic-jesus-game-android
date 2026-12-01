@@ -1,0 +1,242 @@
+# ---- Map042: Jerusalem, Lazarus, Joan Sabé
+@40963109
+Why are you talking to me? Do you want to die?
+
+@36a30657
+We rule here and over half the world.
+
+@b38ba443
+I love Jerusalem. There are lots of people and good food.
+
+@6b59bf81
+I love playing in Jerusalem!
+
+@c9f8617a
+\C[18]Go to the north of the upper city of Jerusalem. There you will find the Pharisee's house. Go in and sit down to eat with them. Understood?
+
+@174f848b
+\C[18]Head west of the upper city of Jerusalem. Look for a man in front of a house, next to a water jar.
+
+@choice:\C[18]Okey.
+\C[18]OK.
+
+@46ba714d
+\I[314] You found 10 denarii!
+
+@fe175b01
+\I[314] You found 43 denarii!
+
+@3efc38ce
+\I[81]He couldn't rob you: you're wearing a protective belt!
+
+@aaa65731
+\I[74] You've been robbed of 25 denarii!
+
+@21304de9
+Give me your email and I'll let you know when I make new games. I promise I won't spam you. You can sign up at www.biblegamesproject.com. || Do you want to do it now?
+
+@7cbffc88
+You'll need to open your email. My address is biblegamesproject@gmail.com.
+
+@e3adbf2f
+I've spent more than $800 and over 600 hours making this game. Money helps me buy better assets (music, characters, software, staff...). || I've already started working on my next game. Don't miss it! || Any help is appreciated, and I thank you in advance. You can give through two platforms (on both, you can choose a one-time or a monthly donation):
+
+@6342c176
+Want to know who made this game possible? || First of all, I thank God for loving me so much. Without Him I could have done nothing, and nothing I've done would have any meaning. || Second, I thank my wife and children for their support and for all the time they've given me to work on the game (I estimate I've spent more than 600 hours on it). || Thanks to my student M.O., who gave me the idea of making a Christian video game during religion class. Thank you so much. || Thanks to my extended family, my friends and my students. They've all made me who I am today, and nothing would be the same without them. || Thanks to the people who have supported me financially: Yorse and Diamond Kelley. Above all, thank you for believing in me and in this project. You helped me dream. || Finally, I want to thank the people who made this translation of the Bible possible:
+
+# ---- Map040: Herod
+@5b791b79
+Thank you very much, Your Majesty.
+
+@e23f8568
+\C[6]And so they left, and on their way they saw the same star they had seen in the East. When they saw it, how happy they were, what joy was theirs! It went ahead of them until it stopped over the place where the child was.
+
+@choice:\C[18]Go see Jesus in the stable of Betlehem
+\C[18]Go and see Jesus in the stable in Bethlehem
+
+@d09747cb
+What shall I ask for?
+
+@468634cc
+\C[6]This made the king very sad, but he could not refuse her because of the vows he had made in front of all his guests.
+
+@choice:\C[18]Take him to Pilate.
+\C[18]Take him to Pilate
+
+@cf710c79
+\C[6]It is customary to purify yourself before going in.
+
+# ---- Map163-165: the feast
+@0307be60
+\C[6]Perfect. This is the Pharisee's house. Now go and sit at his table.
+
+@228ac58e
+And your host, who invited both of you, would have to come and say to you:
+
+@badea44b
+Then your host will come to you and say:
+
+@cfc84836
+\I[314] You found 5 denarii!
+
+@1ad6a265
+\I[314] You found 14 denarii!
+
+@9e2c351c
+\C[18]Go and invite people to the dinner.
+
+@328b961d
+I have bought five pairs of oxen and am on my way to try them out; please accept my apologies.
+
+# ---- Map167: Caiaphas, Peter, Judas
+@9ef4f00a
+\C[6]Then one of the twelve disciples—the one named Judas Iscariot—went to the chief priests and asked:
+
+@35392763
+\C[18]Go to Ephraim's inn, north of Jerusalem, and get some rest.
+
+@4c9259d7
+Blasphemy! We don't need any more witnesses! You have just heard his blasphemy! What do you think?
+
+@7621274a
+\C[18]Lead Jesus to the new city (north of Jerusalem), to the Antonia Fortress in the east of the new city. OK?
+
+@choice:\C[18]Go to to the Antonia Fortress (New City of Jerusalem)
+\C[18]Go to the Antonia Fortress (new city of Jerusalem)
+
+# ---- Bible text and lines kept word for word, only re-laid out so they fit
+@74436aba
+=
+
+@2f402179
+=
+
+@d846be62
+=
+
+@a3b40080
+=
+
+@84e20e33
+=
+
+@da6bf44d
+=
+
+@9619137b
+=
+
+@f6ee73ae
+=
+
+@d7b10104
+=
+
+@524027e7
+=
+
+@a1db0a61
+=
+
+@d4301b28
+=
+
+@c6860948
+=
+
+@fde3be67
+=
+
+@ade8969a
+=
+
+@8216e6b4
+=
+
+@a8ca7589
+=
+
+@d350a611
+=
+
+@1f48bb39
+=
+
+@e844cdca
+=
+
+@c2c996e9
+=
+
+@8676e82e
+=
+
+@391ac87d
+=
+
+@72517640
+=
+
+@61b190c5
+=
+
+@6b65b9d6
+=
+
+@aec112f6
+=
+
+@302d93c3
+=
+
+@ad8aae09
+=
+
+@790f16bc
+=
+
+@74684026
+=
+
+@6ff1eb87
+=
+
+@0e74c20d
+=
+
+@66330242
+=
+
+@1d285b3a
+=
+
+@fe6a4364
+=
+
+@3ce09021
+=
+
+@27661fa4
+=
+
+@3c005407
+=
+
+@c9051b97
+=
+
+@d69a51be
+=
+
+@f60ba532
+=
+
+@6ffb1afb
+=
+
+@7a78996c
+=
+
+@3565913a
+=
+
