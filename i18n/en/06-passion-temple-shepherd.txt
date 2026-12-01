@@ -1,0 +1,137 @@
+# ---- Map179: Last Supper, Thomas
+@33c7ce33
+For a long time I have been with you all; yet you do not know me, Philip? Whoever has seen me has seen the Father. Why, then, do you say, ‘Show us the Father’? || Do you not believe, Philip, that I am in the Father and the Father is in me? The words that I have spoken to you do not come from me. The Father, who remains in me, does his own work.
+
+# ---- Map044: Jerusalem, man born blind
+@5e177cfc
+\I[128]It didn't hurt you: you're protected!
+
+@4ee55695
+\C[6]The soldiers won't let you into the new city of Jerusalem.
+
+@5710cca5
+\C[6]The Jewish authorities were looking for him at the festival. || \C[18]Head to the Temple. \C[6]You can reach it by the stairs northeast of the lower city of Jerusalem.
+
+@choice:\C[18]Head to the Temple.
+\C[18]Head to the Temple
+
+@13fd272a
+That Jesus... he is a good man.
+
+@345a948d
+That Jesus... he's no good. He fools the people.
+
+@acf51393
+me; night is coming when no one can work. While I am in the world, I am the light for the world.
+
+@f81c59d7
+\C[6]Now you can go to \C[18]a group of Jews \C[6]who have doubts. They are \C[18]west of the hippodrome, in the lower city of Jerusalem.
+
+@choice:\C[18]Talk to people near the racetrack
+\C[18]Talk to the people near the hippodrome
+
+@a2e58c5c
+I am telling you the truth...
+
+# ---- Map148: the Good Shepherd
+@e6fbcb7f
+The sheep hear his voice as he calls his own sheep by name, and he leads them out. \C[18]Lead the sheep out.
+
+@cc880088
+\C[6]The Feast of Tabernacles is over. Now \C[18]head to Capernaum. \C[6]Once there, go into \C[18]Peter's mother-in-law's house.
+
+# ---- "You find N denarius!" everywhere
+@5565a682
+\I[314] You found 35 denarii!
+
+@4ea08da1
+\I[314] You found 11 denarii!
+
+@4bf340cd
+\I[314] You found 80 denarii!
+
+@fb042515
+\I[314] You found 17 denarii!
+
+@cbc2f4b9
+\I[314] You found 7 denarii!
+
+@95a9eb84
+\I[314] You found 25 denarii!
+
+@ae2851dc
+\I[314] You found 13 denarii!
+
+@5be50283
+\I[314] You found 5 denarii!
+
+# ---- Bible text kept word for word, only re-laid out so it fits
+@e8232d8c
+=
+
+@e6977364
+=
+
+@93b12759
+=
+
+@7cb8d268
+=
+
+@fc707568
+=
+
+@f3fb6284
+=
+
+@e7378319
+=
+
+@04a094e8
+=
+
+@7a790787
+=
+
+@cceea857
+=
+
+@44ed70c5
+=
+
+@cdaf2aca
+=
+
+@e7959347
+=
+
+@c863edf4
+=
+
+@52910cc7
+=
+
+@d169a7fd
+=
+
+@efa5826c
+=
+
+@34d5b4e2
+=
+
+@2f8535f1
+=
+
+@c0cf6cdb
+=
+
+@0b658faf
+=
+
+@eee6bf93
+=
+
+@b5190ee5
+=
+
