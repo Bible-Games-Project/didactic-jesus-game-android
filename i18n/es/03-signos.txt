@@ -1,0 +1,205 @@
+# Revisión del español, lote 3: signos de apertura ¡ ¿ que faltaban, tildes y textos en inglés
+
+@speaker:Mestro de la ley
+Maestro de la ley
+
+@029c6e82
+¡Gracias, Jesús!
+
+@0585412c
+¡Gracias, Jesús! Me has liberado. Déjame ir contigo.
+
+@13b096a4
+\C[6]¿Te has perdido?
+
+@155f18d0
+¡Tendrá que ser a la fuerza!
+
+@1564ab33
+No sigas por ahí. ¿No sabes que te podrían condenar por blasfemia?
+
+@15a81e49
+Pero ¿qué...? ¿Qué... qué eres? Por favor, no me hagas daño...
+
+@1afff511
+¡Jesús es agua viva!
+
+@1cf5b7b7
+¿La ayudo?
+
+@1fa0a852
+¡Un fantasma! ¡En el agua!
+
+@21e8ca8f
+\C[6]En clase de religión estoy aprendiendo que hay que perdonar 70 veces 7, es decir, ¡siempre! Así que... ¡lo perdonamos!
+
+@3176896a
+¡Genial!
+
+@31928821
+¡He conocido al Salvador!
+
+@3726d84c
+¡Milagro! ¡Estoy curada!
+
+@4013aa40
+\C[6]¡He llegado tarde! ¡Es terrible lo que le han hecho a este pobre perro!
+
+@42322660
+Simón vendrá conmigo hasta el confín del mundo. Él entregará la vida y morirá por mi causa, en Jordania. Lo siento. ¡Shhh! Pero no se lo digas, por favor.
+
+@471e439f
+¡Se ha terminado el vino! Esto es un desastre.
+
+@473440e6
+¡Inmediatamente!
+
+@4cbb978c
+¡Gracias, Dios, por dejar que esta sierva tuya te conozca en carne y hueso!
+
+@4ea08da1
+\I[314] ¡Encuentras 11 denarios!
+
+@5be50283
+\I[314] ¡Encuentras 5 denarios!
+
+@cbc2f4b9
+\I[314] ¡Encuentras 7 denarios!
+
+@fb042515
+\I[314] ¡Encuentras 17 denarios!
+
+@4f5e25cd
+¿Por qué alborotáis y lloráis de esa manera? La niña no está muerta, sino dormida.
+
+@592017f8
+¡Natanael, ven! || Hemos encontrado a aquel de quien escribió Moisés en los libros de la ley, y de quien también escribieron los profetas. Es Jesús, el hijo de José, el de Nazaret.
+
+@5b949161
+¡Jesús! Quiero bautizarme.
+
+@5c756a29
+Cada varón debe registrar a su familia en el lugar de su nacimiento. || ¿Quiere registrarse?
+
+@5d996afc
+\C[6]¿No te enseñan nada en clase de religión? ¿No sabes que Jesús nos invita a perdonar 70 veces 7, es decir, siempre? Así que... ¡lo perdonamos!
+
+@6c0d4b67
+¡Sí, Maestro!
+
+@6d266f9e
+\C[6]¡Cuidado con la lepra! Se contagia por el aire. Puedes comprarte una mascarilla. Es el covid de hace 2000 años. ¿De acuerdo?
+
+@729bc1cd
+\I[74] ¡Te han robado 25 denarios!
+
+@740c93bd
+\C[6]Esta lista es muy larga. ¿Quieres seguir leyéndola? Al final te haré una pregunta por 5 puntos.
+
+@74611286
+Señor, disculpe. ¿Sería tan amable de darnos un sitio para dormir?
+
+@7796eba9
+¿Y a mí qué me cuentas?
+
+@7dc51962
+\C[6]¡Cuidado con las serpientes! Son venenosas.
+
+@809b0fd1
+1. ¿Qué es lo que más admiras de Jesús? 2. ¿Qué cualidades buscas en una amistad? 3. ¿Te gustaría ir a un grupo de jóvenes cristiano? 4. ¿Tienes miedo de mostrarte tal como eres con tus amigos?
+
+@8591ceb7
+Sacerdotes, ¿dónde ha de nacer el Mesías?
+
+@85f85d45
+¿Quieres quemar el incienso para elevar la oración del pueblo a Dios?
+
+@91503412
+\C[6]¡Es el arca de la alianza, donde estaban guardados los 10 mandamientos! Es un lugar sagrado: no deberías estar aquí dentro...
+
+@91d0e387
+¡Jesús! Toma, te doy 20 denarios.
+
+@9b64d5f3
+María, querida, cuando se cumpla el año nos casaremos. ¡Qué alegría!
+
+@9dcefc9d
+\C[6]¿Hola? ¿Quién es?
+
+@a65bba2b
+\C[6]¿Se puede saber por qué no estáis en clase? Jesús, a vuestra edad, no perdía el tiempo: lo aprovechaba al máximo.
+
+@b0a7bebe
+¿De verdad esta es la única forma de salvar al mundo?
+
+@b5c7722b
+¡Puedo hablar!
+
+@ba65468d
+\C[6]No toques a los leprosos. ¡De ellos no puedes protegerte, ni siquiera con mascarilla!
+
+@bbdffe06
+¡Milagro! ¡Estoy vivaaa!
+
+@be7833fc
+¡Está viva!
+
+@bf5301bb
+\C[6]Hola, soy Dios. ¿Quieres empezar por el principio?
+
+@cc8f02bd
+¡Jesús! Mi hija se está muriendo: ven a poner tus manos sobre ella, para que sane y viva.
+
+@cf07cb95
+¡Ah!
+
+@choice:\C[18]Allá voy!
+\C[18]¡Allá voy!
+
+@choice:\C[18]De prisa!
+\C[18]¡Deprisa!
+
+@choice:\C[18]Entendido!
+\C[18]¡Entendido!
+
+@choice:\C[18]Genial!
+\C[18]¡Genial!
+
+@choice:\C[18]Ir a pescar el pez rojo!
+\C[18]¡A pescar el pez rojo!
+
+@choice:\C[18]Iré!
+\C[18]¡Iré!
+
+@choice:\C[18]Lo intentaré!
+\C[18]¡Lo intentaré!
+
+@choice:\C[18]No mires a ninguna mujer de la piscina. Corre!
+\C[18]No mires a ninguna mujer de la piscina. ¡Corre!
+
+@choice:\C[18]Perfecto!
+\C[18]¡Perfecto!
+
+@choice:\C[18]Vamos allá!
+\C[18]¡Vamos allá!
+
+@d9ccb623
+\C[6]¡Aquí hacemos amistades sanas, tomamos algo, hacemos juegos, debatimos y escuchamos charlas muy top!
+
+@da0c7f6b
+¿Qué hacéis en mi casa? ¡Luchad conmigo!
+
+@de030b01
+\C[6]¡Cuidado con los lobos! ¡Hay muchos! Te recomiendo que te compres una coraza, o te harán pedazos...
+
+@de885d15
+¡Jesús, quédate con nosotros!
+
+@df80e4aa
+¡Ha sido Jesús!
+
+@ecb9634a
+¡Sí!
+
+@f14d79b4
+¡Blasfemia!
