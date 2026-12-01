@@ -1,0 +1,693 @@
+# ---- Map083: school, 2nd floor (canteen)
+@a20f6036
+\C[6]The food isn't very good...
+
+@ea419f0e
+\C[6]I'll go and find a place to sit.
+
+@e397b52c
+\C[6]Hi, Anne! Can I sit with you?
+
+@7a81bd37
+\C[6]What Alex is doing isn't right. It reminds me of the woman caught in adultery at the Temple. What would Jesus do?
+
+@4dd4956f
+\C[6]I think I know...
+
+@c5ff1a86
+\C[6]You cut in line. That's not OK. Someone has to tell you.
+
+@52d13fa1
+\C[6]That hurt... and I didn't get anything out of it.
+
+@7c743a7c
+\C[6]But at the same time, I feel happy. I think I'm learning to live the way Jesus did!
+
+@351c62b4
+\C[6]Lunchtime is over.
+
+@6119f7f2
+\C[29]CONGRATULATIONS! YOU HAVE REACHED THE END OF CHAPTER 5 OF THE GAME.
+
+@35289f72
+\N[23], I invite you now to think about what we have seen in this session. Write down the following questions in your notebook:
+
+@6e84b136
+1. Imagine seeing the Transfiguration. How would you feel? 2. Jesus leaves 99 sheep to go and look for you. What do you think about that? 3. What did you like most about this session? 4. Do you pray to Jesus? Do you think you should pray more?
+
+@e8de5eea
+Are you sure you've finished thinking? Do you want to read the questions again?
+
+@choice:Reread
+Read them again
+
+@89ba86a8
+x0:\I[7]It has no effect, but it's delicious.
+
+# ---- Map067: classroom
+@ff480aae
+\C[6]What I like most is playing. Classes are really hard for me...
+
+@7976fd54
+\C[6]Hi, \C[11]\N[23]\C[6], there's no need to suck up to me.
+
+@b4e72fc3
+\C[6]Dear students, today we have a new classmate.
+
+@fbb687e7
+\C[6]Take a seat.
+
+@f2158f7a
+\C[6]I want to be happy, but I don't always manage it.
+
+@5a54b74e
+\C[6]If you want to have friends, you'll have to pass a few tests.
+
+@b8d77f2b
+\C[6]Today I'm going to tell you the story of the most important person of all time.
+
+@80478924
+\C[6]We're all here. Welcome back! I hope you enjoyed the Christmas holidays, but above all, I hope you understood that Christmas without Christ... || \C[6]...is like a birthday party without the birthday boy.
+
+@24a4fd09
+CONGRATULATIONS, \C[11]\N[23]\C[0]! YOU HAVE REACHED THE END OF CHAPTER 3 OF THE GAME.
+
+@3acb9880
+\N[23], I invite you now to take a few moments to think about what we have seen in this session. Write down the following questions in a notebook:
+
+@b359603b
+1. How did today's session make you feel? 2. Do you believe that Jesus is the Messiah they were waiting for? 3. What helps you overcome temptations in your life? 4. In what situations have you felt like the Samaritan woman?
+
+@9559df5d
+\C[6]Where did we leave off?
+
+@59f1374a
+\C[6]Ah, yes: after the Samaritan woman.
+
+@a03a16a0
+\C[6]Put the computers on the desks. We're going to play a video game to see what Jesus did for us.
+
+@bfedbca9
+\C[6]Press "Play". Let the adventure begin!
+
+@6385173c
+\C[6]So you're telling me Mary went into a cave full of wolves?
+
+@7767db73
+\C[6]Sorry, I got carried away. There was no cave, really. It represents how Mary suffered when she found out she was pregnant, knowing that nobody would understand.
+
+@e25d7ca4
+\C[6]Now I get it. Go on, then.
+
+@99eb24f7
+\C[6]Class is almost over. Time to see what you've learned. I'll ask you some questions worth 5 points each (you win or lose 5 points).
+
+@1039c3c7
+\C[6]First question: Why did Jesus, at the age of 12, stay behind in the Temple?
+
+@4b855c13
+\C[6]Second question: After his baptism, filled with the power of the Spirit, Jesus faced three temptations. Which of these was NOT one of them?
+
+@0325de57
+\C[6]Great! That was an easy one.
+
+@bc44c645
+\C[6]Third question: What were the names of the first four disciples Jesus called?
+
+@bb02d139
+\C[6]Fourth question: Why did Jesus perform his first miracle at Cana in Galilee?
+
+@c37c52bd
+\C[6]Very good, \N[23]!
+
+@631229d7
+\C[6]Last question: The Jews didn't get along with...?
+
+@44d13d07
+\C[6]It's break time. See you later. \C[11]\N[23]\C[6], play ball with the others. That way you'll fit in a little more. OK?
+
+@3cce2232
+\C[6]No! It's break time. \C[11]\N[23]\C[6], play ball with the others. That way you'll fit in a little more.
+
+@choice:Because he had to be for the things of his father in Heaven.
+Because he had to be in his Father's house.
+
+@choice:Because he wanted to learn more about the Bible, with the teachers.
+Because he wanted to learn more about the Scriptures from the teachers.
+
+@choice:Because the teachers of the law had kidnapped him.
+Because the teachers of the Law had kidnapped him.
+
+@choice:Swear in the name of God.
+Swear an oath in God's name.
+
+@choice:Because his mother asks him.
+Because his mother asked him to.
+
+@choice:Because the servants ask for it.
+Because the servants asked him to.
+
+@choice:Los Samaritans.
+The Samaritans.
+
+@choice:Los Hebrews.
+The Hebrews.
+
+@choice:Los Greeks.
+The Greeks.
+
+@choice:Los Americans.
+The Americans.
+
+@choice:What a laziness... Can I do something else?
+What a drag... Can I do something else?
+
+@480ddace
+\C[6]We'll have a competition throughout the year. You'll all start with 10 points. I'll ask you 5 questions every session, and each question can add or take away 5 points.
+
+@3cfb62c0
+\C[6]Let's see who can reach 100 points by the end of the game. Let the adventure begin!
+
+@2dc48b11
+\C[6]First question: Why did God the Father send his Son Jesus to earth?
+
+@be76e99f
+\C[6]Very good! That one was easy.
+
+@72d5cf41
+\C[6]Oh! That's wrong.
+
+@1fc6384c
+\C[6]Second question: God sent the angel Gabriel to announce two things:
+
+@51a65110
+\C[6]Oh, no! That's not the right answer.
+
+@8e6eb9d4
+\C[6]Perfect! You were paying attention.
+
+@7944dd4f
+\C[6]Fourth question: Jesus, Joseph and Mary fled to Egypt. Why?
+
+@b02e4835
+\C[6]Very good, everyone. Today we'll only do four questions. That's all for today. Turn off the computers.
+
+@fd80b02c
+\C[6]So far we have seen the Gospel stories of Jesus' childhood. This is what we celebrate and remember: the birth of Jesus. That's what Christmas is all about.
+
+@a111c918
+\C[6]I invite you to go home and put up your Christmas decorations, so that Jesus is at the center of Christmas. That's all. See you after the holidays!
+
+@38973831
+\C[6]Everyone's gone.
+
+@choice:Because he missed us.
+Because he missed us.
+
+@choice:To get known.
+To become famous.
+
+@choice:Jesus will be born of the Virgin Mary + his cousin will have a son named Zacharias.
+Jesus will be born of the Virgin Mary + his cousin will have a son named Zechariah.
+
+@choice:Jesus will be born by the work of the Holy Spirit + his cousin Elisabeth will have a son in her old age.
+Jesus will be conceived by the Holy Spirit + Elizabeth will have a son in her old age.
+
+@choice:Jesus will be born in Nazareth + Elizabeth will have a son named Zacharias.
+Jesus will be born in Nazareth + Elizabeth will have a son named Zechariah.
+
+@choice:Jesus will be born in Bethlehem + Zacharias will have a son named Zacharias.
+Jesus will be born in Bethlehem + Zechariah will have a son named Zechariah.
+
+@choice:Herod wanted to meet Jesus, but Jesus' family did not want to associate with royalty.
+Herod wanted to meet Jesus, but his family didn't want to mix with royalty.
+
+@choice:The wise men from the east told Herod where Jesus was, so that they could kill him and Herod would give them a reward.
+The wise men told Herod where Jesus was so he could kill him, in exchange for a reward.
+
+@choice:Herod had all children under the age of two who lived in and around Bethlehem killed.
+Herod ordered all the boys under two in and around Bethlehem to be killed.
+
+@choice:They didn't run away. They wanted to see Egypt.
+They didn't flee. They just wanted to see Egypt.
+
+@56c34d95
+\C[6]Please, Miss, such a long list of names. How boring!
+
+@f897dcb4
+\C[6]This list is very long. Do you want to keep reading it? At the end I'll ask you a question worth 5 points.
+
+@116e9d0e
+=
+
+@f42d16eb
+=
+
+@0577a3f1
+=
+
+@3b398e27
+=
+
+@d05ea328
+=
+
+@8f47a641
+\C[6]Question: What were the names of the sons of Noah, Abraham and David that appear in this list?
+
+@105ab747
+\C[6]That's not correct.
+
+@ead14156
+\C[6]Very good!
+
+@speaker:\C[6]Teacher.
+\C[6]Teacher
+
+@choice:Nahor (son of Noah) / Isaac (son of Abraham) / Térah (son of David)
+Nahor (son of Noah) / Isaac (son of Abraham) / Terah (son of David)
+
+@7ecf12ea
+\C[6]The next day...
+
+@dff73933
+\C[6]Class is almost over. Let's see how many points you score on these 5 questions.
+
+@d3d5781d
+\C[6]Question 1: After the miraculous catch of fish, what did Jesus say to Peter?
+
+@9b8a2109
+\C[6]Oh! That answer is wrong.
+
+@47ec1d4d
+\C[6]Question 2: When Jesus healed the paralyzed man, what did he say to him?
+
+@aba4748e
+\C[6]Question 3: Some Pharisees asked: "Why does your teacher eat with tax collectors and sinners?" What did Jesus answer?
+
+@7c646e97
+\C[6]Question 4: Jesus taught in parables. What did he compare the Kingdom of Heaven to?
+
+@e400ef7f
+\C[6]Question 5: Jesus freed a man from Gerasa from an evil spirit. What was the spirit's name?
+
+@29a5ec81
+\C[6]As you can see, Jesus faced all kinds of problems. And wherever he went, he healed, set free and loved people. I hope you follow in his footsteps. See you tomorrow.
+
+@choice:Do not be afraid. From now on you are going to fish men.
+Don't be afraid. From now on you will be catching people.
+
+@choice:Do not be afraid, with love everything is possible.
+Don't be afraid. With love, everything is possible.
+
+@choice:Those who follow me will be happy forever.
+Whoever follows me will be happy forever.
+
+@choice:Shut up and get out of this man!
+Be quiet, and come out of this man!
+
+@choice:Let's go to other nearby places to announce the message there too.
+Let's go to the nearby towns, so I can preach there too.
+
+@choice:Look, don't tell anyone.
+Listen, don't tell anyone.
+
+@choice:Which of you, if you have a sheep and it falls into a well on Saturday, will not get it out?
+If your sheep fell into a well on the Sabbath, which of you would not pull it out?
+
+@choice:This is my servant, whom I have chosen; I loved, in whom I delight.
+Here is my servant, whom I have chosen, the one I love, with whom I am pleased.
+
+@choice:Those who are in good health do not need a doctor, but those who are sick.
+People who are well do not need a doctor, but only those who are sick.
+
+@choice:He who is not with me is against me, and he who does not gather with me scatters.
+Anyone who is not for me is against me; anyone who does not help me gather scatters.
+
+@choice:to a mustard seed.
+To a mustard seed.
+
+@choice:to a hidden treasure.
+To a hidden treasure.
+
+@choice:to a pearl of great value.
+To a pearl of great value.
+
+@choice:Legion. 
+Legion.
+
+@choice:Belzebul.
+Beelzebul.
+
+@a6dcd3ce
+\C[6]You need to try to be on time.
+
+@360e2404
+\C[6]Yesterday we learned about Jesus' first miracles: in Cana, Capernaum, Gerasa... Today Jesus wants to show you the way to happiness: the Beatitudes.
+
+@0a3008de
+\C[6]Question 1: In the Sermon on the Mount, Jesus says that Christians are:
+
+@a1fc54f6
+\C[6]Oh! That's the wrong answer.
+
+@b7735ba9
+\C[6]Question 2: In the Sermon on the Mount, Jesus talks about revenge. What does he say?
+
+@a975b406
+\C[6]Question 3: What happens when Jesus preaches in his hometown?
+
+@da3286a5
+\C[6]Question 4: Jesus sends out the Twelve to preach. What does he tell them?
+
+@3f9a1fde
+\C[6]Question 5: Why did Herod decide to have John the Baptist beheaded?
+
+@5a13fc6d
+\C[6]As you can see, Jesus faced all kinds of problems. He wasn't welcomed in his own hometown, but he always forgave and loved everyone. See you!
+
+@e3161cd1
+\C[6]Rodrigo, I've got an idea. Don't tell anyone. We could go to the old house right in front of the school and do some damage there. Do you dare?
+
+@701bda18
+\C[6]Hmm... my dad's picking me up today. Maybe another day.
+
+@f8506646
+\C[6]Oh no! That's terrible. That poor house! I'll follow him. I think they said \C[18]the old house is in front of the school.
+
+@choice:The salt and light of the world
+The salt of the earth and the light of the world
+
+@choice:The mustard and the light of the world
+The mustard and the light of the world
+
+@choice:None of the previous answers
+None of the above
+
+@choice:If someone hits you on the right cheek, offer him the other too
+If someone slaps you on the right cheek, let them slap your left cheek too
+
+@choice:Take revenge only in case of sinning against the Holy Spirit
+Take revenge only for sins against the Holy Spirit
+
+@choice:He is not well received
+He is not welcomed
+
+@choice:Everyone stands in awe and learns from him
+Everyone is amazed and learns from him
+
+@choice:None is correct
+None of these is correct
+
+@choice:I send you like sheep in a pen
+I am sending you out like sheep in a pen
+
+@choice:I send you as if you were angels in a world of darkness
+I am sending you out like angels in a world of darkness
+
+@choice:I send you as a light in the middle of a dark space
+I am sending you out like a light in a dark place
+
+@choice:I send you like sheep in the midst of wolves
+I am sending you out just like sheep to a pack of wolves
+
+@choice:Herod did not like John
+Herod didn't like John
+
+@choice:Herod's wife had fallen in love with John
+Herod's wife had fallen in love with John
+
+@choice:To fulfill a promise made to his daughter
+To keep a promise he had made to his wife's daughter
+
+@choice:I'm going there
+I'll go there
+
+@0c01e97c
+\C[6]Yesterday we heard the Sermon on the Mount with the Beatitudes, saw some miracles and learned about the death of John the Baptist. Ready to learn more about Jesus?
+
+@cf9d0801
+\C[6]Question 1: Jesus was transfigured (his face changed and his clothes became dazzling white). Which two people from the past were talking with him?
+
+@dd39cc5b
+\C[6]Oh, no! That's the wrong answer...
+
+@e770eb7f
+\C[6]Question 2: Some Pharisees brought a woman caught in adultery to Jesus, wanting to stone her to death. What did Jesus do?
+
+@cafb46da
+\C[6]Question 3: Where did Jesus get the money to pay the yearly Temple tax?
+
+@4d1480e0
+\C[6]Question 4: In the parable of the lost sheep, what does the shepherd (who represents Jesus) do?
+
+@2a2fdbc5
+\C[6]Question 5: Jesus sent out 72 disciples to spread the Good News. What did he tell them?
+
+@c40badd6
+\C[6]As you can see, Jesus faced all kinds of problems. He wasn't welcomed in his own hometown, but he always forgave and loved everyone. Time for lunch. Enjoy your meal!
+
+@choice:Sefora and Ramses
+Zipporah and Rameses
+
+@choice:He bent down and began to write in the dirt with his finger.
+He bent down and started writing on the ground with his finger.
+
+@choice:He told the Pharisees: “Let the one among you who is without sin be the first to throw a stone at her.”
+He told them: "Whichever one of you has committed no sin may throw the first stone at her."
+
+@choice:He said to the adulteress: "Go and sin no more"
+He told the woman: "Go, but do not sin again."
+
+@choice:All are correct.
+All of these are correct.
+
+@choice:Hidden in the room
+Hidden in his room
+
+@choice:In the pocket of Judas
+In Judas' pocket
+
+@choice:He does not pay the tax
+He didn't pay the tax
+
+@choice:He leaves the 99 sheep and goes in search of the lost one.
+He leaves the 99 sheep and goes looking for the lost one.
+
+@choice:He stays with the sheep of the flock, and mourns the loss.
+He stays with the rest of the flock and mourns the lost one.
+
+@choice:He complains about the wolves, who are killing his flock.
+He complains about the wolves that are killing his flock.
+
+@choice:Just bring a bag, pannier and shoes.
+Take only a purse, a beggar's bag and shoes.
+
+@choice:I send you out as lambs in the midst of wolves.
+I am sending you out like lambs among wolves.
+
+@choice:In any house where you enter, first say: God bless you.
+Whenever you go into a house, first say: "God bless you."
+
+@choice:Go to eat, to the school canteen.
+Go and eat in the cafeteria.
+
+@27e63df8
+\C[6]Question 1: In Bethany, Martha complains that Mary isn't helping her serve. What does Jesus tell her?
+
+@b1c15140
+\C[6]Oh, no! That's the wrong answer.
+
+@9ccf3ae5
+\C[6]Question 2: On his way to Jerusalem, Jesus meets ten men with leprosy. What happens next?
+
+@2d83b66e
+\C[6]Question 3: In the parable of the Pharisee and the tax collector, why does God forgive the tax collector?
+
+@480fb3cf
+\C[6]Question 4: Jesus meets a rich young man who keeps all the commandments. He asks what he must do to receive eternal life. Jesus tells him:
+
+@15402a2c
+\C[6]Question 5: When Jesus meets Zacchaeus in Jericho, what does he say to him?
+
+@e8717d92
+\C[6]Jesus made friends, and enemies too, wherever he went. It's up to you to decide whether you want to be his friend. You can go now.
+
+@choice:Mary has chosen the worst part, and no one will take it from her.
+Mary has chosen the worst part, and no one will take it away from her.
+
+@choice:Marta, Marta, you are worried and worried about many things; however, only one is necessary.
+Martha, Martha! You are worried and troubled over so many things, but just one is needed.
+
+@choice:Who is without sin cast the first stone.
+Whoever has no sin may throw the first stone.
+
+@choice:Jesus heals them all, but only one returns to give thanks.
+Jesus heals them all, but only one comes back to thank him.
+
+@choice:Jesus does not heal them because of their hardness of heart.
+Jesus doesn't heal them because their hearts are hard.
+
+@choice:Jesus looks at them sadly, and pities some of them.
+Jesus looks at them sadly and takes pity on some of them.
+
+@choice:Jesus cures them, and a party is organized for him.
+Jesus heals them, and they throw a party for him.
+
+@choice:Because he was a tax collector, and Jesus knows it.
+Because he was a tax collector, and Jesus knew it.
+
+@choice:Because the Pharisee had been hard on him.
+Because the Pharisee had been harsh with him.
+
+@choice:Why did he beat his chest and say: 'Oh God, have mercy on me because I am a sinner!'
+Because he beat his breast and said: "God, have pity on me, a sinner!"
+
+@choice:Why God prefers to forgive the publican than the Pharisee.
+Because God would rather forgive a tax collector than a Pharisee.
+
+@choice:Surrender your body and your soul to God. That way no one can blame you for anything.
+Give your body and soul to God. That way, no one can blame you for anything.
+
+@choice:Give money to your neighbors, bury your dead relatives, and you will have a treasure in heaven.
+Give money to your neighbors and bury your dead, and you will have riches in heaven.
+
+@choice:Go sell everything you have and give it to the poor. So you will have riches in heaven. Then come and follow me.
+Sell all you have and give the money to the poor... Then come and follow me.
+
+@choice:Zacchaeus, come down right away because today I have to stay at your house.
+Hurry down, Zacchaeus, because I must stay in your house today.
+
+@choice:Today salvation has come to this house, because this man is also a descendant of Abraham. For the Son of man has come to seek and save what was lost.
+Salvation has come to this house today... The Son of Man came to seek and save the lost.
+
+@choice:He told him and the people who were listening the parable of the talents.
+He told him and the crowd the parable of the gold coins.
+
+@choice:\C[6]Go home.
+\C[6]Go home
+
+@94bd79c7
+\C[6]Hello! Today is our last religion class.
+
+@19844c16
+\C[6]Question 1: What did Jesus say when he prayed in the Garden of Gethsemane?
+
+@65fa9596
+\C[6]Question 2: What did Jesus say to Pontius Pilate?
+
+@cb7273e7
+\C[6]Question 3: What did Jesus say on the cross?
+
+@940f7366
+\C[6]Question 4: When the risen Jesus appeared to the eleven disciples, what did he tell them?
+
+@be0c75fe
+\C[6]Question 5: What did Jesus say before he ascended into Heaven?
+
+@a3271a0c
+\C[6]You now have your final score for the game. Take a screenshot and share it with anyone you like (on social media, with your teacher, your priest...).
+
+@c8b7224c
+\C[6]Religion classes are over. What a shame! I hope you have come to know the love Jesus has for you, and for everyone. I'll miss you. See you soon!
+
+@choice:Sit here while I go further to pray.
+Sit here while I go over there and pray.
+
+@choice:I feel in my soul a sadness of death.
+The sorrow in my heart is so great that it almost crushes me.
+
+@choice:My Father, if it is possible, deliver me from this bitter cup.
+My Father, if it is possible, take this cup of suffering from me!
+
+@choice:I was born and came into the world to tell what is the truth. And all who belong to the truth, listen to me.
+I came into the world to speak about the truth. Whoever belongs to the truth listens to me.
+
+@choice:My kingdom is in this world, and I will send an army of angels to defend me.
+My kingdom is in this world, and I will send an army of angels to defend me.
+
+@choice:None is correct.
+None of these is correct.
+
+@choice:My God, my God, why have you forsaken me?
+My God, my God, why did you abandon me?
+
+@choice:I'm thirsty.
+I am thirsty.
+
+@choice:Father, forgive them because they don't know what they are doing.
+Forgive them, Father! They don't know what they are doing.
+
+@choice:What have you been talking about on the way?
+What are you talking about to each other, as you walk along?
+
+@choice:How lacking in understanding you are and how difficult it is for you to believe everything that the prophets said!
+How foolish you are, how slow you are to believe everything the prophets said!
+
+@choice:God has given me all authority in heaven and on earth.
+I have been given all authority in heaven and on earth.
+
+@choice:Go therefore and make my disciples of all the inhabitants of the world.
+Go, then, to all peoples everywhere and make them my disciples.
+
+@choice:Know that I will be with you every day, until the end of the world.
+And I will be with you always, to the end of the age.
+
+@choice:\C[18]Take screenshot.
+\C[18]Take a screenshot
+
+# ---- Map114-116: other classrooms
+@17130ea3
+\C[6]Hi, \C[11]\N[23]\C[6], this isn't your classroom.
+
+@1e12c571
+\C[6]I love reading. What about you?
+
+@a3a4978d
+\C[6]We could get together to read some day.
+
+@c594e149
+\C[6]Why do they always punish me?
+
+@choice:Read somthing
+Read something
+
+@f5acdb6b
+\C[6]Hi, \N[23]. What are you doing here?
+
+# ---- Map100: playground
+@7c0e6e31
+You can't go into this building. It's for the little kids.
+
+@d9a1e42f
+\C[6]Shh! Don't make any noise. I don't want to go to class. Don't let them see me!
+
+@c93e25bc
+\C[6]Nobody passes me the ball...
+
+@e405e8a8
+\C[6]We're going to win this game!
+
+@e317ad91
+\C[6]Our class is so bad... lucky for you I'm on the team.
+
+@5e099186
+\C[6]We're the best class.
+
+@f8c93cb0
+\C[6]Goooooooal!!!
+
+@c7be02d5
+\C[6]We're the best class. You're so bad...
+
+@b6964f7b
+\C[6](How strange... I won, but I don't feel any better. Is it because of the story of Jesus and the Samaritan woman? Is it better not to have enemies?)
+
+@bbd0906b
+\C[6]What are you doing here? You should be in class.
+
+@900203de
+\C[11]\N[23],\C[6] we're playing class A against class B. It's the last play of the match and we need you! Get the ball into the goal on the left, and we'll win.
+
+@choice:\C[18]Ok
+\C[18]OK

@@ -5,3 +5,9 @@ Map082.json
 Map021.json
 Map027.json
 CommonEvents.json
+Map083.json
+Map067.json
+Map114.json
+Map115.json
+Map116.json
+Map100.json
