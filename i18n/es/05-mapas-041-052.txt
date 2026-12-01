@@ -1,0 +1,479 @@
+# Revisión del español, lote 5: Map041-052 (Zacarías, Jesús en el templo, Jerusalén, Cafarnaún, Egipto, la samaritana)
+# Las citas bíblicas se mantienen palabra por palabra; solo se corrigen erratas, puntuación y cortes entre cajas.
+
+@speaker:Soldado Romano
+Soldado romano
+
+@speaker:Centurión Romano
+Centurión romano
+
+@speaker:Maestro de la Ley
+Maestro de la ley
+
+@d9c089d7
+¿Por qué has tardado tanto?
+
+@845c723a
+“Esto me ha hecho ahora el Señor para librarme de mi vergüenza ante la gente.”
+
+@a87afcb1
+\C[6]...a los seis meses envió Dios al ángel Gabriel a un pueblo de Galilea llamado Nazaret, a visitar a una joven virgen llamada María, || \C[6]que estaba comprometida para casarse con un hombre llamado José, descendiente del rey David...
+
+@8d24e0eb
+\C[6]En el tiempo en que Herodes era rey de Judea, vivía un sacerdote llamado Zacarías, perteneciente al grupo de Abías. Su esposa, llamada Isabel, descendía de Aarón.
+
+@6a30573a
+\C[6]Ambos eran justos delante de Dios y cumplían los mandatos del Señor, de tal manera que nadie los podía tachar de nada. || \C[6]Pero no tenían hijos, porque Isabel no había podido tenerlos. Ahora eran ya muy ancianos...
+
+@7055b471
+Zacarías, se nos ha escapado la oveja para el sacrificio. Captúrala y ven de inmediato al altar.
+
+@b2c51178
+Mira, ahora que ya has recobrado la salud, no vuelvas a pecar, no sea que te pase algo peor.
+
+@74ec47cd
+\C[6]Por eso los judíos tenían aún más ganas de matarle, || \C[6]porque no solo no observaba el mandato sobre el sábado, sino que además se hacía igual a Dios al decir que Dios era su propio Padre.
+
+@14fd6d28
+Gracias, Señor.
+
+@a77d17c2
+Adonai (Dios), hoy te ofrecemos la vida de este cordero en nombre de la familia que nos lo ha traído. Bendícela.
+
+@325c0c66
+Todo primer hijo varón debe ser consagrado al Señor. Según manda la ley, tenéis que ofrecer en sacrificio un par de tórtolas o dos pichones. Id a comprarlos.
+
+@ed2b636e
+\C[6]En aquel tiempo vivía en Jerusalén un hombre llamado Simeón. Era un hombre justo, que adoraba a Dios y esperaba la restauración de Israel.
+
+@23b70bce
+\C[6]El Espíritu Santo estaba con él y le había hecho saber que no moriría sin ver antes al Mesías, a quien el Señor había de enviar.
+
+@7bb2d7b0
+Ahora, Señor, tu promesa está cumplida: ya puedes dejar que tu siervo muera en paz. || Porque he visto la salvación que has comenzado a realizar ante los ojos de todas las naciones, || la luz que alumbrará a los paganos y que será la honra de tu pueblo Israel.
+
+@7f9ce705
+María, este niño está destinado a hacer que muchos en Israel caigan y muchos se levanten. || Será un signo de contradicción que pondrá al descubierto las intenciones de muchos corazones. Pero todo esto va a ser para ti como una espada que te atraviese el alma.
+
+@ec708968
+\C[6]También estaba allí una profetisa llamada Ana, hija de Penuel, de la tribu de Aser. Era muy anciana.
+
+@e04cbe84
+\C[6]Se había casado siendo muy joven y vivió con su marido siete años; pero hacía ya ochenta y cuatro que había quedado viuda. Nunca salía del templo, sino que servía día y noche al Señor, con ayunos y oraciones. Ana se presentó en aquel mismo momento.
+
+@72bb39c3
+Veo que ya los habéis comprado. Ahora voy a hacer el sacrificio. Ya podéis iros.
+
+@533df430
+\C[18]María, José y Jesús volvieron a Belén. Esta vez descansaron dentro de la casa de la persona que les había dejado el establo. \C[6]¿De acuerdo?
+
+@f2fd8e31
+Papá, mamá, me voy a dar una vuelta por el templo.
+
+@3c169b7f
+De acuerdo, hijo. Pero ten cuidado.
+
+@5eba023a
+\C[6]Pero pasados aquellos días, cuando volvían a casa, el niño Jesús se quedó en Jerusalén sin que sus padres se dieran cuenta. || \C[6]Pensando que Jesús iba entre la gente, hicieron un día de camino; pero luego, al buscarlo entre los parientes y conocidos, no lo encontraron. || \C[6]Así que regresaron a Jerusalén para buscarlo allí.
+
+@5881b77e
+Hola, maestro de la ley. ¿Me dejas que te cuente el significado de la Biblia?
+
+@37a5dddc
+Mocoso... ¿quieres problemas? ¡Espera, que te vas a enterar!
+
+@3dfe5895
+¿De dónde le sale semejante inteligencia?
+
+@9e43129a
+Hola, maestros. ¿Sabéis qué? Las Sagradas Escrituras nos hablan de un Mesías, y ese tiempo ha llegado. || En Oseas 11,1 está escrito: “Cuando Israel era muchacho, yo lo amé, y de Egipto llamé a mi hijo.” || Cuando yo nací, Dios guio a mi familia a Egipto. ¿Qué opináis?
+
+@7ef0511a
+\C[6]Al cabo de tres días lo encontraron en el templo, sentado entre los maestros de la ley, escuchándolos y haciéndoles preguntas. || \C[6]Y todos los que le oían se admiraban de su inteligencia y de sus respuestas.
+
+@9574b6f0
+\C[6]Pero ellos no entendieron lo que les decía. Jesús volvió con ellos a Nazaret, donde vivió obedeciéndolos en todo. Su madre guardaba todo esto en el corazón. || \C[6]Y Jesús seguía creciendo en cuerpo y mente, y gozaba del favor de Dios y de los hombres.
+
+@0e64e451
+\C[6]Pasados 18 años, en el río Jordán...
+
+@0f7d5cc0
+Hola, maestro de la ley. ¿Me dejas que te explique las Sagradas Escrituras? || En Isaías 7,14 está escrito: “Por tanto, el Señor mismo os dará señal: He aquí que la virgen concebirá, y dará a luz un hijo, y llevará por nombre Emanuel.” || Mi madre me concibió por obra del Espíritu Santo.
+
+@000f9a21
+Hola, maestro de la ley. ¿Conoces Jeremías 31,15? Dice así: “Así habla el Señor: ¡Escuchen! || En Ramá se oyen lamentos, llantos de amargura: es Raquel que llora a sus hijos; ella no quiere ser consolada porque ya no existen.” || Se refiere a cuando Herodes mandó matar a todos los niños menores de dos años, en Belén.
+
+@9d44f9a9
+Hola, maestro de la ley. ¿Sabes interpretar el libro de Miqueas? En Miqueas 5,1 está escrito: || “Y tú, Belén Efratá, tan pequeña entre los clanes de Judá, de ti me nacerá el que debe gobernar a Israel: sus orígenes se remontan al pasado, a un tiempo inmemorial.” || Yo nací en Belén...
+
+@554705d4
+Yo no acepto honores que vengan de los hombres. Además, os conozco y sé que no amáis a Dios. || Yo he venido en nombre de mi Padre y no me aceptáis; en cambio, aceptaríais a cualquier otro que viniera en nombre propio. || ¿Cómo podéis creer, si recibís honores unos de otros y no buscáis los honores que vienen del Dios único?
+
+@choice:\C[18]Ve al camino entre Jerusalen y Samaria. Encontrarás un fariseo que os espía.
+\C[18]Ve al camino entre Jerusalén y Samaria. Encontrarás a un fariseo que os espía.
+
+@491717f6
+¿Habéis sido también vosotros engañados? ¿Ha creído en él alguno de los príncipes, o de los fariseos? Pero este pueblo, que no sabe la ley, maldito es.
+
+@fe02d506
+Tú te lo pierdes...
+
+@0cca5ad6
+\I[81]No te ha robado: tienes un cinturón protector.
+
+@eb1632d2
+Hola, ¿me compras algo?
+
+@b6cdfc2d
+¡Hola! Me llamo Joan Sabé y soy el creador de “Bible Games Project”. Encantado de conocerte, y muchas gracias por jugar al primer juego cristiano que he creado.
+
+@98f6c0bb
+Di conmigo: “Jesús, te pedimos que este no sea un juego cualquiera, sino que nos acerque más a Ti. Ayúdanos a conocerte, a amarte y a seguirte. || Te lo pedimos en tu nombre, amén.”
+
+@d430f3d9
+Facilítame tu correo y te avisaré cuando cree nuevos videojuegos. No haré spam. Hazlo a través de la web: “www.biblegamesproject.com”. || ¿Quieres hacerlo ahora?
+
+@656f4be5
+Deberás abrir tu correo. Mi dirección es: “biblegamesproject@gmail.com”.
+
+@3bf9709c
+Para crear este videojuego he invertido más de 700 € y le he dedicado más de 600 horas. || El dinero me puede ayudar a comprar recursos (música, personajes, software, personal...). Ya he empezado a trabajar en el siguiente videojuego. ¡No te lo pierdas! || Se agradece cualquier aportación. Doy las gracias por adelantado. || Lo puedes hacer a través de dos plataformas (en las dos, los donativos pueden ser periódicos o esporádicos, tú eliges):
+
+@cf59419a
+¿Quieres saber gracias a quién he hecho el videojuego? Ante todo, doy gracias a Dios, por amarme tanto. Sin Él, nada habría hecho, y nada de lo que he hecho tendría sentido. || En segundo lugar, doy gracias a mi mujer y a mis hijos, por su apoyo y por todo el tiempo que me han permitido trabajar en el juego (calculo que le he dedicado más de 600 horas). || Gracias a la alumna M.O., que en las clases de religión me dio la idea de hacer un videojuego cristiano. Te lo agradezco muchísimo. || Gracias al resto de mi familia, a mis amigos y a mis alumnos. Todos ellos me han hecho ser quien soy ahora. Sin ellos, nada sería lo mismo. || Gracias a las personas que me han apoyado económicamente: “Yorse y Diamond Kelley”. Sobre todo, gracias por creer en mí y en este proyecto. Me habéis ayudado a soñar. || Finalmente, quiero dar las gracias a quienes han permitido usar esta traducción de la Biblia:
+
+@d6e21d03
+¿Quieres saber gracias a quién he hecho el videojuego? Ante todo, doy gracias a Dios, por amarme tanto. Sin Él, nada habría hecho, y nada de lo que he hecho tendría sentido. || En segundo lugar, doy gracias a mi mujer y a mis hijos, por su apoyo y por todo el tiempo que me han permitido trabajar en el juego (calculo que le he dedicado más de 600 horas). || Gracias a la alumna M.O., que en las clases de religión me dio la idea de hacer un videojuego cristiano. Te lo agradezco muchísimo. || Gracias al resto de mi familia, a mis amigos y a mis alumnos. Todos ellos me han hecho ser quien soy ahora. Sin ellos, nada sería lo mismo. || Gracias a las personas que me han apoyado económicamente: “Yorse, Diamond Kelley y Harknessgal”. Gracias por creer en mí y en este proyecto. Me habéis ayudado a soñar. || Finalmente, quiero dar las gracias a quienes han permitido usar esta traducción de la Biblia:
+
+@fe2e7148
+¡El que tenga sed, venga a mí; el que cree en mí, que beba! Como dice la Escritura: “De su interior brotarán ríos de agua viva.”
+
+@2111f5a9
+\C[11]\N[23], \C[6]dirígete al monte de los Olivos (al este de Jerusalén).
+
+@da215e7d
+\C[6]Volvió a inclinarse y siguió escribiendo en la tierra. Al oír esto, uno tras otro fueron saliendo, empezando por los más viejos.
+
+@1d06e17c
+Mujer, ¿dónde están los que te acusaban? ¿Ninguno te ha condenado?
+
+@63cca274
+\C[6]Tienes que hablar con una judía rubia que se encuentra en el mercado del Templo, en la parte superior.
+
+@choice:\C[18]Habla con mujer rubia en el mercado del Templo.
+\C[18]Hablar con la mujer rubia del mercado del Templo.
+
+@d1e650b6
+Y no le conocéis; mas yo le conozco; y si dijera que no le conozco, sería como vosotros mentiroso; mas le conozco, y guardo su palabra.
+
+@ff65157c
+Abraham, vuestro padre, se gozó por ver mi día; y lo vio, y se gozó.
+
+@choice:\C[18]Ir a la piscina de la ciudad baja de Jerusalen.
+\C[18]Ir a la piscina de la ciudad baja de Jerusalén.
+
+@1e1b9bd1
+Mis ovejas oyen mi voz, y yo las conozco, y me siguen; y yo les doy vida eterna y no perecerán para siempre, y nadie las arrebatará de mi mano.
+
+@e77c9742
+\C[6]Regresó Jesús al lado oriental del Jordán, y se quedó allí, en el lugar donde Juan había estado antes bautizando. || \C[6]Repara el puente situado al sur del río Jordán, donde te bautizaron. Luego, cruza la cueva, y así llegarás a la sinagoga en la región de Perea.
+
+@b26cd432
+¿a quien el Padre santificó y envió al mundo, vosotros decís: Tú blasfemas, porque dije: Hijo de Dios soy? Si no hago las obras de mi Padre, no me creáis.
+
+@d9eb90e6
+\C[6](Más tarde) Jesús entró en el templo y expulsó a todos los que allí estaban vendiendo y comprando. || \C[6]Volcó las mesas de los que cambiaban dinero y los puestos de los que vendían palomas.
+
+@75bd4d40
+\C[6]Entre la gente que había ido a Jerusalén a adorar a Dios en la fiesta, había algunos griegos. || \C[6]Estos se acercaron a Felipe, que era de Betsaida, un pueblo de Galilea, y le rogaron:
+
+@3cf7741c
+Siento en este momento una angustia terrible, pero ¿qué voy a decir? ¿Diré: ‘Padre, líbrame de esta angustia’? ¡Pero si precisamente para esto he venido! || ¡Padre, glorifica tu nombre!
+
+@54156496
+\C[6]Al oír esto, la gente que estaba allí decía que había sido un trueno, aunque algunos afirmaban:
+
+@b955ef00
+Todavía estará la luz entre vosotros por un poco de tiempo. Andad, pues, mientras tenéis esta luz, para que no os sorprenda la oscuridad, porque el que anda en oscuridad no sabe por dónde va.
+
+@7f154c77
+Creed en la luz mientras todavía la tenéis, para que pertenezcáis a la luz.
+
+@choice:\C[18]Ve a Betania (en casa de Lázaro, Marta y Maria)
+\C[18]Ve a Betania (a casa de Lázaro, Marta y María)
+
+@8f0a4bd0
+Había una vez un hombre rico, que vestía ropas espléndidas y todos los días celebraba brillantes fiestas.
+
+@3eca5ac7
+Había también un mendigo llamado Lázaro, el cual, lleno de llagas, se sentaba en el suelo a la puerta del rico. Este mendigo deseaba llenar su estómago de lo que caía de la mesa del rico; y los perros se acercaban a lamerle las llagas.
+
+@8e290dee
+Envía a Lázaro, a que moje la punta de su dedo en agua y venga a refrescar mi lengua, porque estoy sufriendo mucho entre estas llamas.’ || Pero Abraham le contestó: ‘Hijo, recuerda que a ti te fue muy bien en la vida y que a Lázaro le fue muy mal. || Ahora él recibe consuelo aquí, y tú, en cambio, estás sufriendo.
+
+@1873234f
+Si tu hermano te ofende, repréndele; pero si cambia de actitud, perdónale.
+
+@d7d4a39c
+Aunque te ofenda siete veces en un día, si siete veces viene a decirte: ‘No volveré a hacerlo’, debes perdonarle.
+
+@eab66d8c
+El primer mandamiento de todos es: ‘Oye, Israel, el Señor nuestro Dios es el único Señor. || Ama al Señor tu Dios con todo tu corazón, con toda tu alma, con toda tu mente y con todas tus fuerzas.’
+
+@de458144
+Y el segundo es: ‘Ama a tu prójimo como a ti mismo.’ Ningún mandamiento es más importante que estos.
+
+@e5660d5e
+\C[6]Jesús, sentado en una ocasión frente a las arcas de las ofrendas, miraba cómo la gente echaba dinero en ellas. Muchos ricos echaban mucho dinero.
+
+@60e30cd5
+\C[6]Pero en esto llegó una viuda pobre que echó en una de las arcas dos monedas de cobre de muy poco valor.
+
+@7d5d3c69
+Os aseguro que esta viuda pobre ha dado más que ninguno de los que echan dinero en el arca; || pues todos dan de lo que les sobra, pero ella, en su pobreza, ha dado todo lo que tenía.
+
+@573d58bd
+Tened cuidado y no dejéis que vuestro corazón se endurezca por los vicios, las borracheras y las preocupaciones de esta vida,
+
+@1bedbec1
+para que aquel día no caiga de pronto sobre vosotros como una trampa; porque así vendrá sobre todos los habitantes de la tierra.
+
+@c6bed092
+Permaneced vigilantes, orando en todo tiempo para que podáis escapar de todas esas cosas que van a suceder, y para que podáis presentaros delante del Hijo del hombre.
+
+@df40a2bd
+Aquí y en la mitad del mundo, gobernamos nosotros.
+
+@650ecb7f
+¿Eres tú? ¡Me han dicho cosas maravillosas de ti!
+
+@2b56276f
+Me aburro... mis padres se quieren demasiado.
+
+@9be3bb6a
+Rabí, antes procuraban los judíos apedrearte, ¿y otra vez vas allá?
+
+@a32f6430
+Lázaro, nuestro amigo, duerme; mas voy a despertarle del sueño.
+
+@e8d68974
+¡Gracias, Jesús!
+
+@829a5c64
+\C[6]Leví se unió al grupo. Se fueron a comer a casa de Leví. \C[18](Noroeste de Cafarnaún).
+
+@choice:Gracias Leví
+Gracias, Leví
+
+@choice:Gracias Mateo
+Gracias, Mateo
+
+@b6fd4655
+Os aseguro que no he encontrado a nadie en Israel con tanta fe como este hombre.
+
+@ad1aa7f0
+Y os digo que muchos vendrán de oriente y de occidente, y se sentarán a la mesa con Abraham, Isaac y Jacob en el reino de los cielos; || en cambio, los que deberían estar en el reino serán arrojados a la oscuridad de fuera. Allí llorarán y les rechinarán los dientes.
+
+@1bdf1598
+\C[6]Luego Jesús tomó en sus manos los cinco panes y los dos peces y, mirando al cielo, dio gracias a Dios, || \C[6]partió los panes y se los dio a sus discípulos para que los repartieran.
+
+@cddd3abf
+\C[6]Después de esto, Jesús hizo que sus discípulos subieran \C[18]a la barca, || \C[6]para que llegaran antes que él a la otra orilla del lago, \C[18]a Betsaida, \C[6]mientras él despedía a la gente.
+
+@36ef30a4
+No trabajéis por la comida que se acaba, sino por la comida que permanece y os da vida eterna.
+
+@a4be9166
+x0:\I[5]Necesitas un sacaleches para conseguir leche.
+
+@b8280b81
+x0:\I[5]Necesitas una red para pescar.
+
+@5a38f9c4
+Si quieres pescar, necesitas el carné de conducir bote. Solo puedes conseguirlo en la costa de Genesaret.
+
+@3da08a88
+Aquí lo tenéis, de parte del Maestro y mía.
+
+@a96ca27c
+En cualquier casa donde entréis, primeramente decid: ‘Paz sea a esta casa.’ || Y si hubiere allí algún hijo de paz, vuestra paz reposará sobre él; y si no, se volverá a vosotros.
+
+@ff623518
+\C[18]Dirígete a la sinagoga de este pueblo. Una vez allí, ve a la zona llamada “arca”, \C[6]donde se encuentran los pergaminos de la Torá. ¿Entendido?
+
+@e39a4961
+Si tampoco les hace caso a ellos, díselo a la congregación; || y si tampoco hace caso a la congregación, considéralo como un pagano o como uno de esos que cobran impuestos para Roma.
+
+@51d75b94
+Señor, ¿cuántas veces tendré que perdonar al hermano que peque contra mí? ¿Hasta siete veces?
+
+@323e7dca
+\C[6]Y después de estas cosas, señaló el Señor aun otros setenta y dos, || \C[6]los cuales envió de dos en dos delante de sí, a todas las ciudades y lugares a donde él había de venir. Y les decía:
+
+@48650783
+La mies, a la verdad, es mucha, pero los obreros son pocos; por lo tanto, rogad al Señor de la mies que envíe más obreros a su mies.
+
+@c218f213
+\C[18]Habla con los elegidos y envíalos a evangelizar.
+
+@f3934a00
+Y tú, Cafarnaún, que eres levantada hasta el cielo, hasta los infiernos serás abajada; || porque si en los de Sodoma fueran hechas las maravillas que han sido hechas en ti, hubiera quedado hasta el día de hoy.
+
+@b1a7e589
+Por tanto yo os digo que a la tierra de los de Sodoma será más tolerable el castigo en el día del juicio que a ti.
+
+@88b76714
+\C[6]Apenas oyó Simón Pedro que era el Señor, se vistió, porque estaba sin ropa, y se lanzó al agua.
+
+@ba9f30a9
+\C[6]Los otros discípulos llegaron a la playa con la barca, arrastrando la red llena de peces, pues estaban a cien metros escasos de la orilla. Al bajar a tierra encontraron un fuego encendido, con un pez encima, y pan. Jesús les dijo:
+
+@b2b538ec
+Traed algunos peces de los que acabáis de sacar. Venid a comer.
+
+@7fecbe8c
+\C[6]Los judíos le buscaban durante la fiesta. Sin embargo, nadie hablaba de él públicamente por miedo a los judíos. \C[18]Dirígete al Templo. || \C[6]Puedes subir por las escaleras que encontrarás al noreste de la ciudad baja de Jerusalén.
+
+@4b7d4b29
+Ese Jesús... es un hombre de bien.
+
+@f1f0bda8
+Ese Jesús... no es bueno: engaña a la gente.
+
+@ba11269d
+\C[6]Pasando Jesús, vio a un hombre ciego desde su nacimiento.
+
+@1d3a3a22
+Rabí, ¿quién pecó, este o sus padres, para que naciese ciego?
+
+@6a0e4d9e
+Ni este pecó, ni sus padres, sino para que las obras de Dios se manifiesten en él.
+
+@dff10b8b
+\C[6]Dicho esto, escupió en la tierra, e hizo lodo con la saliva, y untó el lodo sobre los ojos del ciego.
+
+@424662fb
+\C[6]Ve a hablar con \C[18]un grupo de judíos \C[6]que tienen dudas. Se encuentran al \C[18]oeste del hipódromo de la ciudad baja de Jerusalén.
+
+@de8e7311
+Un hombre que se llama Jesús hizo lodo, y me untó los ojos, y me dijo: ‘Ve al estanque de Siloé, y lávate’; y fui, y me lavé, y recibí la vista.
+
+@afa8b3da
+¿Tú qué dices del que te abrió los ojos?
+
+@f53068db
+\C[6]Mas los judíos no creían de él que había sido ciego y hubiese recibido la vista, || \C[6]hasta que llamaron a los padres del que había recibido la vista; y les preguntaron, diciendo:
+
+@03d672fc
+¿Es este vuestro hijo, el que vosotros decís que nació ciego? ¿Cómo, pues, ve ahora?
+
+@a21c4134
+Sabemos que este es nuestro hijo, y que nació ciego; mas cómo vea ahora, no sabemos; o quién le haya abierto los ojos, nosotros no lo sabemos. || Él tiene edad; preguntadle a él.
+
+@8b2427f0
+Tú seas su discípulo; pero nosotros discípulos de Moisés somos. Nosotros sabemos que a Moisés habló Dios; mas este no sabemos de dónde es.
+
+@a7157746
+Por cierto, maravillosa cosa es esta, que vosotros no sabéis de dónde es, y a mí me abrió los ojos. || Y sabemos que Dios no oye a los pecadores; mas si alguno es temeroso de Dios, y hace su voluntad, a este oye. || Nunca se ha escuchado que alguien abriese los ojos de uno que naciese ciego. Si este no fuera venido de Dios, no podría hacerlo.
+
+@e4bed1c8
+De cierto, de cierto os digo...
+
+@7c8beb4b
+María, despierta: nos vamos a Egipto (al suroeste de Israel). Herodes quiere matar a Jesús.
+
+@5db97d0a
+\C[6]Al darse cuenta Herodes de que aquellos sabios de Oriente le habían burlado, se enfureció.
+
+@0d3538c0
+\C[6]Y, calculando el tiempo por lo que ellos habían dicho, mandó matar a todos los niños menores de dos años que vivían en Belén y sus alrededores. Así se cumplió lo que había dicho el profeta Jeremías:
+
+@642a6c1d
+\C[6]“Se oyó una voz en Ramá, llantos y grandes lamentos. Era Raquel, que lloraba a sus hijos y no quería ser consolada porque ya estaban muertos.”
+
+@da2ef6c1
+\C[6]¡Deprisa! ¡Los soldados vienen a por ti! Huye a Egipto.
+
+@315079f5
+x0:\I[7]No tiene ningún efecto, pero está buenísimo.
+
+@e6954ea7
+\C[6]Pero cuando supo que Arquelao gobernaba en Judea en lugar de su padre Herodes, tuvo miedo de ir allá; || \C[6]y habiendo sido advertido en sueños por Dios, se dirigió a la región de Galilea.
+
+@8f4a5ada
+\C[6]Ve a Nazaret. Una vez allí, ve a tu casa (¿será ahora la de José o la de María?).
+
+@69c53053
+El precio es de 35 denarios por noche. ¿Quieres alojarte?
+
+@6e771eef
+Buscamos un sitio donde vivir. Tenemos dinero para pagar. Nos quedaremos una buena temporada (hasta que muera Herodes y así dejen de perseguirnos).
+
+@ec2e39bd
+Mmm... Nos queda una habitación libre. Cobramos por adelantado: serán 70 denarios. Si os quedáis mucho tiempo, os cobraremos un extra. || ¿Queréis alojaros?
+
+@1199b208
+\C[6]Vuestra habitación está en el sótano. Es la habitación del fondo a la izquierda.
+
+@34259d6a
+Esta comida es demasiado picante para mí...
+
+@d6235ee8
+Gracias, Señor, por cuidar de nuestra familia.
+
+@2a66c030
+\C[6]Después de esto, Jesús fue con sus discípulos a la región de Judea, donde pasó algún tiempo con ellos, bautizando. \C[18]Ve allí (junto al río Jordán).
+
+@d05ed2a8
+Bienvenido a la familia de los hijos e hijas de Dios.
+
+@6ce08dd3
+¡Felicidades! Has sido bautizado.
+
+@9aec1bed
+Después que metieron a Juan en la cárcel, Jesús fue a Galilea a anunciar las buenas noticias de parte de Dios. Decía: “Ha llegado el tiempo, y el reino de Dios está cerca. Volveos a Dios y aceptad con fe sus buenas noticias.” || En su camino tenía que pasar por la región de Samaria. Llegó así a un pueblo de Samaria llamado Sicar, cerca del terreno que Jacob había dado en herencia a su hijo José.
+
+@4e33b394
+Nadie puede tener nada si Dios no se lo da. Vosotros mismos me habéis oído decir claramente que yo no soy el Mesías, sino que he sido enviado por Dios delante de él. || En una boda, el que tiene a la novia es el novio; y el amigo del novio, que está allí y le escucha, se llena de alegría al oírle hablar. || Por eso, también mi alegría es ahora completa. Él ha de ir aumentando en importancia, y yo, disminuyendo.
+
+@2a0a6eb3
+\C[6]De este modo y con otros muchos consejos anunciaba Juan la buena noticia a la gente. || \C[6]Además reprendió al rey Herodes porque tenía por mujer a Herodías, la esposa de su hermano Felipe, y también por todo lo malo que había hecho. || \C[6]Pero Herodes, a todas sus malas acciones añadió una más: metió a Juan en la cárcel.
+
+@47c6dbe9
+\C[6]Los fariseos oyeron decir que Jesús tenía más seguidores y bautizaba más que Juan (aunque en realidad no era Jesús quien bautizaba, sino sus discípulos). || \C[6]Cuando Jesús se enteró de ello, salió de Judea para volver a Galilea.
+
+@b2b873e3
+\C[6]Los discípulos habían ido al pueblo a comprar algo de comer. En esto, una mujer de Samaria llegó al pozo a sacar agua.
+
+@d32f475d
+Los que beben de esta agua volverán a tener sed; pero el que beba del agua que yo le daré, jamás volverá a tener sed.
+
+@fe1108a5
+Porque el agua que yo le daré brotará en él como un manantial de vida eterna.
+
+@f0270168
+\C[6]En esto llegaron sus discípulos. Se quedaron sorprendidos al ver a Jesús hablando con una mujer, pero ninguno se atrevió a preguntarle qué quería o de qué hablaba con ella. La mujer dejó su cántaro y se fue al pueblo.
+
+@9b91b897
+\C[18]Jesús regresó a Caná de Galilea (por el sur), donde había convertido el agua en vino.
+
+@15ec619c
+\C[18]Dirígete a Cafarnaún. Allí, ve a la orilla del mar y habla con un grupo de niños que quieren que les cuentes alguna parábola más.
+
+@f8b39c2d
+El Reino de Dios no vendrá con observación; ni dirán: ‘Está aquí’, o ‘Está allí’; porque el Reino de Dios ya está entre vosotros.
+
+@200df374
+Como el relámpago, que resplandece de la región de debajo del cielo, resplandece en lo que está debajo del cielo, así también será el Hijo del hombre en su día.
+
+@a8499f21
+Como fue en los días de Noé, así también será en los días del Hijo del hombre.
+
+@a685c33d
+Comían, bebían, maridos tomaban mujeres, y mujeres maridos, hasta el día que entró Noé en el arca; y vino el diluvio, y destruyó a todos.
+
+@3ed99c24
+Como fue en los días de Lot: comían, bebían, compraban, vendían, plantaban, edificaban; || pero el día que Lot salió de Sodoma, llovió del cielo fuego y azufre, y destruyó a todos.
+
+@94561dcf
+El día que el Hijo del hombre se manifestará, el que estuviere en el terrado, y sus alhajas en casa, no descienda a tomarlas; || y el que esté en el campo, asimismo no vuelva atrás.

@@ -1,0 +1,792 @@
+# Revisión del español, lote 6: Map053-077 (Genesaret, Cafarnaún, parábolas, la escuela, el sermón de la montaña)
+# Las citas bíblicas (Dios Habla Hoy) se mantienen palabra por palabra; solo se corrigen erratas y dónde se cortan las cajas.
+
+@speaker:Maestro de la Ley
+Maestro de la ley
+
+@speaker:Simón el Cananeo
+Simón el cananeo
+
+# ===== Map053
+
+@9abc58e3
+\C[6]En una ocasión se encontraba Jesús a orillas del lago de Genesaret, y se sentía apretujado por la multitud que quería oír el mensaje de Dios. || \C[6]Vio Jesús dos barcas en la playa. Estaban vacías, porque los pescadores habían bajado de ellas a lavar sus redes. || \C[6]Jesús subió a una de las barcas, que era de Simón, y le pidió que la alejara un poco de la orilla.
+
+@49a27a63
+\C[6]¡Bien hecho, \C[11]\N[23]\C[6]! Se te da muy bien evangelizar.
+
+@b8280b81
+x0:\I[5]Necesitas una red para pescar.
+
+@f2675b7a
+\C[18]Misión: predica a la gente de Genesaret y convierte en cristianos a los que puedas.
+
+@b6cdfc2d
+¡Hola! Me llamo Joan Sabé y soy el creador de "Bible Games Project". Encantado de conocerte, y muchas gracias por jugar al primer juego cristiano que he creado.
+
+@9c16e7aa
+Mi objetivo es ayudar a la gente a conocer el amor que Dios nos tiene. ¡Dios está vivo y nos ama! Por eso creo juegos cristianos: para dar a conocer a Jesús. || Espero que este juego ayude a las personas a leer el Evangelio. Sé que hay mucho texto, pero... || ¿no crees que vale la pena leer el Evangelio, aunque sea una vez en la vida?
+
+@98f6c0bb
+Di conmigo: "Jesús, te pedimos que este no sea un juego cualquiera, sino que nos acerque más a Ti. Ayúdanos a conocerte, a amarte y a seguirte. || Te lo pedimos en tu nombre. Amén."
+
+@d430f3d9
+Déjame tu correo y te avisaré cuando cree nuevos videojuegos. No haré "spam". Hazlo a través de la web: "www.biblegamesproject.com". || ¿Quieres hacerlo ahora?
+
+@656f4be5
+Tendrás que abrir tu correo. Mi dirección es: "biblegamesproject@gmail.com".
+
+@3bf9709c
+Para crear este videojuego he invertido más de 700 € y le he dedicado más de 600 horas. || El dinero me puede ayudar a comprar recursos (música, personajes, programas, personal...). Ya he empezado a trabajar en el siguiente videojuego. ¡No te lo pierdas! || Se agradece cualquier aportación. Gracias por adelantado. || Lo puedes hacer a través de dos plataformas (en las dos, los donativos pueden ser periódicos o esporádicos, tú eliges):
+
+@cf59419a
+¿Quieres saber gracias a quién he hecho el videojuego? || Ante todo, doy gracias a Dios por amarme tanto. Sin Él no habría hecho nada, y nada de lo que he hecho tendría sentido. || En segundo lugar, doy gracias a mi mujer y a mis hijos, por su apoyo y por todo el tiempo que me han permitido dedicar al juego (calculo que más de 600 horas). || Gracias a la alumna M.O., que en las clases de religión me dio la idea de hacer un videojuego cristiano. Te lo agradezco muchísimo. || Gracias al resto de mi familia, a mis amigos y a mis alumnos. Todos ellos me han hecho ser quien soy, y sin ellos nada sería lo mismo. || Gracias a las personas que me han apoyado económicamente: Yorse y Diamond Kelley. Sobre todo, gracias por creer en mí y en este proyecto. Me habéis ayudado a soñar. || Finalmente, quiero dar las gracias a quienes han permitido usar esta traducción de la Biblia:
+
+@92c2e8b0
+Versión Dios Habla Hoy. Biblia en español actual. Edición interconfesional. Edición básica. Copyright © 2002 Sociedades Bíblicas Unidas y Sociedad Bíblica de España.
+
+@100c6312
+Si quieres pescar, necesitas el carné de barco. ¿Te lo quieres sacar? \C[18]Ve a tu derecha.
+
+@a4be9166
+x0:\I[5]Necesitas un sacaleches para conseguir leche.
+
+@ee26cff4
+Si quieres pescar, necesitas el carné de barco. ¿Te lo quieres sacar? Son 30 denarios por cada intento de examen.
+
+# ===== Map054
+
+@c72c6289
+\C[6]Cuando lo hicieron, recogieron tal cantidad de peces que las redes se rompían. Entonces hicieron señas a sus compañeros de la otra barca, para que fueran a ayudarlos. || \C[6]Ellos fueron, y llenaron tanto las dos barcas que les faltaba poco para hundirse. Al ver esto, Simón Pedro se puso de rodillas delante de Jesús y le dijo:
+
+@f0eda585
+\C[6]Porque Simón y todos los demás estaban asustados por aquella gran pesca que habían hecho. || \C[6]También lo estaban Santiago y Juan, hijos de Zebedeo, que eran compañeros de Simón. Pero Jesús dijo a Simón:
+
+# ===== Map055
+
+@f33f9412
+Maestro, tu primo Juan el Bautista está en la cárcel.
+
+@ac4d0d25
+\C[6]Cuando Jesús oyó que Juan estaba en la cárcel, se dirigió a Galilea. || \C[6]Pero no se quedó en Nazaret, sino que se fue a vivir a Cafarnaún, a orillas del lago, en los territorios de Zabulón y de Neftalí. || \C[6]Esto sucedió para que se cumpliera lo que había dicho el profeta Isaías: “Tierras de Zabulón y de Neftalí, más allá del Jordán, a la orilla del mar: Galilea de los paganos. || \C[6]El pueblo que andaba en oscuridad vio una gran luz; una luz iluminó a los que vivían en sombras de muerte.”
+
+@efacb611
+\C[6]Desde entonces comenzó Jesús a proclamar: “¡Volveos a Dios, porque el reino de los cielos está cerca!”
+
+@465cf627
+\C[18]Jesús se dirigió a la sinagoga de Cafarnaún.
+
+# ===== Map057
+
+@0ae0d115
+\C[6]Llegaron a Cafarnaún, y el sábado entró Jesús en la sinagoga y comenzó a enseñar \C[18](desde la Bimah).
+
+@6399334f
+El que no está conmigo, está contra mí; y el que conmigo no recoge, desparrama. || Por eso os digo que Dios perdonará a los hombres todos los pecados y todo lo malo que digan, pero no les perdonará que con sus palabras ofendan al Espíritu Santo.
+
+@cc97effb
+Dios perdonará incluso a aquel que diga algo contra el Hijo del hombre; || pero a quien hable contra el Espíritu Santo no le perdonará ni en este mundo ni en el venidero.
+
+@e2d1a86d
+Engreído... Ven, que te vamos a enseñar algo.
+
+@a3a7c899
+¡Gracias, Jesús!
+
+@0365ae9f
+\C[6]Esto sucedió para que se cumpliese lo que había dicho el profeta Isaías: “Este es mi siervo, a quien he escogido; mi amado, en quien me deleito. || \C[6]Pondré sobre él mi Espíritu y proclamará justicia a las naciones. No disputará ni gritará; nadie oirá su voz en las calles. || \C[6]No romperá la caña quebrada ni apagará el pábilo que humea, hasta que haga triunfar la justicia. Y las naciones pondrán en él su esperanza.”
+
+@b28f6913
+\C[6]Me encanta que te interesen las partes de una sinagoga, \C[11]\N[23]\C[6]. Esta plataforma se llama Bimah, y es desde donde el rabino lee la Torá.
+
+@78d8c49f
+\C[6]Esto de aquí se llama Menorah: es el candelabro de siete brazos.
+
+@ffec860b
+\C[6]Aquí es donde se guardan los rollos sagrados de la Torá. Este espacio se llama Arca.
+
+@66d92ecd
+\C[6]Ve a hablar desde el atril.
+
+@e502148b
+Todos los que el Padre me da vienen a mí, y a los que vienen a mí no los echaré fuera. || Porque no he venido del cielo para hacer mi propia voluntad, sino para hacer la voluntad de mi Padre, que me ha enviado.
+
+@cb624be5
+Y la voluntad del que me ha enviado es que yo no pierda a ninguno de los que me ha dado, sino que los resucite el día último.
+
+@77c3ae35
+Os aseguro que si no coméis el cuerpo del Hijo del hombre y no bebéis su sangre, no tendréis vida. || El que come mi cuerpo y bebe mi sangre tiene vida eterna; y yo le resucitaré el día último.
+
+@14e1c096
+Porque mi cuerpo es verdadera comida, y mi sangre verdadera bebida. El que come mi cuerpo y bebe mi sangre vive unido a mí y yo vivo unido a él.
+
+@7c764976
+El Padre, que me ha enviado, tiene vida, y yo vivo por él. De la misma manera, el que me coma vivirá por mí.
+
+@52f57d81
+Hablo del pan que ha bajado del cielo. Este pan no es como el maná que comieron vuestros antepasados, que murieron a pesar de haberlo comido. || El que coma de este pan, vivirá para siempre.
+
+@6c547fb6
+¿Esto os ofende? ¿Qué pasaría si vierais al Hijo del hombre subir a donde antes estaba? || El espíritu es el que da vida; el cuerpo de nada aprovecha.
+
+@041fea8e
+Las cosas que yo os he dicho son espíritu y vida. Pero todavía hay algunos de vosotros que no creen. Por eso os he dicho que nadie puede venir a mí, si el Padre no lo trae.
+
+@60f13c08
+Te alabo, Padre, Señor del cielo y de la tierra, porque has escondido esto de los sabios y de los entendidos, y lo has revelado a los niños.
+
+@a3c9c5b1
+Sí, Padre, porque así agradó en tus ojos. Todas las cosas me son entregadas de mi Padre; || y nadie conoció al Hijo, sino el Padre; ni al Padre conoció alguno, sino el Hijo, y aquel a quien el Hijo lo quisiere revelar.
+
+@f69e0ca6
+Bienaventurados los ojos que ven lo que vosotros veis.
+
+@c441c503
+Porque os digo que muchos profetas y reyes desearon ver lo que vosotros veis, y no lo vieron; y oír lo que oís, y no lo oyeron.
+
+@ba42987c
+¿Qué está escrito en la ley? ¿Qué lees?
+
+# ===== Map058
+
+@4a1b3e04
+¡Qué vida más dura!
+
+@40a008eb
+Si quieres, puedes limpiarme de mi enfermedad.
+
+@eb389596
+\C[6]Sin embargo, en cuanto se fue, comenzó a contar a todos lo que había pasado. || \C[6]Por eso, Jesús ya no podía entrar abiertamente en ningún pueblo, sino que se quedaba fuera, en lugares donde no había nadie; pero de todas partes acudían a verle.
+
+@4e53ecdd
+¡Jesús me ha curado! Pero no se lo digas a nadie: no quiere que se sepa. Ay... pero si eres tú... ¡Uy!
+
+@532668af
+\C[6]¡Cuidado con la lepra! Se contagia por el aire. Puedes comprarte una mascarilla: es el covid de hace 2000 años. ¿De acuerdo?
+
+# ===== Map059
+
+@fce39243
+\C[6]Sucedió que Jesús estaba comiendo en casa de Leví, || \C[6]y muchos cobradores de impuestos y otra gente de mala fama estaban también sentados a la mesa con Jesús y sus discípulos,
+
+@fe59fc85
+\C[6]En una ocasión estaban ayunando los seguidores de Juan el Bautista y los de los fariseos. Algunas personas fueron a Jesús y le preguntaron:
+
+@a753d306
+¡Qué cuadro tan bonito!
+
+@315079f5
+x0:\I[7]No tiene ningún efecto, ¡pero está buenísimo!
+
+@d4b9b04a
+Leví (Mateo) será un apóstol muy importante. Es una persona muy culta; creo que podría escribir un libro donde cuente todo lo que he venido a mostrar a la gente.
+
+# ===== Map060
+
+@3805b450
+El que siembra la semilla representa al que anuncia el mensaje. || Hay quienes son como la semilla que cayó en el camino: oyen el mensaje, pero después de haberlo escuchado viene Satanás y les quita ese mensaje sembrado en su corazón. || Otros son comparables a la semilla sembrada entre las piedras: oyen el mensaje, y al pronto lo reciben con gusto, || pero como no tienen bastante raíz no pueden permanecer firmes; por eso, cuando por causa del mensaje sufren pruebas o persecución, pierden la fe. || Otros son como la semilla sembrada entre espinos: oyen el mensaje, pero los negocios de este mundo les preocupan demasiado, || el amor a las riquezas los engaña y su deseo es poseer todas las cosas. Todo eso entra en ellos, ahoga el mensaje y no le deja dar fruto. || Pero hay otros que oyen el mensaje y lo aceptan y dan una buena cosecha, lo mismo que la semilla sembrada en buena tierra: || algunos de estos son como las espigas que dieron treinta granos por semilla, otros son como las que dieron sesenta y otros como las que dieron cien.
+
+@0a6ca58d
+¿Acaso se trae una lámpara para ponerla debajo de una vasija o debajo de la cama? No, una lámpara se pone en alto, para que alumbre.
+
+@8da850ab
+De la misma manera, no hay nada escondido que no llegue a descubrirse ni nada secreto que no llegue a ponerse en claro. Los que tienen oídos, oigan.
+
+@bb71b7da
+\C[6]“Hablaré por medio de parábolas; diré cosas que han estado en secreto desde la creación del mundo.”
+
+@dfc308dd
+\C[6]Jesús despidió a la gente y \C[18]entró en la casa de la suegra de Simón (en Cafarnaún).
+
+@choice:\C[18]De inmediato!
+\C[18]¡De inmediato!
+
+@9613db44
+\C[6]De esta manera les enseñaba Jesús el mensaje, por medio de muchas parábolas como estas y hasta donde podían comprender. || \C[6]No les decía nada sin parábolas, aunque a sus discípulos se lo explicaba todo aparte. Jesús les contó esta otra parábola:
+
+# ===== Map061
+
+@080b799c
+Y los espinos crecieron y la ahogaron, de modo que la semilla no produjo grano.
+
+@8449ee1a
+Aquella semilla brotó pronto, porque la tierra no era profunda;
+
+@d543d0f2
+pero el sol, al salir, la quemó, y como no tenía raíz, se secó.
+
+@2ba3252e
+A vosotros, Dios os da a conocer el secreto de su reino; pero a los que están fuera se les dice todo por medio de parábolas, || para que por mucho que miren no vean, y por mucho que oigan no entiendan, a no ser que se vuelvan a Dios y él los perdone.
+
+@0fd3e6dd
+¿Lo has entendido, \C[11]\N[23]?
+
+@27622947
+\C[6]Si aciertas el significado de la parábola, ganas 20 denarios.
+
+@d57d826b
+\C[6]Te has equivocado. No te preocupes: todos tenemos que aprender, y Jesús te quiere aunque te equivoques. Jesús nos enseña:
+
+@8d23d670
+¿No entendéis esta parábola? ¿Cómo, pues, vais a entender todas las demás? || El que siembra la semilla representa al que anuncia el mensaje.
+
+@420cd2aa
+Hay quienes son como la semilla que cayó en el camino: oyen el mensaje, pero después de haberlo escuchado viene Satanás y les quita ese mensaje sembrado en su corazón.
+
+@60e5f70e
+Otros son comparables a la semilla sembrada entre las piedras: oyen el mensaje, y al pronto lo reciben con gusto, || pero como no tienen bastante raíz no pueden permanecer firmes; por eso, cuando por causa del mensaje sufren pruebas o persecución, pierden la fe.
+
+@5a4c769f
+Otros son como la semilla sembrada entre espinos: oyen el mensaje, pero los negocios de este mundo les preocupan demasiado, || el amor a las riquezas los engaña y su deseo es poseer todas las cosas. Todo eso entra en ellos, ahoga el mensaje y no le deja dar fruto.
+
+@335c173a
+Pero hay otros que oyen el mensaje y lo aceptan y dan una buena cosecha, lo mismo que la semilla sembrada en buena tierra:
+
+@d43834ed
+algunos de estos son como las espigas que dieron treinta granos por semilla, otros son como las que dieron sesenta y otros cien.
+
+@choice:Significa que Jesús es el Salvador, y que sólo en Él podemos ser verdaderamente felices.
+Significa que Jesús es el Salvador, y que solo en Él podemos ser verdaderamente felices.
+
+# ===== Map062
+
+@b79c5916
+El reino de los cielos puede compararse a un hombre que sembró buena semilla en su campo;
+
+@4b0c0ab0
+No, porque al arrancar la mala hierba podéis arrancar también el trigo. Es mejor dejarlos crecer juntos, hasta la siega; || entonces mandaré a los segadores a recoger primero la mala hierba y atarla en manojos, para quemarla, y que luego guarden el trigo en mi granero.
+
+# ===== Map065
+
+@31b63e09
+¿Qué quieres? Este campo es mío. Nunca tendrás suficiente dinero para comprarlo.
+
+@b9b79649
+¡Un tesoro! Voy a vender todo lo que tengo para comprar este campo; así el tesoro será mío.
+
+@9515f196
+Quiero vender todas mis pertenencias.
+
+# ===== Map067
+
+@2598faa0
+\C[6]Hola, \C[11]\N[23]\C[6], no me seas pelota.
+
+@e1854a08
+\C[6]Un placer, \C[11]\N[23].
+
+@fc42d1cd
+\C[6]Algún día quiero llegar a ser maestra.
+
+@c6a9a1d1
+\C[6]¿Dónde está la Biblia?
+
+@1c0bc5e1
+\C[6]Ya estamos todos. Bienvenidos de nuevo. Espero que las fiestas de Navidad hayan sido provechosas, pero, sobre todo, que hayáis entendido que una Navidad sin Cristo... || \C[6]...es como una fiesta de cumpleaños sin el que cumple los años.
+
+@ecbed9bf
+¡FELICIDADES, \C[11]\N[23]\C[0]! HAS LLEGADO AL FINAL DEL TERCER CAPÍTULO DEL JUEGO.
+
+@6ce89c7d
+\N[23], te invito ahora a reflexionar unos momentos sobre lo que hemos visto en esta sesión. Te propongo que anotes las siguientes preguntas en un cuaderno:
+
+@b99ca13b
+1. ¿Qué te ha hecho sentir la sesión de hoy? 2. ¿Crees que Jesús es el Mesías que esperaban? 3. ¿Qué te ayuda a superar las tentaciones en tu vida? 4. ¿En qué situaciones te has sentido como la samaritana?
+
+@6a8e4eb8
+\C[6]Ah, sí: después de lo de la samaritana.
+
+@0b1214df
+\C[6]¿Impresionante, verdad?
+
+@add599a8
+\C[6]Dadle al "play". ¡Que empiece la acción!
+
+@5a4551e8
+\C[6]A ver, maestra, ¿me estás diciendo que María entró en una cueva llena de lobos?
+
+@31090e34
+\C[6]Perdón, me he emocionado. || \C[6]La verdad es que no hubo ninguna cueva, pero representa el sufrimiento que tuvo María al saber que estaba embarazada y que nadie lo entendería.
+
+@5f410381
+\C[6]Ahora lo entiendo. Adelante, entonces.
+
+@e3538662
+\C[6]¿Por qué Jesús, con 12 años, se quedó en el templo sin sus padres?
+
+@c12831d6
+\C[6]¡Muy bien! Esta era fácil. Lo primero en la vida de Jesús era su Padre celestial.
+
+@2a3a4f6d
+\C[6]Otra pregunta: después de ser bautizado, y con la fuerza del Espíritu, Jesús se enfrenta a 3 tentaciones. ¿Cuál de estas no fue una de ellas?
+
+@8a60d72e
+\C[6]La tercera pregunta es: ¿cómo se llamaban los cuatro primeros discípulos que llamó Jesús?
+
+@244e6596
+\C[6]¡Muy bien, \N[23]!
+
+@b602dcc2
+\C[6]¡Oh! Te has equivocado. La correcta era "porque se lo pidió su madre". Y con esto aprendemos que hay que honrar y amar siempre a los padres.
+
+@83b6ebec
+\C[6]¡Muy bien, \N[23]! Y con esto aprendemos que hay que honrar y amar siempre a los padres.
+
+@54926ae0
+\C[6]La última: ¿con quiénes no se llevaban bien los judíos?
+
+@0bbf4260
+\C[6]Es la hora del recreo. Nos vemos después. \C[11]\N[23]\C[6], juega a la pelota con los demás. Así te integrarás un poquito más. ¿Vale?
+
+@bc8808a0
+\C[6]No. Es la hora del recreo: es lo que toca. \C[11]\N[23]\C[6], juega a la pelota con los demás. Así te integrarás un poquito más. ¿Vale?
+
+@choice:Por qué tenía que estar por las cosas de su padre del Cielo.
+Porque tenía que ocuparse de las cosas de su Padre del cielo.
+
+@choice:Por qué quería aprender más de la Bíblia, con los maestros.
+Porque quería aprender más de la Biblia con los maestros.
+
+@choice:Por qué los maestros de la ley le habían secuestrado.
+Porque los maestros de la ley lo habían secuestrado.
+
+@choice:Por qué ya lo tenía planeado.
+Porque ya lo tenía planeado.
+
+@choice:Por qué su madre se lo pide.
+Porque se lo pidió su madre.
+
+@choice:Por qué le gusta mucho el vino.
+Porque le gustaba mucho el vino.
+
+@choice:Por qué los criados se lo piden.
+Porque se lo pidieron los criados.
+
+@choice:Que pereza. ¿Puedo hacer otra cosa?
+¡Qué pereza! ¿Puedo hacer otra cosa?
+
+@7d6cdfbf
+\C[6]Haremos una competición durante todo el curso. Empezaréis todos con 10 puntos. Os iré haciendo preguntas sobre las historias de Jesús. || \C[6]Si acertáis, sumáis puntos; si falláis, se restan.
+
+@9f75e4da
+\C[6]A ver quién es capaz de llegar a los 100 puntos al final del videojuego. ¡Que empiece la acción!
+
+@c43bc797
+\C[6]¡Muy bien! Esta era fácil. Jesús vino a la tierra por amor y para salvarnos.
+
+@5be1bad4
+\C[6]¡Oh! Te has equivocado. Jesús vino a la tierra por amor y para salvarnos. La siguiente te irá mejor.
+
+@e7fe37e2
+\C[6]Segunda pregunta: Dios mandó al ángel Gabriel a anunciar dos cosas. ¿Cuáles son?
+
+@adc2725c
+\C[6]¡Oh! Te has equivocado. Anunció a María el nacimiento de Jesús, y el nacimiento de Juan el Bautista, que Isabel daría a luz.
+
+@fa9054aa
+\C[6]¡Oh! Te has equivocado. Jesús nació en Belén, y su primo Juan, en Hebrón.
+
+@91560480
+\C[6]Muy bien, queridos alumnos, esto es todo por hoy. Cerrad los ordenadores.
+
+@choice:Porqué nos echaba de menos.
+Porque nos echaba de menos.
+
+@choice:Jesús nacerá por obra del Espíritu Santo + su prima Elisabeth tendrá un hijo a su vejez.
+Jesús nacerá por obra del Espíritu Santo + su prima Isabel tendrá un hijo en su vejez.
+
+@choice:Jesús nacerá en Belén + Zacarías tendrá un hijo que se llamará cómo el.
+Jesús nacerá en Belén + Zacarías tendrá un hijo que se llamará como él.
+
+@choice:Jesús: Belén. Juan Hebrón.
+Jesús: Belén. Juan: Hebrón.
+
+@choice:Los sabios de oriente le dijeron a Herodes dónde se encontraba Jesús, para así poder matarlo y Herodes les daría una recompensa.
+Los sabios de Oriente le dijeron a Herodes dónde estaba Jesús a cambio de una recompensa.
+
+# Opciones demasiado largas para la ventana (máx. 92): se acortan sin cambiar cuál es la correcta.
+@choice:Herodes quería conocer a Jesús, pero la familia de Jesús no quería relacionarse con la realeza.
+Herodes quería conocer a Jesús, pero su familia no quería relacionarse con la realeza.
+
+@choice:Herodes mandó matar a todos los niños menores de dos años que vivían en Belén y sus alrededores.
+Herodes mandó matar a todos los niños menores de dos años de Belén y sus alrededores.
+
+@choice:Marta, Marta, estás preocupada e inquieta por muchas cosas; sin embargo, solo una es necesaria.
+Marta, Marta, estás preocupada e inquieta por muchas cosas, pero solo una es necesaria.
+
+@choice:Ve, vende todo lo que tienes y dáselo a los pobres. Así tendrás riquezas en el cielo. Luego, ven y sígueme.
+Vende todo, dáselo a los pobres y tendrás riquezas en el cielo. Luego, ven y sígueme.
+
+@choice:Hoy ha llegado la salvación a esta casa, porque este hombre también es descendiente de Abraham. Pues el Hijo del hombre ha venido a buscar y salvar lo que se había perdido.
+Hoy ha llegado la salvación a esta casa, porque él también es descendiente de Abraham.
+
+@choice:Yo nací y vine al mundo para decir lo que es la verdad. Y todos los que pertenecen a la verdad, me escuchan.
+Yo vine al mundo para decir lo que es la verdad. Todos los que son de la verdad me escuchan.
+
+@1ba5f78e
+\C[6]Por favor, maestra, ¡qué lista de nombres tan larga! Me voy a dormir.
+
+@5dcd65fe
+\C[6]que fue hijo de Máhat, que fue hijo de Matatías, que fue hijo de Semeí, que fue hijo de Josec, que fue hijo de Joiadá, que fue hijo de Johanán, que fue hijo de Resá, || \C[6]que fue hijo de Zorobabel, que fue hijo de Salatiel, que fue hijo de Nerí, que fue hijo de Melquí, que fue hijo de Adí, que fue hijo de Cosam, || \C[6]que fue hijo de Elmadam, que fue hijo de Er, que fue hijo de Jesús, que fue hijo de Eliézer, que fue hijo de Jorim, que fue hijo de Matat, || \C[6]que fue hijo de Leví, que fue hijo de Simeón, que fue hijo de Judá, que fue hijo de José, que fue hijo de Jonam, que fue hijo de Eliaquim, || \C[6]que fue hijo de Meleá, que fue hijo de Mená, que fue hijo de Matatá, que fue hijo de Natán, que fue hijo de David, que fue hijo de Jesé,
+
+@9d94d8e1
+\C[6]que fue hijo de Obed, que fue hijo de Booz, que fue hijo de Sélah, que fue hijo de Nahasón, || \C[6]que fue hijo de Aminadab, que fue hijo de Admín, que fue hijo de Arní, que fue hijo de Hesrón,
+
+@1adf29bf
+\C[6]que fue hijo de Fares, que fue hijo de Judá, que fue hijo de Jacob, que fue hijo de Isaac, || \C[6]que fue hijo de Abraham, que fue hijo de Térah, que fue hijo de Nahor, que fue hijo de Serug,
+
+@1b2c50e6
+\C[6]que fue hijo de Ragau, que fue hijo de Péleg, que fue hijo de Éber, que fue hijo de Sélah, || \C[6]que fue hijo de Cainán, que fue hijo de Arfaxad, que fue hijo de Sem, que fue hijo de Noé,
+
+@c0758ed0
+\C[6]que fue hijo de Lámec, que fue hijo de Matusalén, que fue hijo de Henoc, que fue hijo de Jéred, que fue hijo de Mahalaleel, || \C[6]que fue hijo de Cainán, que fue hijo de Enós, que fue hijo de Set, que fue hijo de Adán, que fue hijo de Dios. || \C[6]¿Cómo se llamaban los hijos de Noé, Abraham y David que aparecen en esta lista?
+
+@choice:Sem (hijo de Noé) / Isaac (hijo de Abraham) / Natan (hijo de David)
+Sem (hijo de Noé) / Isaac (hijo de Abraham) / Natán (hijo de David)
+
+@647e0d96
+\C[6]La clase se está terminando. A ver si puntuáis bien en las 5 preguntas.
+
+@d04206c8
+\C[6]¡Muy bien! Vas bien, \N[23].
+
+@759aab9e
+\C[6]¡Muy bien! Sigue así, \N[23].
+
+@45f11537
+\C[6]Pregunta 5: Jesús libera del espíritu impuro a un hombre en Gerasa. ¿Cómo se llama el espíritu?
+
+@choice:Los que me sigan, seran felices para siempre.
+Los que me sigan serán felices para siempre.
+
+@choice:Este es mi siervo, a quien he escogido; i amado, en quien me deleito.
+Este es mi siervo, a quien he escogido; mi amado, en quien me deleito.
+
+@choice:El que no está conmigo, está contra mí;o y el que conmigo no recoge, desparrama.
+El que no está conmigo, está contra mí; y el que conmigo no recoge, desparrama.
+
+@choice:a una semilla de mostaza.
+A una semilla de mostaza.
+
+@choice:a un tesoro escondido.
+A un tesoro escondido.
+
+@choice:a una perla de gran valor.
+A una perla de gran valor.
+
+@choice:todas las anteriores.
+Todas las anteriores.
+
+@choice:Belzebul.
+Beelzebú.
+
+@3e109d22
+\C[6]Ya veis que Jesús se enfrentaba a todo tipo de problemas. Él no fue querido en su propia tierra, pero siempre perdonaba y amaba a todos. Nos vemos.
+
+@f41ef536
+\C[6]Rodrigo, tengo una idea. No se lo digas a nadie. Podemos ir a la casa vieja que está justo delante de la escuela. Allí podemos hacer algún destrozo. ¿Te animas?
+
+@8481cf9b
+\C[6]Pregunta 3: Cuando Jesús predica en su tierra natal, ¿qué ocurre?
+
+@97cb5a34
+\C[6]Pregunta 5: ¿Por qué Herodes decide decapitar a Juan el Bautista?
+
+@choice:Vengarse sólo en caso de pecar contra el Espíritu Santo
+Vengarse solo en caso de pecar contra el Espíritu Santo
+
+@535ecf56
+\C[6]Ayer escuchamos el sermón de las bienaventuranzas, vimos algunos milagros y aprendimos sobre la muerte de Juan el Bautista. ¿Preparados para aprender más de Jesús?
+
+@ae34f3a7
+\C[6]Pregunta 1: Jesús se transfigura (cambia de aspecto y sus ropas se vuelven blancas y brillantes). ¿Qué dos personas del pasado hablaban con Jesús?
+
+@8adddcef
+\C[6]Pregunta 2: Unos fariseos llevaron a Jesús una mujer adúltera para matarla a pedradas. ¿Qué hizo Jesús?
+
+@8ad639af
+\C[6]Pregunta 5: Jesús envía a 72 discípulos a evangelizar. ¿Qué les dice?
+
+@385f9571
+\C[6]Ya veis que Jesús se enfrentaba a todo tipo de problemas. Él no fue querido en su propia tierra, pero siempre perdonaba y amaba a todos. Es la hora de comer. ¡Buen provecho!
+
+@choice:Sefora y Ramsés
+Séfora y Ramsés
+
+@choice:Moisès y Elías
+Moisés y Elías
+
+@choice:Dijo a la adúltera: “ Vete y no vuelvas a pecar”
+Dijo a la adúltera: “Vete y no vuelvas a pecar”.
+
+@choice:Sólo llevéis bolsa, alforja y calzado.
+Llevad solo bolsa, alforja y calzado.
+
+@9db124ba
+\C[6]Jesús hacía amigos, y también enemigos, allí donde estaba. Es decisión vuestra si queréis tener amistad con él. Ya podéis ir a casa.
+
+@choice:Quién esté libre de pecado que tire la primera piedra.
+Quien esté libre de pecado, que tire la primera piedra.
+
+@choice:Porqué era cobrador de impuestos, y Jesús lo sabe.
+Porque era cobrador de impuestos, y Jesús lo sabía.
+
+@choice:Porqué el fariseo había sido duro con él.
+Porque el fariseo había sido duro con él.
+
+@choice:Porqué se golpeaba el pecho y decía: ‘¡Oh Dios, ten compasión de míl que soy pecador!’.
+Porque se golpeaba el pecho y decía: ‘¡Oh Dios, ten compasión de mí, que soy pecador!’.
+
+@choice:Porqué Dios prefiere perdonar al publicano que al fariseo.
+Porque Dios prefiere perdonar al publicano antes que al fariseo.
+
+@choice:Le contó a él y a la gente que escuchaba, la parábola de los talentos.
+Les contó a él y a la gente que escuchaba la parábola de los talentos.
+
+@c486f40d
+\C[6]Pregunta 4: Cuando Jesús resucitado se aparece a los once discípulos, ¿qué les dice?
+
+@27c045e0
+\C[6]Ya tienes tu nota final del juego. Haz una captura de pantalla y compártela con quien tú quieras (redes sociales, profesor, sacerdote...).
+
+@4bcc770a
+\C[6]Se han terminado las clases de religión. ¡Qué pena! Espero que hayáis conocido el amor que Jesús siente por cada uno de vosotros. Os echaré de menos. ¡Hasta pronto!
+
+# ===== Map069
+
+@3fabc194
+\C[6]Si empiezas la partida en la sesión 2, tu nota inicial será de 10 puntos. Si quieres empezar con la nota que tenías, vuelve atrás y continúa la partida que tenías guardada.
+
+@49903d10
+\C[6]Si empiezas la partida en la sesión 3, tu nota inicial será de 10 puntos. Si quieres empezar con la nota que tenías, vuelve atrás y continúa la partida que tenías guardada.
+
+@84ed6f4c
+\C[6]Si empiezas la partida en la sesión 4, tu nota inicial será de 10 puntos. Si quieres empezar con la nota que tenías, vuelve atrás y continúa la partida que tenías guardada.
+
+@4fd0a625
+\C[6]Si empiezas la partida en la sesión 5, tu nota inicial será de 10 puntos. Si quieres empezar con la nota que tenías, vuelve atrás y continúa la partida que tenías guardada.
+
+@1400b59f
+\C[6]Si empiezas la partida en la sesión 6, tu nota inicial será de 10 puntos. Si quieres empezar con la nota que tenías, vuelve atrás y continúa la partida que tenías guardada.
+
+@2306610c
+\C[6]Si empiezas la partida en la sesión 7, tu nota inicial será de 10 puntos. Si quieres empezar con la nota que tenías, vuelve atrás y continúa la partida que tenías guardada.
+
+@24774c03
+\C[6]¿Por qué sesión quieres empezar, entonces?
+
+@choice:Sesión 2: (1r año vida pública) Bautismo, Tentaciones, 1r milagro, discípulos
+Sesión 2: (1.er año de vida pública) Bautismo, tentaciones, primer milagro, discípulos
+
+# ===== Map070
+
+@4a598c83
+Vosotros sois la luz de este mundo. Una ciudad situada en lo alto de un monte no puede ocultarse; || y una lámpara no se enciende para taparla con alguna vasija, sino que se la pone en alto para que alumbre a todos los que están en la casa.
+
+@choice:\C[18]Ilumina a todas las lámparas. Tienes 25 segundos.
+\C[18]Enciende todas las lámparas. Tienes 25 segundos.
+
+@619a12f5
+\C[6]Te han pisoteado. Parece que no has entendido lo de la sal. Jesús se refería a que no nos dejemos llevar por la gente mala.
+
+@6362722d
+Habéis oído que a vuestros antepasados se les dijo: ‘No mates, pues el que mata será condenado.’ || Pero yo os digo que todo el que se enoje con su hermano será condenado; el que insulte a su hermano será juzgado por la Junta Suprema, || y el que injurie gravemente a su hermano se hará merecedor del fuego del infierno.
+
+@c8f25c75
+Así que, si al llevar tu ofrenda al altar te acuerdas de que tu hermano tiene algo contra ti, || deja tu ofrenda allí mismo delante del altar y ve primero a ponerte en paz con tu hermano. Entonces podrás volver al altar y presentar tu ofrenda.
+
+@97f6f74b
+Amarás a Dios sobre todas las cosas.
+
+@7f70f69b
+Por eso, el que quebrante uno de los mandamientos de la ley, aunque sea el más pequeño, y no enseñe a la gente a obedecerlos, será considerado el más pequeño en el reino de los cielos.
+
+@e2a92707
+Pero el que los obedezca y enseñe a otros a hacer lo mismo, será considerado grande en el reino de los cielos.
+
+@37a4e7a3
+\C[6]Yo quiero ser considerada grande en el reino de los cielos. Por eso os propongo un reto para enseñaros los 10 mandamientos.
+
+@05931865
+Hermano mío... perdóname.
+
+@f82b0eaa
+Si alguien quiere llevarte a juicio, procura ponerte de acuerdo con él mientras aún estés a tiempo, para que no te entregue al juez; || porque si no, el juez te entregará a los guardias y te meterán en la cárcel. Te aseguro que no saldrás de allí hasta que pagues el último céntimo.
+
+@0ff27b47
+Por tanto, si tu ojo derecho te hace caer en pecado, sácalo y échalo lejos de ti; || mejor es que pierdas una sola parte del cuerpo y no que todo tu cuerpo sea arrojado al infierno.
+
+@3114125e
+\C[6]Has mirado con codicia a una mujer. Has caído en la tentación... Este no es el camino del Señor.
+
+@79bec4eb
+Has cometido adulterio. Jesús dice que quien se casa con una persona separada comete adulterio. Paga 20 denarios por no comprender la Palabra de Dios.
+
+@2f917650
+Mirad qué bueno soy. Le voy a dar dinero a esta mujer que lo necesita.
+
+@3cc01789
+También habéis oído que antes se dijo: ‘Ama a tu prójimo y odia a tu enemigo.’ Pero yo os digo: Amad a vuestros enemigos y orad por los que os persiguen. || Así seréis hijos de vuestro Padre que está en el cielo, pues él hace que su sol salga sobre malos y buenos, y envía la lluvia sobre justos e injustos. || Porque si amáis solamente a quienes os aman, ¿qué recompensa tendréis? ¡Hasta los que cobran impuestos para Roma se portan así!
+
+@de8221e2
+Y si saludáis solamente a vuestros hermanos, ¿qué hacéis de extraordinario? ¡Hasta los paganos se portan así! || Vosotros, pues, sed perfectos, como vuestro Padre que está en el cielo es perfecto.
+
+@b0b7e366
+Perdonad, hermanos... Jesús me ha hecho entender que la violencia no es la opción correcta.
+
+@a734e84b
+Jesús quiere que seamos perfectos y que demos cosas buenas a los que nos ofenden... No sé si estoy a la altura.
+
+@8325fe09
+Creo que no estoy actuando como quiere Jesús. La verdad es que cada vez que hago daño a alguien, pierdo la paz en mi corazón...
+
+@c4f19fe0
+Cuando oréis, no seáis como los hipócritas, a quienes les gusta orar de pie en las sinagogas y en las esquinas de las plazas, para que la gente los vea.
+
+@e2d7c228
+\C[6]No caigas en la tentación del dinero. Si el diablo te toca, habrás perdido.
+
+@943d113d
+Yo soy el camino de la felicidad y el amor. Has elegido bien. Ahora ve y pasa a la siguiente lección de mi Hijo. || Ten cuidado con la tentación del dinero.
+
+@a83c09c9
+Has caído en la tentación del dinero. Has perdido.
+
+@4a008aad
+\C[18]Recoge la fruta que Dios Padre da a los pájaros para cuidarlos. Pero ten cuidado, que no te coman los búhos.
+
+@3e87d6ed
+No estéis, pues, preocupados y preguntándoos: ‘¿Qué vamos a comer?’ o ‘¿Qué vamos a beber?’ o ‘¿Con qué nos vamos a vestir?’
+
+@011e0628
+Los que no conocen a Dios se preocupan por todas esas cosas, pero vosotros tenéis un Padre celestial que ya sabe que las necesitáis.
+
+@e23a258e
+No juzguéis a nadie, para que Dios no os juzgue a vosotros. No condenéis a nadie y Dios no os condenará. Perdonad y Dios os perdonará. || Dad a otros y Dios os dará a vosotros: llenará vuestra bolsa con una medida buena, apretada, sacudida y repleta. || Dios os medirá con la misma medida con que vosotros midáis a los demás.
+
+@66d254d6
+Pues Dios os juzgará de la misma manera que vosotros juzguéis a los demás; y os medirá con la misma medida con que midáis a los demás.
+
+@e2d39db7
+¿Acaso puede un ciego servir de guía a otro ciego? ¿No caerán los dos en algún hoyo?
+
+@a37b3f9a
+El discípulo no es más que su maestro: solo cuando termine su aprendizaje llegará a ser como su maestro.
+
+@dcbcd9ab
+Hermana, ¿has visto la paja que tienes en el ojo? Déjame que te la saque.
+
+@117bbf01
+Mamá, dame un trozo de pan, por favor.
+
+@462b6e9c
+Claro, hijo.
+
+@3d6086da
+¡Hola, mamá!
+
+@11c69a0b
+Entrad por la puerta estrecha. || Porque la puerta y el camino que conducen a la perdición son anchos y espaciosos, y muchos entran por ellos; || pero la puerta y el camino que conducen a la vida son estrechos y difíciles, y pocos los encuentran.
+
+# ===== Map071
+
+@5502be1d
+Vámonos hacia el norte, amigos míos.
+
+# ===== Map073
+
+@de9f962b
+Me has curado. ¡Gracias, Jesús!
+
+@a556ebc3
+Ahora ve, y no hables públicamente de mí.
+
+@f1149957
+\C[6]Jesús, seguido por mucha gente de Galilea, se fue con sus discípulos a la orilla del lago. || \C[6]Al oír hablar de las grandes cosas que hacía, acudieron también a verle muchos de Judea, de Jerusalén, de Idumea, || \C[6]del lado oriental del Jordán y de la región de Tiro y Sidón. || \C[6]Por eso, Jesús encargó a sus discípulos que le tuvieran preparada una barca, para evitar que la multitud le apretujara. || \C[6]Porque había sanado a tantos, que todos los enfermos se echaban sobre él para tocarle.
+
+@a54b5424
+\C[18]Objetivo: llega a la barca antes de que los discípulos se vayan sin ti. Ten cuidado con la multitud: te quieren mucho.
+
+# ===== Map074
+
+@14675a2e
+Santiago y tu hermano Juan, hijos de Zebedeo, a los que os llamo Boanerges (es decir, “Hijos del Trueno”).
+
+@dc11010c
+Tomás, Santiago hijo de Alfeo, Tadeo, Simón el cananeo y Judas Iscariote.
+
+# ===== Map075
+
+@523da5fa
+Maestro, sería bueno salir. Esta casa está llena. Necesitas descansar.
+
+@45337d50
+Os aseguro que Dios perdonará a los hombres todos los pecados y todo lo malo que digan;
+
+@0d22555c
+pero el que ofenda con sus palabras al Espíritu Santo no tendrá perdón, sino que será culpable para siempre.
+
+@89e67da2
+\C[6]Esto lo dijo Jesús porque afirmaban que tenía un espíritu impuro. || \C[6]Entre tanto, llegaron la madre y los hermanos de Jesús, pero se quedaron fuera y mandaron llamarle. La gente que estaba sentada alrededor de Jesús le avisó:
+
+@699d7fdb
+\C[6]Recorría Jesús toda Galilea enseñando en la sinagoga de cada lugar. || \C[6]Anunciaba la buena noticia del reino y curaba a la gente de toda clase de enfermedades y dolencias. Con ello, la fama de Jesús se extendió por toda la región de Siria; || \C[6]así que le traían a cuantos sufrían de diferentes males, enfermedades y dolores, y a los endemoniados, a los epilépticos y a los paralíticos. Y Jesús los curaba.
+
+# ===== Map077
+
+@e91a263c
+Dichosos vosotros, cuando la gente os insulte y os maltrate, y cuando por causa mía digan contra vosotros toda clase de mentiras.
+
+@38fc3948
+¡Alegraos, estad contentos, porque en el cielo tenéis preparada una gran recompensa! Así persiguieron también a los profetas que vivieron antes que vosotros.
+
+@1ce816a3
+¿Por qué no juzgas por ti misma lo que es justo? || Si alguien te demanda ante las autoridades, procura llegar a un acuerdo con él mientras aún estés a tiempo, para que no te lleve ante el juez;
+
+@200b3fff
+porque si no, el juez te entregará a los guardias y los guardias te meterán en la cárcel. Te digo que no saldrás de allí hasta que pagues el último céntimo.
+
+@a7632401
+\C[6]Entre los que están escuchando a Jesús hay un hombre compungido que está ayunando.
+
+@f83cc722
+\C[6]Jesús aún no ha terminado el sermón de las bienaventuranzas.
+
+@64bc2de0
+A vosotros, amigos míos, os digo que no debéis tener miedo a quienes pueden matar el cuerpo, pero después no pueden hacer más.
+
+@0142c3c9
+Os voy a decir a quién debéis tener miedo: tened miedo a aquel que, además de quitar la vida, tiene poder para arrojar en el infierno. Sí, tenedle miedo a él.
+
+@5f83e520
+Estoy de tu parte, Jesús. Creo en todo lo que nos has enseñado en este sermón.
+
+@35719f08
+Os digo que si alguien se declara a favor mío delante de los hombres, también el Hijo del hombre se declarará a favor suyo delante de los ángeles de Dios;
+
+@31b5ff80
+Cuando os lleven a las sinagogas o ante los jueces y las autoridades, no os preocupéis por cómo tenéis que defenderos o qué tenéis que decir;
+
+@560c1b3c
+porque en el momento en que hayáis de hablar, el Espíritu Santo os enseñará lo que habéis de decir.
+
+@8c8204ed
+Estad preparados y mantened vuestras lámparas encendidas. || Sed como criados que esperan que su amo regrese de una boda, para abrirle la puerta tan pronto como llegue y llame.
+
+@765ebf72
+Dichosos ellos, si los encuentra despiertos aunque llegue a medianoche o de madrugada.
+
+@e4d5fd8c
+Y pensad que si el dueño de la casa supiera a qué hora va a llegar el ladrón, no dejaría que se la abrieran para robarle. || Estad también vosotros preparados, porque el Hijo del hombre vendrá cuando menos lo esperéis.
+
+@f26a722f
+¿Quién es el mayordomo fiel y atento, a quien su amo deja al cargo de la servidumbre para repartirles la comida a su debido tiempo?
+
+@53de48f9
+¡Dichoso el criado a quien su amo, al llegar, encuentra cumpliendo con su deber! De verdad os digo que el amo le pondrá al cargo de todos sus bienes.
+
+@b8236a2f
+Pero si ese criado, pensando que su amo va a tardar en volver, comienza a maltratar a los demás criados y a las criadas, y se pone a comer, beber y emborracharse, || el día que menos lo espera y a una hora que no sabe llegará su amo y lo castigará.
+
+@e7c75428
+Cuando veis que las nubes aparecen por occidente, decís que va a llover, y así sucede. || Y cuando el viento sopla del sur, decís que va a hacer calor, y lo hace. ¡Hipócritas!

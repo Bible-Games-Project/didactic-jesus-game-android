@@ -1,0 +1,287 @@
+# Revisión del español, lote 8: Map154-187 (Betania, parábolas, la Pasión y la Resurrección, el grupo de jóvenes)
+# Las citas bíblicas se mantienen palabra por palabra; solo se corrigen erratas, signos y cortes entre cajas.
+
+@speaker:Caifàs
+Caifás
+
+@speaker:Cleofàs
+Cleofás
+
+@speaker:Maria Magdalena
+María Magdalena
+
+@speaker:Maria, su madre
+María, su madre
+
+@speaker:Malechor
+Malhechor
+
+@3a11cba6
+No estoy haciendo nada, solo observo...
+
+@6d579c54
+Nadie ha subido al cielo sino el que bajó del cielo, el Hijo del hombre.
+
+@bd13413d
+Y así como Moisés levantó la serpiente en el desierto, así también el Hijo del hombre ha de ser levantado, para que todo el que cree en él tenga vida eterna.
+
+@524df2a8
+\C[6]Muchos judíos, al enterarse de que Jesús estaba en Betania, fueron allá, no solo por Jesús, sino también por ver a Lázaro, a quien Jesús había resucitado.
+
+@4e3eb119
+Id a la ciudad. Allí encontraréis a un hombre que lleva un cántaro de agua; seguidle, || y al amo de la casa donde entre le decís: ‘El Maestro pregunta: ¿Cuál es la sala donde he de comer con mis discípulos la cena de Pascua?’
+
+@2e07d6da
+Él os mostrará en el piso alto una habitación grande, dispuesta y arreglada. Preparad allí la cena para nosotros.
+
+@0260cb40
+\C[18]Dirígete al oeste de la ciudad alta de Jerusalén. Busca a un señor que está delante de una casa, junto a un cántaro.
+
+@914e85e2
+Porque el que pide, recibe; el que busca, encuentra; y al que llama a la puerta, se le abre.
+
+@0cca5ad6
+\I[81]No te ha robado: tienes un cinturón protector.
+
+@b5c655f1
+Moisés os dio ese mandato por lo tercos que sois. Pero en el principio de la creación, Dios los creó hombre y mujer.
+
+@6b62661a
+Por eso, el hombre dejará a su padre y a su madre para unirse a su esposa, y los dos serán como una sola persona. Así que ya no son dos, sino uno solo. || De modo que el hombre no debe separar lo que Dios ha unido.
+
+@choice:\C[18]dirígete a Jericó.
+\C[18]Dirígete a Jericó.
+
+@d99ddc96
+Dejad que los niños vengan a mí, y no se lo estorbéis; porque de ellos es el Reino de Dios.
+
+@fde9c8a7
+¿Por qué me dices bueno? Ninguno hay bueno, sino solo uno, Dios.
+
+@c4d1cfa9
+que no reciba cien tantos ahora en este tiempo, casas, y hermanos, y hermanas, y madres, e hijos, y heredades, con persecuciones; || y en el siglo venidero, la vida eterna.
+
+@315079f5
+x0:\I[7]No tiene ningún efecto, pero está buenísimo.
+
+@7fc35094
+x0:\I[7]No tiene ningún efecto, pero está riquísimo.
+
+@b6cdfc2d
+¡Hola! Me llamo Joan Sabé y soy el creador de "Bible Games Project". Encantado de conocerte, y muchas gracias por jugar al primer juego cristiano que he creado.
+
+@98f6c0bb
+Di conmigo: "Jesús, te pedimos que este no sea un juego cualquiera, sino que nos acerque más a Ti. Ayúdanos a conocerte, a amarte y a seguirte. || Te lo pedimos en tu nombre, amén."
+
+@d430f3d9
+Facilítame tu correo y te avisaré cuando cree nuevos videojuegos. No haré "spam". Hazlo a través de la web: "www.biblegamesproject.com". || ¿Quieres hacerlo ahora?
+
+@3bf9709c
+Para crear este videojuego he invertido más de 700 € y le he dedicado más de 600 horas. || El dinero me puede ayudar a comprar "assets" (música, personajes, programas, personal...). Ya he empezado a trabajar en el siguiente videojuego. ¡No te lo pierdas! || Se agradece cualquier aportación. Gracias por adelantado. || Lo puedes hacer a través de dos plataformas (en las dos, los donativos pueden ser periódicos o esporádicos, tú eliges):
+
+@cf59419a
+¿Quieres saber gracias a quién he hecho el videojuego? Ante todo, doy gracias a Dios por amarme tanto. Sin Él, nada habría hecho, y nada de lo que he hecho tendría sentido. || En segundo lugar, doy gracias a mi mujer y a mis hijos, por su apoyo y por todo el tiempo que me han permitido dedicar al juego (más de 600 horas). || Gracias a la alumna M.O., que en las clases de religión me dio la idea de hacer un videojuego cristiano. Te lo agradezco muchísimo. || Gracias al resto de mi familia, a mis amigos y a mis alumnos. Todos ellos me han hecho ser quien soy ahora. Sin ellos, nada sería lo mismo. || Gracias a las personas que me han apoyado económicamente: "Yorse y Diamond Kelley". Sobre todo, gracias por creer en mí y en este proyecto. Me habéis ayudado a soñar. || Finalmente, quiero dar las gracias a quienes han hecho posible la traducción de la Biblia:
+
+@d8908f6b
+Pues a esta mujer, que es descendiente de Abraham y que Satanás tenía atada con esa enfermedad desde hace dieciocho años, || ¿acaso no se la debía desatar aunque fuera en sábado?
+
+@57034cf2
+Es como una semilla de mostaza que un hombre siembra en su campo...
+
+@1d38999f
+...y que crece hasta llegar a ser como un árbol tan grande que las aves anidan entre sus ramas.
+
+@50e683a1
+Es como la levadura que una mujer mezcla con tres medidas de harina...
+
+@6cc267dd
+...para que toda la masa fermente.
+
+@83021d69
+\C[6]Perfecto. Esta es la casa del fariseo. Ahora ve a sentarte a su mesa.
+
+@5fa3f141
+No sea que llegue otro invitado más importante que tú...
+
+@2292b817
+...y el que os invitó a los dos venga a decirte:
+
+@ab33aa44
+Al contrario, cuando te inviten, siéntate en el último lugar...
+
+@3d75e9cd
+...para que cuando venga el que te invitó te diga:
+
+@5c4a7f02
+\C[18]Invita al menos a 3 personas.
+
+@a25184a4
+\C[6]Ten cuidado con el aire que corre: es corrosivo.
+
+@f09c1647
+\C[6]Pero Caifás no habló así por su propia cuenta, sino que, como era sumo sacerdote aquel año, dijo proféticamente que Jesús había de morir por la nación judía, || \C[6]y no solo por esta nación, sino también para reunir a todos los hijos de Dios que se hallaban dispersos.
+
+@8dabacd9
+\C[6]Desde aquel día, las autoridades judías tomaron la decisión de matar a Jesús.
+
+@9f1bcc1e
+\C[6]Los jefes de los sacerdotes y toda la Junta Suprema andaban buscando alguna prueba falsa para condenar a muerte a Jesús, || \C[6]pero no la encontraban, a pesar de los muchos falsos testigos que se presentaron para acusarle. Por fin se presentaron dos que afirmaron:
+
+@01ee74f1
+\C[6]En aquel mismo momento cantó un gallo, y Pedro se acordó de que Jesús le había dicho: ‘Antes que cante el gallo me negarás tres veces.’ Y salió Pedro de allí y lloró.
+
+@2e18a99f
+\C[6]Judas, el que había traicionado a Jesús, al ver que le habían condenado, || \C[6]tuvo remordimientos y devolvió las treinta monedas de plata a los jefes de los sacerdotes y a los ancianos, diciéndoles:
+
+@ec2afc15
+\C[18]Acompaña a Jesús a la Fortaleza Antonia, en el este de la Ciudad Nueva (al norte de Jerusalén). ¿De acuerdo?
+
+@ca08df4c
+\C[6]Así que tomaron el acuerdo de comprar con él un terreno llamado “Campo del Alfarero”, y destinarlo a cementerio para extranjeros. || \C[6]Por eso, aquel terreno se sigue llamando hasta el día de hoy “Campo de Sangre”.
+
+@6dc56c5e
+\C[6]Así se cumplió lo que había dicho el profeta Jeremías:
+
+@3a8213bd
+\C[6]“Tomaron las treinta monedas de plata, el precio que los israelitas le habían puesto, y con ellas compraron el campo del alfarero, tal como me lo ordenó el Señor.”
+
+@a4be9166
+x0:\I[5]Necesitas un sacaleches para conseguir leche.
+
+@69c53053
+El precio es de 35 denarios por noche. ¿Quieres alojarte?
+
+@1483ef22
+\C[6]Cuando ya se acercaba el tiempo en que Jesús había de subir al cielo, emprendió con valor su viaje a Jerusalén.
+
+@df6f4f2b
+\C[6]Envió por delante mensajeros que fueron a una aldea de Samaria para prepararle alojamiento; || \C[6]pero los samaritanos no quisieron recibirle, porque se daban cuenta de que se dirigía a Jerusalén. || \C[6]Cuando Santiago y Juan vieron esto, le dijeron:
+
+@f7a9d085
+Os digo que este cobrador de impuestos volvió a su casa perdonado por Dios; pero no el fariseo.
+
+@36dacae6
+¡Oh Dios, ten compasión de mí, que soy pecador!
+
+@8f52677a
+Como veis, ahora vamos a Jerusalén, donde el Hijo del hombre será entregado a los jefes de los sacerdotes y a los maestros de la ley, || que lo condenarán a muerte y lo entregarán a los extranjeros.
+
+@7d5b4cb2
+Se burlarán de él, le escupirán, le golpearán y lo matarán; pero tres días después resucitará.
+
+@94aaac7a
+Sabéis que entre los paganos hay jefes que creen tener el derecho de gobernar con tiranía a sus súbditos, || y sobre estos descargan los grandes el peso de su autoridad.
+
+@9439f6b4
+El que quiera ser grande entre vosotros, que sirva a los demás; y el que entre vosotros quiera ser el primero, que sea esclavo de todos.
+
+@b8280b81
+x0:\I[5]Necesitas una red para pescar.
+
+@8e5a0f97
+Tú eres un mal administrador, y por tus propias palabras te juzgo.
+
+@e3cfcb85
+Puesto que sabías que yo soy un hombre duro, que recojo lo que no puse y cosecho donde no sembré, || ¿por qué no llevaste mi dinero al banco para, a mi regreso, devolvérmelo junto con los intereses?
+
+@340e1df9
+El dueño salió de nuevo hacia el mediodía, y otra vez a las tres de la tarde, e hizo lo mismo. || Alrededor de las cinco de la tarde volvió a la plaza y encontró a otros desocupados.
+
+@8419deda
+\C[6]Un fariseo invitó a Jesús a comer, y Jesús fue a su casa. || \C[6]Dirígete a Betania y entra en la casa de Simón, el fariseo. ¿De acuerdo?
+
+@b9bdf64a
+\C[6]Estaba sentado a la mesa, cuando una mujer de mala fama que vivía en el mismo pueblo y que supo que Jesús había ido a comer a casa del fariseo...
+
+@0a240722
+\C[6]...llegó con un frasco de alabastro lleno de perfume.
+
+@e0bfae21
+Si este hombre fuera verdaderamente un profeta, se daría cuenta de quién y qué clase de mujer es esta pecadora que le está tocando.
+
+@aacf9697
+Dos hombres debían dinero a un prestamista. Uno le debía quinientos denarios, y el otro, cincuenta; pero, como no le podían pagar, el prestamista perdonó la deuda a los dos.
+
+@e3ddb83e
+x0:\I[5]Necesitas una hoz para cosechar hortalizas.
+
+@d6a98a0e
+\C[18]Dirígete a Betania, a casa de Marta, María y Lázaro. ¿De acuerdo?
+
+@d4716323
+\C[6]Ocho días después se hallaban los discípulos reunidos de nuevo en una casa, y esta vez también estaba Tomás. || \C[6]Tenían las puertas cerradas, pero Jesús entró, y poniéndose en medio de ellos los saludó diciendo:
+
+@7ac2fb1f
+\C[18]Dirígete a Cafarnaún. Ve al lago a pescar.
+
+@5a5f3834
+\C[6]Al oír esto, Pilato preguntó si Jesús era de Galilea. || \C[6]Y al saber que, en efecto, lo era, lo envió a Herodes, el gobernador de Galilea, que por aquellos días se encontraba en Jerusalén.
+
+@0e1c4123
+\C[18]Lleva a Jesús ante Herodes (se encuentra en su palacio, al noroeste de la Ciudad Alta de Jerusalén). ¿Entendido?
+
+@2f7cd623
+\C[6]Pilato, entonces, ordenó que azotaran a Jesús. \C[18]Lleva a Jesús a tu derecha: allí encontrarás el sitio donde atarlo (un poste de madera).
+
+@d4a2c46a
+\C[6]Cuando llevaban a crucificar a Jesús, echaron mano de un hombre de Cirene llamado Simón, que venía del campo, || \C[6]y le hicieron cargar con la cruz y llevarla detrás de Jesús.
+
+@f90098d4
+\C[6]También llevaban a dos malhechores, para matarlos junto con Jesús. || \C[6]Cuando llegaron al sitio llamado de la Calavera, crucificaron a Jesús y a los dos malhechores, uno a su derecha y otro a su izquierda.
+
+@974a2965
+Padre, perdónalos, porque no saben lo que hacen.
+
+@c486917f
+Tengo sed.
+
+@626e85e0
+\C[6]Por eso pidieron a Pilato que ordenara quebrar las piernas a los crucificados y quitar de allí los cuerpos.
+
+@69688def
+\C[6]Fueron entonces los soldados y quebraron las piernas primero a uno y luego al otro de los crucificados junto a Jesús. || \C[6]Pero al acercarse a Jesús vieron que ya había muerto. Por eso no le quebraron las piernas.
+
+@0d786146
+\C[6]María Magdalena y María la madre de José miraban dónde lo ponían.
+
+@3802f158
+\C[6]Esto es el Sheol, donde se encuentran las almas que aún no han ido al cielo. Lleva al cielo tantas almas como puedas.
+
+@5ddfd7cc
+Decid que durante la noche, mientras dormíais, los discípulos de Jesús vinieron y robaron el cuerpo. Y si el gobernador se entera de esto, nosotros le convenceremos.
+
+@2821d38a
+\C[6]María se quedó fuera, junto al sepulcro, llorando.
+
+@27fd874c
+\C[6]Y llorando como estaba, se agachó a mirar dentro y vio dos ángeles vestidos de blanco, || \C[6]sentados donde había estado el cuerpo de Jesús, uno a la cabecera y el otro a los pies. Los ángeles le preguntaron:
+
+@a664eab5
+Nosotros teníamos la esperanza de que él fuese el libertador de la nación de Israel, pero ya han pasado tres días desde entonces. || Sin embargo, algunas de las mujeres que están con nosotros nos han asustado, pues fueron de madrugada al sepulcro y no encontraron el cuerpo; || y volvieron a casa contando que unos ángeles se les habían aparecido y les habían dicho que Jesús está vivo. || Algunos de nuestros compañeros fueron después al sepulcro y lo encontraron todo como las mujeres habían dicho, pero no vieron a Jesús.
+
+@f5674c29
+\C[6]Luego se puso a explicarles todos los pasajes de las Escrituras que hablaban de él, || \C[6]comenzando por los libros de Moisés y siguiendo por todos los libros de los profetas.
+
+@00da7e6d
+Dios me ha dado toda autoridad en el cielo y en la tierra. Id, pues, y haced mis discípulos a todos los habitantes del mundo; || bautizadlos en el nombre del Padre, del Hijo y del Espíritu Santo, y enseñadles a cumplir todo lo que os he mandado. || Y sabed que yo estaré con vosotros todos los días, hasta el fin del mundo.
+
+@9cef2854
+\C[29]¡FELICIDADES! HAS LLEGADO AL FINAL DEL SEXTO CAPÍTULO DEL JUEGO.
+
+@dfdfc161
+\N[23], te invito ahora a reflexionar unos momentos sobre lo que hemos visto en esta sesión. Te invito a que anotes las siguientes preguntas en tu cuaderno:
+
+@70faa8d8
+\C[6]Aquí he encontrado un grupo de amigos donde no me siento juzgada por ser como soy.
+
+@b436d6bd
+\C[6]¡Te damos la bienvenida a Betania, el grupo de jóvenes de la iglesia! ¿Quieres apuntarte?
+
+@8948a824
+\C[6]Me encanta hablar de Jesús. Pronto daré una charla; si quieres, toma asiento.
+
+@9ebc03bd
+\C[6]¡Jesús es lo más! Creo que me leeré una de estas biblias.
+
+@26de69e7
+\C[6]¡Uau! ¡Cuánta gente! Se ve buen ambiente. ¿Dónde estará Anne?

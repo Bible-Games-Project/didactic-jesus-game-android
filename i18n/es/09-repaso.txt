@@ -1,0 +1,29 @@
+# Revisión del español, lote 9: retoques finales después de juntar los lotes 4-8
+# (textos compartidos entre mapas, opciones de sesión demasiado largas, opciones con espacio final)
+
+@75df7f1c
+¡Hola! Me llamo Joan Sabé y soy el creador de “Bible Games Project”. Encantado de conocerte, y muchas gracias por jugar al primer juego cristiano que he creado.
+
+@9e460c91
+Di conmigo: “Jesús, te pedimos que este no sea un juego cualquiera, sino que nos acerque más a Ti. Ayúdanos a conocerte, a amarte y a seguirte. || Te lo pedimos en tu nombre. Amén.”
+
+@9f330194
+Para crear este videojuego he invertido más de 700 € y le he dedicado más de 600 horas. || El dinero me puede ayudar a comprar recursos (música, personajes, programas, personal...). Ya he empezado a trabajar en el siguiente videojuego. ¡No te lo pierdas! || Se agradece cualquier aportación. Gracias por adelantado. || Lo puedes hacer a través de dos plataformas (en las dos, los donativos pueden ser periódicos o esporádicos; tú eliges):
+
+@choice:Sesión 4: (2o año vida pública) Jerusalén, 12 apóstoles, bienaventuranzas, milagros, instrucción, muerte Juan B.
+Sesión 4: (2.º año) Jerusalén, los Doce, bienaventuranzas, milagros, muerte de Juan Bautista
+
+@choice:Sesión 5: (3r año vida pública) sanaciones, Transfiguración, fiesta Tabernáculos, adúltera, parábolas, oración
+Sesión 5: (3.er año) curaciones, Transfiguración, Enramadas, la adúltera, parábolas, oración
+
+@choice:Sesión 6: Betania, Fiesta Dedicación Templo, sanaciones y parábolas, muerte Lázaro, Zaqueo y Bartimeo
+Sesión 6: Betania, fiesta de la Dedicación, curaciones, parábolas, Lázaro, Zaqueo y Bartimeo
+
+@choice:Por qué tenía miedo de que lo viesen con sus padres.
+Porque tenía miedo de que lo viesen con sus padres.
+
+@choice:No necesitan médico los que gozan de buena salud, sino los enfermos.
+No necesitan médico los que gozan de buena salud, sino los enfermos.
+
+@choice:Legión.
+Legión.

@@ -14,6 +14,8 @@ import { eventFiles, readData, writeData, lists, runs, runText, langOf, layout, 
 
 const [lang, file] = process.argv.slice(2);
 const text = new Map(), speaker = new Map(), choice = new Map();
+// Names and options are matched without surrounding spaces (some in the data end with one).
+const find = (map, s) => typeof s === "string" ? map.get(s) ?? map.get(s.trim()) : undefined;
 for (const block of fs.readFileSync(file, "utf8").split(/\n\s*\n/)) {
   const lines = block.split("\n").filter(l => l.trim() && !l.startsWith("#"));
   if (!lines.length) continue;
@@ -35,7 +37,7 @@ for (const f of eventFiles()) {
     for (const r of runs(list, lang).reverse()) {
       const key = idOf(runText(r.boxes));
       let params = r.params;
-      if (speaker.has(params[4])) params = [...params.slice(0, 4), speaker.get(params[4])];
+      if (find(speaker, params[4]) !== undefined) params = [...params.slice(0, 4), find(speaker, params[4])];
       let revised = text.get(key);
       if (revised === "=") revised = runText(r.boxes).replace(/ \|\| /g, " "); // same words, only laid out again
       if (revised === undefined && params === r.params) continue;
@@ -49,11 +51,11 @@ for (const f of eventFiles()) {
     const langs = langOf(list);
     list.forEach((c, i) => {
       if (langs[i] !== lang) return;
-      if (c.code === 102 && c.parameters[0].some(o => choice.has(o))) {
-        c.parameters[0] = c.parameters[0].map(o => choice.get(o) ?? o); changedChoices++; dirty = true;
+      if (c.code === 102 && c.parameters[0].some(o => find(choice, o) !== undefined)) {
+        c.parameters[0] = c.parameters[0].map(o => find(choice, o) ?? o); changedChoices++; dirty = true;
         for (const o of c.parameters[0]) if (width(o) > MAX_CHOICE) { console.error(`Choice too long at ${where}: ${o}`); problems++; }
       }
-      if (c.code === 402 && choice.has(c.parameters[1])) { c.parameters[1] = choice.get(c.parameters[1]); dirty = true; }
+      if (c.code === 402 && find(choice, c.parameters[1]) !== undefined) { c.parameters[1] = find(choice, c.parameters[1]); dirty = true; }
     });
     if (skeleton(list) !== before) { console.error(`Commands changed at ${where}! Not saving.`); process.exit(1); }
   }

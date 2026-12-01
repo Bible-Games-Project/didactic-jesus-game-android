@@ -1,0 +1,492 @@
+# Revisión del español, lote 7: Map078-153 (de Jairo y Naín a la Pasión): ortografía, ¡ ¿, tildes, frases cortadas entre cuadros y textos en inglés o catalán
+# Las citas bíblicas (Dios Habla Hoy) se mantienen; solo se corrigen erratas y dónde se corta el texto.
+
+@speaker:Hemorroisa
+Hemorroísa
+
+@speaker:\C[6]Conserge
+\C[6]Conserje
+
+@dd91f61f
+\C[6]Finalmente se marchó a Cafarnaúm y entró por la parte oeste de la población.
+
+@8e6b5537
+¿Qué haré? ¡No tengo dónde guardar mi cosecha!
+
+@2a94679a
+\C[6]Cuando Jesús regresó en la barca al otro lado del lago, se le reunió mucha gente, y él se quedó en la orilla. || \C[6]Llegó entonces uno de los jefes de la sinagoga, llamado Jairo, que al ver a Jesús se echó a sus pies suplicándole.
+
+@b8280b81
+x0:\I[5]Necesitas una red para pescar.
+
+@110773bd
+He sido yo, Jesús... Estaba enferma y quería sanarme.
+
+@4f862e5e
+\C[6]Todavía estaba hablando Jesús, cuando llegaron unos de casa del jefe de la sinagoga a decirle al padre de la niña: “Tu hija ha muerto. ¿Para qué molestar más al Maestro?”
+
+@e1f531b7
+\C[6]Entre la multitud había una mujer que desde hacía doce años estaba enferma, con hemorragias. || \C[6]Había sufrido mucho a manos de muchos médicos, y había gastado cuanto tenía sin que le hubiera servido de nada. Al contrario, iba de mal en peor. || \C[6]Esta mujer, al saber lo que se decía de Jesús, se le acercó por detrás, entre la gente, y le tocó la capa.
+
+@0cca5ad6
+\I[81]No te ha robado: tienes un cinturón protector.
+
+@c49ca3c0
+Si quieres pescar, necesitas el carné de conducir bote. Solo puedes conseguirlo en la ciudad de Genesaret.
+
+@126e7f08
+Talita, cum.
+
+@315079f5
+x0:\I[7]No tiene ningún efecto, pero está buenísimo.
+
+@2f7afb3d
+\C[29]¡FELICIDADES! HAS LLEGADO AL FINAL DEL PRIMER CAPÍTULO DEL JUEGO.
+
+@dfdfc161
+\N[23], ahora te invito a reflexionar unos momentos sobre lo que hemos visto en esta sesión. Anota en tu cuaderno las siguientes preguntas:
+
+@5b5650f6
+1. ¿Qué te ha hecho sentir la sesión de hoy? 2. De lo que has visto, ¿qué te cuesta creer y qué no? 3. ¿Crees que Jesús es Dios enviado por el Espíritu? 4. ¿Qué papel tiene Jesús en tu Navidad?
+
+@2a0ba4a9
+\C[29]¡FELICIDADES! HAS LLEGADO AL FINAL DEL TERCER CAPÍTULO DEL JUEGO.
+
+@cbe2130d
+1. ¿Qué te ha hecho sentir la sesión de hoy? 2. ¿Crees que Jesús hizo, y aún hace, milagros? 3. ¿Qué podrías hacer para dedicar tu tiempo a los demás? 4. ¿En qué situaciones haces cosas para aparentar?
+
+@827e16d6
+\C[29]¡FELICIDADES! HAS LLEGADO AL FINAL DEL CUARTO CAPÍTULO DEL JUEGO.
+
+@60758680
+1. ¿Qué te ha hecho sentir la sesión de hoy? 2. ¿Qué es lo que más te ha gustado del sermón de las bienaventuranzas? || 3. Como Juan el Bautista, ¿darías tú la vida por tus ideales? 4. ¿Crees que Jesús te puede dar la vida eterna?
+
+@7fa07ae3
+\C[6]A ver cómo actúa hoy Alex. Espero que poco a poco aprenda a amar como Jesús.
+
+@ed2ab9b9
+\C[6]Ayer el grupo de jóvenes cristianos fue especial. A ver qué tal me va hoy el día.
+
+@1b8b4b0c
+\C[6]Hola, ¿en qué puedo ayudarte?
+
+@a5cc7da5
+\C[6]Debes ir al primer piso; es la clase de la izquierda.
+
+@c3635280
+\C[6]Solo si estás enfermo. No valen las excusas.
+
+@1e2ec1e4
+\C[6]Más o menos... pero tengo un vacío en mi interior. No sé cómo llenarlo.
+
+@choice:\C[6]¿Donde está mi clase?
+\C[6]¿Dónde está mi clase?
+
+@2cde73c3
+\C[6]¡Qué emoción! Que te vayan bien las clases.
+
+@1f4393dd
+\C[6]Perdón... llego tarde.
+
+@738c5cf9
+\C[6]¡Hola, Anne! ¿Puedo sentarme contigo?
+
+@6a687c1e
+\C[6]Lo que hace Alex no está bien. Me recuerda a lo de la adúltera del Templo. ¿Qué haría Jesús?
+
+@fdb6bb81
+\C[6]¿Qué quieres, \N[23]?
+
+@dd5eed25
+\C[6]Te has colado en la fila. Esto no está bien, y alguien tiene que decírtelo.
+
+@d71e065a
+\C[29]¡FELICIDADES! HAS LLEGADO AL FINAL DEL QUINTO CAPÍTULO DEL JUEGO.
+
+@2d9d390b
+1. Imagínate que ves la Transfiguración. ¿Qué sentirías? 2. Jesús deja las 99 ovejas para buscarte. ¿Qué te parece? || 3. ¿Qué es lo que más te ha gustado de esta sesión? 4. ¿Le rezas a Jesús? ¿Crees que deberías hacerlo más?
+
+@7fc35094
+x0:\I[7]No tiene ningún efecto, pero está riquísimo.
+
+@a4be9166
+x0:\I[5]Necesitas un sacaleches para conseguir leche.
+
+@9f175f8e
+Cuando os persigan en una ciudad, huid a otra, pues os aseguro que el Hijo del hombre vendrá antes que hayáis recorrido todas las ciudades de Israel.
+
+@f56d82c0
+\C[6]¡Deprisa, huye a otra ciudad!
+
+@f40c8121
+\C[6]¡Felicidades! Has completado la segunda parte de la instrucción de Jesús.
+
+@8cb14c99
+Necesitamos ayuda: por aquí hay espíritus malignos que aparecen de noche. ¿Podéis ayudarnos?
+
+@723d462c
+Por supuesto. Bendeciremos el agua del pozo y con la oración los venceremos. Vosotros, ayunad.
+
+@b7652f49
+\C[6]¡Lo has conseguido! Con tus oraciones y exorcismos, los espíritus malignos se alejan. Ahora puedes volver con el Maestro.
+
+@f9e3bcb0
+Bendice, Señor, esta agua que vamos a utilizar para sanar los cuerpos y expulsar a los espíritus malignos.
+
+@782c1a70
+Hija mía, ¿se puede saber adónde vas? No irás detrás de esos seguidores de Jesús, ¿verdad? Te voy a dar...
+
+@a57eea48
+No penséis que yo he venido a traer paz al mundo: no he venido a traer paz, sino guerra.
+
+@ab682de7
+He venido a causar discordia: a poner al hombre contra su padre, a la hija contra su madre y a la nuera contra su suegra; || de modo que los enemigos de uno serán sus propios familiares.
+
+@62cb3f28
+Sois discípulos de Cristo, ¿verdad?
+
+@a29df498
+Jesús nos dijo: “El que ama a su padre o a su madre más que a mí, no es digno de mí; el que ama a su hijo o a su hija más que a mí, no es digno de mí...”
+
+@b2c55f06
+“...Y el que no toma su cruz y me sigue, no es digno de mí. El que trate de salvar su vida, la perderá; en cambio, el que pierda su vida por causa mía, la salvará.”
+
+@a6bfca7e
+Claro, Maestro.
+
+@dda3e104
+Lo que sale del hombre, eso sí le hace impuro. || Porque de dentro, del corazón del hombre, salen los malos pensamientos, la inmoralidad sexual, los robos, los asesinatos, los adulterios, || la codicia, las maldades, el engaño, los vicios, la envidia, los chismes, el orgullo y la falta de juicio. Todas estas cosas malas salen de dentro y hacen impuro al hombre.
+
+@596091b0
+En casa de Tadeo se ve lo estudioso que es.
+
+@7610d927
+Estoy perdida, no me acuerdo de dónde está mi casa... ¿Puedes ayudarme?
+
+@b6018a60
+Parece que la posada está llena... Tendremos que buscar otro sitio.
+
+@choice:\C[18]Travesar Sidón, y seguir el camino.
+\C[18]Atravesar Sidón y seguir el camino.
+
+@e4a07c93
+Cuando me miro al espejo, estoy viendo a Dios en persona.
+
+@7725f5a5
+¿Qué buscas, Judas?
+
+@b5aed26f
+¿Por qué me has sacado del cuerpo de la niña? ¡Ahora lucha!
+
+@bbbd8593
+\C[6]¡Cuidado con los lobos! ¡Hay muchos! Te recomiendo que te compres una coraza o te harán pedazos...
+
+@65aba271
+\C[6]Al momento se abrieron los oídos del sordo, su lengua quedó libre de trabas y hablaba correctamente. || \C[6]Jesús les mandó que no se lo dijeran a nadie; pero cuanto más se lo mandaba, tanto más lo contaban ellos. || \C[6]Llenos de asombro, decían: “Todo lo hace bien. ¡Hasta hace oír a los sordos y hablar a los mudos!”
+
+@cc449e39
+Siento compasión de esta gente, porque ya hace tres días que están aquí conmigo y no tienen qué comer. || No quiero enviarlos en ayunas a sus casas, no sea que desfallezcan por el camino.
+
+@bb80ebeb
+\C[6]Después de esto, Jesús despidió a la gente, subió a la barca y se fue a la región de \C[18]Magadán. Allí encontrarás a fariseos y maestros de la Ley.
+
+@2216432f
+\C[6]Magadán está lleno de fariseos y maestros de la Ley. Si quieres, habla con ellos. \C[18]Después dirígete a Betsaida y busca a un ciego en el camino.
+
+@1923efe3
+Los habitantes de Nínive se levantarán en el día del juicio, cuando se juzgue a la gente de este tiempo, y la condenarán;
+
+@c7a51e6a
+porque los de Nínive se convirtieron a Dios cuando oyeron el mensaje de Jonás, y lo que hay aquí es más que Jonás.
+
+@28a591c5
+También en el día del juicio, cuando se juzgue a la gente de este tiempo, la reina del Sur se levantará y la condenará;
+
+@69189f54
+porque ella vino de lo más lejano de la tierra para escuchar la sabiduría de Salomón, y lo que hay aquí es más que Salomón.
+
+@1dd5e5b4
+Al llegar, encuentra la casa desocupada, barrida y arreglada.
+
+@76d959a4
+Entonces va y reúne otros siete espíritus peores que él, y todos juntos se meten a vivir en aquel hombre, que al final queda peor que al principio. || Eso mismo le va a suceder a esta gente malvada.
+
+@3dc2f0a0
+No entiendo por qué los soldados de Herodes tienen que vigilarnos tanto... Menos mal que hoy los soldados de Roma no están por aquí.
+
+@0ea94736
+No os queremos aquí. Estoy deseando que llegue el día en que vuestra religión desaparezca.
+
+@f09a318a
+Pues si alguno se avergüenza de mí y de mi mensaje delante de esta gente infiel y pecadora,
+
+@61f7fca0
+también el Hijo del hombre se avergonzará de él cuando venga con la gloria de su Padre y con sus santos ángeles.
+
+@896da4ad
+Veo que te llevas a mi hermano, Pedro. Si quieres, puedo acompañaros.
+
+@58969767
+\C[6]Cuando regresaron a donde estaban los discípulos, vio una gran multitud alrededor de ellos, y maestros de la ley que discutían con ellos.
+
+@5e284cb9
+\C[6]Al ver a Jesús, todos corrieron a saludarle. Y Jesús preguntó a los maestros de la ley:
+
+@38c21c41
+Maestro, traje a ti mi hijo, que tiene un espíritu mudo, el cual, dondequiera que le toma, le despedaza; y echa espumarajos, y cruje los dientes, y se queda rígido.
+
+@59487fad
+\C[6]Y se lo trajeron; y cuando le vio, el espíritu le desgarraba; y cayendo en tierra, se revolcaba, echando espumarajos.
+
+@7a822d0e
+\C[6]Entonces el espíritu, clamando y desgarrándole mucho, salió; y el niño quedó como muerto, de modo que muchos decían que estaba muerto.
+
+@5622a59e
+\C[6]Pero Jesús, tomándole de la mano, le enderezó; y se levantó.
+
+@04d63463
+\C[6]¡Oh, no! ¡El espíritu que has liberado viene a por ti!
+
+@speaker:Polícia
+Policía
+
+@3831dbab
+Solo puedes pasar si tienes permiso. Pídele permiso a la conserje del hospital.
+
+@1cdef41d
+Sí, pero ten cuidado de no hacer ruido.
+
+@51c1f367
+Yo creo que sí. Pero ¿y tú qué piensas? ¿Crees que es real?
+
+@0c0c30df
+Por favor, no digas tonterías.
+
+@choice:¿Puedo pasar a visitar mi abuela enferma?
+¿Puedo pasar a visitar a mi abuela enferma?
+
+@f0d9769c
+\C[6]¿Podrás rezar por mí? Quiero ir al Cielo.
+
+@b615da49
+\C[6]¡Venga, vamos al casino!
+
+@d0c96da2
+\C[6]¡Toma ya! Somos la mejor clase. ¡Qué malos sois!
+
+@54f5c09e
+\C[6](Qué extraño... He ganado y no me siento mejor. ¿Será por lo de Jesús con la samaritana? ¿Será que es mejor no tener enemigos? || \C[6]¿Será que las rivalidades llevadas al extremo no son sanas...?)
+
+@76417bfa
+\C[11]\N[23],\C[6] estamos jugando la clase A contra la B. Es la última jugada del partido: ¡te necesitamos! || \C[6]Tienes que llevar la pelota a la portería de la izquierda, y así ganaremos.
+
+@choice:\C[18]Ok
+\C[18]¡Vale!
+
+@93ca976f
+Evidentemente... no.
+
+@fa67f508
+\C[6]Hola, ¿podemos ayudarte en algo?
+
+@c07057fb
+\C[6]No. Pero solo con estas palabras ya me siento mejor. Gracias.
+
+@50aabb57
+\C[6]Mi hijo se pondrá bien, ¡ya verás! Tengo fe en Dios, que me fortalece.
+
+@speaker:\C[6]Policia
+\C[6]Policía
+
+@e31ffe21
+\C[6]Hola, ¿cómo te encuentras?
+
+@9df690bb
+\C[6]¿Esa no era Anne?
+
+@fda8aa53
+\C[6]No me extraña que no tengas amigos: te comportas de una forma muy rara...
+
+@c6108b5e
+\C[6]¡Hola, Anne! ¿Qué haces aquí?
+
+@550e01d0
+\C[6]¡Me has asustado! Hola, \N[23]. Visito a los enfermos, como Jesús. Él siempre estaba atento a las necesidades de la gente, sobre todo de los enfermos. ¿Y tú?
+
+@021ada34
+\C[6]He venido aquí porque me he perdido. ¿Puedo ayudarte a visitar enfermos?
+
+@choice:Visita tantos enfermos cómo puedas.
+Visita a tantos enfermos como puedas.
+
+@5c12d313
+\C[6]Es una sensación extraña... Me siento muy feliz. ¿Por qué será?
+
+@f6dab58d
+\C[6]Hola, ¿quieres sentarte? Mi mujer aún no ha llegado.
+
+@3deed6d0
+\C[6]Hola, gatito... ¿Tienes hambre? Toma.
+
+@d6bae55b
+Este gato no me deja concentrarme en el sermón. Si lo tranquilizas, te daré una recompensa, \C[11]\N[23]. \C[0]Creo que tiene hambre.
+
+@fe711f6d
+\C[6]¡Muchas gracias, \N[23]! ¡El premio es un aplauso de nuestra comunidad!
+
+@5095bfbf
+\C[6]Estas huellas... se parecen a las de la casa terrorífica. ¿No estará por aquí la persona sospechosa que vi en la casa...?
+
+@745413a1
+\C[6]Creo que ya no me siguen... Esto de seguir a Jesús es muy duro.
+
+@c2327084
+\C[6]¡Hola, \N[23]! Es una alegría verte en la iglesia. ¿Has venido a rezar?
+
+@f3fc99c8
+\C[6]¿Ir a un grupo de jóvenes cristianos?
+
+@ff13afd8
+\C[6]¡Es una Death Note! Aquí está escrito el nombre del autor de los destrozos de la casa. Es una prueba del delito.
+
+@choice:\C[18]¡Voy a hablar con el polícia!
+\C[18]¡Voy a hablar con el policía!
+
+@434b5f66
+\C[6]Hola, \C[11]\N[23]\C[6], esta no es tu clase.
+
+@1f2b86fc
+\C[6]Me encanta leer, ¿y a ti?
+
+@86f9ffeb
+\C[6]Podríamos quedar para leer algún día.
+
+@choice:A mi no
+A mí no
+
+@26d17d6c
+\C[6]Hola, \N[23], ¿qué haces aquí?
+
+@69c53053
+El precio es de 35 denarios por noche. ¿Quieres alojarte?
+
+@bcc5bfbb
+Jesús, esta es mi casa, y desde ahora también la tuya. Te seguiré adondequiera que vayas.
+
+@653d2ea5
+Hola, soy Santiago, hijo de Alfeo, y deseo con todas mis fuerzas conocer un día al Mesías, el Salvador.
+
+@62862026
+“Se hace saber, por orden del rey Herodes, que los propietarios de esta casa quedan condenados a muerte. El motivo: no haber pagado los impuestos en repetidas ocasiones. Quedan todos avisados. Rey Herodes.”
+
+@70a08d27
+¡Shhhh! No me hables. Mi marido no me deja hablar con desconocidos... Me siento sometida a él. ¿En el futuro habrá igualdad entre el hombre y la mujer?
+
+@93a7dd92
+Me da vergüenza... No sé si bañarme. No me gusta mi cuerpo... ¿Tú qué harás?
+
+@838f325c
+Espero poder conocer algún día al Mesías. ¿Te imaginas?
+
+@481e332d
+\C[6]Al ver esto, comenzaron todos a criticar a Jesús, diciendo que había ido a quedarse en casa de un pecador. Pero Zaqueo, levantándose entonces, dijo al Señor:
+
+@speaker:Hermana Simón el Cananeo
+Hermana de Simón el Cananeo
+
+@5f0945c2
+Si Simón se va contigo, ¿significa que no volverá nunca más?
+
+@c2b228d5
+Simón vendrá conmigo hasta el confín del mundo. Él entregará su vida y morirá por mi causa, en Jordania. Lo siento... ¡Shhh! No se lo digas, por favor.
+
+@aa6665d0
+¡Un reloj del tiempo! Esto me hace pensar en que no sabemos ni el día ni la hora de nuestra muerte. Debemos estar preparados. ¿Y tú, \C[11]\N[23]\C[0], lo estás?
+
+@b6cdfc2d
+¡Hola! Me llamo Joan Sabé y soy el creador de “Bible Games Project”. Encantado de conocerte, y muchas gracias por jugar al primer juego cristiano que he creado.
+
+@9c16e7aa
+Mi objetivo es ayudar a la gente a conocer el amor que Dios tiene por nosotros. Dios está vivo y nos ama. || Por eso estoy creando juegos cristianos, para dar a conocer a Jesús. Espero que este juego ayude a las personas a leer el Evangelio. || Sé que hay mucho texto, pero ¿no crees que vale la pena, aunque sea una vez en la vida, leer el Evangelio?
+
+@98f6c0bb
+Di conmigo: “Jesús, te pedimos que este no sea un juego cualquiera, sino que nos acerque más a Ti. Ayúdanos a conocerte, a amarte y a seguirte. Te lo pedimos en tu nombre. Amén.”
+
+@d430f3d9
+Dame tu correo electrónico y te avisaré cuando cree nuevos videojuegos. No haré spam. Hazlo a través de la web “www.biblegamesproject.com”. || ¿Quieres hacerlo ahora?
+
+@3bf9709c
+Para crear este videojuego he invertido más de 700 € y le he dedicado más de 600 horas. || El dinero me puede ayudar a comprar recursos (música, personajes, programas, personal...). Ya he empezado a trabajar en el siguiente videojuego. ¡No te lo pierdas! || Se agradece cualquier aportación. Gracias por adelantado. || Lo puedes hacer a través de dos plataformas (en las dos, los donativos pueden ser periódicos o esporádicos; tú eliges):
+
+@cf59419a
+¿Quieres saber gracias a quién he hecho el videojuego? Ante todo, doy gracias a Dios por amarme tanto. Sin Él no habría hecho nada, y nada de lo que he hecho tendría sentido. || En segundo lugar, doy gracias a mi mujer y a mis hijos por su apoyo y por todo el tiempo que me han dejado dedicar al juego (más de 600 horas, calculo). || Gracias a la alumna M.O., que en las clases de religión me dio la idea de hacer un videojuego cristiano. Te lo agradezco muchísimo. || Gracias a mi familia más extensa, a mis amigos y a mis alumnos. Todos ellos me han hecho ser quien soy ahora. Sin ellos, nada sería lo mismo. || Gracias a las personas que me han apoyado económicamente: “Yorse y Diamond Kelley”. Sobre todo, gracias por creer en mí y en este proyecto. Me ha ayudado a soñar. || Finalmente, es necesario dar las gracias a las personas que han permitido la traducción de la Biblia:
+
+@33b89a29
+¡Baliza ganadora! Felicidades, apruebas el examen.
+
+@4cc65f89
+Gracias, Padre...
+
+@d8013b40
+\C[6]Todavía estaba hablando Jesús, cuando Judas, uno de los doce discípulos, llegó acompañado de mucha gente armada con espadas y palos. || \C[6]Iban enviados por los jefes de los sacerdotes y los ancianos de los judíos. Judas, el traidor, les había dado una contraseña, diciéndoles:
+
+@89549d13
+¿No sabes que yo podría rogar a mi Padre, y que él me mandaría ahora mismo más de doce ejércitos de ángeles?
+
+@be81d613
+Pero entonces, ¿cómo se cumplirían las Escrituras que dicen que estas cosas han de suceder así?
+
+@07e78082
+Padre mío, si es posible, líbrame de esta copa amarga; pero no se haga lo que yo quiero, sino lo que quieres tú.
+
+@249dc254
+Y el pastor llama a cada oveja por su nombre, y las ovejas reconocen su voz, y las saca. \C[18]Objetivo: sácalas empujándolas.
+
+@60f8ea26
+Pero al extraño no le seguirán, sino que huirán de él, porque no conocen la voz de los extraños.
+
+@65745943
+\C[6]Esta parábola les dijo Jesús; pero ellos no entendieron qué era lo que les quería decir.
+
+@be49a6a6
+\C[6]La fiesta de las Enramadas (o de los Tabernáculos) ya ha terminado. Ahora, \C[18]dirígete a Cafarnaúm. \C[6]Una vez allí, entra en \C[18]la casa de la suegra de Pedro. ¿Entendido?
+
+@3f7ff98f
+\C[6]Se refiere a ti. \C[18]Ve a hablar con el rey, a ver si te perdona la deuda.
+
+@bfb88e67
+¡Malvado! Yo te perdoné toda aquella deuda porque me lo rogaste. Pues también tú debiste tener compasión de tu compañero, del mismo modo que yo tuve compasión de ti.
+
+@59d6db30
+Luego pasó por allí un levita, que al verlo dio también un rodeo y siguió adelante.
+
+@2efacabc
+Finalmente, un hombre de Samaria que viajaba por el mismo camino le vio y sintió compasión de él.
+
+@e1c8d9f9
+Ve y haz tú lo mismo.
+
+@4a0d0d01
+¿O creéis que aquellos dieciocho que murieron cuando la torre de Siloé les cayó encima eran más culpables que los demás que vivían en Jerusalén?
+
+@e461a3af
+\C[6]Después de esto, Marta fue a llamar a su hermana María y le dijo en secreto:
+
+@b84cb6c7
+\C[6]Al ver que María se levantaba y salía de prisa, los judíos que habían ido a consolarla a la casa la siguieron, pensando que iba al sepulcro a llorar.
+
+@0ba2f3e2
+\C[18]Busca el sepulcro que se encuentra en Betania. Tendrás que mover la piedra.
+
+@3ec5ed82
+\C[6]Le acompañaban los doce apóstoles y algunas mujeres que él había librado de espíritus malignos y enfermedades.
+
+@02da4f00
+\C[6]Entre ellas estaba María, la llamada Magdalena, de la que habían salido siete demonios; || \C[6]también Juana, esposa de Cuza, el administrador de Herodes; y Susana, y otras muchas que los ayudaban con lo que tenían.
+
+@1aec4831
+No sea que, una vez puestos los cimientos, si no puede terminarla, todos los que lo vean comiencen a burlarse de él, || diciendo: ‘Este empezó a construir, pero no pudo terminar.’
+
+@e411aad6
+O si un rey tiene que ir a la guerra contra otro rey, ¿no se sentará primero a calcular si con diez mil soldados podrá hacer frente a quien va a atacarle con veinte mil? || Y si no puede hacerle frente, cuando el otro rey esté todavía lejos, le enviará mensajeros a pedirle la paz.
+

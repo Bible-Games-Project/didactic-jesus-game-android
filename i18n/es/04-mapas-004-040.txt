@@ -1,0 +1,724 @@
+# Revisión del español, lote 4: eventos comunes y Map004-040 (de la Anunciación a Galilea)
+# Las citas bíblicas (Dios Habla Hoy) se mantienen; solo se corrigen erratas y dónde se corta cada caja.
+
+@speaker:Suegra Simón
+Suegra de Simón
+
+@speaker:Hombre poseïdo
+Hombre poseído
+
+@speaker:Espiritu Santo
+Espíritu Santo
+
+@speaker:Elisabeth
+Isabel
+
+# ===== CommonEvents
+
+@b4460203
+\C[6]Has fallado. Jesús nunca falla.
+
+@b7652f49
+\C[6]¡Lo has conseguido! Con tus oraciones y exorcismos, los espíritus malignos se alejan. Ahora puedes volver con el Maestro.
+
+@2fdb3e8c
+¡Un terremoto! ¡Busca refugio!
+
+@c5dd72db
+Has fallado. Jesús nunca falla. Necesitas más práctica.
+
+# ===== Map004
+
+@a4ea4304
+Mi yerno, Simón, es un poco terco, pero le quiero mucho.
+
+@8db24ae2
+Simón, Andrés: seguidme, y os haré pescadores de hombres.
+
+@e18c3425
+Andrés, tú también, sígueme.
+
+@9e4ea279
+Como desees, Maestro.
+
+@622d39b0
+\C[6]Al momento dejaron sus redes y se fueron con él. || \C[6]Un poco más adelante vio Jesús a otros dos hermanos: Santiago y Juan, hijos de Zebedeo, que estaban con su padre en una barca reparando las redes.
+
+@bbaf8b0a
+\C[6]Jesús los llamó, y al punto, dejando ellos la barca y a su padre, le siguieron.
+
+@2b2e686f
+Tú también, Santiago.
+
+@b8280b81
+x0:\I[5]Necesitas una red para pescar.
+
+# ===== Map005
+
+@27b68a3a
+\C[6]Sana a todos los enfermos que puedas. Así convencerás a los discípulos de Juan de que Jesús es el Mesías. Pero date prisa: si no los convences rápido, se irán.
+
+@choice:\C[6]Sana todos los enfermos que puedas aquí en Naín.
+\C[6]Sana a todos los enfermos que puedas aquí, en Naín.
+
+@c657511b
+Jesús, nada puedes contra mí. \C[18]Ven a por mí si te atreves.
+
+@e3ddb83e
+x0:\I[5]Necesitas una hoz para cosechar hortalizas.
+
+@a4be9166
+x0:\I[5]Necesitas un sacaleches para conseguir leche.
+
+# ===== Map006
+
+@2b202e92
+Id y contad a Juan lo que habéis visto y oído: que los ciegos ven, los cojos andan, los leprosos quedan limpios de su enfermedad, || los sordos oyen, los muertos resucitan y a los pobres se les anuncia la buena noticia. ¡Y dichoso el que no pierde su confianza en mí!
+
+@c704ce17
+Todos los que oyeron a Juan, incluso los que cobraban impuestos para Roma, se hicieron bautizar por él, reconociendo así que Dios es justo;
+
+@afa91ba8
+pero los fariseos y los maestros de la ley no se hicieron bautizar por Juan, y de ese modo despreciaron lo que Dios había querido hacer en favor de ellos.
+
+@7705ec7c
+No hay nada más alto, más grande, que estar a tus pies, Señor.
+
+# ===== Map007
+
+@bf179def
+Toma mi mano y levántate.
+
+@e73ec9d9
+\C[6]Al anochecer, cuando ya se había puesto el sol, llevaron ante Jesús a todos los enfermos y endemoniados, y el pueblo entero se reunió a la puerta.
+
+@b0688f76
+\C[6]Jesús sanó de toda clase de enfermedades a mucha gente y expulsó a muchos demonios; pero no dejaba hablar a los demonios, porque ellos le conocían. || \C[18]Sal fuera de casa y sana a tantos enfermos y poseídos como puedas.
+
+@a8a68421
+Gracias, Jesús. Me has curado.
+
+@0c34f57d
+\C[6]Entonces, entre cuatro, le llevaron un paralítico.
+
+@2485db8e
+\C[6]Pero como había mucha gente y no podían llegar hasta Jesús, quitaron parte del techo encima de donde él estaba, y por la abertura bajaron en una camilla al enfermo.
+
+@e8d68974
+¡Gracias, Jesús!
+
+@6b769d8d
+El que siembra la buena semilla es el Hijo del hombre, y el campo es el mundo. || La buena semilla representa a los que son del reino; la mala hierba, a los que son del maligno; y el enemigo que sembró la mala hierba es el diablo. || La siega representa el fin del mundo, y los segadores son los ángeles.
+
+@238bf598
+Así como se recoge la mala hierba y se la quema en una hoguera, así sucederá al fin del mundo. El Hijo del hombre mandará sus ángeles a recoger de su reino a todos los que hacen pecar a otros y a los que practican el mal.
+
+@22c54e13
+Los arrojarán al horno encendido, donde llorarán y les rechinarán los dientes. Entonces, aquellos que cumplen lo ordenado por Dios brillarán como el sol en el reino de su Padre.
+
+@abfd600f
+Y vosotros, ¿habéis entendido algo ahora? Quien acierte tiene premio.
+
+@1a953e2e
+Queremos otra parábola. ¡Me encantan!
+
+@choice:Significa que estamos justos y pecadores mezclados, pero que todos iremos al Cielo..
+Significa que justos y pecadores estamos mezclados, pero que todos iremos al Cielo.
+
+@9839311e
+También se puede comparar el reino de los cielos a un comerciante que anda buscando perlas finas;
+
+@062519e4
+cuando encuentra una de gran valor, va, vende todo lo que posee y compra la perla.
+
+@7aec8240
+Puede compararse también el reino de los cielos a una red echada al mar, que recoge toda clase de peces. || Cuando la red está llena, los pescadores la arrastran a la orilla y se sientan a escoger los peces: ponen los buenos en canastas y tiran los malos.
+
+@22815187
+Así sucederá al fin del mundo: saldrán los ángeles a separar a los malos de los buenos, y arrojarán a los malos al horno encendido, donde llorarán y les rechinarán los dientes.
+
+@315079f5
+x0:\I[7]No tiene ningún efecto, pero está buenísimo.
+
+@279f67f4
+Toma el dinero y dáselo a los cobradores de impuestos, por mí y por ti. Después, vuelve aquí.
+
+@730cdf4b
+Ya lo he hecho, Maestro.
+
+@dece802c
+Gracias, Pedro.
+
+# ===== Map008
+
+@69c53053
+El precio es de 35 denarios por noche. ¿Quieres alojarte?
+
+@514e6b30
+\C[6]Juan (el Bautista) se enteró de todas estas cosas, porque sus seguidores se las contaron. Llamó a dos de ellos y los envió a Jesús.
+
+# ===== Map009
+
+@ac8024c4
+“El Espíritu del Señor está sobre mí, porque me ha consagrado para llevar la buena noticia a los pobres; || me ha enviado a anunciar libertad a los presos y a dar vista a los ciegos; a poner en libertad a los oprimidos; a anunciar el año favorable del Señor.”
+
+@f662d33a
+\C[6]Al oír esto, todos los que estaban en la sinagoga se llenaron de ira. Se levantaron y echaron del pueblo a Jesús.
+
+@545c1f10
+\C[6]Lo llevaron a lo alto del monte sobre el que se alzaba el pueblo para arrojarle abajo. Pero Jesús pasó por en medio de ellos y se fue. || \C[6]No pudo hacer allí ningún milagro, aparte de sanar a unos pocos enfermos poniendo las manos sobre ellos. Y estaba asombrado porque aquella gente no creía en él.
+
+# ===== Map010
+
+@e3c82063
+\C[6]Ve con Santiago, hijo de Alfeo, y con Mateo. Aplica la segunda parte de la instrucción de Jesús. \C[18]Escoge otro de los 6 caminos del sur.
+
+@f0b2448d
+\C[6]Ve con Felipe y Natanael. Aplica la cuarta parte de la instrucción de Jesús. \C[18]Escoge otro de los 6 caminos del sur.
+
+@c0b0da56
+Si la gente de la casa lo merece, la paz de vuestro saludo quedará en ella; si no lo merece, volverá a vosotros.
+
+@5f613a55
+Y si no os reciben ni quieren escucharos, salid de la casa o del pueblo y sacudíos el polvo de los pies. Os aseguro que en el día del juicio el castigo de ese pueblo será más duro que el de los habitantes de la región de Sodoma y Gomorra.
+
+@fb123978
+\C[6]El rey Herodes oyó hablar de Jesús, porque su fama había corrido por todas partes, y algunos decían: || \C[6]“Juan el Bautista ha resucitado y por eso tiene este poder milagroso.”
+
+@8ca2f093
+\C[6]Otros decían: “Es el profeta Elías.” Y otros: “Es un profeta como los antiguos profetas.” || \C[6]Pero Herodes decía al oír estas cosas: “Ese es Juan. Yo mandé cortarle la cabeza, pero ha resucitado.”
+
+@16d6726d
+\C[6]Es que Herodes, por causa de Herodías, había mandado apresar a Juan y le había hecho encadenar en la cárcel. || \C[6]Herodías era esposa de Felipe, hermano de Herodes, pero Herodes se había casado con ella. || \C[6]Y Juan le había dicho a Herodes: “No puedes tener por tuya a la mujer de tu hermano.”
+
+# ===== Map012 (y los textos de Joan Sabé que se repiten en Map016 y Map031)
+
+@b6cdfc2d
+¡Hola! Me llamo Joan Sabé y soy el creador de "Bible Games Project". Encantado de conocerte, y muchas gracias por jugar al primer juego cristiano que he creado.
+
+@98f6c0bb
+Di conmigo: "Jesús, te pedimos que este no sea un juego cualquiera, sino que nos acerque más a Ti. Ayúdanos a conocerte, a amarte y a seguirte. || Te lo pedimos en tu nombre, amén."
+
+@3bf9709c
+Para crear este videojuego he invertido más de 700 € y le he dedicado más de 600 horas. || El dinero me puede ayudar a comprar "assets" (música, personajes, software, personal...). Ya he empezado a trabajar en el siguiente videojuego. ¡No te lo pierdas! || Se agradece cualquier aportación. Doy gracias por adelantado. || Lo puedes hacer a través de dos plataformas (en las dos, los donativos pueden ser periódicos o esporádicos, tú eliges):
+
+@d6e21d03
+¿Quieres saber gracias a quién he hecho el videojuego? Ante todo, doy gracias a Dios, por amarme tanto. Sin Él, nada habría hecho, y nada de lo que he hecho tendría sentido. || En segundo lugar, doy gracias a mi mujer y a mis hijos, por su apoyo y por todo el tiempo que me han permitido trabajar en el juego (calculo que he dedicado más de 600 horas). || Gracias a la alumna M.O., que en las clases de religión me dio la idea de hacer un videojuego cristiano. Te lo agradezco muchísimo. || Gracias a mi familia más extensa, a mis amigos y a mis alumnos. Todos ellos me han hecho ser quien soy ahora. Y nada sería lo mismo. || Gracias a las personas que me han apoyado económicamente: "Yorse, Diamond Kelley y Harknessgal". Gracias por creer en mí y en este proyecto. Me ha ayudado a soñar. || Finalmente, es necesario agradecer a las personas que han permitido la traducción de la Biblia:
+
+@cf59419a
+¿Quieres saber gracias a quién he hecho el videojuego? Ante todo, doy gracias a Dios, por amarme tanto. Sin Él, nada habría hecho, y nada de lo que he hecho tendría sentido. || En segundo lugar, doy gracias a mi mujer y a mis hijos, por su apoyo y por todo el tiempo que me han permitido trabajar en el juego (calculo que he dedicado más de 600 horas). || Gracias a la alumna M.O., que en las clases de religión me dio la idea de hacer un videojuego cristiano. Te lo agradezco muchísimo. || Gracias a mi familia más extensa, a mis amigos y a mis alumnos. Todos ellos me han hecho ser quien soy ahora. Y nada sería lo mismo. || Gracias a las personas que me han apoyado económicamente: "Yorse y Diamond Kelley". Sobre todo, gracias por creer en mí y en este proyecto. Me ha ayudado a soñar. || Finalmente, es necesario agradecer a las personas que han permitido la traducción de la Biblia:
+
+@b033757e
+No molestes. Aquí, a los judíos, no os queremos.
+
+@5b8c9b76
+José, ayúdame y juntos podremos apartarla.
+
+@8c3620bb
+¡Qué miedo! Mejor pasar por otro sitio.
+
+@5da9c8d7
+Si quieres ir a Cafarnaún, tendrás que dar un rodeo por Caná.
+
+@47596add
+Quiero bautizarme... ¿Dónde estará Jesús?
+
+@857f6d25
+Si quieres, te puedo dejar mi bote para pescar. Solo te va a costar 3 denarios.
+
+@55abc163
+\C[6]Bien hecho. Ahora dirígete a Cafarnaún, por el este de la población.
+
+@4c3117a2
+\C[6]Algún tiempo después celebraban los judíos una fiesta, por lo que Jesús regresó a \C[18]Jerusalén.
+
+@b8ae750f
+\C[6]En Jerusalén, cerca de la puerta llamada de las Ovejas, hay un estanque llamado en hebreo \C[18]Betzatá. || \C[6]Tiene cinco pórticos, en los que, echados en el suelo, se encontraban muchos enfermos, ciegos, cojos y tullidos.
+
+@2c55576e
+\C[6]Después de decirles esto, se quedó en Galilea. || \C[6]Sin embargo, cuando ya se habían ido sus hermanos, también Jesús fue a la fiesta, aunque no lo hizo públicamente sino casi en secreto.
+
+@choice:\C[18]Ve a Jerusalen, a la ciudad alta.
+\C[18]Ve a Jerusalén, a la ciudad alta.
+
+@dee4a910
+Id, y decid a aquella zorra: He aquí, echo fuera demonios y hago sanidades hoy y mañana, y al tercer día soy perfeccionado.
+
+@ae324249
+¡Jerusalén, Jerusalén, que matas a los profetas, y apedreas a los que son enviados a ti!
+
+@745ae004
+¡Cuántas veces quise juntar tus hijos, como la gallina sus pollos debajo de sus alas, y no quisiste!
+
+@4f53e7ce
+Id a esa aldea (\C[18]Betfagé) \C[0]y al entrar en ella encontraréis un asno atado que nadie ha montado todavía. Desatadlo y traedlo.
+
+@choice:\C[18]Ir a Betfagué (al lado de Betania)
+\C[18]Ir a Betfagé (al lado de Betania)
+
+@13b274c9
+Por eso os digo que todo lo que pidáis en oración, creed que ya lo habéis conseguido y lo recibiréis.
+
+@c0a15133
+Y cuando estéis orando, perdonad lo que tengáis contra otro, para que también vuestro Padre que está en el cielo os perdone vuestros pecados.
+
+@d476de44
+Samaria no es para ti. Ve a tu pueblo y no molestes.
+
+# ===== Map013
+
+@4f58d856
+\C[18]Consigue madera para reparar el puente de piedra que está roto entre las poblaciones de Cafarnaún y Betsaida.
+
+# ===== Map015
+
+@f6e9702a
+\C[6]\N[23], ¿no has escuchado lo que dijo Jesús? "Gratis habéis recibido este poder: dadlo gratis." Tendrás que empezar de nuevo la partida.
+
+@29e9ad82
+\C[6]Bien hecho, \N[23]. Jesús dijo: "Gratis habéis recibido este poder: dadlo gratis." \C[18]Misión completada con éxito.
+
+@choice:Aceptar dinero.
+Aceptar el dinero.
+
+@480e65a6
+Aún no has completado toda la misión. No puedes pasar.
+
+# ===== Map016
+
+@8acd630f
+Este juego es la historia de cómo nuestro protagonista, que ha tenido que cambiar de escuela y de casa, se planteará todas estas preguntas.
+
+@f17fa5e4
+Acompáñame, pues, en esta aventura para ver qué camino escoge y qué retos y aventuras le esperan en el futuro.
+
+@3ab34225
+\C[6]Hijos, pasadlo bien en el primer día de cole.
+
+@4c6d3d36
+\C[6]¡Adiós, mamá! ¡Adiós, papá!
+
+@32f8950d
+\C[6]Venga, entremos, que vamos tarde.
+
+@2d6b739f
+\C[6]Estoy harta de tener que acompañar a mi abuela a la iglesia... Cuando sea mayor, no iré más. Y tú, ¿qué harás?
+
+@choice:Sólo en celebraciones importantes
+Solo en celebraciones importantes
+
+@0c633604
+\C[6]Ha habido destrozos en esta casa. No has sido tú, ¿verdad? Si encuentras algo que pueda servir de ayuda, avísame.
+
+@aeb88bb0
+\C[6]Vemos que te interesan mucho las cosas de Jesús, y eso no nos gusta. ¡Así que venimos a darte una lección!
+
+@b4f337ae
+\C[6]¡Oh, no! Si me pillan, será mi final. Tengo que esconderme... Pero ¿adónde voy? ¡Ya lo tengo!
+
+@3e700aae
+Me gusta tocar la flauta. ¿Y a ti?
+
+@1f48e927
+\C[6]Hay un policía... ¿Qué habrá pasado?
+
+@5efac46f
+\C[6]Agente, lo siento, no fue a propósito. Maté al perro porque pensaba que era un ladrón.
+
+@1abb9aee
+\C[6]Por esta vez, lo dejaremos pasar. Que no vuelva a ocurrir.
+
+@ed239583
+\C[6]¡Supongo que tienes razón! ¡Cuántas cosas estoy aprendiendo!
+
+# ===== Map018
+
+@3d143213
+\C[6]Los que cuidaban de los cerdos salieron huyendo, y contaron en el pueblo y por los campos lo sucedido. La gente acudió a ver lo que había pasado. || \C[6]Y cuando llegaron a donde estaba Jesús, vieron sentado, vestido y en su cabal juicio al endemoniado que había tenido la legión de espíritus. || \C[6]La gente estaba asustada, y los que habían visto lo sucedido con el endemoniado y con los cerdos, se lo contaron a los demás. || \C[6]Entonces comenzaron a rogar a Jesús que se fuera. \C[18]¡Cuidado, quieren hacerte daño! Sal de Gerasa.
+
+@52373d60
+\C[6]Este hombre había salido de entre las tumbas, porque vivía en ellas. Nadie podía sujetarlo ni siquiera con cadenas. || \C[6]Pues aunque muchas veces lo habían atado de pies y manos con cadenas, siempre las había hecho pedazos, sin que nadie le pudiera dominar. || \C[6]Andaba de día y de noche entre las tumbas y por los cerros, gritando y golpeándose con piedras.
+
+@605c4604
+Me llamo Legión, porque somos muchos. || No me envíes fuera de esta región. Mándanos a los cerdos y déjanos entrar en ellos.
+
+@0cca5ad6
+\I[81]No te ha robado: tienes un cinturón protector.
+
+# ===== Map019
+
+@13f8e645
+Muchos se preguntan si lo que ocurrió hace más de dos mil años con la vida de mi hijo, Jesús, fue real, o tan solo un hecho puntual y sin importancia en la actualidad.
+
+@64635358
+Y si todo esto es cierto, ¿vale la pena seguir a Jesús? Las respuestas a estas preguntas tendrás que juzgarlas tú.
+
+# ===== Map021
+
+@c6db952f
+\C[6]¡Eh! ¡Por aquí!
+
+@a6570cf6
+\C[6]\N[23], tengo una idea. Si quieres que seamos tus amigos... podemos ir a robar cosas al hospital. Hay gente muy enferma y no se enterarán. ¿Te apuntas?
+
+@f09938a7
+\C[6]El hospital está al sur del pueblo. Te seguimos, \N[23].
+
+# ===== Map022
+
+@919677b6
+\C[6]Nos han invitado a decorar la casa para recordar que en Navidad se celebra el cumpleaños de Jesús.
+
+@7fdf337f
+\C[6]Me parece muy bien. \C[18]Tienes la decoración arriba, en el trastero. ¿Vale?
+
+@65d44516
+\C[18]Tienes la decoración arriba, en el trastero.
+
+@choice:Sí, te quiero mami.
+Sí. ¡Te quiero, mami!
+
+@f91405ea
+\C[6]Hola, cielo.
+
+@71d4b557
+Esta corona está hecha con cuatro velas, para preparar durante cuatro semanas el nacimiento de Jesús.
+
+@cdc20e9f
+\C[6]Gracias, hija. Así será más fácil que no nos olvidemos del verdadero sentido de la Navidad: Jesús. \C[18]Ahora ve a tu habitación a dormir.
+
+@choice:Perfecto, te quiero papi.
+Perfecto. ¡Te quiero, papi!
+
+# ===== Map023
+
+@b824f41a
+\C[6]Se acercaron los fariseos a Jesús, junto con unos maestros de la ley que habían llegado de Jerusalén. || \C[6]Y al ver que algunos discípulos de Jesús comían con las manos impuras, es decir, sin haber cumplido con el rito de lavárselas, los criticaron.
+
+@896895d3
+Vosotros, para mantener vuestras propias tradiciones, pasáis por alto el mandato de Dios. || Pues Moisés dijo: ‘Honra a tu padre y a tu madre’ y ‘El que maldiga a su padre o a su madre, será condenado a muerte.’ || Pero vosotros afirmáis que un hombre puede decirle a su padre o a su madre: ‘No puedo socorrerte, porque todo lo que tengo es corbán’ (“ofrecido a Dios”).
+
+@b0c5f70c
+Hola, Maestro. Esta es mi casa. Entrad todos.
+
+@ff78da08
+Escuchadme todos y entended: nada de lo que entra de fuera puede hacer impuro al hombre. Lo que sale del corazón del hombre es lo que le hace impuro.
+
+# ===== Map024
+
+@29628597
+Un ataúd... Un día todos moriremos. \C[11]\N[23]\C[0], ¿tienes miedo a morir?
+
+@66d54e75
+\C[11]\N[23]\C[0], si has perdido a alguien en tu vida, te invito a rezar ahora por su alma.
+
+@c3a15677
+¡Genial! Supongo que no tienes miedo porque crees en la vida eterna.
+
+@9a782f64
+Este camino lleva al desierto de Jericó. Tened cuidado: hay espíritus malignos.
+
+@1cf3f70b
+Padre, perdónalos, porque no saben lo que hacen.
+
+@2cfdaffb
+\C[6]Le dijo:
+
+@5a67a9c7
+\C[6]Al oír que era Jesús de Nazaret, el ciego comenzó a gritar:
+
+# ===== Map027
+
+@9b13722a
+\C[6]En el principio ya existía la Palabra, y aquel que es la Palabra estaba con Dios y era Dios. Él estaba en el principio con Dios. || \C[6]Por medio de él, Dios hizo todas las cosas; nada de lo que existe fue hecho sin él.
+
+@53eae778
+\C[6]En él estaba la vida, y la vida era la luz de la humanidad. Esta luz brilla en las tinieblas, y las tinieblas no han podido apagarla.
+
+@f0e5d5ed
+\C[6]Hubo un hombre llamado Juan, a quien Dios envió como testigo, para que diera testimonio de la luz y para que todos creyesen por medio de él. || \C[6]Juan no era la luz, sino uno enviado a dar testimonio de la luz.
+
+@6b6e3dbb
+\C[6]La luz verdadera que alumbra a toda la humanidad venía a este mundo.
+
+@d7dd29e6
+\C[6]Aquel que es la Palabra estaba en el mundo, y aunque Dios había hecho el mundo por medio de él, los que son del mundo no le reconocieron. || \C[6]Vino a su propio mundo, pero los suyos no le recibieron.
+
+@6f3ef608
+\C[6]Pero a quienes le recibieron y creyeron en él les concedió el privilegio de llegar a ser hijos de Dios.
+
+@d353b42b
+\C[6]Y son hijos de Dios no por la naturaleza ni los deseos humanos, sino porque Dios los ha engendrado.
+
+@22568edb
+\C[6]Aquel que es la Palabra se hizo hombre y vivió entre nosotros lleno de amor y de verdad. Y hemos visto su gloria, la gloria que como Hijo único recibió del Padre.
+
+@4b7d99e7
+\C[6]Juan dio testimonio de él diciendo: “A este me refería yo cuando dije que el que viene después de mí es más importante que yo, porque existía antes que yo.”
+
+@b7379d01
+\C[6]De sus grandes riquezas, todos hemos recibido bendición tras bendición.
+
+@340c2961
+\C[6]Porque la ley fue dada por medio de Moisés, pero el amor y la verdad se han hecho realidad por medio de Jesucristo. || \C[6]Nadie ha visto jamás a Dios; el Hijo único, que es Dios y que vive en íntima comunión con el Padre, nos lo ha dado a conocer.
+
+# ===== Map028
+
+@6749d0da
+Pero si aún no te he pedido nada...
+
+@0c9c4959
+Padre, los tres somos un mismo Dios. Lo sabemos todo: sabemos qué piensa el otro.
+
+@c7cc9afe
+Tenéis razón. Pero \C[11]\N[23] \C[0]quizás no sabe de qué va el tema. El mundo está muy mal... Por eso, Jesús, te pido que bajes al mundo para salvarlo de sus pecados. || Pero quiero que lo hagas en forma humana.
+
+@5a62dc88
+De acuerdo, Padre.
+
+@c4bad793
+Hola, Jesús. Tú y yo, junto con el Padre, somos un solo Dios en tres personas.
+
+@f588253e
+Hola, \N[23]. Es porque aquí solo hay amor. ¡No hay mejor lugar que el Cielo!
+
+@d93e5f92
+\C[6]Hace poco más de 2000 años, en el cielo...
+
+@cede5f72
+Jesús, hijo mío, ven un momento.
+
+@4573bf49
+Ve a la tierra y anuncia el nacimiento de Juan el Bautista y de Jesús, mi hijo amado.
+
+@4fd05279
+Espíritu, llévalo tú al vientre de María, la mujer más buena de la Tierra. De ella nacerá el Salvador.
+
+@fddb6c10
+Vamos, Jesús.
+
+@b242b01e
+Hola, \N[23].
+
+@6aad3a08
+¡Por fin nos vemos en persona!
+
+@c87f549d
+Todo lo que has visto y vivido era un pequeño trocito de la felicidad que te espera ahora en el Cielo. ¿Y sabes qué es lo mejor?
+
+@295ce340
+¡Que es para toda la eternidad!
+
+@2c9d6ede
+Y así es como termina la historia de \N[23]. Una vida transformada que ha sido capaz de encontrar el sentido de vivir.
+
+@1300c140
+Y espero que tú, jugador, también hayas aprendido el sentido de las Escrituras y de la vida de Jesús.
+
+@cdf41c7a
+Este es el final. Si te ha gustado la experiencia, compártela con tus amigos y en tus redes sociales.
+
+@82df48db
+Y no te olvides de mí. Yo nunca dejo de pensar en ti: soy tu Padre y te amo.
+
+# ===== Map029
+
+@82995399
+Yo os declaro marido y mujer. Podéis besaros.
+
+@29bacb20
+¿Quién habrá puesto una piedra en el camino...?
+
+@be6e49cd
+Mi hijo está enfermo. Baja a mi casa, en Cafarnaún, para sanar a mi hijo, que se está muriendo.
+
+@394fbd4a
+¿A qué hora comenzó a sentirse mejor mi hijo?
+
+@452d9fd6
+\C[6]Después de esto, \C[18]se fue a Genesaret. ¿Sabes dónde está? Puedes comprarte un mapa en la tienda, si no lo tienes. ¿Vale?
+
+@27676307
+Yo también quiero casarme algún día. No sé si encontraré a la persona perfecta... ¿Tú qué crees?
+
+@8ea90078
+Persona perfecta solo hay una. Pero si estás atenta, puedes encontrar a una persona que te ayude a ir al Cielo.
+
+@0eb4ddf6
+Aquí encerramos a los que no cumplen la Ley. ¿Quieres ser encarcelado tú también?
+
+# ===== Map030
+
+@cfdf9f8b
+Yo soy Gabriel, y estoy al servicio de Dios. Él me ha enviado a hablar contigo y a darte estas buenas noticias.
+
+@51430350
+Pero ahora, como no has creído lo que te he dicho, vas a quedarte mudo; y no volverás a hablar hasta que, a su debido tiempo, suceda todo esto.
+
+# ===== Map031
+
+@343cea64
+\C[18]Ve al acantilado (oeste de Nazaret). Ten cuidado con los nazarenos: no les caes muy bien.
+
+@1127aea0
+María, no tengas miedo, pues tú gozas del favor de Dios. Ahora vas a quedar encinta: tendrás un hijo y le pondrás por nombre Jesús. || Será un gran hombre, al que llamarán Hijo del Dios altísimo; y Dios el Señor lo hará rey, como a su antepasado David, y reinará por siempre en la nación de Israel. || Su reinado no tendrá fin.
+
+@427d4444
+María, recibe el regalo de Dios.
+
+@5e3c808b
+\C[6]Por aquellos días, María se fue de prisa a casa de su prima Isabel, mujer de Zacarías. || \C[6]Vivían en un pueblo de la región montañosa de Judea llamado Hebrón (al sur de Israel).
+
+@63f88b54
+\C[6]Antes, te aconsejo que te compres un mapa y un candelabro en alguna tienda. Para ganar dinero, recoge hortalizas o leña y véndelas en la tienda. ¿Vale?
+
+@choice:\C[18]Ir a Hebron (sur)
+\C[18]Ir a Hebrón (sur)
+
+@c6dacc71
+María, pero ¿qué has hecho...? Estás embarazada... || No te denunciaré públicamente por tu pecado. Podrían lapidarte, y no te deseo eso. Nos separaremos en secreto.
+
+# ===== Map032
+
+@93749ec2
+María, baja, por favor.
+
+@36267726
+Esta es la carta que José me escribió... ¡Qué romántico es!
+
+# ===== Map033
+
+@231cc259
+María, querida hija, ¿podrías ir al suroeste del pueblo (Nazaret) y traer un poco de agua del pozo?
+
+@12433988
+Gracias. Toma estos 50 denarios, nunca se sabe si los vas a necesitar. Recuerda que si en el camino sufres algún daño, puedes recuperarte durmiendo en una posada.
+
+@57e26d6b
+\C[6]Es una Torá... el mejor libro de la época. \C[11]\N[23], ¿cuál es tu libro favorito?
+
+@dba803a7
+Pero ¿qué haces? ¿Por qué nos haces daño?
+
+@1829ed59
+Ya os lo he dicho: aquí vivo yo. ¡Fuera de mi casa!
+
+@choice:\C[18]Ir dónde vivia José.
+\C[18]Ir adonde vivía José.
+
+# ===== Map035
+
+@c0057403
+Hola, familia.
+
+@6e1de8a2
+Mi alma alaba la grandeza del Señor. Mi espíritu se alegra en Dios mi Salvador, || porque Dios ha puesto sus ojos en mí, su humilde esclava, y desde ahora me llamarán dichosa; porque el Todopoderoso ha hecho en mí grandes cosas. ¡Santo es su nombre!
+
+@d4f376e9
+\C[6]María se quedó con Isabel unos tres meses, y después regresó a su casa. Durante este tiempo, Isabel tuvo un hijo.
+
+@0953559e
+\C[6]Sus vecinos y parientes fueron a felicitarla cuando supieron que el Señor había sido tan bueno con ella. || \C[6]A los ocho días llevaron a circuncidar al niño, y querían ponerle el nombre de su padre, Zacarías.
+
+@c150a455
+Voy a presenciar la circuncisión. Deben de haber ido a casa de un amigo, aquí en Hebrón.
+
+@c5ea5835
+Isabel es muy guapa.
+
+# ===== Map036
+
+@889d48eb
+No hay nadie en tu familia con ese nombre. || Zacarías, ¿tú qué opinas?
+
+@2253afeb
+Es verdad, no puedes hablar... Escríbelo.
+
+@7c97afa2
+\C[6]Al instante, Zacarías recuperó la voz.
+
+@8e0255b9
+“¡Bendito sea el Señor, Dios de Israel, porque ha venido a rescatar a su pueblo! Nos ha enviado un poderoso salvador, un descendiente de David, su siervo. || Esto es lo que había prometido en el pasado por medio de sus santos profetas: que nos salvaría de nuestros enemigos y de todos los que nos odian, || que tendría compasión de nuestros antepasados y que no se olvidaría de su santo pacto. || Y este es el juramento que había hecho a nuestro padre Abraham: que nos libraría de nuestros enemigos, || para servirle sin temor con santidad y justicia y estar en su presencia todos los días de nuestra vida. || En cuanto a ti, hijito mío, serás llamado profeta del Dios altísimo, porque irás delante del Señor preparando sus caminos, || para hacer saber a su pueblo que Dios les perdona sus pecados y les da la salvación. || Porque nuestro Dios, en su gran misericordia, nos trae de lo alto el sol de un nuevo día, || para iluminar a los que viven en la más profunda oscuridad, para dirigir nuestros pasos por un camino de paz.”
+
+@77582b1e
+\C[6]Y así, María se quedó con Isabel unos tres meses, y después regresó a su casa, en Nazaret. \C[18]Se fue a ver a José.
+
+# ===== Map037
+
+@1fcabf10
+\C[6]Todo esto sucedió para que se cumpliera lo que el Señor había dicho por medio del profeta: || \C[6]“La virgen quedará encinta, y tendrá un hijo al que pondrán por nombre Emanuel” (que significa: “Dios con nosotros”).
+
+@ddb35207
+\C[6]Los padres de Jesús iban cada año a Jerusalén para la fiesta de la Pascua \C[18](en el Templo). || \C[6]Y así, cuando Jesús cumplió doce años, fueron todos allá, como era costumbre en esa fiesta.
+
+@cdb3e245
+\C[6]Por aquel tiempo, el emperador Augusto ordenó que se hiciera un censo de todo el mundo. Este primer censo fue hecho siendo Quirinio gobernador de Siria. || \C[6]Todos tenían que ir a inscribirse a su propia ciudad.
+
+@b4fb31bd
+\C[6]Por esto salió José del pueblo de Nazaret, de la región de Galilea, y se fue a Belén, en Judea, donde había nacido el rey David, porque José era descendiente de David. || \C[6]Fue allá a inscribirse, junto con María, su esposa.
+
+@54586955
+\C[6]Tengo que ir a buscar a María a su casa. Luego iremos a Belén. ¿Entendido, \C[11]\N[23]\C[6]?
+
+# ===== Map038
+
+@b6ffed13
+Mi casa está llena. Lo único que puedo ofrecerles es el establo de arriba.
+
+@9423a387
+Gracias, señor.
+
+@40eaf413
+\C[18]Busca un sitio donde pasar la noche.
+
+@0ba49e6c
+\C[6]Y sucedió mientras estaban en Belén, que a María le llegó el tiempo de dar a luz.
+
+@ed64161a
+\C[6]Allí nació su hijo primogénito, y lo envolvió en pañales y lo acostó en el pesebre, porque no había alojamiento para ellos en el mesón.
+
+@ccac9262
+No tengáis miedo, porque os traigo una buena noticia que será motivo de gran alegría para todos: || Hoy os ha nacido en el pueblo de David un salvador, que es el Mesías, el Señor. Como señal, encontraréis al niño envuelto en pañales y acostado en un pesebre.
+
+@8dc0dbd9
+\C[6]Fueron corriendo y encontraron a María, a José y al niño acostado en el pesebre. || \C[6]Al verlo se pusieron a contar lo que el ángel les había dicho acerca del niño, y todos los que lo oían se admiraban de lo que decían los pastores. || \C[6]María guardaba todo esto en su corazón, y lo tenía muy presente.
+
+@7b612e48
+\C[6]A los ocho días circuncidaron al niño y le pusieron por nombre Jesús, el mismo nombre que el ángel había dicho a María antes de que estuviera encinta. || \C[6]Cuando se cumplieron los días (40 días) en que ellos debían purificarse según manda la ley de Moisés, llevaron al niño a Jerusalén para presentarlo al Señor. || \C[6]Lo hicieron así porque en la ley del Señor está escrito: “Todo primer hijo varón será consagrado al Señor.” || \C[6]Fueron, pues, a ofrecer en sacrificio lo que manda la ley del Señor: un par de tórtolas o dos pichones.
+
+@c3611717
+¿Buscas un sitio donde dormir? Pues yo no te ofrezco mi casa: búscate la vida.
+
+# ===== Map039
+
+@660eef5b
+Soy su camarero. Aquí tenemos los mejores postres de Israel.
+
+@52bfa391
+Es importante que no falte vino.
+
+@f7330f1a
+¡Guau...!
+
+@8ca654e6
+\C[6]El encargado de la fiesta probó el agua convertida en vino, sin saber de dónde había salido. Solo lo sabían los sirvientes que habían sacado el agua. || \C[6]Así que el encargado llamó al novio.
+
+@7fc35094
+x0:\I[7]No tiene ningún efecto, pero está riquísimo.
+
+# ===== Map040
+
+@7ea435d2
+\C[6]El rey Herodes se inquietó mucho al oír esto, y lo mismo les sucedió a todos los habitantes de Jerusalén. || \C[6]Mandó llamar a todos los jefes de los sacerdotes y a los maestros de la ley.
+
+@f0a31a9b
+En Belén de Judea, porque así lo escribió el profeta: || ‘En cuanto a ti, Belén, de la tierra de Judá, no eres la más pequeña entre las principales ciudades de Judá; porque de ti saldrá un gobernante.’
+
+@a10fea8b
+\C[6]Con estas indicaciones del rey, los sabios se fueron. || \C[6]Y la estrella que habían visto salir iba delante de ellos, hasta que por fin se detuvo sobre el lugar donde se hallaba el niño. || \C[6]Al ver la estrella, los sabios se llenaron de alegría.
+
+@88fb5985
+\C[6]Herodías odiaba a Juan y quería matarlo; pero no podía, porque Herodes le temía y le protegía sabiendo que era un hombre justo y santo; || \C[6]y aun cuando al oírle se quedaba perplejo, le escuchaba de buena gana. || \C[6]Pero Herodías vio llegar su oportunidad cuando Herodes, en su cumpleaños, dio un banquete a sus jefes y a las personas importantes de Galilea.
+
+@ba76d889
+\C[6]Fue el soldado a la cárcel, le cortó la cabeza a Juan y la puso en una bandeja. Se la dio a la muchacha y ella se la entregó a su madre. || \C[6]Cuando los seguidores de Juan lo supieron, tomaron el cuerpo y lo pusieron en una tumba.
