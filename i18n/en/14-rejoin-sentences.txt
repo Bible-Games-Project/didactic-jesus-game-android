@@ -1,0 +1,336 @@
+# English batch 14: sentences that were cut in the middle between two message runs (or left
+# one or two words alone in a box) are moved so that each box ends at a natural pause.
+# Bible text keeps its words; only where the cut falls changes.
+
+@b0d51861
+\C[6]At once they left their nets and went with him. He went on and saw two other brothers, James and John, the sons of Zebedee.
+
+@04608210
+\C[6]They were in their boat with their father Zebedee, getting their nets ready. || \C[6]Jesus called them, and at once they left the boat and their father, and went with him.
+
+@be5c1fdb
+\C[6]After the sun had set and evening had come, people brought to Jesus all the sick and those who had demons. || \C[6]All the people of the town gathered in front of the house.
+
+@9d13a5ef
+\C[6]Jesus healed many who were sick with all kinds of diseases and drove out many demons. \C[18]Get out of the house and heal as many sick and possessed people as you can.
+
+@bb9cb783
+The man who sowed the good seed is the Son of Man; the field is the world; the good seed is the people who belong to the Kingdom; || the weeds are the people who belong to the Evil One; and the enemy who sowed the weeds is the Devil. || The harvest is the end of the age, and the harvest workers are angels.
+
+@aecba99b
+Just as the weeds are gathered up and burned in the fire, so the same thing will happen at the end of the age: || the Son of Man will send out his angels to gather up out of his Kingdom all those who cause people to sin and all others who do evil things...
+
+@a02ec629
+...and they will throw them into the fiery furnace where they will cry and gnash their teeth. Then God's people will shine like the sun in their Father's Kingdom. || Listen, if you have ears!
+
+@94610658
+Also, the Kingdom of heaven is like this. Some fishermen throw their net out in the lake and catch all kinds of fish. || When the net is full, they pull it to shore and sit down to divide the fish: the good ones go into the buckets, the worthless ones are thrown away. || It will be like this at the end of the age: the angels will go out and gather up the evil people from among the good...
+
+@0454f64f
+...and will throw them into the fiery furnace, where they will cry and gnash their teeth.
+
+@afb19e79
+\C[6]Then Jesus went to the villages around there, teaching the people.
+
+@a7dacd8c
+\C[6]He called the twelve disciples together and sent them out two by two. || \C[6]He gave them authority over the evil spirits and ordered them:
+
+@b2308b4b
+Wherever you are welcomed, stay in the same house until you leave that place.
+
+@3bafbea0
+If you come to a town where people do not welcome you or will not listen to you, leave it and shake the dust off your feet. That will be a warning to them!
+
+@cea92ffa
+\C[6]Now King Herod heard about all this, because Jesus' reputation had spread everywhere.
+
+@913c290c
+\C[6]Some people were saying, “John the Baptist has come back to life! That is why he has this power to perform miracles.” || \C[6]Others, however, said, “He is Elijah.” Others said, “He is a prophet, like one of the prophets of long ago.” || \C[6]When Herod heard it, he said, “He is John the Baptist! I had his head cut off, but he has come back to life!”
+
+@c376619a
+Have faith in God. I assure you that whoever tells this hill to get up and throw itself in the sea || and does not doubt in his heart, but believes that what he says will happen, it will be done for him.
+
+@cd45df32
+For this reason I tell you: When you pray and ask for something, believe that you have received it, and you will be given whatever you ask for.
+
+@ece9e5d1
+\C[6]The men who had been taking care of the pigs ran away and spread the news in the town and among the farms. People went out to see what had happened.
+
+@20b055b1
+\C[6]When they came to Jesus, they saw the man who used to have the mob of demons in him. || \C[6]He was sitting there, clothed and in his right mind; and they were all afraid. || \C[6]Those who had seen it told the people what had happened to the man with the demons, and about the pigs. \C[18]Careful, they want to hurt you! Get out of Gerasa.
+
+@fcc70b19
+\C[6]As soon as Jesus got out of the boat, he was met by a man who came out of the burial caves there. This man had an evil spirit in him and lived among the tombs.
+
+@66db6593
+\C[6]Nobody could keep him tied with chains any more; || \C[6]many times his feet and his hands had been tied, but every time he broke the chains and smashed the irons on his feet. || \C[6]He was too strong for anyone to control him. Day and night he wandered among the tombs and through the hills, screaming and cutting himself with stones.
+
+@7f4de8ef
+\C[6]Some Pharisees and teachers of the Law who had come from Jerusalem gathered around Jesus.
+
+@32a1d0d9
+\C[6]They noticed that some of his disciples were eating their food with hands that were ritually unclean—that is, they had not washed them in the way the Pharisees said people should.
+
+@6e25bb30
+\C[6]In the beginning the Word already existed; the Word was with God, and the Word was God. From the very beginning the Word was with God.
+
+@338ba32e
+\C[6]Through him God made all things; not one thing in all creation was made without him. || \C[6]The Word was the source of life, and this life brought light to people. The light shines in the darkness, and the darkness has never put it out.
+
+@1823735d
+\C[6]God sent his messenger, a man named John, who came to tell people about the light, so that all should hear the message and believe.
+
+@6d92a151
+\C[6]He himself was not the light; he came to tell about the light. || \C[6]This was the real light—the light that comes into the world and shines on all people.
+
+@0395580d
+\C[6]The Word was in the world, and though God made the world through him, yet the world did not recognize him. || \C[6]He came to his own country, but his own people did not receive him.
+
+@d5e32a5e
+\C[6]Some, however, did receive him and believed in him; so he gave them the right to become God's children.
+
+@6e41b128
+\C[6]They did not become God's children by natural means, that is, by being born as the children of a human father; God himself was their Father.
+
+@9f0994c3
+Don't be afraid, Zechariah! God has heard your prayer, and your wife Elizabeth will bear you a son. You are to name him John.
+
+@9fa73f8c
+How glad and happy you will be, and how happy many others will be when he is born! John will be great in the Lord's sight. || He must not drink any wine or strong drink. From his very birth he will be filled with the Holy Spirit, || and he will bring back many of the people of Israel to the Lord their God. He will go ahead of the Lord, strong and mighty like the prophet Elijah. || He will bring fathers and children together again; he will turn disobedient people back to the way of thinking of the righteous; he will get the Lord's people ready for him.
+
+@b0ecca75
+\C[6]They rose up, dragged Jesus out of town, and took him to the top of the hill on which their town was built.
+
+@3171c3b2
+\C[6]They meant to throw him over the cliff, but he walked through the middle of the crowd and went his way.
+
+@e12d2e34
+\C[6]Mary stayed about three months with Elizabeth and then went back home. || \C[6]The time came for Elizabeth to have her baby, and she gave birth to a son.
+
+@c1b8faea
+\C[6]Her neighbors and relatives heard how wonderfully good the Lord had been to her, and they all rejoiced with her. || \C[6]When the baby was a week old, they came to circumcise him, and they were going to name him Zechariah.
+
+@016c3a2b
+Joseph, descendant of David, do not be afraid to take Mary to be your wife. For it is by the Holy Spirit that she has conceived.
+
+@eda1789c
+She will have a son, and you will name him Jesus—because he will save his people from their sins.
+
+@2aac1137
+\C[6]She was pregnant, and while they were in Bethlehem, the time came for her to have her baby.
+
+@4235614e
+\C[6]She gave birth to her first son, wrapped him in cloths and laid him in a manger—there was no room for them to stay in the inn.
+
+@cdcbf38a
+\C[6]So they hurried off and found Mary and Joseph and saw the baby lying in the manger. When the shepherds saw him, they told them what the angel had said about the child. || \C[6]All who heard it were amazed at what the shepherds said. Mary remembered all these things and thought deeply about them.
+
+@e24aa0f5
+\C[6]The shepherds went back, singing praises to God for all they had heard and seen; it had been just as the angel had told them.
+
+@16d35c4a
+In the town of Bethlehem in Judea. || For this is what the prophet wrote:
+
+@1491d3b9
+‘Bethlehem in the land of Judah, you are by no means the least of the leading cities of Judah; for from you will come a leader who will guide my people Israel.’
+
+@a76bc158
+\C[6]During the time when Herod was king of Judea, there was a priest named Zechariah, who belonged to the priestly order of Abijah.
+
+@efb9f05c
+\C[6]His wife's name was Elizabeth; she also belonged to a priestly family. || \C[6]They both lived good lives in God's sight and obeyed fully all the Lord's laws and commands.
+
+@961afc83
+\C[6]They had no children because Elizabeth could not have any, and she and Zechariah were both very old.
+
+@300dac98
+\C[6]At that time there was a man named Simeon living in Jerusalem. He was a good, God-fearing man and was waiting for Israel to be saved.
+
+@07edd81e
+\C[6]The Holy Spirit was with him and had assured him that he would not die before he had seen the Lord's promised Messiah.
+
+@f7f86f66
+\C[6]When the festival was over, they started back home, but the boy Jesus stayed in Jerusalem.
+
+@a92f3739
+\C[6]His parents did not know this; they thought that he was with the group, so they traveled a whole day and then started looking for him among their relatives and friends. || \C[6]They did not find him, so they went back to Jerusalem looking for him.
+
+@4357cf27
+Hello, teacher of the Law. Do you know how to interpret the book of Micah? || In Micah 5:2 it is written: “Bethlehem Ephrathah, you are one of the smallest towns in Judah, || but out of you I will bring a ruler for Israel, whose family line goes back to ancient times.” || I was born in Bethlehem...
+
+@a175940b
+The final result of this sickness will not be the death of Lazarus; || this has happened in order to bring glory to God, and it will be the means by which the Son of God will receive glory.
+
+@6486f115
+His blindness has nothing to do with his sins or his parents' sins. He is blind so that God's power might be seen at work in him.
+
+@857d05bc
+As long as it is day, we must do the work of him who sent me; night is coming when no one can work. || While I am in the world, I am the light for the world.
+
+@e862be90
+\C[6]When Herod realized that the visitors from the East had tricked him, he was furious.
+
+@52ae4ae9
+\C[6]He gave orders to kill all the boys in Bethlehem and its neighborhood who were two years old and younger— || \C[6]this was done in accordance with what he had learned from the visitors about the time when the star had appeared.
+
+@8f5e7032
+\C[6]After Herod died, an angel of the Lord appeared in a dream to Joseph in Egypt and said:
+
+@ca41229c
+\C[6]“Get up, take the child and his mother, and go back to the land of Israel, because those who tried to kill the child are dead.” || \C[6]So Joseph got up, took the child and his mother, and went back to Israel.
+
+@3e13cc5c
+Those who drink this water will get thirsty again, but those who drink the water that I will give them will never be thirsty again.
+
+@bd4bee07
+The water that I will give them will become in them a spring which will provide them with life-giving water and give them eternal life.
+
+@17b9e2c9
+\C[6]One day Jesus was standing on the shore of Lake Gennesaret while the people pushed their way up to him to listen to the word of God.
+
+@99c4e857
+\C[6]He saw two boats pulled up on the beach; the fishermen had left them and were washing the nets. || \C[6]Jesus got into one of the boats—it belonged to Simon—and asked him to push off a little from the shore.
+
+@cee928c7
+Anyone who is not for me is really against me; anyone who does not help me gather is really scattering.
+
+@566f6d27
+For this reason I tell you: people can be forgiven any sin and any evil thing they say; || but whoever says evil things against the Holy Spirit will not be forgiven. || Anyone who says something against the Son of Man can be forgiven; but whoever says something against the Holy Spirit will not be forgiven—now or ever.
+
+@5eb72362
+And it is the will of him who sent me that I should not lose any of all those he has given me, but that I should raise them all to life on the last day.
+
+@9a4f5635
+For what my Father wants is that all who see the Son and believe in him should have eternal life. And I will raise them to life on the last day.
+
+@baaf898a
+Father, Lord of heaven and earth! I thank you because you have shown to the unlearned what you have hidden from the wise and learned.
+
+@d29f39e9
+Yes, Father, this was how you were pleased to have it happen.
+
+@eb6c63de
+What parable shall we use to explain it? It is like this. A man takes a mustard seed, the smallest seed in the world, and plants it in the ground.
+
+@85903643
+After a while it grows up and becomes the biggest of all plants. It puts out such large branches that the birds come and make their nests in its shade.
+
+@734af14a
+\C[6]Jesus preached his message to the people, using many other parables like these; he told them as much as they could understand.
+
+@47a4d0fa
+\C[6]He would not speak to them without using parables, but when he was alone with his disciples, he would explain everything to them.
+
+@a3abb02f
+\C[6]the son of Melchi, the son of Addi, the son of Cosam, the son of Elmadam, the son of Er, the son of Joshua, the son of Eliezer, the son of Jorim, || \C[6]the son of Matthat, the son of Levi, the son of Simeon, the son of Judah, the son of Joseph, the son of Jonam, the son of Eliakim, the son of Melea, || \C[6]the son of Menna, the son of Mattatha, the son of Nathan, the son of David,
+
+@53877ac8
+\C[6]the son of Jesse, the son of Obed, the son of Boaz, the son of Salmon, the son of Nahshon, the son of Amminadab, || \C[6]the son of Admin, the son of Arni, the son of Hezron, the son of Perez,
+
+@8ac0aaeb
+\C[6]the son of Judah, the son of Jacob, the son of Isaac, the son of Abraham, the son of Terah, the son of Nahor, || \C[6]the son of Serug, the son of Reu, the son of Peleg, the son of Eber,
+
+@6e2c51a9
+\C[6]the son of Shelah, the son of Cainan, the son of Arphaxad, the son of Shem, the son of Noah, the son of Lamech, || \C[6]the son of Methuselah, the son of Enoch, the son of Jared,
+
+@d05ea328
+\C[6]the son of Mahalaleel, the son of Kenan, the son of Enosh, the son of Seth, the son of Adam, the son of God.
+
+@fb2454dc
+Do not think that I have come to do away with the Law of Moses and the teachings of the prophets. || I have not come to do away with them, but to make their teachings come true. || Remember that as long as heaven and earth last, not the least point nor the smallest detail of the Law will be done away with—not until the end of all things.
+
+@1382d7e0
+So then, whoever disobeys even the least important of the commandments and teaches others to do the same, will be least in the Kingdom of heaven.
+
+@d35065a2
+On the other hand, whoever obeys the Law and teaches others to do the same, will be great in the Kingdom of heaven.
+
+@e61b6a7a
+I tell you, then, that you will be able to enter the Kingdom of heaven || only if you are more faithful than the teachers of the Law and the Pharisees in doing what God requires.
+
+@f36099f8
+Make certain you do not perform your religious duties in public so that people will see what you do. || If you do these things publicly, you will not have any reward from your Father in heaven.
+
+@d1a503d0
+So when you give something to a needy person, do not make a big show of it, as the hypocrites do in the houses of worship and on the streets.
+
+@dba24fa2
+Do not judge others, so that God will not judge you, for God will judge you in the same way you judge others, and he will apply to you the same rules you apply to others. || Why, then, do you look at the speck in your brother's eye and pay no attention to the log in your own eye?
+
+@1c883223
+How dare you say to your brother, ‘Please, let me take that speck out of your eye,’ when you have a log in your own eye? You hypocrite!
+
+@e3776d27
+First take the log out of your own eye, and then you will be able to see clearly to take the speck out of your brother's eye.
+
+@2027c3eb
+\C[6]Jesus and his disciples went away to Lake Galilee, and a large crowd followed him.
+
+@8d6f0b6f
+\C[6]They had come from Galilee, from Judea, from Jerusalem, from the territory of Idumea, || \C[6]from the territory on the east side of the Jordan, and from the region around the cities of Tyre and Sidon. || \C[6]All these people came to Jesus because they had heard of the things he was doing. || \C[6]The crowd was so large that Jesus told his disciples to get a boat ready for him, so that the people would not crush him.
+
+@836b0f44
+Happy are those who know they are spiritually poor; the Kingdom of heaven belongs to them! || Happy are those who mourn; God will comfort them! Happy are those who are humble; they will receive what God has promised!
+
+@75005725
+Happy are those whose greatest desire is to do what God requires; God will satisfy them fully! || Happy are those who are merciful to others; God will be merciful to them! Happy are the pure in heart; they will see God! || Happy are those who work for peace; God will call them his children!
+
+@671f3779
+Happy are those who are persecuted because they do what God requires; the Kingdom of heaven belongs to them!
+
+@f68e190c
+Happy are you when people insult you and persecute you and tell all kinds of evil lies against you because you are my followers. || Be happy and glad, for a great reward is kept for you in heaven. This is how the prophets who lived before you were persecuted.
+
+@d6a5f71e
+I tell you, my friends, do not be afraid of those who kill the body but cannot afterward do anything worse.
+
+@6ea4c5ef
+I will show you whom to fear: fear God, who, after killing, has the authority to throw into hell. Believe me, he is the one you must fear!
+
+@5fc489f7
+Do not think that I have come to bring peace to the world. No, I did not come to bring peace, but a sword.
+
+@4ff9b651
+I came to set sons against their fathers, daughters against their mothers, daughters-in-law against their mothers-in-law; || your worst enemies will be the members of your own family.
+
+@2cf4dbe4
+Go into the city, and a man carrying a jar of water will meet you. || Follow him to the house he enters, and say to the owner of the house:
+
+@4d33ec51
+‘The Teacher says, Where is the room where my disciples and I will eat the Passover meal?’ || Then he will show you a large upstairs room, fixed up and furnished, where you will get everything ready for us.
+
+@ed3dcd72
+\C[6]Actually, he did not say this of his own accord; rather, as he was High Priest that year he was prophesying that Jesus was going to die for the Jewish people,
+
+@ad8aae09
+\C[6]and not only for them, but also to bring together into one body all the scattered people of God. || \C[6]From that day on the Jewish authorities made plans to kill Jesus.
+
+@4eb1aed7
+\C[6]The chief priests and the whole Council tried to find some false evidence against Jesus to put him to death;
+
+@8fd543b1
+\C[6]but they could not find any, even though many people came forward and told lies about him. Finally two men stepped up and said:
+
+@ca510086
+\C[6]Then what the prophet Jeremiah had said came true:
+
+@da5ccd15
+\C[6]“They took the thirty silver coins, the amount the people of Israel had agreed to pay for him, || \C[6]and used the money to buy the potter's field, as the Lord had commanded me.”
+
+@7cb8d268
+I am the way, the truth, and the life; no one goes to the Father except by me.
+
+@a45d6b25
+Now that you have known me, you will know my Father also, and from now on you do know him and you have seen him.
+
+@3fee67f3
+\C[6]While she was still crying, she bent over and looked in the tomb || \C[6]and saw two angels there dressed in white, sitting where the body of Jesus had been, one at the head and the other at the feet.
+
+@790861b9
+Let us praise the Lord, the God of Israel! He has come to the help of his people and has set them free. || He has provided for us a mighty Savior, a descendant of his servant David. || He promised through his holy prophets long ago that he would save us from our enemies, from the power of all those who hate us. || He said he would show mercy to our ancestors and remember his sacred covenant. || With a solemn oath to our ancestor Abraham he promised to rescue us from our enemies and allow us to serve him without fear, || so that we might be holy and righteous before him all the days of our life. You, my child, will be called a prophet of the Most High God. || You will go ahead of the Lord to prepare his road for him, to tell his people that they will be saved by having their sins forgiven. || Our God is merciful and tender. He will cause the bright dawn of salvation to rise on us and to shine from heaven || on all those who live in the dark shadow of death, to guide our steps into the path of peace.
+
+@efcbea99
+\C[6]They noticed that some of his disciples were eating their food with hands that were ritually unclean— || \C[6]that is, they had not washed them in the way the Pharisees said people should.
+
+@9c75d909
+\C[6]As Jesus walked along the shore of Lake Galilee, he saw two brothers who were fishermen, || \C[6]Simon (called Peter) and his brother Andrew, catching fish in the lake with a net.
