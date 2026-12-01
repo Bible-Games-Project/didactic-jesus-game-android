@@ -1,0 +1,297 @@
+# English revisions: see scripts/i18n/apply.mjs for the format.
+# Bible quotations (Good News Bible) keep their exact words ("=").
+
+# ---- Map069: start sequences
+@01ef1a40
+\C[6]If you start the game at session 2, your starting grade will be 10 points. If you'd rather keep the grade you had, go back and continue your saved game.
+
+@6d60b275
+\C[6]If you start the game at session 3, your starting grade will be 10 points. If you'd rather keep the grade you had, go back and continue your saved game.
+
+@9c066737
+\C[6]If you start the game at session 4, your starting grade will be 10 points. If you'd rather keep the grade you had, go back and continue your saved game.
+
+@bbca77c9
+\C[6]If you start the game at session 5, your starting grade will be 10 points. If you'd rather keep the grade you had, go back and continue your saved game.
+
+@7a5be153
+\C[6]If you start the game at session 6, your starting grade will be 10 points. If you'd rather keep the grade you had, go back and continue your saved game.
+
+@56e4edea
+\C[6]If you start the game at session 7, your starting grade will be 10 points. If you'd rather keep the grade you had, go back and continue your saved game.
+
+@10633fa0
+\C[6]What's your name? (Actually, I already know. I'm God, I know everything!)
+
+@3f0663e4
+\C[6]Which session do you want to start with, then?
+
+@90bd403d
+Choose character:
+
+@choice:Session 2: (1st year public life) Baptism, Temptations, 1st miracle, disciples
+Session 2: (1st year) Baptism, temptations, first miracle, disciples
+
+@choice:Session 3: stay in Capernaum, miracles, parables, exorcisms
+Session 3: Stay in Capernaum, miracles, parables, exorcisms
+
+@choice:Session 4: (2nd year public life) Jerusalem, 12 apostles, beatitudes, miracles, instruction, death John B.
+Session 4: (2nd year) Jerusalem, the Twelve, Beatitudes, miracles, John the Baptist dies
+
+@choice:Session 5: (3rd year public life) healings, Transfiguration, Tabernacles party, adulteress, parables, prayer
+Session 5: (3rd year) Healings, Transfiguration, Feast of Tabernacles, parables, prayer
+
+@choice:Session 6: Bethany, Temple Dedication Feast, healings and parables, death of Lazarus, Zacchaeus and Bartimaeus
+Session 6: Bethany, Feast of Dedication, healings, parables, Lazarus, Zacchaeus, Bartimaeus
+
+@speaker:God Father
+God the Father
+
+# ---- Map019: road
+@735c7549
+Many people wonder whether what happened in the life of my Son, Jesus, over two thousand years ago was real... or just a one-off event that doesn't matter today.
+
+@053ed359
+Life goes by quickly, and the questions remain: Who is Jesus? Did he really rise from the dead? Is there eternal life?
+
+@2f309524
+And if all this is true... is it worth following Jesus? You will have to answer these questions for yourself.
+
+# ---- Map016: town
+@6a1923a6
+This game tells the story of our main character, who has just moved to a new home and a new school, and who will start asking all these questions.
+
+@6255e87f
+So join me on this adventure to discover which path our hero will choose, and what challenges and adventures lie ahead.
+
+@940017a5
+\C[6]Kids, have fun on your first day of school.
+
+@speaker:\C[6]Older sister
+\C[6]Older Sister
+
+@24bd8da1
+\C[6]Yes, Mom!
+
+@a0c92b44
+\C[6]We're going to get settled in our new house. See you this afternoon.
+
+@f9596e23
+\C[6]Yes, Dad!
+
+@3235791d
+\C[6]Bye, Mom! Bye, Dad!
+
+@d2f98760
+\C[6]Soon I'll have to plant the tomatoes. Do you want to help me?
+
+@1e0a8607
+\C[6]That's very kind of you, but I don't need any help.
+
+@1fc0dde3
+\C[6]I'm tired of having to take my grandmother to church... When I'm older, I won't go anymore. What about you?
+
+@choice:Only in important celebrations
+Only on special occasions
+
+@c36aba6c
+\C[6]Someone has wrecked this house. It wasn't you, was it? If you find anything that might help, let me know.
+
+@f0f7d35e
+\C[6]He's a student at the school! I never would have guessed... I'm going to arrest him.
+
+@choice:Stay with the evidence
+Keep the proof
+
+@0b4cd931
+\C[6]We've noticed you're really into Jesus stuff, and we don't like it. So we're here to beat you up!
+
+@40a89173
+\C[6]Oh no! If they catch me, I'm done for. I have to hide... but where can I go? I have an idea!
+
+@918bc548
+I like playing the flute. What about you?
+
+@493e0fc3
+\C[6]There's a police officer... I wonder what happened.
+
+@choice:I better not say anything
+I'd better not say anything
+
+@6940de68
+\C[6]There are some footprints here. I think they belong to whoever was inside.
+
+@cff95c1e
+\C[6]Officer, I'm sorry, it wasn't on purpose. I killed the dog because I thought it was a burglar.
+
+@4284bc60
+\C[6]I have proof that your son is the one who wrecked the abandoned house.
+
+@3145afe9
+\C[6]\N[23], do you think I should show mercy and forgive him?
+
+@d5be7271
+\C[6]In religion class I'm learning that we have to forgive seventy times seven, which means always! So... let's forgive him!
+
+@ca3665df
+\C[6]There will be no punishment this time. But don't let it happen again.
+
+@d13af74d
+\C[6]Don't they teach you anything in religion class? Don't you know that Jesus asks us to forgive seventy times seven, which means always? So... we forgive him!
+
+@3684da16
+\C[6]I guess you're right! I'm learning so much.
+
+@f077e6cd
+\C[6]It's time to go home and get some sleep.
+
+@b52b3482
+Hello! My name is Joan Sabé, and I'm the creator of Bible Games Project. Nice to meet you, and thank you so much for playing the first Christian game I've made.
+
+@13f9dc1c
+My goal is to help people know how much God loves us. God is alive and he loves us! That's why I make Christian video games: to make Jesus known. || I hope this game helps people read the Gospel. I know it's a lot of text, but... don't you think it's worth reading the Gospel at least once in your life?
+
+@f5a21abb
+There are several ways you can help me. Here are some of them:
+
+@7b3af152
+Say with me: "Jesus, we ask that this not be just any game, but that it brings us closer to You. Help us to know You, love You and follow You. We ask this in Your name. Amen."
+
+@53ea31e7
+Give me your email and I'll let you know when I make new games. I promise I won't spam you. You can sign up online at "www.biblegamesproject.com". Do you want to do it now?
+
+@fadc34e0
+You'll need to open your email. My address is "biblegamesproject@gmail.com".
+
+@29f367a2
+I've spent more than $800 and over 600 hours making this game. Money helps me buy better assets (music, characters, software, staff...). || I've already started working on my next game. Don't miss it! || Any help is appreciated, and I thank you in advance. You can give through two platforms (on both, you can choose a one-time or a monthly donation):
+
+@655a38e5
+Want to know who made this game possible? || First of all, I thank God for loving me so much. Without Him I could have done nothing, and nothing I've done would have any meaning. || Second, I thank my wife and children for their support and for all the time they've given me to work on the game (I estimate I've spent more than 600 hours on it). || Thanks to my student M.O., who gave me the idea of making a Christian video game during religion class. Thank you so much. || Thanks to my extended family, my friends and my students. They've all made me who I am today, and nothing would be the same without them. || Thanks to the people who have supported me financially: Yorse and Diamond Kelley. Above all, thank you for believing in me and in this project. You helped me dream. || Finally, we must thank the people who made this translation of the Bible possible:
+
+@b588618b
+=
+
+@choice:Why did you create the game?
+Why did you make the game?
+
+@choice:How can I collaborate?
+How can I help?
+
+@choice:No thankyou.
+No, thank you.
+
+@choice:Sing up with your email:
+Sign up with your email:
+
+@choice:Send me suggestions, doubts, requests...
+Send me suggestions, questions, requests...
+
+@choice:Make a donation to improve video games:
+Donate to help improve the games:
+
+@choice:--Better at another time--
+--Maybe another time--
+
+@choice:Paypal
+PayPal
+
+# ---- Map082: school, ground floor
+@speaker:\C[6]Concierge
+\C[6]Receptionist
+
+@a0335dee
+\C[6]You need to go to the first floor. It's the classroom on the left.
+
+@7ec21885
+\C[6]Only if you're sick. No excuses.
+
+@04619299
+\C[6]More or less... but I feel empty inside.
+
+@7725c069
+\C[6]On your right. It's the first door you come to.
+
+@choice:\C[6]Where is my class?
+\C[6]Where's my classroom?
+
+@choice:\C[6]Where is recess?
+\C[6]Where's the playground?
+
+@choice:\C[6]Where is the school canteen?
+\C[6]Where's the cafeteria?
+
+@3db3b03e
+\C[6]How exciting! I hope your classes go well.
+
+@0dc9a992
+\C[6]May I ask why you're not in class? At your age, Jesus didn't waste time...
+
+@0442a638
+I love studying. It's amazing. Don't you think?
+
+# ---- Map021: school, first floor
+@abd111b9
+\C[6]Hey! Over here!
+
+@ea6a3414
+\C[6]\N[23], I have an idea. If you want to be our friend... we can go and steal things from the hospital. The people there are very sick, so they won't notice. Are you in?
+
+@9a1d0d32
+\C[6]The hospital is in the south of town. We'll follow you, \N[23].
+
+@df42c583
+\C[6](I don't want to go... but it's the only way to make friends.)
+
+@choice:Ok
+OK
+
+# ---- Map027: John 1 (Good News Bible, word for word)
+@c0f6504b
+=
+
+@19cb5f3f
+=
+
+@cc0753cc
+=
+
+@6d92a151
+=
+
+@044c27fa
+=
+
+@bce26005
+=
+
+@6e41b128
+=
+
+@09c59709
+=
+
+@1ebed99c
+=
+
+@507f39dc
+=
+
+@0a831d2b
+=
+
+# ---- Common events
+@a38c3dd5
+\C[6]You failed... but Jesus never fails.
+
+@f73e6473
+\C[6]You did it! With your prayers and exorcisms, the evil spirits have fled. Now you can go back to the Master.
+
+@513d8192
+An earthquake! Take cover!
+
+@fd8854d1
+It will be over soon.
+
+@32f2e037
+You failed... but Jesus never fails. You need more practice.
