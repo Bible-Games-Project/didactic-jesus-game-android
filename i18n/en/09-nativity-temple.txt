@@ -1,0 +1,338 @@
+# ---- Map035/036: Elizabeth, John's birth
+@030d6871
+Mary, go to the guest room and rest; it's very late. All right?
+
+@b8bc3fc2
+I'm going to see the circumcision. They must be at a friend's house here in Hebron.
+
+@f819e4b1
+This doll is a bit creepy...
+
+@speaker:Neighbour
+Neighbor
+
+@37e35d56
+He should be named after his father, Zechariah.
+
+@d8afd8f9
+No! His name is to be John.
+
+@a671a935
+But you don't have any relatives with that name! Zechariah, what do you think?
+
+@96e3f473
+Oh, that's right, you can't talk... Write it down.
+
+@cff9eb70
+He has written: “His name is John.”
+
+@57a37a71
+\C[6]At that moment Zechariah was able to speak again.
+
+@50b9430a
+I can speak!
+
+@a4a26fd0
+\C[6]And so Mary stayed with Elizabeth for about three months, and then returned home to Nazareth.
+
+# ---- Map037/038: Joseph's dream, Bethlehem
+@43a084ee
+Joseph, descendant of David, do not be afraid to take Mary to be your wife. For it is by the Holy Spirit that she has conceived. || She will have a son, and you will name him Jesus—
+
+@c2c4944a
+\C[6]Now all this happened in order to make come true what the Lord had said through the prophet, “A virgin will become pregnant and have a son, and he will be called Immanuel”
+
+@19141ac8
+\C[6](which means, “God is with us”).
+
+@choice:\C[18]Go to the Jerusalem Temple.
+\C[18]Go to the Temple in Jerusalem
+
+@8267ba5b
+\C[6]Everyone, then, went to register himself, each to his own hometown. || \C[6]Joseph went from the town of Nazareth in Galilee to the town of Bethlehem in Judea, the birthplace of King David. Joseph went there because he was a descendant of David. || \C[6]He went to register with Mary, who was promised in marriage to him.
+
+@d6acb26c
+\C[6]I have to go and get Mary at her house. Then we'll go to Bethlehem. Understood, \C[11]\N[23]\C[6]?
+
+@212817de
+Excuse me, sir. Would you be so kind as to give us a place to sleep?
+
+@510c7fe8
+My house is full. All I can offer you is the stable upstairs.
+
+@7d447bc9
+Thank you, sir.
+
+@319f8762
+\C[6]So they hurried off and found Mary and Joseph and saw the baby lying in the manger. When the shepherds saw him, they told them what the angel had said about the child. || \C[6]All who heard it were amazed at what the shepherds said. Mary remembered all these things and thought deeply about them. || \C[6]The shepherds went back, singing praises to God for all they had heard
+
+@5dc83a31
+Every man must register his family in his place of birth. || Do you want to register?
+
+@323f117e
+\C[6]A week later, when the time came for the baby to be circumcised, he was named Jesus, the name which the angel had given him before he had been conceived. || \C[6]The time came for Joseph and Mary to perform the ceremony of purification, as the Law of Moses commanded. So they took the child to Jerusalem to present him to the Lord. || \C[6]As it is written in the law of the Lord: “Every first-born male is to be dedicated to the Lord.” || \C[6]So they went to offer in sacrifice what the law of the Lord commands: a pair of turtle doves or two pigeons.
+
+# ---- Map041: the Temple (Zechariah, Simeon, Anna, boy Jesus, Feast of Tabernacles)
+@0318d2ef
+Zechariah, today it's your turn to serve before God. You must go into the sanctuary alone to burn incense. We will pray outside.
+
+@0c2682eb
+Why did you take so long?
+
+@10a1ede4
+\C[6]...In the sixth month of Elizabeth's pregnancy God sent the angel Gabriel to a town in Galilee named Nazareth. || \C[6]He had a message for a young woman promised in marriage to a man named Joseph, who was a descendant of King David.
+
+@dc9f5a42
+Zechariah, the sacrificial lamb has escaped. Catch it and come to the altar at once.
+
+@6e359584
+\C[6]This saying made the Jewish authorities all the more determined to kill him; not only had he broken the Sabbath law, but he had said that God was his own Father and in this way had made himself equal with God.
+
+@speaker:Jewish
+Jew
+
+@18c689a8
+\C[18]Run from the Jews until time runs out, without leaving the Temple.
+
+@4213b9c7
+Adonai (Lord), today we offer you the life of this lamb on behalf of the family that brought it to us. Bless this family.
+
+@4cf10581
+Well done. Now go into the sanctuary. The priests are waiting for you at the entrance.
+
+@27a88651
+Every first-born male is to be dedicated to the Lord. You must offer a sacrifice of a pair of doves or two young pigeons, as the law of the Lord requires. || Go and buy them.
+
+@df78be9b
+Now, Lord, you have kept your promise, and you may let your servant go in peace. With my own eyes I have seen your salvation, which you have prepared in the presence of all peoples: || A light to reveal your will to the Gentiles and bring glory to your people Israel.
+
+@04dc8224
+Thank God for this child!
+
+@e4fb3fe0
+I see you've already bought them. Now I'll make the sacrifice. You may go.
+
+@18076ac1
+\C[18]Mary, Joseph and Jesus went back to Bethlehem. This time they stayed inside the house of the man who had lent them the stable. \C[6]OK?
+
+@0210a46d
+Dad, Mom, I'm going to take a walk around the Temple.
+
+@b30f638f
+OK, son. But be careful.
+
+@67c851ca
+Hello, teacher of the Law. Will you let me explain the meaning of the Scriptures to you?
+
+@speaker:Teacher of Law
+Teacher of the Law
+
+@speaker:Master of the law
+Teacher of the Law
+
+@70518479
+You brat... do you want trouble?
+
+@213a4fc0
+That will teach you!
+
+@448f1f1b
+Hello, teachers. Do you know what? The Holy Scriptures tell us about a Messiah, and that time has come. || In Hosea 11:1 it is written: “When Israel was a child, I loved him and called him out of Egypt as my son.” When I was born, God led my family to Egypt. What do you think?
+
+@513e2844
+Go on, tell me more.
+
+@68dd83cf
+\C[6]But they did not understand his answer. So Jesus went back with them to Nazareth, where he was obedient to them. His mother treasured all these things in her heart. || \C[6]Jesus grew both in body and in wisdom, gaining favor with God and people.
+
+@e033efcf
+\C[6]Eighteen years later, at the Jordan River...
+
+@bb102057
+Hello, teacher of the Law. Do you know Jeremiah 31:15? It says: “A sound is heard in Ramah, the sound of bitter weeping. || Rachel is crying for her children; they are gone, and she refuses to be comforted.” It refers to when Herod had all the boys under two years old killed in Bethlehem.
+
+@cbcd3c0a
+Hello, teacher of the Law. Do you know how to interpret the book of Micah? || In Micah 5:2 it is written: “Bethlehem Ephrathah, you are one of the smallest towns in Judah, but out of you I will bring a ruler for Israel, whose family line goes back to ancient times.” || I was born in Bethlehem...
+
+@5a3ee29a
+You brat... do you want trouble? || Don't go any further. Don't you know you could be condemned for blasphemy?
+
+@de0941d7
+\C[6]Then Jesus returned to Galilee, \C[18]taking the road north of the Sheep Gate.
+
+@5203634f
+Hi, do you need something?
+
+@075baa59
+I won't sell you anything. I don't even give water to people from Nazareth.
+
+@d8e867fa
+Whoever is thirsty should come to me, and whoever believes in me should drink. As the scripture says, ‘Streams of life-giving water will pour out from his side.’
+
+@32f0ac36
+\C[6]You have to talk to a blonde Jewish woman. She is in the Temple market, at the top.
+
+@choice:\C[18]Talk to a blonde woman in the Temple Market.
+\C[18]Talk to a blonde woman in the Temple market
+
+@02bc37c8
+I am telling you the truth: before Abraham was born, ‘I Am’.
+
+@44e7dea4
+\C[6]Jesus went back again across the Jordan River to the place where John had been baptizing, and he stayed there. || \C[6]Repair the bridge south of the Jordan River, where you were baptized. Then cross the cave to reach the synagogue in the region of Perea.
+
+@choice:\C[18]Repair the South Jordan Bridge
+\C[18]Repair the bridge south of the Jordan
+
+@choice:\C[18]Go to Betania (at the house of Marta and Mary)
+\C[18]Go to Bethany (to the house of Martha and Mary)
+
+# ---- Map043: Capernaum, Levi, the centurion, loaves, Peter
+@speaker:Leví
+Levi
+
+@1d6d1f78
+You have to pay your taxes.
+
+@0fe18955
+Levi, follow me.
+
+@a3bf5630
+\C[6]Levi joined the group. They went to eat at Levi's house. \C[18](Northwest of Capernaum.)
+
+@c1ba8e72
+Sir, don't trouble yourself. I do not deserve to have you come into my house, neither do I consider myself worthy to come to you in person. || Just give the order, and my servant will get well. I, too, am a man placed under the authority of superior officers, and I have soldiers under me. I order this one, ‘Go!’ and he goes; I order that one, ‘Come!’ and he comes.
+
+@57eef431
+\C[6]After this, Jesus went to Tiberias. You will have to go by boat.
+
+@choice:\C[18]Get on the ship and go to Tiberias by sea.
+\C[18]Take the boat to Tiberias
+
+@cc87f67c
+\C[6]Jesus then told his disciples to make all the people divide into groups and sit down on the green grass. || \C[6]So the people sat down in rows, in groups of a hundred and groups of fifty.
+
+@choice:\C[18]Go by ship to Bethsaida
+\C[18]Take the boat to Bethsaida
+
+@choice:\C[18]Go to synagogue
+\C[18]Go to the synagogue
+
+@58e18f89
+\C[6]Very early the next morning, long before daylight, Jesus got up and left the house. He went out of town to a lonely place, where he prayed.
+
+@06498df2
+Everyone is looking for you.
+
+@5a1328a9
+We must go on to the other villages around here. I have to preach in them also, because that is why I came.
+
+@choice:\C[18]Go up the little path.
+\C[18]Go up the narrow path
+
+@ac0e112a
+If you want to fish, you need a boating license. You can only get one on the coast of Gennesaret.
+
+@22e97072
+\C[6]When they arrived in Capernaum, the collectors of the Temple tax (two drachmas) came to Peter and asked him:
+
+@9ee0650c
+Doesn't your Teacher pay the two drachmas for the Temple?
+
+@e7f72273
+Of course he does.
+
+@98384c3b
+\C[6]When Peter went into the house, Jesus spoke up first.
+
+@340c7bba
+Here it is, for the Teacher and for me.
+
+@0729c635
+OK.
+
+@37e7685d
+x1:\I[260] Fish x4:\I[314] Drachma
+
+@a3b2ac9e
+\C[18]Go to the synagogue in this town. Once there, go to the area called the “ark”, \C[6]where the Torah scrolls are kept. Understood?
+
+@857eeff8
+See that you don't despise any of these little ones. Their angels in heaven, I tell you, are always in the presence of my Father in heaven.
+
+@87fa9999
+Lord, if my brother keeps on sinning against me, how many times do I have to forgive him? Seven times?
+
+@210ab0dc
+No, not seven times, but seventy times seven.
+
+@1b9a8a50
+\C[18]Talk to the chosen men and send them out to spread the Good News.
+
+@83d37318
+\C[6]A few days later Jesus went back to Capernaum, and the news spread that he was at home. || \C[6]So many people came together that there wasn't any room left, not even out in front of the door. Jesus was preaching the message to them.
+
+# ---- Map045-048: Egypt and back
+@9f710bb3
+Mary, wake up! We're going to Egypt (southwest of Israel). Herod wants to kill Jesus.
+
+@c29c4e94
+\C[6]“A sound is heard in Ramah, the sound of bitter weeping. Rachel is crying for her children; she refuses to be comforted, for they are dead.”
+
+@6cab1caf
+\C[6]Hurry! The soldiers are coming for you! Flee to Egypt.
+
+@6f857e4f
+\C[6]But when Joseph heard that Archelaus had succeeded his father Herod as king of Judea, he was afraid to go there. || \C[6]He was given more instructions in a dream, so he went to the province of Galilee and made his home in a town named Nazareth. || \C[6]And so what the prophets had said came true: “He will be called a Nazarene.”
+
+@df81f979
+\C[6]Go to Nazareth. Once there, go home (will it be Joseph's house now, or Mary's?).
+
+@c1d0df98
+We are looking for a place to live. We can pay. We will be staying a long time (until Herod dies and they stop persecuting us).
+
+@80a9a8f1
+Hmm... We have one room left. Payment is in advance: 70 denarii. If you stay longer, you'll pay extra. Do you want to stay?
+
+@e291c1fd
+\C[6]Your room is in the basement. It's the back room on the left.
+
+@3b4b3550
+Thank you, Lord, for taking care of our family.
+
+# ---- Map049-052: baptizing, Samaria
+@9f666e86
+\C[6]After this, Jesus went with his disciples to the region of Judea, where he spent some time with them, baptizing. \C[18](By the Jordan River.) Go there.
+
+@choice:\C[18]Go to baptize
+\C[18]Go and baptize
+
+@72d389ce
+\C[6]In many different ways John preached the Good News to the people. Then Herod had John put in prison.
+
+@8b944460
+\C[6]The Pharisees heard that Jesus was winning and baptizing more disciples than John. (Actually, Jesus himself did not baptize anyone; only his disciples did.)
+
+@94570278
+\C[6]A Samaritan woman came to draw some water. (His disciples had gone into town to buy food.)
+
+@41afff52
+\C[6]At that moment Jesus' disciples returned, and they were greatly surprised to find him talking with a woman. Then the woman left her water jar, went back to the town, and said to the people there:
+
+@5c77add9
+Jesus, stay with us, please!
+
+@6af94a49
+\C[6]Beware of the people of Samaria... they don't get along with the Jews. Keep away from them.
+
+@8b66dd38
+\C[6]Two days later Jesus left Samaria and went on to Galilee. For he himself had said, “Prophets are not respected in their own country.”
+
+@cbd07f51
+\C[18]Jesus returned to Cana in Galilee (to the south), where he had turned water into wine.
+
+@4bd0d8c2
+\C[6]Jesus returned to Cana in Galilee, where he had turned water into wine.
+
+@choice:\C[6]Ok!
+\C[6]OK!

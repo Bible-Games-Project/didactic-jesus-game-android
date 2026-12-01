@@ -1,0 +1,440 @@
+# ---- Map001: John the Baptist
+@speaker:John the baptist
+John the Baptist
+
+@speaker:Juan Bautista
+John the Baptist
+
+@4945a2a9
+This is my own dear Son, with whom I am pleased.
+
+@66e292dc
+I saw the Spirit come down like a dove from heaven and stay on him. I still did not know that he was the one, but God, who sent me to baptize with water, had said to me, ‘You will see the Spirit come down and stay on a man; he is the one who baptizes with the Holy Spirit.’ || I have seen it, and I tell you that he is the Son of God.
+
+@dddbf11c
+\C[6]After this, the Spirit led Jesus \C[18]into the desert (of Jericho). \C[6]He stayed there forty days among the wild animals, being tempted by Satan, and angels came and helped him.
+
+@choice:\C[18]Go to the wilderness of Jericho.
+\C[18]Go to the desert of Jericho
+
+@eb01dcdf
+Who are you, then? Are you Elijah?
+
+@b1a853a6
+No, I am not.
+
+@0ff0d416
+Are you the Prophet?
+
+@dd3165fc
+Then tell us who you are. We have to take an answer back to those who sent us. What do you say about yourself?
+
+@abe37b4d
+As it is written in the book of the prophet Isaiah: ‘Someone is shouting in the desert: Get the road ready for the Lord; make a straight path for him to travel! || Every valley must be filled up, every hill and mountain leveled off. The winding roads must be made straight, and the rough paths made smooth. || The whole human race will see God's salvation!’
+
+@da0b6352
+If you are not the Messiah nor Elijah nor the Prophet, why do you baptize?
+
+# ---- Map002/003: temptations
+@4d5a58e9
+You have fallen into temptation! (Jesus never fell into any temptation.) Now fight my demons! Then look for me again in these mountains.
+
+@3685edf6
+Curses! He's clever... Face my demons! Then look for me again in these mountains.
+
+@a85216f5
+\C[6]Be careful. Demons are fought with prayer and faith! \C[18]Drive out all the demons. Goal: don't fall into temptation.
+
+@choice:Convert
+Turn them into bread
+
+@choice:Do not convert
+Don't turn them into bread
+
+@2f5222d1
+\C[6]You'd better buy a chandelier! It's spooky in here...
+
+@f5380888
+If you are God's Son, throw yourself down, for the scripture says, ‘God will give orders to his angels about you; they will hold you up with their hands, so that not even your feet will be hurt on the stones.’
+
+@014b51ab
+You have fallen into temptation! Now face it! Then come to the cave for the last temptation.
+
+@393b5314
+But the scripture also says: ‘Do not put the Lord your God to the test.’
+
+@dc0df238
+Curses! He's clever... Face my demons. Then come to the cave for the last temptation.
+
+@choice:Do not jump
+Don't jump
+
+@fab34929
+\C[18]The second temptation has been activated. Find it, but be careful...
+
+@403ea280
+\C[18]The third temptation has been activated. Find it, but be careful...
+
+@167ab780
+Don't run away: drive out the demons. You are stronger!
+
+@72c1e8e9
+All this I will give you, if you kneel down and worship me.
+
+@0c197334
+You have fallen into temptation! Now fight my army!
+
+@b7301fa4
+You pest... Now fight my army!
+
+@choice:Keep me standing
+Stay standing
+
+@823155ae
+\C[18]After this, Jesus set off again, north of Jericho.
+
+# ---- Map004: the first disciples
+@6034fe4e
+Simon, come with me, and I will teach you to catch people.
+
+@fed019ad
+Right away!
+
+@88323165
+Andrew, you come too.
+
+@speaker:Adrew
+Andrew
+
+@cc75a8e8
+As you wish, Teacher.
+
+@6aa26336
+John, come with me, and I will teach you to catch people.
+
+@7977fb04
+Yes, Teacher!
+
+# ---- Map005: Nain
+@ca401661
+\C[6]Everyone was filled with fear and praised God.
+
+@fc1ddc04
+\C[6]Just as he arrived at the gate of the town, a funeral procession was coming out. || \C[6]The dead man was the only son of a woman who was a widow, and a large crowd from the town was with her. || \C[6]When the Lord saw her, his heart was filled with pity for her, and he said to her:
+
+@c6cf4d74
+\C[6]Heal as many sick people as you can. That way you will convince John's disciples that Jesus is the Messiah. But hurry: if you don't convince them quickly, they will leave.
+
+# ---- Map007: Capernaum, parables, the temple tax
+@speaker:Simon's mother in law
+Simon's mother-in-law
+
+@fc61c819
+A miracle! I'm healed!
+
+@64dd13cf
+\C[6]Simon's mother-in-law was sick in bed with a fever, and as soon as Jesus arrived, he was told about her.
+
+@b0c0ec37
+\C[6]Jesus left that place, and as he walked along, he saw a tax collector, named Matthew, sitting in his office. \C[18](On the shore of the lake, in Capernaum.)
+
+@choice:\C[18]Talk to Levi on the shore of Lake
+\C[18]Talk to Levi on the lakeshore
+
+@0513f976
+And you, have you understood it now? Whoever gets it right wins a prize.
+
+@102889ca
+\C[6]Here's your prize: a round of applause.
+
+@925d8c6b
+\C[6]That's not right. Don't worry... little by little you will understand.
+
+@choice:It means that we are righteous and sinners mixed together, but we will all go to Heaven.
+It means that the righteous and sinners live together, but we will all go to Heaven.
+
+@speaker:Jesús
+Jesus
+
+@choice:\C[18]Get on the ship of Capharnaum.
+\C[18]Board the boat in Capernaum
+
+@99ee9e0a
+Simon, who pays duties or taxes to the kings of this world? The citizens of the country or the foreigners?
+
+@04fe00dc
+The foreigners.
+
+@37de4b0b
+Well, then, that means that the citizens don't have to pay. But we don't want to offend these people. So go to the lake and drop in a line.
+
+@042ead2f
+Pull up the first fish you hook \C[18]in this village, \C[0]and in its mouth you will find a coin worth enough for my tax and yours. Understood? \C[18]It's a red fish.
+
+@aa817777
+Take it and pay them our taxes, mine and yours. Then come back here.
+
+@90228538
+It's done, Master.
+
+@3e9d306b
+Thank you, Peter.
+
+@8fe4d068
+\I[260] You found a net!
+
+@84b5bed4
+The price is 35 denarii per night. Do you want to stay?
+
+# ---- Map009: Nazareth
+@80bad10b
+to set free the oppressed and announce that the time has come when the Lord will save his people.
+
+@e80f4234
+\C[6]Jesus rolled up the scroll, gave it back to the attendant, and sat down.
+
+# ---- Map010: the Twelve sent out
+@6dcc2504
+\C[6]Go with Thaddeus and Judas and put the first part of Jesus' instructions into practice. \C[18]Choose one of the 6 roads to the south.
+
+@93843a4f
+\C[6]Go with James son of Alphaeus and Matthew, and put the second part of Jesus' instructions into practice. \C[18]Choose another of the 6 roads to the south.
+
+@15cf97bf
+\C[6]Go with the brothers John and James, and put the third part of Jesus' instructions into practice. \C[18]Choose another of the 6 roads to the south.
+
+@0251b139
+\C[6]Go with Philip and Nathanael, and put the fourth part of Jesus' instructions into practice. \C[18]Choose another of the 6 roads to the south.
+
+@ad47cd12
+Those who declare publicly that they belong to me, I will do the same for them before my Father in heaven. || But those who reject me publicly, I will reject before my Father in heaven.
+
+@ac0e83dc
+\C[6]perform miracles.” Others, however, said, “He is Elijah.” Others said, “He is a prophet, like one of the prophets of long ago.” || \C[6]When Herod heard it, he said, “He is John the Baptist! I had his head cut off, but he has come back to life!”
+
+@ec568ad5
+\C[6]Herod himself had ordered John's arrest, and he had him tied up and put in prison. || \C[6]Herod did this because of Herodias, whom he had married, even though she was the wife of his brother Philip. || \C[6]John the Baptist kept telling Herod, “It isn't right for you to be married to your brother's wife!”
+
+@698cd2cf
+\I[110] You found a hammer!
+
+# ---- Map012
+@00962a91
+Want to know who made this game possible? || First of all, I thank God for loving me so much. Without Him I could have done nothing, and nothing I've done would have any meaning. || Second, I thank my wife and children for their support and for all the time they've given me to work on the game (I estimate I've spent more than 600 hours on it). || Thanks to my student M.O., who gave me the idea of making a Christian video game during religion class. Thank you so much. || Thanks to my extended family, my friends and my students. They've all made me who I am today, and nothing would be the same without them. || Thanks to the people who have supported me financially: Yorse, Diamond Kelley and Harknessgal. Thank you for believing in me and in this project. You helped me dream. || Finally, I want to thank the people who made this translation of the Bible possible:
+
+@80eb9c19
+You need 50 units of wood and a hammer to repair it. The best hammers are sold in Bethany.
+
+@4e259707
+\C[6]You'd better buy a chandelier. It's dangerous to go in the dark.
+
+@08b61f5d
+Joseph, help me, and together we can roll the stone away.
+
+@1301a1d3
+If you want to fish in the Red Sea, I can lend you my fishing boat. But first you need a boating license, from the town of Gennesaret.
+
+@011e88e1
+If you like, I can rent you my fishing boat. It's only 3 denarii.
+
+@65d77829
+The port is full. We can't get in by boat.
+
+@choice:\C[18]Board the ship from Magadan (Magdala) and head to Capernaum.
+\C[18]Board the boat in Magadan (Magdala) and head to Capernaum
+
+@a4741c3b
+\C[6]Some people brought him a man who was deaf and could hardly speak, and they begged Jesus to place his hands on him.
+
+@choice:\C[18]Go to Betzatá (north of Jerusalem)
+\C[18]Go to Bethzatha (north of Jerusalem)
+
+@fa5c3580
+\I[314] You found 11 denarii!
+
+@f4ca0799
+\C[6]He said this and then stayed on in Galilee. After his brothers had gone to the festival, Jesus also went; however, he did not go openly, but secretly.
+
+@211e0be8
+\C[6]He saw in the distance a fig tree covered with leaves, so he went to see if he could find any figs on it. || \C[6]But when he came to it, he found only leaves, because it was not the right time for figs. Jesus said to the fig tree:
+
+@b30bbb19
+Go to the village there ahead of you (\C[18]Bethphage\C[0]). As soon as you get there, you will find a colt tied up that has never been ridden. Untie it and bring it here.
+
+@a65212c7
+And if someone asks you why you are doing that, tell him that the Master needs it and will send it back at once.
+
+@choice:\C[18]Go to Bethfagué (to the coast of Bethània)
+\C[18]Go to Bethphage (near Bethany)
+
+# ---- Map013-015
+@choice:\C[18]Repair Capernaum Bridge
+\C[18]Repair the Capernaum bridge
+
+@e2410c04
+\C[6]Congratulations, you have completed the first part of Jesus' instructions.
+
+@51b4b22a
+\C[6]\N[23], follow the Master's instructions: go and heal and preach.
+
+@91ad5af1
+Thank you! Please accept this money as a reward.
+
+@7e7425e4
+\C[6]\N[23], didn't you hear what Jesus said? “You have received without paying, so give without being paid.” You will have to start again.
+
+@013fa33e
+\C[6]Well done, \N[23]. Jesus said: “You have received without paying, so give without being paid.” \C[18]Mission completed!
+
+@choice:Accept money.
+Accept the money
+
+@choice:Don't accept money.
+Don't accept the money
+
+@ded12ca8
+You haven't finished the whole mission yet. You can't go through.
+
+# ---- Map018: Gerasa
+@4fc13d7c
+You'll have to make me!
+
+@6a68bc2e
+\C[6]they saw the man who used to have the mob of demons in him. He was sitting there, clothed and in his right mind; and they were all afraid. || \C[6]Those who had seen it told the people what had happened to the man with the demons, and about the pigs. \C[18]Careful, they want to hurt you! Get out of Gerasa.
+
+@5821abef
+\C[6]tied with chains any more; many times his feet and his hands had been tied, but every time he broke the chains and smashed the irons on his feet. || \C[6]He was too strong for anyone to control him. Day and night he wandered among the tombs and through the hills, screaming and cutting himself with stones.
+
+@912bd312
+Curses...
+
+# ---- Map023: Bethsaida
+@choice:\C[18]Go to Tadeo's house, here in Bethsaida.
+\C[18]Go to Thaddeus' house, here in Bethsaida
+
+@ae4503dc
+Hello, Teacher, this is my house. Come in, everyone.
+
+@1efcd78e
+Listen to me, all of you, and understand. There is nothing that goes into you from the outside which can make you ritually unclean. || Rather, it is what comes out of you that makes you unclean.
+
+# ---- Map024: Jericho
+@bcfb595b
+Great! I guess you're not afraid because you believe in eternal life.
+
+@2b09c880
+\C[18]Go to Zacchaeus' house. \C[6]It's here, in the town of Jericho.
+
+@choice:\C[18]Talk to Bartimeus
+\C[18]Talk to Bartimaeus
+
+# ---- Map026/029: Nathanael, Cana
+@e5ce263c
+Nathanael, come! We have found the one whom Moses wrote about in the book of the Law and whom the prophets also wrote about. He is Jesus son of Joseph, from Nazareth.
+
+@b51a1c46
+I now declare you husband and wife. You may kiss.
+
+@fb4dae77
+Go in peace. The newlyweds invite us to celebrate in the village banquet hall.
+
+@43e0039b
+I think we're late... \C[18]Let's go to the wedding house to celebrate.
+
+@20342717
+Who put a stone in the way...?
+
+@a85482eb
+My son is sick. Please come down to my house in Capernaum and heal him; he is about to die.
+
+@b887e082
+What time was it when my son got better?
+
+@746a5380
+\C[6]After this \C[18]he went to Gennesaret. \C[6]Do you know where it is? If you don't have a map, you can buy one at the store. OK?
+
+# ---- Map030: Zechariah
+@de932ff2
+Do you want to burn the incense, to lift the people's prayers up to God?
+
+@speaker:Zacharias
+Zechariah
+
+@c98312c6
+But what... what... who are you? Please don't hurt me...
+
+@548eb9eb
+I am Gabriel. I stand in the presence of God, who sent me to speak to you and tell you this good news. || But you have not believed my message, which will come true at the right time.
+
+# ---- Map031-035: Nazareth, Annunciation, Elizabeth
+@e0a0f92a
+\C[18]Go to the cliff (west of Nazareth). Be careful with the people of Nazareth: they don't like you very much.
+
+@choice:\C[18]Flee to the cliff (west) and heal sick.
+\C[18]Flee to the cliff (west) and heal the sick
+
+@fe4bab54
+\C[6]Go to Cana, to the hill between Cana and Nazareth.
+
+@a5271e9b
+Shhh! I'm hiding!
+
+@37ab0be6
+It looks like it's already full.
+
+@38face88
+I am the Lord's servant; may it happen to me as you have said.
+
+@8c32a61b
+\C[6]Soon afterward Mary got ready and hurried off to a town in the hill country of Judea. She went into Zechariah's house and greeted Elizabeth. Go to Hebron (a town to the south).
+
+@0a609844
+\C[18]Before you go, I advise you to buy a chandelier and a map at a store. \C[6]To earn money, gather vegetables or firewood in the village and sell them at the shop. OK?
+
+@84733034
+Mary, what have you done? You're pregnant...
+
+@355bdce0
+I will not denounce you publicly. They could stone you, and I don't want that for you. We will break off our engagement quietly.
+
+@speaker:Ana
+Anne
+
+@choice:\C[18]Go to Temple of Jerusalen.
+\C[18]Go to the Temple in Jerusalem
+
+@speaker:Joaquin
+Joachim
+
+@3416f2d6
+Mary, my dear daughter, could you go to the southwest of the town (Nazareth) and fetch some water from the well?
+
+@b8906ff9
+Thanks. Take these 50 Roman denarii; you never know when you might need them. || Remember: if you get hurt along the way, you can recover by sleeping at an inn.
+
+@471834cb
+\C[6]It's a Torah... the most important book of its time. \C[11]\N[23]\C[6], what's your favorite book?
+
+@865fc9bf
+Mary, we have to go to Bethlehem. The law says we must register there.
+
+@f6dce226
+\C[6]I advise you to buy a map of Israel at the village store. That way you'll know where each town and city is.
+
+@speaker:Squatter 
+Squatter
+
+@4f2eac5b
+What are you doing? Why are you hurting us?
+
+@3fcc5b4b
+I told you, I live here. Get out of my house.
+
+@09671cb1
+Joseph, don't worry. Let's go to your old home.
+
+@choice:\C[18]Go where Joseph lived.
+\C[18]Go to where Joseph used to live
+
+@speaker:Elisabeth
+Elizabeth
