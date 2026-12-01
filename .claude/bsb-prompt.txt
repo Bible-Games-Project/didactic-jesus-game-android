@@ -1,0 +1,24 @@
+You are replacing the Bible quotations in the ENGLISH dialogue of an RPG Maker MZ Bible game (repo = your current working directory, a git worktree of /work). Today the quotations come from the Good News Bible (copyrighted). The owner wants them taken from the Berean Standard Bible (BSB, public domain since 2023), adapted to natural modern English and as faithful to the BSB as possible. Doctrine must not change in any way.
+
+SETUP (do this first): your worktree may be behind /work. Run: cp /work/data/*.json data/ && cp -r /work/scripts/i18n scripts/ && mkdir -p i18n/sources && cp /work/i18n/sources/bsb.txt i18n/sources/ — then your data matches /work exactly.
+Read i18n/README.md and the header of scripts/i18n/apply.mjs (batch-file format), and look at i18n/en/14-rejoin-sentences.txt for an example batch.
+
+YOUR MAPS: __MAPS__ (every event file in that range that exists).
+Tools:
+- node scripts/i18n/bible-match.mjs en <files...> : every run that looks like a Bible quotation, with the best-matching BSB passage and a score. It is only a helper: matches can be wrong (check the reference yourself), and it misses some (also read node scripts/i18n/extract.mjs en <files...> to see everything, including runs that continue a quotation, and Old Testament quotations; ALL=1 searches the whole Bible, MIN=0.3 lowers the threshold).
+- node scripts/i18n/bible.mjs "Luke 4:18-19" : prints BSB verses.
+Each extract line is "@id [F|- speaker] text"; "||" separates message boxes; F = box with a face (44 chars per line), - = no face (56 chars); max 4 lines per box. apply.mjs lays your text out by itself.
+
+RULES
+- Only Bible quotations and Gospel narration change (what a character or the narrator says that comes from Scripture). The game's own text (instructions, jokes, quizzes, the kids' story, \C[18] directions) stays, except where it repeats the old Bible wording in a way that would now be inconsistent.
+- Use the BSB wording for the same verses the game uses. Keep the game's selection: if the game skips or shortens part of a verse, do the same with the BSB text; if a run is a free summary rather than a quotation, leave it.
+- Modern adaptation, kept minimal: pronouns for God and Jesus in lowercase (he, him, your), like the rest of the game, except at the start of a sentence; replace any wording a teenager today would not understand (very rare in the BSB); otherwise keep the BSB words, including terms like "Truly I tell you", "scribes", "Decapolis", "gospel". Use curly quotes “ ” and ‘ ’ and the em dash — as the BSB does.
+- Where a quotation is spoken by a character, drop the BSB narration around it ("He said to them,") unless the game's text includes it.
+- Boxes: split at natural pauses (sentence end, or at least ; : or a clause comma) with "||" where needed; never leave one or two orphan words in a box; a sentence cut between two runs must read naturally. You may move words between two consecutive runs of the same scene (rewrite both ids).
+- Keep every control code exactly: \C[n], \I[n], \N[n], \V[n], and prefixes like "x5:" at the very start. Narrator runs start with \C[6]; after a forced "||" write the colour again (e.g. "|| \C[6]...").
+- Do not rename speakers (no @speaker lines). Change choices only if a choice quotes the old wording of a verse (keep which answer is right; max ~92 chars).
+- Only include entries you actually change.
+
+WRITE your batch to i18n/en/__FILE__ in YOUR worktree (start it with a "# ..." comment line in English). TEST it there: node scripts/i18n/apply.mjs en i18n/en/__FILE__ && node scripts/i18n/verify.mjs en — fix every "Doesn't fit" / "Choice too long" / "Bad block" / "not found" until it applies cleanly (restore with cp /work/data/*.json data/ between tries). Do not commit. Do not touch Spanish or Catalan.
+
+REPORT back briefly (in English): number of entries, any passage you were unsure about (reference + why), and any non-quotation text you changed.
