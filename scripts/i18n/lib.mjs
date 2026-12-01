@@ -115,7 +115,15 @@ export function layout(text, hasFace) {
     const flushLine = () => { box.push(line); line = ""; };
     const newBox = () => { if (line) flushLine(); if (box.length) boxes.push(box); box = []; if (color && color !== "\\C[0]") line = color; };
     const sentences = part.split(/\n/).flatMap((para, pi) => {
-      const ss = para.match(/[^.!?…]*(?:[.!?…]+["'’”»)]*|$)\s*/g).filter(s => s.trim());
+      // A sentence ends with a word that ends in . ! ? or … (maybe followed by a quote or
+      // bracket); splitting only between words keeps "M.O." or "www.site.com" intact.
+      const ss = [];
+      let cur = [];
+      for (const w of para.trim().split(/ +/).filter(Boolean)) {
+        cur.push(w);
+        if (/[.!?…]["'’”»)]*$/.test(w)) { ss.push(cur.join(" ")); cur = []; }
+      }
+      if (cur.length) ss.push(cur.join(" "));
       if (pi > 0 && ss.length) ss[0] = "\n" + ss[0];
       return ss;
     });
