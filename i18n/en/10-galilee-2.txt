@@ -1,0 +1,304 @@
+# ---- Map053-055: Gennesaret, the catch of fish
+@choice:\C[18]Get on the ship.
+\C[18]Get on the boat.
+
+@7c096290
+\C[6]Well done, \C[11]\N[23]\C[6]! You're very good at spreading the Good News.
+
+@eb45b527
+\C[18]Quest: Preach to the people of Gennesaret and convert as many as you can.
+
+@1ac4ebd7
+We are praying. Do not disturb.
+
+@1512ba93
+If you want to fish, you need a boating license. Do you want to take the test? \C[18]Go to your right.
+
+@e2a7b967
+If you want to fish, you need a boating license. Do you want to take the test? Each attempt costs 30 denarii.
+
+@eb5111ab
+Doesn't he trust us...?
+
+@e53238f5
+\C[6]He and the others with him were all amazed at the large number of fish they had caught. The same was true of Simon's partners, James and John, the sons of Zebedee. Jesus said to Simon:
+
+@e2e7c106
+Teacher, your cousin John the Baptist is in prison.
+
+@0b72a3c6
+\C[6]When Jesus heard that John had been put in prison, he went away to Galilee. || \C[6]He did not stay in Nazareth, but went to live in Capernaum, a town by Lake Galilee, in the territory of
+
+@56f9bb3f
+\C[6]Zebulun and Naphtali. || \C[6]This was done to make come true what the prophet Isaiah had said: “Land of Zebulun and land of Naphtali, on the road to the sea, on the other side of the Jordan, Galilee, land of the Gentiles! || \C[6]The people who live in darkness will see a great light. On those who live in the dark land of death the light will shine.”
+
+@2c8a79a1
+\C[18]Jesus went to the synagogue in Capernaum.
+
+# ---- Map057: the synagogue in Capernaum
+@ffb8b4f0
+\C[6]They came to Capernaum, and on the Sabbath Jesus went into the synagogue and began to teach. \C[18](From the bimah.)
+
+@033bf3b5
+What do you want with us, Jesus of Nazareth? Are you here to destroy us? I know who you are—you are God's holy messenger!
+
+@b218285f
+So sure of yourself... Come with us, we'll show you something.
+
+@2d9bd571
+What does our Law allow us to do on the Sabbath? To help or to harm? To save someone's life or to destroy it?
+
+@bedb8de4
+Thank you, Jesus!
+
+@2b57d1d2
+Are you OK?
+
+@6e057e29
+\C[6]Go and speak from the lectern.
+
+@5ad2eab1
+Everyone whom my Father gives me will come to me. || I will never turn away anyone who comes to me, because I have come down from heaven to do not my own will but the will of him who sent me.
+
+@bdbd2f15
+‘Love the Lord your God with all your heart, with all your soul, with all your strength, and with all your mind’; and ‘Love your neighbor as you love yourself.’
+
+@c0abf410
+You are right; do this and you will live.
+
+@b3e88679
+\C[6]Jesus and his disciples, including James and John, left the synagogue and went straight to the home of Simon and Andrew. \C[18](In Capernaum.)
+
+@cb543f40
+\C[6]Now \C[18]go to Bethany, the town where Jesus' friends Mary, Martha and Lazarus live. Find them and talk to Martha. \C[6]OK?
+
+# ---- Map058-060: the leper, Matthew, the storm
+@4e8a8b9a
+You've healed me!
+
+@e013eec9
+\C[6]But the man went away and began to spread the news everywhere. Indeed, he talked so much that Jesus could not go into a town publicly. || \C[6]Instead, he stayed out in lonely places, and people came to him from everywhere.
+
+@3f7c9046
+\C[18]Go back to Capernaum, to Simon's mother-in-law's house.
+
+@0e95651f
+\C[6]Watch out for leprosy! It spreads through the air. You can buy a mask. It's the COVID of 2,000 years ago. OK?
+
+@99c75ac3
+\C[6]Don't touch the lepers. You can't protect yourself from them, even with a mask!
+
+@choice:\C[18]Go to sinagoge.
+\C[18]Go to the synagogue.
+
+@4f71d279
+Listen! I am going to tell you some parables.
+
+@40d2246c
+\C[6]Jesus sent the crowd away and \C[18]went to Simon's mother-in-law's house (in Capernaum).
+
+@7597652f
+\C[6]Jesus preached his message to the people, using many other parables like these; he told them as much as they could understand. || \C[6]He would not speak to them without using parables,
+
+# ---- Map061-068: parables, the pool
+@90b4f8c3
+The thorns grew up and choked the plants.
+
+@7e357f89
+\C[6]Then the disciples came to Jesus and asked him, “Why do you use parables when you talk to the people?”
+
+@2390880e
+Did you get it, \C[11]\N[23]\C[0]?
+
+@b57f3bb2
+\C[6]If you guess the meaning of the parable correctly, you win 20 denarii.
+
+@14142fbf
+\C[6]That's not right. Don't worry: we all have to learn, and Jesus loves you even when you make mistakes.
+
+@choice:It means that you have to water well.
+It means that you have to water the plants well.
+
+@bb96a3c9
+Don't touch my sheep.
+
+@a0798021
+What do you want? This field is mine. You'll never have enough money to buy it.
+
+@0d45e4f9
+I'll buy the field from you.
+
+@92fefc30
+I can't say no to that... it's yours.
+
+@142c30d6
+You found 20 denarii!
+
+@03d58d2f
+Hello, can I help you?
+
+@418a3c72
+(He's gone mad...)
+
+@1473128a
+All right, here's your money.
+
+@754451e3
+Yes!
+
+@choice:\C[18]Go to the Temple and talk to the healed
+\C[18]Go to the Temple and talk to the man who was healed
+
+@1086674c
+Then I'll steal 20 denarii from you!
+
+# ---- Map070: Sermon on the Mount
+@choice:\C[18]Brightens all lamps. You have 25 seconds.
+\C[18]Light all the lamps. You have 25 seconds.
+
+@9fc1157b
+\C[18]Don't let them trample you, or you'll lose your flavor. This world needs good Christians.
+
+@adaafa4b
+\C[6]You've been trampled. It looks like you didn't understand the part about the salt. Jesus meant that we shouldn't let bad people lead us astray.
+
+@41402876
+Remember to keep the Lord's Day holy.
+
+@1f9e6161
+\C[11]\N[23]\C[6], do you think this is the next commandment?
+
+@3cdd571e
+\C[6]That's the wrong answer... You lose 10 denarii.
+
+@8aaa6944
+\C[6]Very good! Keep looking for the right one.
+
+@22ae2b7e
+\C[6]That's the wrong answer. You lose 10 denarii. But since I've already told you the answer, collect the scrolls anyway.
+
+@69621e6b
+You shall have no other gods before me.
+
+@a68ac44a
+\C[11]\N[23]\C[6], do you think this is the first commandment?
+
+@e503085e
+\C[6]I want to be called great in the Kingdom of heaven. That's why I'm teaching you the 10 commandments.
+
+@24d91c5c
+\C[6]Start with the first one. \C[18]You'll lose 10 denarii for each mistake.
+
+@0930c8a3
+\C[6]Looking at people with lust is a sin, whether on the internet or in the street. Here's a challenge:
+
+@cbdc42bb
+You disgust me. I want a separation.
+
+@bd636699
+\C[6]You looked at a woman with lust. You have sinned... this is not the Lord's way.
+
+@ef03c18f
+You have committed adultery. Jesus says that whoever marries a divorced woman commits adultery. Pay 20 denarii for not understanding the Word of God.
+
+@56f7ff3c
+Look how good I am! I'm going to give money to this woman in need.
+
+@d56d03fa
+Forgive me, brothers... Jesus has made me understand that violence is not the answer.
+
+@2b8f1a49
+\C[18]Enemies are coming to hurt you... How do you think you should respond?
+
+@0b59e11a
+Jesus wants us to be perfect, and to do good to those who hurt us... I don't know if I can do it.
+
+@e32e7cd3
+I don't think I'm doing what Jesus wants. The truth is, every time I hurt someone, I lose the peace in my heart...
+
+@fc80b168
+Hmm... OK.
+
+@aa558f77
+\C[6]You didn't reach the goal.
+
+@a13d718d
+\C[18]Open the chest once for every chest you have collected.
+
+@0def3013
+\C[6]Don't fall into the temptation of money. If the devil touches you, you lose.
+
+@a36122ca
+I am the way of happiness and love. You have chosen well. Now go on to my Son's next lesson.
+
+@ef9353ed
+Beware of the temptation of money.
+
+@fe9a2715
+\C[18]Pick the fruit that God the Father gives the birds to feed them. But be careful not to get eaten by the owls.
+
+@60d2226b
+Sister, have you seen the speck in your eye? Let me take it out for you.
+
+@df1d3cfa
+Why are you bothering me, when you don't notice the log in your own eye?
+
+@7c5c8a50
+Mom, can I have a piece of bread, please?
+
+@61cb11a5
+Hi, Mom!
+
+@0ac7b7b6
+Mom, could I have some seafood to eat?
+
+@b0aa92fc
+x1:\I[260]You got a seafood platter.
+
+@fe37f418
+\C[18]Get in line.
+
+# ---- Map073-075: the crowds, the Twelve
+@fceb2f98
+You have healed me. Thank you, Jesus!
+
+@1edf3ba2
+Now go, and don't tell anyone about me.
+
+@465b79e2
+Jesus, tell us more.
+
+@e2faa9a3
+\C[6]the territory on the east side of the Jordan, and from the region around the cities of Tyre and Sidon. || \C[6]All these people came to Jesus because they had heard of the things he was doing. || \C[6]The crowd was so large that Jesus told his disciples to get a boat ready for him, so that the people would not crush him.
+
+@01ca62c6
+\C[18]Goal: get to the boat before the disciples leave without you. Be careful with the crowd: they love you very much.
+
+@fa4960c8
+\C[6]When Jesus noticed the crowd around him, he ordered his disciples to go to the other side of the lake.
+
+@bc51792d
+\C[6]Another man, who was a disciple, said:
+
+@1f4f62b9
+\C[6]Then Jesus went up a hill and called to himself the men he wanted.
+
+@78a2be9d
+I have chosen you to be with me. I will also send you out to preach, and you will have authority to drive out demons.
+
+@3ef0107d
+Simon (Jesus gave him the name Peter).
+
+@7c1ba57b
+\C[6]When his family heard about it, they set out to take charge of him, because people were saying, “He's gone mad!”
+
+@b24cb0e4
+\C[6]Jesus said this because some people were saying, “He has an evil spirit in him.” Then Jesus' mother and brothers arrived. || \C[6]They stood outside the house and sent in a message, asking for him. A crowd was sitting around Jesus, and they said to him:
+
+@9bf1cf57
+\C[6]Jesus went all over Galilee, teaching in the synagogues, || \C[6]preaching the Good News about the Kingdom, and healing people who had all kinds of disease and sickness.
+
+@b4fd5133
+\I[99] You found an ax!
+@choice:It means that many listen to the message and do not follow it, and for this reason they do not bear fruit.
+It means that many hear the message but don't follow it, so they bear no fruit.
