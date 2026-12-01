@@ -10,9 +10,10 @@ for (const f of files.length ? files : eventFiles()) {
   for (const { where, list } of lists(f, d)) {
     for (const r of runs(list, lang)) {
       const t = runText(r.boxes);
-      if (seen.has(t)) continue;
-      seen.add(t);
       const [face, , , , speaker] = r.params;
+      const key = t + (fits(r.boxes, !!face) ? "" : "!");
+      if (seen.has(key)) continue;
+      seen.add(key);
       console.log(`@${idOf(t)} [${face ? "F" : "-"}${fits(r.boxes, !!face) ? "" : "!"}${speaker ? " " + speaker : ""}] ${t}`);
     }
     const langs = langOf(list);

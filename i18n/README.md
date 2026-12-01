@@ -8,7 +8,7 @@ text inside those branches: switches, variables and every other command stay as 
 Revising a language, one batch of maps at a time:
 
 1. `node scripts/i18n/status.mjs en`: what is left.
-2. `node scripts/i18n/extract.mjs en Map001.json …`: the dialogue with an id per entry.
+2. `node scripts/i18n/extract.mjs en Map001.json …`: the dialogue with an id per entry; `[F!`/`[-!` marks a run that overflows (give it new text or `=`).
 3. Write a new batch file `i18n/en/NN-name.txt` (format at the top of `apply.mjs`).
    Bible quotations are from the Good News Bible: keep them word for word (`=`).
 4. `node scripts/i18n/apply.mjs en i18n/en/NN-name.txt` (only the new batch: earlier ones
