@@ -1,0 +1,91 @@
+# English revision, batch 12: Maps 097-155 (the boy with an evil spirit, Gethsemane, parables, Lazarus, Martha and Mary)
+
+@speaker:Jesús
+Jesus
+
+@3b4c77d8
+\C[6]Oh no! The spirit you drove out is coming for you!
+
+@e8957cfc
+Please don't disturb us. My wife is sleeping.
+
+@35c42e6d
+“By order of King Herod, the owners of this house are sentenced to death for repeated failure to pay their taxes. Let everyone take notice. King Herod”
+
+@7a7ab24b
+Shhh, don't talk to me. My husband doesn't let me talk to strangers... I feel like his servant. Will men and women ever be equal?
+
+@d4c6f25f
+The ceiling is crumbling. Run!
+
+@385ba573
+\I[314] You find 17 denarii!
+
+@4069a0c6
+That's the winning beacon! Congratulations, you passed the test.
+
+@choice:\C[18]Pray a little, find a comfortable place.
+\C[18]Find a comfortable place and pray a little.
+
+@46b4fd6e
+Thank you, Father...
+
+@f1ba3800
+The sorrow in my heart is so great that it almost crushes me. Stay here and keep watch with me.
+
+@82b091fc
+\C[6]Jesus was still speaking when Judas, one of the twelve disciples, arrived. || \C[6]With him was a large crowd armed with swords and clubs and sent by the chief priests and the elders. The traitor had given the crowd a signal:
+
+@5baaf1bf
+What do you think a man does who has one hundred sheep and one of them gets lost? || He will leave the other ninety-nine grazing on the hillside and go and look for the lost sheep.
+
+@6e0df4d7
+\C[6]That servant is you. \C[18]Go and talk to the king to see if he will forgive your debt.
+
+@35b888fc
+They stripped him and beat him up, leaving him half dead.
+
+@3e336303
+Because those Galileans were killed in that way, do you think it proves that they were worse sinners than all other Galileans? No indeed! || And I tell you that if you do not turn from your sins, you will all die as they did.
+
+@447f2beb
+What about those eighteen people in Siloam who were killed when the tower fell on them? || Do you suppose this proves that they were worse...
+
+@choice:\C[18]Head Temple.
+\C[18]Go to the Temple.
+
+@06271701
+I know that he will rise to life on the last day.
+
+@438dcae8
+\C[18]Look for the tomb in Bethany. You will have to move the stone.
+
+@b270877c
+You can move the stone from the sides.
+
+@11461535
+Something's wrong with Mary...
+
+@774c9858
+\C[6]The twelve disciples went with him, and so did some women who had been healed of evil spirits and diseases: || \C[6]Mary (who was called Magdalene), from whom seven demons had been driven out;
+
+@fa651fab
+\C[6]Joanna, whose husband Chuza was an officer in Herod's court; and Susanna, and many other women who used their own resources to help Jesus and his disciples.
+
+@1c5fc33e
+Those who come to me cannot be my disciples unless they love me more than they love father and mother, || wife and children, brothers and sisters, and themselves as well.
+
+@choice:\C[6]Okey.
+\C[6]Okay.
+
+@60c52c93
+Lord, don't you care that my sister has left me to do all the work by myself? Tell her to come and help me!
+
+@bf2fc663
+\C[6]One of Jesus' disciples, Judas Iscariot—the one who was going to betray him—said:
+
+@3c54f4fd
+\C[18]Head west of the upper city of Jerusalem. Look for a man in front of a house, next to a clay jar.
+
+@7c1e9dba
+Well, what then? || I tell you that even if he will not get up and give you the bread because you are his friend, || yet he will get up and give you everything you need because you are not ashamed to keep on asking.

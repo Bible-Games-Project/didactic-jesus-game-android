@@ -1,0 +1,122 @@
+# English revision, batch 13: Maps 156-186 (parables on the way to Jerusalem, the Passion, the Resurrection)
+# Also moves sentence pieces that were cut across two boxes back together.
+
+@c3be7416
+Moses wrote this law for you because you are so hard to teach. But in the beginning, at the time of creation, ‘God made them male and female,’ as the scripture says.
+
+@76cd12fe
+‘And for this reason a man will leave his father and mother and unite with his wife, and the two will become one.’ || So they are no longer two, but one. No human being must separate, then, what God has joined together.
+
+@373d0a45
+Yes, and I tell you that those who leave home or brothers or sisters or mother or father or children or fields for me and for the gospel, || will receive much more in this present age.
+
+@3eee693a
+They will receive a hundred times more houses, brothers, sisters, mothers, children, and fields—and persecutions as well; || and in the age to come they will receive eternal life.
+
+@429aed0f
+It is like this. A woman takes some yeast and mixes it with a bushel of flour...
+
+@c740dfa6
+...until the whole batch of dough rises.
+
+@5a360bc1
+\C[6]Be careful with the drafts: the air is corrosive.
+
+@682ac3bb
+This isn't Lazarus' tomb.
+
+@choice:\C[6]It is understood.
+\C[6]Understood.
+
+@7b3fe2b2
+\C[6]As the time drew near when Jesus would be taken up to heaven, he made up his mind and set out on his way to Jerusalem.
+
+@e8b72e53
+\C[6]He sent messengers ahead of him, who went into a village in Samaria to get everything ready for him. || \C[6]But the people there would not receive him, because it was clear that he was on his way to Jerusalem. || \C[6]When the disciples James and John saw this, they said:
+
+@0e099df9
+\I[314] You find 7 denarii!
+
+@6efaf87b
+The other was a tax collector.
+
+@aeba8cbb
+Listen, we are going up to Jerusalem where the Son of Man will be handed over to the chief priests and the teachers of the Law.
+
+@4de3c0c4
+They will condemn him to death and then hand him over to the Gentiles, who will make fun of him, spit on him, whip him, and kill him; || but three days later he will rise to life.
+
+@eb0f4392
+I tell you that to those who have something, even more will be given; but those who have nothing, even the little that they have will be taken away from them.
+
+@f0d8cb24
+\C[18]Now leave Jericho by the north road. \C[6]Okay?
+
+@choice:\C[18]Leave Jericho from the north.
+\C[18]Leave Jericho by the north road.
+
+@12fdafcb
+\C[6]Go to Bethany and enter the house of Simon the Pharisee. Okay?
+
+@1bf03f44
+I suppose that it would be the one who was forgiven more.
+
+@be75460d
+I will get up and go to my father and say: “Father, I have sinned against God and against you. || I am no longer fit to be called your son; treat me as one of your hired workers.”
+
+@5d2dfe4c
+So he called one of the servants and asked him: “What's going on?”
+
+@1763307e
+\C[18]Head to Bethany, to the house of Martha, Mary, and Lazarus. Okay?
+
+@choice:\C[18]Go to Herdo palace (Upper City of Jerusalem)
+\C[18]Go to Herod's palace (Upper City of Jerusalem).
+
+@489e9b63
+\C[6]Then Pilate took Jesus and had him whipped. \C[18]Take Jesus to your right; there you will find the wooden post to tie him to.
+
+@choice:\C[18]Take Jesus and had him whipped.
+\C[18]Take Jesus and have him whipped.
+
+@b5854c5c
+\C[6]The soldiers led Jesus away, and as they were going, they met a man from Cyrene named Simon who was coming into the city from the country.
+
+@23610b55
+\C[6]They seized him, put the cross on him, and made him carry it behind Jesus.
+
+@e5eab064
+\C[6]Two other men, both of them criminals, were also led out to be put to death with Jesus.
+
+@5d474c3d
+\C[6]When they came to the place called “The Skull,” they crucified Jesus there, and the two criminals, one on his right and the other on his left.
+
+@ec345f3d
+\C[6]Then the Jewish authorities asked Pilate to allow them to break the legs of the men who had been crucified, and to take the bodies down from the crosses.
+
+@b0116c37
+\C[6]They requested this because it was Friday, and they did not want the bodies to stay on the crosses on the Sabbath, since the coming Sabbath was especially holy.
+
+@979bb281
+\C[6]So the soldiers went and broke the legs of the first man and then of the other man who had been crucified with Jesus. || \C[6]But when they came to Jesus, they saw that he was already dead, so they did not break his legs.
+
+@f6bc2fdb
+\C[6]There was a man named Joseph from Arimathea, a town in Judea. He was a good and honorable man, who was waiting for the coming of the Kingdom of God.
+
+@f3395dfa
+\C[6]Although he was a member of the Council, he had not agreed with their decision and action. He went into the presence of Pilate and asked for the body of Jesus. || \C[6]Then he took the body down, wrapped it in a linen sheet, and placed it in a tomb which had been dug out of solid rock and which had never been used. || \C[6]It was Friday, and the Sabbath was about to begin.
+
+@f681cfbc
+\C[6]This is Sheol, where souls wait until they can go to heaven. Take as many souls as you can to heaven.
+
+@45b79202
+\C[6]Mary stood crying outside the tomb.
+
+@728e4f46
+\C[6]While she was still crying, she bent over and looked in the tomb and saw two angels there dressed in white, sitting where the body of Jesus had been, one at the head and the other at the feet.
+
+@ec8547fd
+\C[6]On that same day two of Jesus' followers were going to a village named Emmaus, about seven miles from Jerusalem, || \C[6]and they were talking to each other about all the things that had happened.
+
+@9770a63d
+I have been given all authority in heaven and on earth. || Go, then, to all peoples everywhere and make them my disciples: baptize them in the name of the Father, the Son, and the Holy Spirit, || and teach them to obey everything I have commanded you. And I will be with you always, to the end of the age.
