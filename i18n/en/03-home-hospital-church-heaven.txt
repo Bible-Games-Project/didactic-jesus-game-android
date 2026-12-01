@@ -1,0 +1,359 @@
+# ---- Map022/081/084: home
+@45932bb8
+\C[6]Mom, I liked school, especially religion class.
+
+@99bfcc86
+\C[6]You don't know how happy that makes me.
+
+@5b6c237e
+\C[6]They asked us to decorate our homes, to remind us that at Christmas we celebrate Jesus' birthday.
+
+@df3fdc99
+\C[6]That sounds great. \C[18]The decorations are upstairs in the storage room. OK?
+
+@8f331131
+\C[18]The decorations are upstairs in the storage room.
+
+@choice:Yes, I love you mommy.
+Yes. I love you, Mom.
+
+@6ac7dbba
+\C[6]Hello, sweetheart.
+
+@845eeab2
+This wreath has 4 candles, to prepare for the birth of Jesus over four weeks.
+
+@0c71ee69
+\C[6]Thank you, sweetheart. This way it will be easier for us to remember the true meaning of Christmas: Jesus. \C[18]Now go to your room and get some sleep.
+
+@b87ff1c6
+\C[11]\N[23], \C[18]it's time for bed. Go to your room and get some rest.
+
+@choice:Perfect, I love you daddy.
+OK. I love you, Dad.
+
+@7538d701
+\C[6]Who's clapping...?
+
+@choice:Watch tv
+Watch TV
+
+@a886cab3
+\C[6]I had such a good time!
+
+@choice:\C[18]Go talk to my mother.
+\C[18]Go and talk to Mom
+
+@b917101a
+\C[6]I love school. Don't you?
+
+@49fdd794
+\C[29]CONGRATULATIONS! YOU HAVE REACHED THE END OF CHAPTER 1 OF THE GAME.
+
+@9ede1c38
+\N[23], I invite you now to take a few moments to think about what we have seen in this session. Write down the following questions in your notebook:
+
+@671ffb40
+1. How did today's session make you feel? 2. Of what you've seen, what is hard for you to believe? 3. Do you believe that Jesus is God, born by the power of the Spirit? 4. What place does Jesus have in your Christmas?
+
+@ee68bd14
+\C[29]CONGRATULATIONS! YOU HAVE REACHED THE END OF CHAPTER 3 OF THE GAME.
+
+@67c32d7c
+1. How did today's session make you feel? 2. Do you believe that Jesus performed miracles, and still does? 3. What could you do to spend more of your time on others? 4. In what situations do you do things just to show off?
+
+@b0183970
+\C[29]CONGRATULATIONS! YOU HAVE REACHED THE END OF CHAPTER 4 OF THE GAME.
+
+@c6148022
+1. How did today's session make you feel? 2. What did you like most about the Sermon on the Mount? 3. Like John the Baptist, would you give your life for what you believe? 4. Do you believe that Jesus can give you eternal life?
+
+@f0f72fd4
+\C[6]Let's see how Alex behaves today. I hope he learns to love like Jesus.
+
+@9cfceee6
+\C[6]Yesterday's Christian youth group was special. Let's see how today goes.
+
+@1b496b2d
+\C[6]Now I'm going to decorate the house.
+
+# ---- Map099/101-103: hospital
+@2a20da9f
+You can only go through with permission. Ask the hospital receptionist.
+
+@797b0607
+Good morning. How can I help you?
+
+@46305e7f
+Yes. But be careful not to make any noise.
+
+@e8cac413
+I think so. What about you? Do you think it's true?
+
+@2b3d2fe6
+Please don't talk nonsense.
+
+@choice:Can I come visit my sick grandmother?
+Can I visit my sick grandmother?
+
+@choice:Can I steal somthing?
+Can I steal something?
+
+@303f951e
+\C[6]Will you pray for me? I want to go to Heaven.
+
+@efa3cede
+\C[6]I'm not getting out of here alive...
+
+@dc773a30
+\C[6]There's a casino in this hospital, which is weird. There's a safe in there, and Adam knows the combination. His dad is a police officer.
+
+@26e33e99
+\C[6]Yes, my dad is the best. I hope he doesn't get mad...
+
+@a132653d
+\C[6]Come on, let's go to the casino!
+
+@2ca8b9ad
+Obviously... not.
+
+@choice:Where we are?
+Where are we?
+
+@11864806
+\C[6]Today's my lucky day.
+
+@79592253
+\C[6]I was so hungry!
+
+@973c468b
+\C[6]Hello, can we help you with anything?
+
+@36e38fdf
+\C[6]No. But just hearing those words, I already feel better. Thanks.
+
+@3c99190f
+\C[6]My son will be fine, you'll see! I trust in God, who gives me strength.
+
+@45a1f41e
+\C[6]What are you doing here? This area is for patients. Leave, please.
+
+@7071a9f4
+\C[6]I've been better. But thanks for asking. You're very kind!
+
+@1d53cfd1
+You found a lot of money!
+
+@efb6b07f
+\C[6]Wasn't that Anne?
+
+@8eaaf0e8
+\C[6]Guys, see you tomorrow. There's something I have to do.
+
+@d5239fbf
+\C[6]No wonder you don't have any friends. You act really weird...
+
+@f3f3d00f
+\C[6]Hi, Anne! What are you doing here?
+
+@1ca917ad
+\C[6]You scared me! Hi, \N[23]. I'm visiting the sick, like Jesus did. He always cared about people's needs, especially the sick. What about you?
+
+@11fb41dd
+\C[6](I came here to steal... and I don't feel happy. But Anne looks so happy...)
+
+@4cb40028
+\C[6]I came here because I got lost. Can I help you visit the sick?
+
+@choice:\C[18]Visit as many sick people as you can.
+\C[18]Visit as many patients as you can
+
+@a8d548a4
+\C[6]\N[23], I had a nice time. Helping people is the Way. I have to go now. See you tomorrow.
+
+@d409f2d6
+\C[6]What a strange feeling... I feel so happy. I wonder why?
+
+@35b96ee4
+\C[6]It's so late! \C[18]I have to go home and sleep. \C[6]I have school tomorrow.
+
+@choice:\C[18]Go to my room to sleep.
+\C[18]Go to my room and sleep
+
+@choice:\C[18]Go out partying.
+\C[18]Go out partying
+
+@ebbdd226
+\C[6]I don't think any of your relatives are in this hospital...
+
+@6a27fbf3
+\C[6]Don't bother people. Go to school.
+
+@511be48d
+I'm writing up a case. Don't bother me.
+
+@dc56e56f
+\C[6]We're all going to die...
+
+@e123322d
+\C[6]Get out of here! This is a private area.
+
+# ---- Map104-106: houses
+@8ae688b6
+\C[6]I'm too late! What they've done to this poor dog is terrible!
+
+@8600181d
+\C[6]They've wrecked everything...
+
+@22d43db8
+\C[6]Hello. Do you want to sit down? My wife isn't here yet.
+
+@f56eb8ca
+Careful! You could burn yourself...
+
+@ab497ec8
+You got cat food!
+
+# ---- Map107/108/187: church
+@9262e9b9
+\C[6]Hello, kitty... are you hungry? Eat this.
+
+@c5c5e719
+This cat won't let me concentrate on my sermon. If you calm it down, I'll give you a reward, \C[11]\N[23]\C[0]. I think it's hungry.
+
+@1ce07131
+\C[6]Thank you very much, \N[23]! Your reward is a round of applause from our community!
+
+@3f9fb74d
+\C[6]These footprints... they look like the ones in the creepy house. Could the suspicious person I saw in that house be around here...?
+
+@690282a6
+\C[6]I don't think they're following me anymore... Following Jesus is really hard.
+
+@44d88219
+\C[6]Anne again? I'm going to ask what she's doing here.
+
+@c7bb4c6b
+\C[6]Hi, \N[23]! It's so nice to see you at church. Have you come to pray?
+
+@5963eccb
+\C[6]I'm going to the church youth group now. If you want to come, we'll be in the room upstairs.
+
+@9c7b5e64
+\C[6]Go to a Christian youth group?
+
+@250878d8
+\I[189]You got a Death Note!
+
+@72b9f2a2
+\C[6]It's a Death Note! It has the name of whoever wrecked the creepy house. It's evidence of the crime.
+
+@66fa6302
+\C[6]You came! How exciting!
+
+@43ac69cc
+\C[6]So what exactly do you do here?
+
+@c4d5f30c
+\C[6]Here we make good friends, have a drink, play games, have debates and listen to really great talks!
+
+@d06faa17
+\C[6]Sounds great!
+
+@646c5c47
+\C[29]CONGRATULATIONS! YOU HAVE REACHED THE END OF CHAPTER 6 OF THE GAME.
+
+@743117d7
+1. What do you admire most about Jesus? 2. What qualities do you look for in a friend? 3. Would you like to go to a Christian youth group? 4. Are you afraid to be yourself around your friends?
+
+@80cba542
+\C[6]Here I've found a group of friends where I don't feel judged for who I am.
+
+@2dfec118
+\C[6]Welcome to Bethany, the church youth group. Do you want to join?
+
+@79daf5e2
+\C[6]I love talking about Jesus. I'm giving a talk soon. If you'd like, take a seat.
+
+@228ffdf4
+\C[6]Jesus is the best! I think I'll read one of these Bibles.
+
+@8bbc188a
+\C[6]Wow! So many people. It looks like a great atmosphere. Where could Anne be?
+
+# ---- Map028: Heaven
+@8eeeac0f
+Son, I need to ask you something.
+
+@fecbec2e
+You're right. But \C[11]\N[23] \C[0]may not know what this is all about. || The world is in chaos... That's why, Jesus, I'm asking you to go down to the world to save it from its sins. But I want you to do it as a human being.
+
+@e119966a
+All right, Father.
+
+@2a5402a2
+This is your home! There's room for everyone.
+
+@f3cefe72
+Hello, Jesus. You and I, together with the Father, are one God in three persons.
+
+@7a3a08cc
+Holy Spirit, why am I so happy? I think I just died...
+
+@2109c478
+Hello, \N[23]. It's because here there is only love. There's no better place than Heaven!
+
+@39248bad
+\C[6]A little over 2,000 years ago, in Heaven...
+
+@559a4917
+Jesus, my Son, come here.
+
+@speaker:Dios Padre
+God the Father
+
+@e225a9bd
+Go to earth and announce the birth of John the Baptist and of Jesus, my beloved Son.
+
+@216bf52b
+Spirit, place him in the womb of Mary, the best woman on earth. The Savior will be born from her.
+
+@b76c0083
+Hi, \N[23].
+
+@6bad6174
+At last I get to see you in person!
+
+@b85b8d16
+Everything you have seen and lived was just a small taste of the happiness that awaits you now in Heaven. And... do you know the best part?
+
+@1ce2cb0c
+It lasts for all eternity.
+
+@4adc7b9a
+And that's how the story of \N[23] ends: a changed life that found the meaning of living.
+
+@f537569e
+And I hope that you, the player, have also learned the meaning of the Scriptures and the life of Jesus.
+
+@fac217eb
+This is the end. If you enjoyed the experience, share it with your friends on social media.
+
+@80565153
+And don't forget me. I never stop thinking about you. I am your Father, and I love you.
+
+@choice:I will do!
+I will!
+
+@4022394b
+Where am I? What is this place? Why am I so happy?
+
+# ---- Map183: Sheol (Matthew 27, Good News Bible)
+@dadd3a5a
+=
+
+@9f058137
+=
+
+@43545807
+=
