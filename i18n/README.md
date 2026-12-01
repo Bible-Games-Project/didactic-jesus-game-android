@@ -18,3 +18,6 @@ Revising a language, one batch of maps at a time:
 Message window limits (measured in the game): 44 characters per line with a face,
 56 without, 4 lines per box; choices up to ~92 characters. `apply.mjs` lays the text out
 by itself and adds boxes when needed.
+
+`node scripts/i18n/fragments.mjs es` lists sentences that may be cut badly between boxes
+(most hits are verses that go on from the previous box, which is fine).
