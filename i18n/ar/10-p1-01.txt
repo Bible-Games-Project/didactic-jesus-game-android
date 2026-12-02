@@ -1,0 +1,360 @@
+# Speaker names, choices and database texts
+@speaker:\C[6]Teacher
+\C[6]المعلّمة
+
+@speaker:John the Baptist
+يوحنا المعمدان
+
+@speaker:Jesus
+يسوع
+
+@speaker:God the Father
+الله الآب
+
+@speaker:Priest of Jerusalem
+كاهن من أورشليم
+
+@speaker:Devil
+إبليس
+
+@speaker:Simon
+سمعان
+
+@speaker:Andrew
+أندراوس
+
+@speaker:John
+يوحنا
+
+@speaker:Evil
+الشرير
+
+@speaker:Simon's mother-in-law
+حماة سمعان
+
+@speaker:Teacher of the Law
+معلّم الشريعة
+
+@speaker:Nathanael
+نثنائيل
+
+@speaker:Peter
+بطرس
+
+@speaker:Joan Sabé
+Joan Sabé
+
+@speaker:Mary
+مريم
+
+@speaker:James
+يعقوب
+
+@speaker:Thaddeus
+تدّاوس
+
+@speaker:\C[6]Mother
+\C[6]الأم
+
+@speaker:\C[6]Older Sister
+\C[6]الأخت الكبرى
+
+@speaker:\C[6]Father
+\C[6]الأب
+
+@speaker:\C[6]Police
+\C[6]الشرطة
+
+@speaker:\C[6]Alex
+\C[6]أليكس
+
+@speaker:Oriol Sabé
+Oriol Sabé
+
+@speaker:\C[6]\N[23]
+\C[6]\N[23]
+
+@speaker:Man with Evil Spirits
+رجل به أرواح شريرة
+
+@speaker:Mob
+الجمع
+
+@speaker:Alex
+أليكس
+
+@speaker:\C[6]Kate
+\C[6]كيت
+
+@speaker:\C[6]Mom
+\C[6]ماما
+
+@speaker:\C[6]Dad
+\C[6]بابا
+
+@speaker:Thaddeus, apostle
+تدّاوس الرسول
+
+@speaker:Bartimaeus
+برتيماوس
+
+@speaker:Philip
+فيلبّس
+
+@speaker:Holy Spirit
+الروح القدس
+
+@speaker:Angel Gabriel
+الملاك جبرائيل
+
+@speaker:Groom
+العريس
+
+@speaker:Bride
+العروس
+
+@speaker:Priest
+الكاهن
+
+@speaker:Government official
+موظّف الملك
+
+@speaker:Zechariah
+زكريا
+
+@speaker:Archangel Gabriel
+رئيس الملائكة جبرائيل
+
+@speaker:Joseph
+يوسف
+
+@speaker:Anne
+حنّة
+
+@speaker:Joachim
+يواكيم
+
+@speaker:Squatter
+الساكن الدخيل
+
+@speaker:Elizabeth
+أليصابات
+
+@speaker:Neighbor
+الجار
+
+@speaker:Angel
+ملاك
+
+@speaker:Angels
+ملائكة
+
+@speaker:Roman Soldier
+جندي روماني
+
+@speaker:Herod I, the Great
+هيرودس الكبير
+
+@speaker:Balthazar
+بلتاسار
+
+@speaker:Melchior
+ملكيور
+
+@speaker:Herod Antipas
+هيرودس أنتيباس
+
+@speaker:Herod's daughter
+ابنة هيرودس
+
+@speaker:Herod's wife
+زوجة هيرودس
+
+@speaker:Jew
+يهودي
+
+@speaker:Zechariah (priest)
+زكريا (الكاهن)
+
+@speaker:Simeon
+سمعان الشيخ
+
+@speaker:Anna (daughter of Phanuel)
+حنّة (بنت فنوئيل)
+
+@speaker:Pharisee
+فرّيسي
+
+@speaker:Mary of Magdala
+مريم المجدلية
+
+@speaker:Roman Centurion
+قائد مئة روماني
+
+@speaker:Matthew
+متى
+
+@speaker:Thomas
+توما
+
+@speaker:Levi
+لاوي
+
+@speaker:Disciple
+تلميذ
+
+@speaker:Tax collector
+عشّار
+
+@speaker:Slave
+عبد
+
+@speaker:Samaritan
+سامري
+
+@speaker:Leper
+أبرص
+
+@speaker:Possessed
+ممسوس
+
+@speaker:\C[6]Adam
+\C[6]آدم
+
+@speaker:\C[6]Nancy
+\C[6]نانسي
+
+@speaker:\C[6]Oscar
+\C[6]أوسكار
+
+@speaker:\C[29]GOD
+\C[29]الله
+
+@speaker:\C[6]Rodrigo
+\C[6]رودريغو
+
+@speaker:\C[6]God
+\C[6]الله
+
+@speaker:Judas Iscariot
+يهوذا الإسخريوطي
+
+@speaker:Young Jesus
+يسوع الصبي
+
+@speaker:Rich man
+الرجل الغني
+
+@speaker:Jairus
+يايرس
+
+@speaker:\C[6]Sister
+\C[6]الأخت
+
+@speaker:God
+الله
+
+@speaker:\C[6]Receptionist
+\C[6]موظّف الاستقبال
+
+@speaker:Diamond
+ألماس
+
+@speaker:\C[6]Anne
+\C[6]آنا
+
+@speaker:Evil Spirit
+روح شرير
+
+@speaker:Police
+الشرطة
+
+@speaker:Nurse
+الممرّضة
+
+@speaker:Zacchaeus
+زكا
+
+@speaker:King
+الملك
+
+@speaker:Martha
+مرثا
+
+@speaker:Nicodemus
+نيقوديموس
+
+@speaker:Servant
+الخادم
+
+@speaker:Caiaphas
+قيافا
+
+@speaker:Judge
+القاضي
+
+@speaker:Simon (Pharisee)
+سمعان (الفرّيسي)
+
+@speaker:Prodigal son
+الابن الضالّ
+
+@speaker:Father
+الأب
+
+@speaker:Older brother
+الأخ الأكبر
+
+@speaker:Pilate
+بيلاطس
+
+@speaker:Joan
+جوان
+
+@speaker:Criminal
+مجرم
+
+@speaker:Dimas
+ديماس
+
+@speaker:Roman centurion
+قائد المئة الروماني
+
+@speaker:...
+...
+
+@speaker:Pontius Pilate
+بيلاطس البنطي
+
+@speaker:Cleopas
+كليوباس
+
+@speaker:\C[6]Faith educator
+\C[6]مربّي الإيمان
+
+@choice:Yes
+نعم
+
+@choice:No
+لا
+
+@choice:\C[18]Go to the desert of Jericho
+\C[18]الذهاب إلى برّية أريحا
+
+@choice:Turn them into bread
+أحوّلها إلى خبز
+
+@choice:Don't turn them into bread
+لا أحوّلها إلى خبز
+
+@choice:Jump
+أقفز
+
+@choice:Don't jump
+لا أقفز
+
+@choice:Kneel
+أسجد
+
+@choice:Stay standing
+أبقى واقفًا

@@ -1,0 +1,339 @@
+# Map041 (Outside of the Temple (Exterior del Templo))
+@a92742ee
+\C[6]ثم انحنى أيضًا إلى أسفل وكان يكتب على الأرض. فلما سمعوا خرجوا واحدًا فواحدًا، مبتدئين من الشيوخ.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@5ed3558b
+\C[6]وبقي يسوع وحده والمرأة واقفة في الوسط. فانتصب يسوع وقال لها:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0d01c68b
+يا امرأة، أين هم المشتكون عليكِ؟ أما دانكِ أحد؟
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Mary of Magdala
+@477a972a
+لا أحد يا سيّد.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@d1e5a2b2
+ولا أنا أدينكِ. اذهبي ولا تخطئي أيضًا.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@f3d764a6
+\C[6]عليك التحدّث مع امرأة يهودية شقراء. إنها في سوق الهيكل، في الأعلى.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@a03ea9b3
+\C[6]{امشِ|امشي} إلى الأمام مباشرة. {ستجد|ستجدين} كاهنًا.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@e37de57c
+أبوكم إبراهيم تهلّل بأن يرى يومي، فرأى وفرح.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@fbb63b62
+ليس لك خمسون سنة بعد، أفرأيت إبراهيم؟
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@9bdbedb7
+الحق الحق أقول لكم: قبل أن يكون إبراهيم أنا كائن!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@d6c9aef1
+\C[6]فرفعوا حجارة ليرجموه. أما يسوع فاختفى وخرج من الهيكل. \C[18]{اصمد|اصمدي} 30 ثانية.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@2ac6bcae
+\C[6]{أحسنتَ|أحسنتِ}! \C[18]{توجّه|توجّهي} الآن إلى بركة سلوام، \C[6]الواقعة \C[18]جنوب المدينة السفلى من أورشليم.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@31d6e606
+\C[6]وكان يسوع يتمشّى في الهيكل في رواق سليمان. فاحتاط به اليهود وقالوا له:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jew
+@bf5accdf
+إلى متى تعلّق أنفسنا؟ إن كنت أنت المسيح فقل لنا جهرًا.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@e4ed2da9
+إني قلت لكم ولستم تؤمنون. الأعمال التي أنا أعملها باسم أبي هي تشهد لي. ولكنكم لستم تؤمنون لأنكم لستم من خرافي.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@ed817b6d
+\C[6]فتناول اليهود أيضًا حجارة ليرجموه.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@0e1795e8
+\C[6]ثم مضى يسوع أيضًا إلى عبر الأردن، إلى المكان الذي كان يوحنا يعمّد فيه أولًا، ومكث هناك. || \C[6]{أصلح|أصلحي} الجسر جنوب نهر الأردن، حيث {تعمّدتَ|تعمّدتِ}. ثم {اعبر|اعبري} المغارة لتصل إلى المجمع في منطقة بيرية.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@3c3686e2
+\C[6]فدخل يسوع أورشليم والهيكل، ولما نظر حوله إلى كل شيء، إذ كان الوقت قد أمسى، خرج إلى بيت عنيا مع الاثني عشر.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@311ef0cc
+\C[6]وجاؤوا إلى أورشليم. ولما دخل يسوع الهيكل ابتدأ يُخرج الذين كانوا يبيعون ويشترون فيه.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0691e263
+أليس مكتوبًا: ‹بيتي بيت صلاة يُدعى لجميع الأمم›؟ || وأنتم جعلتموه ‹مغارة لصوص›.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@db035496
+\C[6]ولما صار المساء خرج يسوع وتلاميذه إلى خارج المدينة.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@28ede91c
+\C[6]وكان جميع العشّارين والخطاة يدنون منه ليسمعوه. فتذمّر الفرّيسيون والكتبة قائلين:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@2e373955
+هذا يقبل خطاة ويأكل معهم.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@7d14e594
+\C[6]فكلّمهم يسوع بهذا المثل:
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@eff1df4c
+إنه قريب.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Roman Soldier
+@ea23fce3
+لقد سئمت منكم أيها اليهود...
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Roman Centurion
+@a043c567
+نحن نحكم هنا وفي نصف العالم.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@baa41939
+هل أنت يسوع؟ لقد سمعت عنك أمورًا رائعة!
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@85ec933e
+أحبّ أورشليم. فيها ناس كثيرون وطعام لذيذ.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — James
+@6863c35d
+المعلّم يقول: أين المنزل حيث آكل الفصح مع تلاميذي؟
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@396fc748
+في هذا البيت، في الأعلى: علّية كبيرة مفروشة ومعدّة.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@10d222ea
+يقولون إن المسيح قد جاء. إن رأيته فأخبرني.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@21fd4a9f
+أنا هو. اتبعني.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@15b1fd3d
+أحبّ اللعب في أورشليم!
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@87e90d49
+أشعر بالملل... والداي يحبّان بعضهما أكثر من اللازم.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@dc72e5b2
+\C[6]وإذ جاء يسوع إلى بيت أحد رؤساء الفرّيسيين في السبت ليأكل خبزًا، كانوا يراقبونه.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@095e610e
+\C[18]{اذهب|اذهبي} إلى شمال المدينة العليا من أورشليم. هناك {ستجد|ستجدين} بيت الفرّيسي. {ادخل|ادخلي} {واجلس|واجلسي} لتأكل معهم. مفهوم؟
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@307948f1
+\C[6]وكان إنسان مريضًا وهو لعازر من بيت عنيا، من قرية مريم ومرثا أختها.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@16eec38d
+\C[6](وكانت مريم، التي كان لعازر أخوها مريضًا، هي التي ستدهن الرب بطيب وتمسح رجليه بشعرها.) || \C[6]فأرسلت الأختان إلى يسوع قائلتين:
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@dca23558
+يا سيّد، هوذا الذي تحبّه مريض.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@6bb6728c
+هذا المرض ليس للموت، بل لأجل مجد الله، ليتمجّد ابن الله به.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@92218dad
+\C[6]وكان يسوع يحبّ مرثا وأختها ولعازر. فلما سمع أنه مريض مكث حينئذ في الموضع الذي كان فيه يومين.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@fef63baa
+\C[6]ثم بعد ذلك قال للتلاميذ:
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@b4d944a1
+لنذهب إلى اليهودية أيضًا.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Matthew
+@7fc0fb3c
+يا معلّم، الآن كان اليهود يطلبون أن يرجموك، وتذهب أيضًا إلى هناك؟
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@7ad165fc
+أليست ساعات النهار اثنتي عشرة؟ إن كان أحد يمشي في النهار لا يعثر، لأنه ينظر نور هذا العالم.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@908c48b7
+ولكن إن كان أحد يمشي في الليل يعثر، لأن النور ليس فيه.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@b6a6af94
+لعازر حبيبنا قد نام، لكني أذهب لأوقظه.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Thomas
+@d05d859c
+يا سيّد، إن كان قد نام فهو يُشفى.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@2f133f5a
+\C[6]وكان يسوع يقول عن موته، وهم ظنّوا أنه يقول عن رقاد النوم. فقال لهم يسوع حينئذ علانية:
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@040df36e
+لعازر مات. وأنا أفرح لأجلكم إني لم أكن هناك، لتؤمنوا. ولكن لنذهب إليه.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Thomas
+@2fe45a68
+لنذهب نحن أيضًا لكي نموت معه.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@b43bc672
+يا للأسف...
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@fb8147d3
+\C[18]{توجّه|توجّهي} إلى غرب المدينة العليا من أورشليم. {ابحث|ابحثي} عن رجل أمام بيت، بجانب جرّة ماء.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@d15a2acd
+أنا أرسلتك!
+
+# Map043 (Capernaum (Cafarnaún)) — Levi
+@730cc1ed
+عليك أن تدفع ضرائبك.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@3d1a396d
+يا لاوي، اتبعني.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@28f13696
+\C[6]انضمّ لاوي إلى المجموعة. وذهبوا ليأكلوا في بيت لاوي. \C[18](شمال غرب كفرناحوم.)
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@f77bbc24
+\C[6]وكان عبد لقائد مئة، مريضًا مشرفًا على الموت، وكان عزيزًا عنده.
+
+# Map043 (Capernaum (Cafarnaún)) — Roman Centurion
+@b5944b82
+إنه مستحقّ أن يُفعل له هذا، لأنه يحبّ أمّتنا، وهو بنى لنا المجمع.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@bdfa8f2e
+سأذهب.
+
+# Map043 (Capernaum (Cafarnaún))
+@cd11b842
+يا سيّد، لا تتعب، لأني لست مستحقًّا أن تدخل تحت سقفي. لذلك لم أحسب نفسي أهلًا أن آتي إليك. || لكن قل كلمة فيبرأ غلامي. لأني أنا أيضًا إنسان مرتّب تحت سلطان، لي جند تحت يدي. || وأقول لهذا: اذهب! فيذهب، ولآخر: ائتِ! فيأتي.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@827fdb35
+أقول لكم: لم أجد ولا في إسرائيل إيمانًا بمقدار هذا.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@d03d46f4
+اذهب، وكما آمنت ليكن لك.
+
+# Map043 (Capernaum (Cafarnaún))
+@6f986e07
+\C[6]فبرأ غلامه في تلك الساعة.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@991d76a9
+\C[6]بعد هذا ذهب يسوع إلى طبرية. سيكون عليك الذهاب بالقارب.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@32cdea24
+\C[6]فلما خرج يسوع رأى جمعًا كثيرًا فتحنّن عليهم، إذ كانوا كخراف لا راعي لها.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@d34f9404
+\C[6]فابتدأ يعلّمهم كثيرًا.
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@90f9900b
+الموضع خلاء والوقت مضى. || اصرفهم لكي يمضوا إلى الضياع والقرى حوالينا ويبتاعوا لهم خبزًا، لأن ليس عندهم ما يأكلون.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@e53fc1e7
+أعطوهم أنتم ليأكلوا.
+
+# Map043 (Capernaum (Cafarnaún)) — James
+@adcb8111
+أنمضي ونبتاع خبزًا بمئتي دينار ونعطيهم ليأكلوا؟
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@b999ab5c
+كم رغيفًا عندكم؟ اذهبوا وانظروا.
+
+# Map043 (Capernaum (Cafarnaún)) — Matthew
+@a005ce40
+خمسة وسمكتان.
+
+# Map043 (Capernaum (Cafarnaún))
+@2e31684a
+\C[6]فأمرهم أن يجعلوا الجميع يتّكئون رفاقًا رفاقًا على العشب الأخضر. || \C[6]فاتّكأوا صفوفًا صفوفًا: مئة مئة وخمسين خمسين.
+
+# Map043 (Capernaum (Cafarnaún))
+@fdb1af99
+\C[6]فأخذ الأرغفة الخمسة والسمكتين، ورفع نظره نحو السماء وبارك، ثم كسّر الأرغفة وأعطى تلاميذه ليقدّموا إليهم.
+
+# Map043 (Capernaum (Cafarnaún))
+@bdcb0316
+\C[6]وقسّم السمكتين للجميع. فأكل الجميع وشبعوا.
+
+# Map043 (Capernaum (Cafarnaún))
+@e7b56df7
+\C[6]ثم رفعوا من الكسر اثنتي عشرة قفّة مملوءة، ومن السمك. وكان الذين أكلوا من الأرغفة نحو خمسة آلاف رجل.
+
+# Map043 (Capernaum (Cafarnaún))
+@90f60696
+\C[6]وللوقت ألزم تلاميذه أن يدخلوا السفينة ويسبقوا إلى العبر، إلى بيت صيدا، حتى يكون قد صرف الجمع. || \C[6]وبعدما ودّعهم مضى إلى الجبل ليصلّي.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@d8539e37
+\C[6]ولما وجده الناس في عبر البحر قالوا له:
+
+# Map043 (Capernaum (Cafarnaún)) — Disciple
+@e142f5d7
+يا معلّم، متى صرت هنا؟
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@3d4c34de
+الحق الحق أقول لكم: أنتم تطلبونني ليس لأنكم رأيتم آيات، بل لأنكم أكلتم من الخبز فشبعتم.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@ece77c04
+اعملوا لا للطعام البائد، بل للطعام الباقي للحياة الأبدية.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@ac94204a
+الذي يعطيكم ابن الإنسان، لأن هذا الله الآب قد ختمه.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@37052393
+\C[6]من هذا الوقت رجع كثيرون من تلاميذه إلى الوراء، ولم يعودوا يمشون معه. فقال يسوع للاثني عشر:
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@de49bfac
+ألعلّكم أنتم أيضًا تريدون أن تمضوا؟

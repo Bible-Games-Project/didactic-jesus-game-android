@@ -1,0 +1,331 @@
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@05e45ade
+يا زكريا، اليوم دورك لتخدم أمام الله. يجب أن تدخل الهيكل وحدك لتبخّر. ونحن سنصلّي في الخارج.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@fab79ce7
+لماذا تأخّرت كل هذا الوقت؟
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@e9ef659a
+ماذا حدث؟
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@40567ff2
+لا بدّ أنه رأى رؤيا من الرب!
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@51558ce3
+\C[6]ولما كملت أيام خدمته مضى زكريا إلى بيته. || \C[6]وبعد تلك الأيام حبلت أليصابات امرأته، وأخفت نفسها خمسة أشهر.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Zechariah
+@9494ac45
+هكذا قد فعل بي الرب في الأيام التي فيها نظر إليّ لينزع عاري بين الناس.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@3f15e57c
+\C[6]...وفي الشهر السادس أُرسل جبرائيل الملاك من الله إلى مدينة من الجليل اسمها الناصرة، || \C[6]إلى عذراء مخطوبة لرجل من بيت داود اسمه يوسف. واسم العذراء مريم.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@e6f47fdd
+\C[6]كان في أيام هيرودس ملك اليهودية كاهن اسمه زكريا، من فرقة أبيّا.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@697e7bc8
+\C[6]وامرأته أليصابات من بنات هارون. || \C[6]وكانا كلاهما بارّين أمام الله، سالكين في جميع وصايا الرب وأحكامه بلا لوم.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@c1612bb9
+\C[6]ولم يكن لهما ولد، إذ كانت أليصابات عاقرًا، وكانا كلاهما متقدّمين في أيامهما.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@dcb62a97
+يا زكريا، لقد هرب حمل الذبيحة. أمسكه وتعال إلى المذبح حالًا.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@1497c63b
+ها أنت قد برئت، فلا تخطئ أيضًا، لئلا يكون لك أشرّ.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@3898ae88
+\C[6]فمضى الإنسان وأخبر اليهود أن يسوع هو الذي أبرأه. || \C[6]ولهذا كان اليهود يطردون يسوع، لأنه عمل هذا في سبت.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@03260b6e
+\C[6]فأجابهم:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@6248894e
+أبي يعمل حتى الآن وأنا أعمل.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@15170293
+\C[6]فمن أجل هذا كان اليهود يطلبون أكثر أن يقتلوه. || \C[6]لأنه لم ينقض السبت فقط، بل قال أيضًا إن الله أبوه، معادلًا نفسه بالله.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jew
+@5cf67e8f
+والآن قاتل!
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@e478a050
+\C[18]{اهرب|اهربي} من اليهود حتى ينتهي الوقت، من دون أن {تخرج|تخرجي} من الهيكل.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Zechariah (priest)
+@ccd8d64b
+أدوناي (يا رب)، نقدّم لك اليوم حياة هذا الحمل عن العائلة التي أحضرته إلينا. بارك هذه العائلة.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@78be3684
+أحسنت. والآن ادخل الهيكل. الكهنة ينتظرونك عند المدخل.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@7272edee
+كل ذكر فاتح رحم يُدعى قدّوسًا للرب. يجب أن تقدّما الذبيحة المذكورة في ناموس الرب: زوج يمام أو فرخي حمام. || اذهبا واشترياهما.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@8a1049f6
+\C[6]وكان رجل في أورشليم اسمه سمعان، وهذا الرجل كان بارًّا تقيًّا ينتظر تعزية إسرائيل، والروح القدس كان عليه.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@43fa4f2c
+\C[6]وكان قد أُوحي إليه بالروح القدس أنه لا يرى الموت قبل أن يرى مسيح الرب.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@b5d94286
+\C[6]فأتى بالروح إلى الهيكل. وعندما دخل بالصبي يسوع أبواه ليصنعا له حسب عادة الناموس...
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@d5d3107c
+\C[6]أخذه سمعان على ذراعيه وبارك الله وقال:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Simeon
+@87720fa7
+الآن تطلق عبدك يا سيّد حسب قولك بسلام، لأن عينيّ قد أبصرتا خلاصك، || الذي أعددته قدّام وجه جميع الشعوب، نور إعلان للأمم، ومجدًا لشعبك إسرائيل.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Simeon
+@f361b6fb
+ها إن هذا قد وُضع لسقوط وقيام كثيرين في إسرائيل، ولعلامة تُقاوَم، || لتُعلن أفكار من قلوب كثيرة. وأنتِ أيضًا يجوز في نفسكِ سيف.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@812cfbe6
+\C[6]وكانت نبيّة اسمها حنّة بنت فنوئيل من سبط أشير، وهي متقدّمة في أيام كثيرة.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@b8f14f9b
+\C[6]قد عاشت مع زوج سبع سنين، ثم أرملة نحو أربع وثمانين سنة، لا تفارق الهيكل، عابدة بأصوام وطلبات ليلًا ونهارًا. || \C[6]فهي في تلك الساعة وقفت تسبّح الرب:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Anna (daughter of Phanuel)
+@4d107606
+الشكر لله على هذا الطفل!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@60213d89
+أرى أنكما اشتريتماهما. سأقدّم الذبيحة الآن. يمكنكما الانصراف.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@0196f622
+\C[18]رجع مريم ويوسف ويسوع إلى بيت لحم. وهذه المرة أقاموا داخل بيت الرجل الذي أعارهم الإسطبل. \C[6]حسنًا؟
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@75025119
+هل {تريد|تريدين} شيئًا؟
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@9b1d56bb
+يا أبي، يا أمي، سأتمشّى قليلًا حول الهيكل.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Mary
+@859633b5
+حسنًا يا بنيّ. لكن انتبه.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@bf69365b
+\C[6]وبعدما أكملوا الأيام بقي عند رجوعهما الصبي يسوع في أورشليم، ويوسف وأمه لم يعلما.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@f12d4ffe
+\C[6]وإذ ظنّاه بين الرفقة، ذهبا مسيرة يوم، وكانا يطلبانه بين الأقرباء والمعارف. || \C[6]ولما لم يجداه رجعا إلى أورشليم يطلبانه.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@cf60344a
+سأبشّر معلّمي الشريعة بالبشارة السارّة! يا \C[11]\N[23]\C[0]، هل يمكنك أن تساعدني؟ {تحدّث|تحدّثي} مع كل من {تلقاه|تلقينه}، لكن {انتبه|انتبهي}...
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0f5e72c3
+مرحبًا يا معلّم الشريعة. هل تسمح لي أن أشرح لك معنى الكتب المقدّسة؟
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@f085d8e5
+أيها الولد الوقح... هل تبحث عن المتاعب؟
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@8ad0828b
+هذا سيعلّمك درسًا!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2bca3692
+مرحبًا أيها المعلّمون. أتعرفون؟ الكتب المقدّسة تحدّثنا عن مسيح، وقد جاء ذلك الوقت. || في هوشع 11:1 مكتوب: «لما كان إسرائيل غلامًا أحببته، ومن مصر دعوت ابني». عندما وُلدت، قاد الله عائلتي إلى مصر. ما رأيكم؟
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@9a95798d
+تابع، أخبرني المزيد.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@73ba79b8
+\C[6]وبعد ثلاثة أيام وجداه في الهيكل، جالسًا في وسط المعلّمين، يسمعهم ويسألهم. || \C[6]وكل الذين سمعوه بُهتوا من فهمه وأجوبته.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@fba68739
+\C[6]فلما أبصراه اندهشا. وقالت له أمه:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Mary
+@57c0a99d
+يا بنيّ، لماذا فعلت بنا هكذا؟ هوذا أبوك وأنا كنّا نطلبك معذّبين.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@a616526b
+لماذا كنتما تطلبانني؟ ألم تعلما أنه ينبغي أن أكون في ما لأبي؟
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@5a1d3b2d
+\C[6]فلم يفهما الكلام الذي قاله لهما. ثم نزل معهما وجاء إلى الناصرة، وكان خاضعًا لهما. || \C[6]وكانت أمه تحفظ جميع هذه الأمور في قلبها. وأما يسوع فكان يتقدّم في الحكمة والقامة والنعمة عند الله والناس.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@b41ba80b
+\C[6]بعد ثماني عشرة سنة، عند نهر الأردن...
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@5efddd5f
+مرحبًا يا معلّم الشريعة. هل تسمح لي أن أشرح لك الكتب المقدّسة؟ || في إشعياء 7:14 مكتوب: «ها العذراء تحبل وتلد ابنًا وتدعو اسمه عمّانوئيل» (الذي تفسيره: «الله معنا»). || أمي حبلت بي بعمل الروح.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@33ebe815
+تجديف!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@972d715f
+مرحبًا يا معلّم الشريعة. هل تعرف إرميا 31:15؟ يقول: «صوت سُمع في الرامة، نوح بكاء مرّ، || راحيل تبكي على أولادها، وتأبى أن تتعزّى عن أولادها لأنهم ليسوا بموجودين». إنه يشير إلى الوقت الذي قتل فيه هيرودس كل الصبيان دون السنتين في بيت لحم.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@09396fde
+لا يهمّني.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@3b5149e7
+من أين له هذا الذكاء؟
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@6f52a665
+مرحبًا يا معلّم الشريعة. هل تعرف كيف تفسّر سفر ميخا؟ || في ميخا 5:2 مكتوب: «أما أنتِ يا بيت لحم أفراتة، وأنتِ صغيرة أن تكوني بين ألوف يهوذا، || فمنكِ يخرج لي الذي يكون متسلّطًا على إسرائيل، ومخارجه منذ القديم، منذ أيام الأزل». || أنا وُلدت في بيت لحم...
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@431471dc
+أيها الولد الوقح... هل تبحث عن المتاعب؟ || لا تتمادَ أكثر. ألا تعلم أنه يمكن أن يُحكم عليك بتهمة التجديف؟
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@056c6c60
+\C[6]ثم رجع يسوع إلى الجليل، \C[18]سالكًا الطريق شمال باب الضأن.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@3e5f1ee4
+مرحبًا، هل {تحتاج|تحتاجين} شيئًا؟
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@801981f2
+مرحبًا، هل {تحتاج|تحتاجين} إلى أي شيء؟
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@a9e5aa3c
+هل أستطيع مساعدتك؟
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@0cd60d0b
+لن أبيعك شيئًا. أنا لا أعطي حتى الماء لأهل الناصرة.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@6a54024b
+مرحبًا، هل أستطيع مساعدتك؟
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@467631a4
+مرحبًا، هل يمكنك أن تشتري لي شيئًا؟
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@d2d425e7
+عندي أفضل الخرائط في المنطقة! هل يهمّك ذلك؟
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@6b8999d8
+\C[6]ولما كان العيد قد انتصف، صعد يسوع إلى الهيكل وكان يعلّم.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@1cba2492
+كيف هذا يعرف الكتب وهو لم يتعلّم؟
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@53937690
+تعليمي ليس لي، بل للذي أرسلني.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@8acbb7e2
+أليس هذا هو الذي يطلبون أن يقتلوه؟ وها هو يتكلّم جهارًا ولا يقولون له شيئًا!
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@6b22692b
+ألعلّ الرؤساء عرفوا يقينًا أن هذا هو المسيح حقًّا؟ ولكن هذا نعلم من أين هو، وأما المسيح فمتى جاء لا يعرف أحد من أين هو.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@99f16f61
+تعرفونني وتعرفون من أين أنا، ومن نفسي لم آتِ، بل الذي أرسلني هو حق.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@fe653704
+أنتم لستم تعرفونه، وأنا أعرفه لأني منه، وهو أرسلني.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@c5047aae
+\C[6]سمع الفرّيسيون الجمع يتناجون بهذا من نحوه، فأرسل الفرّيسيون ورؤساء الكهنة خدّامًا ليمسكوه.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@1048c9d7
+أنا معكم زمانًا يسيرًا بعد، ثم أمضي إلى الذي أرسلني. ستطلبونني ولا تجدونني، وحيث أكون أنا لا تقدرون أنتم أن تأتوا.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@df9cd226
+\C[6]وفي اليوم الأخير العظيم من العيد وقف يسوع ونادى قائلًا:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@143ef78e
+إن عطش أحد فليقبل إليّ ويشرب. من آمن بي، كما قال الكتاب: ‹تجري من بطنه أنهار ماء حيّ›.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@c1879071
+\C[6]قال هذا عن الروح الذي كان المؤمنون به مزمعين أن يقبلوه. || \C[6]لأن الروح لم يكن قد أُعطي بعد، لأن يسوع لم يكن قد مُجّد بعد. يا \C[11]\N[23]، \C[6]{توجّه|توجّهي} إلى جبل الزيتون (شرق أورشليم).
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@c65f3122
+\C[6]وجاء إليه جميع الشعب، فجلس يعلّمهم.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@cef67d3d
+\C[6]وقدّم إليه الكتبة والفرّيسيون امرأة أُمسكت في زنا. ولما أقاموها في الوسط قالوا له:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@6a903191
+يا معلّم، هذه المرأة أُمسكت وهي تزني في ذات الفعل. وموسى في الناموس أوصانا أن مثل هذه تُرجم.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@7ccae52c
+فماذا تقول أنت؟
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@bedd6f0f
+\C[6]قالوا هذا ليجرّبوه، لكي يكون لهم ما يشتكون به عليه. وأما يسوع فانحنى إلى أسفل وكان يكتب بإصبعه على الأرض.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@21e7440c
+\C[6]ولما استمرّوا يسألونه، انتصب وقال لهم:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@9dfabcca
+من كان منكم بلا خطيئة فليرمها أولًا بحجر.

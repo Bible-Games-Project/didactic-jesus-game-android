@@ -1,0 +1,428 @@
+@db:Jesus (Jesús)
+يسوع
+
+@db:Young Jesus (Jesús Joven)
+يسوع الصبي
+
+@db:Simon (Simón)
+سمعان
+
+@db:Peter (Pedro)
+بطرس
+
+@db:Andrew (Andrés)
+أندراوس
+
+@db:James (Santiago)
+يعقوب
+
+@db:John (Juan)
+يوحنا
+
+@db:Matthew (Mateo)
+متى
+
+@db:Levi
+لاوي
+
+@db:Zacharias (Zacarías)
+زكريا
+
+@db:Mary (María)
+مريم
+
+@db:Joseph (José)
+يوسف
+
+@db:Baby Jesus (Jesús Bebé)
+الطفل يسوع
+
+@db:Melchior (Melchor)
+ملكيور
+
+@db:Gaspar
+غاسبار
+
+@db:Balthazar (Baltasar)
+بلتاسار
+
+@db:Philip (Felipe)
+فيلبّس
+
+@db:Nathanael (Natanael)
+نثنائيل
+
+@db:Bartholomew (Bartolomé)
+برثولماوس
+
+@db:Bird (Ave)
+طائر
+
+@db:Thief (Ladrón)
+لص
+
+@db:Sheep (Oveja)
+خروف
+
+@db:Farmer (Granjero)
+مزارع
+
+@db:Teacher (Maestra)
+المعلّمة
+
+@db:Student
+تلميذ
+
+@db:Salt (Sal)
+ملح
+
+@db:Thomas (Tomás)
+توما
+
+@db:James son of Alphaeus (Santiago hijo de Alfeo)
+يعقوب بن حلفى
+
+@db:Thaddeus (Tadeo)
+تدّاوس
+
+@db:Simon the Canaanite (Simón el Cananeo)
+سمعان القانوي
+
+@db:Judas Iscariot (Judas Iscariote)
+يهوذا الإسخريوطي
+
+@db:Light (Luz)
+نور
+
+@db:Car (Coche)
+سيارة
+
+@db:Sister (Hermana)
+الأخت
+
+@db:Glorious Jesus (Jesús Glorioso)
+يسوع الممجَّد
+
+@db:Herod Antipas (Herodes Antipas)
+هيرودس أنتيباس
+
+@db:The tetrarch (El Tetrarca)
+رئيس الربع
+
+@db:Donkey (Burro)
+حمار
+
+@db:Ball (Pelota)
+كرة
+
+@db:Alex
+أليكس
+
+@db:Kate
+كيت
+
+@db:Adam
+آدم
+
+@db:Mary Magdalene (María Magdalena)
+مريم المجدلية
+
+@db:King (Rey)
+الملك
+
+@db:Joan (Juana)
+يُوَنّا
+
+@db:Cuza's wife
+امرأة خوزي
+
+@db:Cuza, her husband, is Herod's steward\n(Cuza, su marido, es el administrador de Herodes)
+زوجها خوزي\nوكيل هيرودس
+
+@db:Suzanne (Susana)
+سوسنّة
+
+@db:Soldier (Soldado)
+جندي
+
+@db:Horse soldier (Soldado a cavallo)
+فارس
+
+@db:Simon of Cyrene (Simón de Cirene)
+سمعان القيرواني
+
+@db:Cross (Cruz)
+الصليب
+
+@db:Anne
+آنا
+
+@db:Wise Man (Reyes Magos)
+أحد المجوس
+
+@db:Player (Jugador)
+اللاعب
+
+@db:Son of God (Hijo de Dios)
+ابن الله
+
+@db:Family of Jesus (Família de Jesús)
+عائلة يسوع
+
+@db:Apostle (Apóstol)
+رسول
+
+@db:Heavenly (Celestial)
+سماوي
+
+@db:Storyteller (Narrador)
+الراوي
+
+@db:Random
+عشوائي
+
+@db:Students (Alumnos)
+التلاميذ
+
+@db:Coke (Coca-cola)
+كوكاكولا
+
+@db:This has no effect\n(No tiene ningún efecto)
+ليس له أي تأثير
+
+@db:Chicken (Pollo)
+دجاج
+
+@db:Bread (Pan)
+خبز
+
+@db:Treasure / Tesoro
+كنز
+
+@db:Wood (Madera)
+خشب
+
+@db:This is used to repair bridges\n(Se utiliza para reparar puentes)
+يُستعمل لإصلاح الجسور
+
+@db:Cat food (Comida para gato)
+طعام القطط
+
+@db:Seafood / Marisco
+مأكولات بحرية
+
+@db:Heaven Shards (Fragmento del Cielo)
+شظايا السماء
+
+@db:If you collect 10 Heaven Shards, you'll get a hefty prize.\n(Si consigues 10 fragmentos del Cielo, tendrás un suculento premio)
+جمع 10 شظايا من السماء\nيمنحك جائزة كبيرة.
+
+@db:Death Note
+دفتر الموت
+
+@db:There is written evidence of the crime\n(Hay escritas pruebas del delito)
+فيه أدلّة مكتوبة على الجريمة
+
+@db:Chandelier (Candelabro)
+منارة
+
+@db:This is necessary to see in the dark\n(Esto es necesario para ver en la oscuridad)
+ضرورية للرؤية في الظلام
+
+@db:Map of Israel (Mapa de Israel)
+خريطة إسرائيل
+
+@db:Map of Israel at the time of Jesus\n(Mapa de Israel en tiempos de Jesús)
+خريطة إسرائيل في زمن يسوع
+
+@db:Boat Driving License (Carné de conducir bote)
+رخصة قيادة القارب
+
+@db:This is necessary for boat fishing\n(Necesario para pescar con bote)
+ضرورية للصيد بالقارب
+
+@db:Fish (Pescado)
+سمك
+
+@db:It can be exchanged for money\n(Se puede cambiar por dinero)
+يمكن استبداله بالمال
+
+@db:Fruit (Fruta)
+فاكهة
+
+@db:Vegetables (Hortalizas)
+خضار
+
+@db:Milk (Leche)
+حليب
+
+@db:Botella de agua
+زجاجة ماء
+
+@db:Wine bottle (Botella de vino)
+زجاجة خمر
+
+@db:Dove (Pichón)
+يمامة
+
+@db:(Animal used for sacrifice and offerings to God)\nAnimal utilizado para el sacrificio y las ofrendas a Dios
+حيوان للذبائح والتقدمات لله
+
+@db:Pigeon (Tórtola)
+حمامة
+
+@db:Cerdo
+خنزير
+
+@db:Oveja
+خروف
+
+@db:Egypt Prison Key (Llave Prisión Egipto)
+مفتاح سجن مصر
+
+@db:This is used to open the prison cells\n(Esto sirve para abrir las celdas de la prisión)
+يُستعمل لفتح زنزانات السجن
+
+@db:Drachm (Dracma)
+درهم
+
+@db:Currency. Every year, each person had to pay a didrachma (= 2 drachmas) for the Temple.\n(Moneda. Cada año, cada persona tenía que pagar un didracma (= 2 dracmas) para el Templo.)
+عملة. كل سنة كان على كل شخص\nأن يدفع الدرهمين (= 2 درهم) للهيكل.
+
+@db:Sickle (Hoz)
+منجل
+
+@db:This is necessary to collect vegetables\n(Esto es necesario para recoger las hortalizas)
+ضروري لجمع الخضار
+
+@db:Breast pump (Saca leches)
+أداة الحلب
+
+@db:This is used to get milk from animals\n(Esto se utiliza para sacar la leche de los animales)
+تُستعمل لحلب الحيوانات
+
+@db:Net (Red)
+شبكة
+
+@db:This is for catching fish\n(Sirve para pescar peces)
+لصيد السمك
+
+@db:Ax (Hacha)
+فأس
+
+@db:It is used to cut wood\n(Sirve para cortar madera)
+يُستعمل لقطع الخشب
+
+@db:Hammer (Martillo)
+مطرقة
+
+@db:It is used to repair things: bridges, houses...\n(Sirve para reparar cosas: puentes, casas...
+تُستعمل لإصلاح الأشياء: جسور، بيوت...
+
+@db:Belt (Cinturón)
+حزام
+
+@db:Good for preventing robberies from thieves\n(Bueno para evitar robos de ladrones)
+مفيد للوقاية من اللصوص
+
+@db:Holy water (Agua bendita)
+ماء مقدّس
+
+@db:Repellent against spirits\n(Repelente contra espíritus)
+طارد للأرواح
+
+@db:Shoes (Zapatos)
+حذاء
+
+@db:Perfect for not pricking your feet\n(Perfecto para no pinchar tus pies)
+مثالي لحماية قدميك من الشوك
+
+@db:Wolf Breastplate (Coraza de lobos)
+درع الذئاب
+
+@db:Good for repelling wolf attacks\n(Bueno para repelar ataques de lobos)
+مفيد لصدّ هجمات الذئاب
+
+@db:Shield (Escudo)
+ترس
+
+@db:Good against snakes\n(Bueno contra serpientes)
+مفيد ضد الحيّات
+
+@db:Face mask (Mascarilla)
+كمامة
+
+@db:Repellent against leprosy: the Covid of the time\n(Repelente contra la lepra: el Covid de la época)
+واقٍ من البرص:\nكوفيد ذلك الزمان
+
+@db:Lobo
+ذئب
+
+@db:Posesión
+ممسوس
+
+@db:Leví
+لاوي
+
+@db:Fariseo
+فرّيسي
+
+@db:Fiera desierto
+وحش البرّية
+
+@db:Niña ocupa casa María
+الفتاة الدخيلة في بيت مريم
+
+@db:Maestro de la ley
+معلّم الشريعة
+
+@db:Demonio
+شيطان
+
+@db:Judío 1
+يهودي 1
+
+@db:Judío 2
+يهودي 2
+
+@db:Judía 1
+يهودية 1
+
+@db:Judía 2
+يهودية 2
+
+@db:Level (Nivel)
+المستوى
+
+@db:Lv.
+مستوى
+
+@db:Life (Vida)
+الحياة
+
+@db:Lf.
+حياة
+
+@db:Mark (Nota)
+العلامة
+
+@db:Mrk.
+علامة
+
+@db:Object (Objeto)
+الأغراض
+
+@db:Formation (Formación)
+التشكيلة
+
+@db:Save (Guardar)
+حفظ
+
+@db:Quit (Salir)
+خروج
+
+@db:Options (Opciones)
+الخيارات
+
+@db:Weapon (Arma)
+سلاح

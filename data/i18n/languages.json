@@ -28,8 +28,16 @@
   "name": "日本語"
  },
  {
+  "code": "ko",
+  "name": "한국어"
+ },
+ {
   "code": "tr",
   "name": "Türkçe"
+ },
+ {
+  "code": "ar",
+  "name": "العربية"
  },
  {
   "code": "zh-Hans",

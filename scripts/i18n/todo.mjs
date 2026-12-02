@@ -44,7 +44,7 @@ const extra = [];
 for (const n of names) if (!done.has(`@speaker:${n}`)) extra.push(`@speaker:${n}\n${n}\n`);
 for (const c of choices) if (!done.has(`@choice:${c}`)) extra.push(`@choice:${c}\n${c}\n`);
 const db = execFileSync("node", [path.join(ROOT, "scripts/i18n/db-strings.mjs")], { encoding: "utf8" }).split("\n").filter(Boolean);
-for (const l of db) if (!done.has(l)) extra.push(`${l}\n${l.slice(4)}\n`);
+for (const l of db) if (!done.has(l.trim())) extra.push(`${l}\n${l.slice(4)}\n`);
 
 const total = runsOut.reduce((a, r) => a + r.size, 0);
 fs.mkdirSync(outDir, { recursive: true });

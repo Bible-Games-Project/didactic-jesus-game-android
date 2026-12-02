@@ -1,0 +1,339 @@
+@db:Armor (Armadura)
+درع
+
+@db:Key object (Objeto clave)
+أغراض مهمّة
+
+@db:Equip
+تجهيز
+
+@db:New Game (Partida Nueva)
+لعبة جديدة
+
+@db:Continue (Continuar)
+متابعة
+
+@db:Go to Title (Ir al Título)
+الشاشة الرئيسية
+
+@db:Cancel (Cancelar)
+إلغاء
+
+@db:Buy (Comprar)
+شراء
+
+@db:Sell (Vender)
+بيع
+
+@db:Max. Life (Vida)
+أقصى حياة
+
+@db:Max. Mark (Nota)
+أعلى علامة
+
+@db:Always run (Correr siempre)
+الركض دائمًا
+
+@db:Recordar comando
+تذكّر الأمر
+
+@db:IU táctil
+واجهة اللمس
+
+@db:(Music volume) Volumen de música 
+صوت الموسيقى
+
+@db:Environment volume (Volumen de ambiente)
+صوت الأجواء
+
+@db:Melody volume (Volumen de melodía)
+صوت الألحان
+
+@db:Effects volume (Volumen de efectos)
+صوت المؤثرات
+
+@db:Have (Tienes)
+لديك
+
+@db:Where do you want to save? (¿Dónde quieres guardar?)
+أين {تريد|تريدين} الحفظ؟
+
+@db:Select which file to upload (Seleccione qué archivo cargar)
+{اختر|اختاري} الملف الذي {تريد|تريدين} تحميله
+
+@db:File (Archivo)
+ملف
+
+@db:Autosave (Autoguardado)
+حفظ تلقائي
+
+@db:%1 ha perdido.
+هُزم %1.
+
+@db:¡Recibes %1 %2!
+{حصلتَ|حصلتِ} على %1 %2!
+
+@db:¡Obtienes %1\G!
+{حصلتَ|حصلتِ} على %1\G!
+
+@db:¡Obtienes %1!
+{حصلتَ|حصلتِ} على %1!
+
+@db:¡%1 está ahora a %2 %3!
+%1 الآن في %2 %3!
+
+@db:¡Ha aprendido %1!
+تعلّم %1!
+
+@db:¡%1 usa %2!
+%1 يستخدم %2!
+
+@db:¡Un golpe impresionante!
+ضربة مذهلة!
+
+@db:¡Un golpe doloroso!
+ضربة مؤلمة!
+
+@db:¡%1 ha recibido un daño de %2!
+تلقّى %1 ضررًا مقداره %2!
+
+@db:¡%1 ha recuperado %3 %2!
+استعاد %1 %3 %2!
+
+@db:¡%1 ha obtenido %3 %2!
+حصل %1 على %3 %2!
+
+@db:¡%1 ha perdido %3 %2!
+خسر %1 %3 %2!
+
+@db:¡A %1 le han drenado %3 %2!
+سُحب من %1 %3 %2!
+
+@db:¡%1 no ha recibido ningún daño!
+لم يتلقَّ %1 أي ضرر!
+
+@db:¡Fallo! ¡%1 no ha recibido ningún daño!
+أخطأ! لم يتلقَّ %1 أي ضرر!
+
+@db:¡%1 ha esquivado el ataque!
+تفادى %1 الهجوم!
+
+@db:¡%1 ha anulado la magia!
+أبطل %1 السحر!
+
+@db:¡%1 ha reflejado la magia!
+ردّ %1 السحر!
+
+@db:¡%1 ha contraatacado!
+ردّ %1 بهجوم مضاد!
+
+@db:¡%1 ha protegido a %2!
+حمى %1 %2!
+
+@db:¡Ha subido %2 de %1!
+ارتفع %2 لدى %1!
+
+@db:¡Ha bajado %2 de %1!
+انخفض %2 لدى %1!
+
+@db:¡%2 de %1 ha vuelto a la normalidad!
+عاد %2 لدى %1 إلى طبيعته!
+
+@db:¡No ha tenido efecto en %1!
+لم يكن له تأثير على %1!
+
+@db:Bethany of Transjordan (Betania de Transjordania)
+بيت عنيا عبر الأردن
+
+@db:Jericho Desert (Desierto de Jericó)
+برّية أريحا
+
+@db:Nain
+نايين
+
+@db:Synagogue (Sinagoga)
+المجمع
+
+@db:Inn (Posada)
+النُّزُل
+
+@db:ISRAEL
+إسرائيل
+
+@db:Town (Pueblo)
+البلدة
+
+@db:Shop (Tienda)
+المتجر
+
+@db:Gerash (Gerasa)
+جرش
+
+@db:Home (Hogar)
+البيت
+
+@db:Bethsaida
+بيت صيدا
+
+@db:Jericho (Jericó)
+أريحا
+
+@db:Heaven (Cielo)
+السماء
+
+@db:Cana (Caná)
+قانا
+
+@db:Inside the Temple (Interior del Templo)
+داخل الهيكل
+
+@db:Nazareth (Nazaret)
+الناصرة
+
+@db:Hebron
+حبرون
+
+@db:Bethlehem (Belén)
+بيت لحم
+
+@db:Herod's Palace (Palacio de Herodes)
+قصر هيرودس
+
+@db:Outside of the Temple (Exterior del Templo)
+خارج الهيكل
+
+@db:Jerusalem (upper city) / Jerusalén (ciudad alta)
+أورشليم (المدينة العليا)
+
+@db:Capernaum (Cafarnaún)
+كفرناحوم
+
+@db:Jerusalem (Lower City) / Jerusalén (Ciudad Baja)
+أورشليم (المدينة السفلى)
+
+@db:Egypt (Egipto)
+مصر
+
+@db:Jordan river (Río Jordan)
+نهر الأردن
+
+@db:Aenon (Enón)
+عين نون
+
+@db:Sychar (Samaria)
+سوخار (السامرة)
+
+@db:Gennesaret (Genesaret)
+جنيسارت
+
+@db:Betzata Pool (Piscina de Betzatá)
+بركة بيت حسدا
+
+@db:Beatitudes (Bienaventuranzas)
+التطويبات
+
+@db:Gergesea
+جرجسة
+
+@db:Mount Ginosar (Monte Ginosar)
+جبل جنوسار
+
+@db:Tiberias (Tiberíades)
+طبرية
+
+@db:School (Escuela)
+المدرسة
+
+@db:Tyre (Tiro)
+صور
+
+@db:Sidon
+صيدا
+
+@db:Magdala (Magadán)
+مجدلة
+
+@db:Caesarea Philippi (Cesarea de Filip)
+قيصرية فيلبّس
+
+@db:Mount Tabor (Monte Tabor)
+جبل طابور
+
+@db:Hospital
+المستشفى
+
+@db:Creepy house (Casa espeluznante)
+البيت المخيف
+
+@db:Church (Iglesia)
+الكنيسة
+
+@db:Prison (Prisión)
+السجن
+
+@db:Mount of Olives (Monte de los Olivos)
+جبل الزيتون
+
+@db:Bethany (Betania)
+بيت عنيا
+
+@db:House of the pharisee (Casa del fariseo)
+بيت الفرّيسي
+
+@db:House of Caiaphas (Casa de Caifás)
+بيت قيافا
+
+@db:Ephraim (Efraín)
+أفرايم
+
+@db:Casa Simón el Fariseo
+بيت سمعان الفرّيسي
+
+@db:Bethfague (Betfagué) 
+بيت فاجي
+
+@db:Cenacle (Cenáculo)
+العلّية
+
+@db:Jerusalem (New City) / Jerusalén (Ciudad Nueva)
+أورشليم (المدينة الجديدة)
+
+@db:Antonia Fortress (Fortaleza Antonia)
+قلعة أنطونيا
+
+@db:Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)
+موضع الجمجمة (الجلجثة)
+
+@db:Sheol
+الهاوية
+
+@db:Emmaus (Emmaús)
+عمواس
+
+# Common events — \C[6]Teacher
+@9dde16c8
+\C[6]لم {تنجح|تنجحي}... لكن يسوع لا يفشل أبدًا.
+
+# Common events — \C[6]Teacher
+@d96ce696
+\C[6]{نجحت|نجحتِ}! بصلواتك وطردك للأرواح، هربت الأرواح الشريرة. الآن يمكنك العودة إلى المعلّم.
+
+# Common events
+@7115da02
+زلزال! احتموا!
+
+# Common events
+@676d0d34
+سينتهي قريبًا.
+
+# Common events
+@e663da25
+انتهى...
+
+# Common events
+@cb5c22e9
+أسرِعوا!
+
+# Common events
+@f6ea273a
+لم {تنجح|تنجحي}... لكن يسوع لا يفشل أبدًا. {تحتاج|تحتاجين} إلى مزيد من التدريب.

@@ -1,0 +1,380 @@
+@choice:\C[18]Yes.
+\C[18]نعم.
+
+@choice:\C[18]Go to the synagogue.
+\C[18]الذهاب إلى المجمع.
+
+@choice:It means that you have to water the plants well.
+معناه أنه يجب ريّ النباتات جيدًا.
+
+@choice:It means that many hear the message but don't follow it, so they bear no fruit.
+معناه أن كثيرين يسمعون الرسالة ولا يعملون بها، فلا يعطون ثمرًا.
+
+@choice:It means that you have to give your time and money for the cause of Christ.
+معناه أنه يجب أن تعطي وقتك ومالك من أجل قضية المسيح.
+
+@choice:It means that Jesus is the Savior, and that only in Him can we be truly happy.
+معناه أن يسوع هو المخلّص، وأننا فيه وحده نجد السعادة الحقيقية.
+
+@choice:Read them again
+أقرأها مرة أخرى
+
+@choice:Go to the next session
+أنتقل إلى الحصة التالية
+
+@choice:Because he had to be in his Father's house.
+لأنه كان ينبغي أن يكون في بيت أبيه.
+
+@choice:Because he was afraid of being seen with his parents.
+لأنه كان يخاف أن يراه الناس مع والديه.
+
+@choice:Because he wanted to learn more about the Scriptures from the teachers.
+لأنه أراد أن يتعلّم المزيد عن الكتب المقدسة من المعلّمين.
+
+@choice:Because the teachers of the Law had kidnapped him.
+لأن معلّمي الشريعة خطفوه.
+
+@choice:Turn stones into bread.
+أن يحوّل الحجارة إلى خبز.
+
+@choice:Jump off a cliff.
+أن يقفز من فوق جرف.
+
+@choice:Swear an oath in God's name.
+أن يحلف باسم الله.
+
+@choice:Kneel before Satan.
+أن يسجد للشيطان.
+
+@choice:Peter, Philip, John, James.
+بطرس، فيلبّس، يوحنا، يعقوب.
+
+@choice:Simon, Andrew, Bartholomew, John.
+سمعان، أندراوس، برثولماوس، يوحنا.
+
+@choice:Peter, Philip, Bartholomew, Andrew.
+بطرس، فيلبّس، برثولماوس، أندراوس.
+
+@choice:Simon, John, Andrew, James.
+سمعان، يوحنا، أندراوس، يعقوب.
+
+@choice:Because he already had it planned.
+لأنه كان قد خطّط لذلك مسبقًا.
+
+@choice:Because his mother asked him to.
+لأن أمه طلبت منه ذلك.
+
+@choice:Because he really likes wine.
+لأنه يحبّ الخمر كثيرًا.
+
+@choice:Because the servants asked him to.
+لأن الخدّام طلبوا منه ذلك.
+
+@choice:The Samaritans.
+السامريون.
+
+@choice:The Hebrews.
+العبرانيون.
+
+@choice:The Greeks.
+اليونانيون.
+
+@choice:The Americans.
+الأمريكيون.
+
+@choice:Great!
+رائع!
+
+@choice:What a drag... Can I do something else?
+يا للملل... هل يمكنني أن أفعل شيئًا آخر؟
+
+@choice:To save us from our sins.
+ليخلّصنا من خطايانا.
+
+@choice:Because he missed us.
+لأنه اشتاق إلينا.
+
+@choice:To become famous.
+ليصبح مشهورًا.
+
+@choice:To judge us.
+ليديننا.
+
+@choice:Jesus will be born of the Virgin Mary + his cousin will have a son named Zechariah.
+سيولد يسوع من العذراء مريم + وسيكون لقريبته ابن اسمه زكريا.
+
+@choice:Jesus will be conceived by the Holy Spirit + Elizabeth will have a son in her old age.
+سيُحبَل بيسوع من الروح القدس + وستلد أليصابات ابنًا في شيخوختها.
+
+@choice:Jesus will be born in Nazareth + Elizabeth will have a son named Zechariah.
+سيولد يسوع في الناصرة + وستلد أليصابات ابنًا اسمه زكريا.
+
+@choice:Jesus will be born in Bethlehem + Zechariah will have a son named Zechariah.
+سيولد يسوع في بيت لحم + وسيكون لزكريا ابن اسمه زكريا.
+
+@choice:Jesus: Nazareth. John: Capernaum.
+يسوع: الناصرة. يوحنا: كفرناحوم.
+
+@choice:Jesus: Nazareth. John: Hebron.
+يسوع: الناصرة. يوحنا: حبرون.
+
+@choice:Jesus: Bethlehem. John: Capernaum.
+يسوع: بيت لحم. يوحنا: كفرناحوم.
+
+@choice:Jesus: Bethlehem. John: Hebron.
+يسوع: بيت لحم. يوحنا: حبرون.
+
+@choice:Herod wanted to meet Jesus, but his family didn't want to mix with royalty.
+أراد هيرودس أن يلتقي يسوع، لكن عائلته لم تُرِد مخالطة الملوك.
+
+@choice:The wise men told Herod where Jesus was so he could kill him, in exchange for a reward.
+أخبر المجوسُ هيرودسَ بمكان يسوع ليقتله، مقابل مكافأة.
+
+@choice:Herod ordered all the boys under two in and around Bethlehem to be killed.
+أمر هيرودس بقتل كل الصبيان دون السنتين في بيت لحم وجوارها.
+
+@choice:They didn't flee. They just wanted to see Egypt.
+لم يهربوا. أرادوا فقط أن يروا مصر.
+
+@choice:\C[18]Go home
+\C[18]العودة إلى البيت
+
+@choice:Methuselah (son of Noah) / Mattathias (son of Abraham) / Isaac (son of David)
+متوشالح (ابن نوح) / متتيا (ابن إبراهيم) / إسحاق (ابن داود)
+
+@choice:Nahor (son of Noah) / Isaac (son of Abraham) / Terah (son of David)
+ناحور (ابن نوح) / إسحاق (ابن إبراهيم) / تارح (ابن داود)
+
+@choice:Shem (son of Noah) / Isaac (son of Abraham) / Nathan (son of David)
+سام (ابن نوح) / إسحاق (ابن إبراهيم) / ناثان (ابن داود)
+
+@choice:Do not be afraid. From now on you will catch men.
+لا تخف. من الآن تكون صيّادًا للناس.
+
+@choice:Don't be afraid. With love, everything is possible.
+لا تخف. بالمحبة كل شيء ممكن.
+
+@choice:Whoever follows me will be happy forever.
+من يتبعني يكون سعيدًا إلى الأبد.
+
+@choice:The boat sinks.
+القارب يغرق.
+
+@choice:Be silent! Come out of him!
+اسكت! واخرج منه!
+
+@choice:Let us go on to the neighboring towns so I can preach there as well.
+لنذهب إلى القرى المجاورة لأبشّر هناك أيضًا.
+
+@choice:See that you don't tell anyone.
+انظر، لا تقل لأحد شيئًا.
+
+@choice:Your sins are forgiven.
+مغفورة لك خطاياك.
+
+@choice:If one of you has a sheep and it falls into a pit on the Sabbath, will he not lift it out?
+مَن منكم له خروف فسقط في حفرة يوم السبت، أفلا يمسكه ويُخرجه؟
+
+@choice:Here is my servant, whom I have chosen, my beloved, in whom my soul delights.
+هوذا فتاي الذي اخترته، حبيبي الذي سُرّت به نفسي.
+
+@choice:It is not the healthy who need a doctor, but the sick.
+لا يحتاج الأصحّاء إلى طبيب، بل المرضى.
+
+@choice:He who is not with me is against me, and he who does not gather with me scatters.
+من ليس معي فهو عليّ، ومن لا يجمع معي فهو يفرّق.
+
+@choice:To a mustard seed.
+بحبة خردل.
+
+@choice:To a hidden treasure.
+بكنز مخفي.
+
+@choice:To a pearl of great value.
+بلؤلؤة كثيرة الثمن.
+
+@choice:All the answers are correct.
+كل الأجوبة صحيحة.
+
+@choice:Legion.
+لجئون.
+
+@choice:Bastion.
+حصن.
+
+@choice:Beelzebul.
+بعلزبول.
+
+@choice:Lucifer.
+لوسيفر.
+
+@choice:The salt of the earth and the light of the world
+ملح الأرض ونور العالم
+
+@choice:The mustard and the light of the world
+خردل الأرض ونور العالم
+
+@choice:The salt and the seed of the world
+ملح العالم وبذاره
+
+@choice:None of the above
+لا شيء مما سبق
+
+@choice:An eye for an eye and a tooth for a tooth
+عين بعين وسنّ بسنّ
+
+@choice:If someone slaps you on your right cheek, turn to him the other also
+من لطمك على خدك الأيمن، فحوّل له الآخر أيضًا
+
+@choice:Everything is yet to come
+كل شيء لم يأتِ بعد
+
+@choice:Take revenge only for sins against the Holy Spirit
+انتقم فقط للخطايا ضد الروح القدس
+
+@choice:He is not welcomed
+لا يرحّبون به
+
+@choice:They stone him
+يرجمونه
+
+@choice:Everyone is amazed and learns from him
+يتعجّب الجميع ويتعلّمون منه
+
+@choice:None of these is correct
+لا شيء من هذا صحيح
+
+@choice:I am sending you out like sheep in a pen
+ها أنا أرسلكم كخراف في حظيرة
+
+@choice:I am sending you out like angels in a world of darkness
+ها أنا أرسلكم كملائكة في عالم مظلم
+
+@choice:I am sending you out like a light in a dark place
+ها أنا أرسلكم كنور في مكان مظلم
+
+@choice:I am sending you out like sheep among wolves
+ها أنا أرسلكم كخراف بين ذئاب
+
+@choice:Herod didn't like John
+لم يكن هيرودس يحبّ يوحنا
+
+@choice:Herod's wife had fallen in love with John
+وقعت زوجة هيرودس في حبّ يوحنا
+
+@choice:To keep a promise he had made to his wife's daughter
+ليفي بوعد قطعه لابنة زوجته
+
+@choice:I'll go there
+سأذهب إلى هناك
+
+@choice:Zipporah and Rameses
+صفّورة ورعمسيس
+
+@choice:Abraham and Jacob
+إبراهيم ويعقوب
+
+@choice:Joseph and Isaac
+يوسف وإسحاق
+
+@choice:Moses and Elijah
+موسى وإيليا
+
+@choice:He bent down and began to write on the ground with his finger.
+انحنى إلى أسفل وبدأ يكتب بإصبعه على الأرض.
+
+@choice:He told them: “Let him who is without sin among you be the first to cast a stone at her.”
+قال لهم: «من كان منكم بلا خطيئة فليكن أول من يرميها بحجر».
+
+@choice:He told the woman: “Now go and sin no more.”
+قال للمرأة: «اذهبي الآن ولا تعودي تخطئين».
+
+@choice:All of these are correct.
+كل هذا صحيح.
+
+@choice:Hidden in his room
+مخبّأة في غرفته
+
+@choice:In the mouth of a fish
+في فم سمكة
+
+@choice:In Judas' pocket
+في جيب يهوذا
+
+@choice:He didn't pay the tax
+لم يدفع الضريبة
+
+@choice:He leaves the 99 sheep and goes looking for the lost one.
+يترك التسعة والتسعين ويذهب ليبحث عن الضائع.
+
+@choice:He stays with the rest of the flock and mourns the lost one.
+يبقى مع باقي القطيع ويحزن على الضائع.
+
+@choice:He complains about the wolves that are killing his flock.
+يتذمّر من الذئاب التي تقتل قطيعه.
+
+@choice:None of the above.
+لا شيء مما سبق.
+
+@choice:Take only a purse, a bag and sandals.
+خذوا فقط كيس نقود ومزودًا وحذاءً.
+
+@choice:I am sending you out like lambs among wolves.
+ها أنا أرسلكم كحملان بين ذئاب.
+
+@choice:Whatever house you enter, begin by saying: “God bless you.”
+أيّ بيت دخلتموه، فابدأوا بقول: «بارككم الله».
+
+@choice:Go and eat in the cafeteria.
+اذهبوا وكُلوا في المقصف.
+
+@choice:Mary has chosen the worst portion, and it will not be taken away from her.
+اختارت مريم النصيب الأسوأ، ولن يُنزع منها.
+
+@choice:Martha, Martha, you are worried and upset about many things. Only one thing is necessary.
+مرثا، مرثا، أنتِ قلقة ومضطربة لأمور كثيرة. والحاجة إلى واحد.
+
+@choice:Let him who is without sin be the first to cast a stone.
+من كان بلا خطيئة فليرمِ أول حجر.
+
+@choice:Jesus heals them all, but only one comes back to thank him.
+يشفيهم يسوع جميعًا، لكن واحدًا فقط يعود ليشكره.
+
+@choice:Jesus doesn't heal them because their hearts are hard.
+لا يشفيهم يسوع لأن قلوبهم قاسية.
+
+@choice:Jesus looks at them sadly and takes pity on some of them.
+ينظر إليهم يسوع بحزن ويشفق على بعضهم.
+
+@choice:Jesus heals them, and they throw a party for him.
+يشفيهم يسوع، فيقيمون له حفلة.
+
+@choice:Because he was a tax collector, and Jesus knew it.
+لأنه كان عشّارًا، ويسوع كان يعرف ذلك.
+
+@choice:Because the Pharisee had been harsh with him.
+لأن الفرّيسي كان قاسيًا معه.
+
+@choice:Because he beat his breast and said: “God, have mercy on me, a sinner!”
+لأنه قرع صدره وقال: «اللهم ارحمني أنا الخاطئ!»
+
+@choice:Because God would rather forgive a tax collector than a Pharisee.
+لأن الله يفضّل أن يغفر لعشّار على أن يغفر لفرّيسي.
+
+@choice:Give your body and soul to God. That way, no one can blame you for anything.
+أعطِ جسدك ونفسك لله. وهكذا لن يلومك أحد على شيء.
+
+@choice:Give money to your neighbors and bury your dead, and you will have treasure in heaven.
+أعطِ المال لجيرانك وادفن موتاك، فيكون لك كنز في السماء.
+
+@choice:Sell everything you own and give to the poor... Then come, follow me.
+بِعْ كل ما تملك وأعطِ الفقراء... ثم تعال اتبعني.
+
+@choice:Zacchaeus, hurry down, for I must stay at your house today.
+يا زكا، أسرع وانزل، لأنه ينبغي أن أمكث اليوم في بيتك.
+
+@choice:Today salvation has come to this house... The Son of Man came to seek and to save the lost.
+اليوم حصل خلاص لهذا البيت... ابن الإنسان جاء ليطلب ويخلّص ما قد هلك.
+
+@choice:He told him and the crowd the parable of the gold coins.
+روى له وللجمع مثل الأمناء الذهبية.

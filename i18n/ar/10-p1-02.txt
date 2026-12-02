@@ -1,0 +1,359 @@
+@choice:\C[18]Ok!
+\C[18]حسنًا!
+
+@choice:\C[18]Go to Cana.
+\C[18]الذهاب إلى قانا.
+
+@choice:\C[18]Go to rest at the inn in Nain.
+\C[18]الراحة في نُزُل نايين.
+
+@choice:\C[18]Talk with her.
+\C[18]التحدّث معها.
+
+@choice:\C[6]Heal as many sick people as you can, here in Nain.
+\C[6]شفاء أكبر عدد من المرضى هنا في نايين.
+
+@choice:\C[18]Go to the synagogue in Nazareth.
+\C[18]الذهاب إلى مجمع الناصرة.
+
+@choice:\C[18]Talk to Levi on the lakeshore
+\C[18]التحدّث مع لاوي على شاطئ البحيرة
+
+@choice:It means that God does not sow evil. It is the evil one who does it.
+معناه أن الله لا يزرع الشر، بل الشرير هو من يزرعه.
+
+@choice:It means that Jesus comes to earth to sow seed, and the devil picks it up.
+معناه أن يسوع يأتي إلى الأرض ليزرع البذار، وإبليس يلتقطها.
+
+@choice:It means that the righteous and sinners live together, but we will all go to Heaven.
+معناه أن الأبرار والخطأة يعيشون معًا، لكننا سنذهب كلنا إلى السماء.
+
+@choice:\C[18]Board the boat in Capernaum
+\C[18]ركوب القارب في كفرناحوم
+
+@choice:\C[18]Catch the red fish!
+\C[18]اصطياد السمكة الحمراء!
+
+@choice:\C[18]Pay the tax.
+\C[18]دفع الضريبة.
+
+@choice:Why did you make the game?
+لماذا صنعتَ هذه اللعبة؟
+
+@choice:How can I help?
+كيف يمكنني المساعدة؟
+
+@choice:Who helped you?
+من ساعدك؟
+
+@choice:No, thank you.
+لا، شكرًا.
+
+@choice:Pray for me and the project:
+{صلِّ|صلّي} من أجلي ومن أجل المشروع:
+
+@choice:Follow me on social media:
+{تابعني|تابعيني} على وسائل التواصل:
+
+@choice:Sign up with your email:
+{اشترك|اشتركي} ببريدك الإلكتروني:
+
+@choice:Send me suggestions, questions, requests...
+{أرسل|أرسلي} لي اقتراحات وأسئلة وطلبات...
+
+@choice:Donate to help improve the games:
+{تبرّع|تبرّعي} لتحسين الألعاب:
+
+@choice:Twitter
+Twitter
+
+@choice:Instagram
+Instagram
+
+@choice:Patreon
+Patreon
+
+@choice:Tumblr
+Tumblr
+
+@choice:--Maybe another time--
+--ربما في وقت آخر--
+
+@choice:PayPal
+PayPal
+
+@choice:\C[18]Board the boat in Magadan (Magdala) and head to Capernaum
+\C[18]ركوب القارب في مجدان (مجدلة) والتوجّه إلى كفرناحوم
+
+@choice:\C[18]Let's go!
+\C[18]هيا بنا!
+
+@choice:\C[18]Go to Bethesda (north of Jerusalem)
+\C[18]الذهاب إلى بيت حسدا (شمال أورشليم)
+
+@choice:\C[18]Go to Jerusalem, in the lower city.
+\C[18]الذهاب إلى أورشليم، المدينة السفلى.
+
+@choice:\C[18]Go to Jerusalem, to the upper city.
+\C[18]الذهاب إلى أورشليم، المدينة العليا.
+
+@choice:\C[18]Go to Bethphage (near Bethany)
+\C[18]الذهاب إلى بيت فاجي (قرب بيت عنيا)
+
+@choice:\C[18]Repair the Capernaum bridge
+\C[18]إصلاح جسر كفرناحوم
+
+@choice:Accept the money
+أقبل المال
+
+@choice:Don't accept the money
+لا أقبل المال
+
+@choice:Go to church whenever I can
+أذهب إلى الكنيسة كلما استطعت
+
+@choice:Go from time to time
+أذهب من وقت لآخر
+
+@choice:Only on special occasions
+في المناسبات الخاصة فقط
+
+@choice:Never go
+لا أذهب أبدًا
+
+@choice:Give him the proof
+أعطيه الدليل
+
+@choice:Keep the proof
+أحتفظ بالدليل
+
+@choice:\C[6]Go to the church
+\C[6]الذهاب إلى الكنيسة
+
+@choice:I'm going to ask
+سأسأل
+
+@choice:I'd better not say anything
+من الأفضل ألّا أقول شيئًا
+
+@choice:Follow the footprints
+أتبع آثار الأقدام
+
+@choice:Forgive
+أسامح
+
+@choice:Condemn
+أدين
+
+@choice:\C[18]Go south.
+\C[18]التوجّه جنوبًا.
+
+@choice:Girl
+بنت
+
+@choice:Boy
+ولد
+
+@choice:OK
+حسنًا
+
+@choice:Yes. I love you, Mom.
+نعم. أحبك يا ماما.
+
+@choice:Where?
+إلى أين؟
+
+@choice:OK. I love you, Dad.
+حسنًا. أحبك يا بابا.
+
+@choice:I'm not sleepy...
+لست {نعسانًا|نعسانة}...
+
+@choice:Watch TV
+أشاهد التلفاز
+
+@choice:Talk to my family
+أتحدّث مع عائلتي
+
+@choice:\C[18]Go and talk to Mom
+\C[18]الذهاب للتحدّث مع ماما
+
+@choice:\C[18]Go to Thaddeus' house, here in Bethsaida
+\C[18]الذهاب إلى بيت تدّاوس، هنا في بيت صيدا
+
+@choice:\C[18]Go to Tyre.
+\C[18]الذهاب إلى صور.
+
+@choice:\C[18]Go to Caesarea Philippi.
+\C[18]الذهاب إلى قيصرية فيلبّس.
+
+@choice:\C[18]Talk to Bartimaeus
+\C[18]التحدّث مع برتيماوس
+
+@choice:I will!
+سأفعل!
+
+@choice:\C[18]Perfect!
+\C[18]ممتاز!
+
+@choice:\C[18]Flee to the cliff (west) and heal the sick
+\C[18]الهرب إلى الجرف (غربًا) وشفاء المرضى
+
+@choice:\C[18]Go to the mountain between Nazareth and Cana
+\C[18]الذهاب إلى الجبل بين الناصرة وقانا
+
+@choice:\C[18]Capture the donkey
+\C[18]الإمساك بالحمار
+
+@choice:\C[18]Go to Hebron.
+\C[18]الذهاب إلى حبرون.
+
+@choice:\C[18]Go to the Temple in Jerusalem
+\C[18]الذهاب إلى الهيكل في أورشليم
+
+@choice:\C[18]Go to where Joseph used to live
+\C[18]الذهاب إلى حيث كان يوسف يسكن
+
+@choice:\C[18]Yes
+\C[18]نعم
+
+@choice:\C[18]Go to the neighbor's house.
+\C[18]الذهاب إلى بيت الجار.
+
+@choice:\C[18]Go to see Joseph.
+\C[18]الذهاب لرؤية يوسف.
+
+@choice:\C[18]Go to Mary's house.
+\C[18]الذهاب إلى بيت مريم.
+
+@choice:\C[18]Make the offering in the Temple.
+\C[18]تقديم القربان في الهيكل.
+
+@choice:\C[18]Go to sleep at the Capernaum inn.
+\C[18]النوم في نُزُل كفرناحوم.
+
+@choice:\C[18]Talk to Mary.
+\C[18]التحدّث مع مريم.
+
+@choice:\C[18]Go and see Jesus in the stable in Bethlehem
+\C[18]الذهاب لرؤية يسوع في مذود بيت لحم
+
+@choice:\C[18]Meet Jesus near Nazareth
+\C[18]لقاء يسوع قرب الناصرة
+
+@choice:\C[18]Take him to Pilate
+\C[18]أخذه إلى بيلاطس
+
+@choice:\C[18]Run away!
+\C[18]الهرب!
+
+@choice:\C[18]Buy 2 doves or pigeons (in the Temple market)
+\C[18]شراء يمامتين أو حمامتين (في سوق الهيكل)
+
+@choice:\C[18]Preach to the teachers of the Law
+\C[18]الوعظ لمعلّمي الشريعة
+
+@choice:\C[18]Go to the road between Jerusalem and Samaria. You will find a Pharisee spying on you.
+\C[18]الذهاب إلى الطريق بين أورشليم والسامرة. ستجد فرّيسيًّا يتجسّس عليك.
+
+@choice:\C[18]Go to the Mount of Olives (Gethsemane)
+\C[18]الذهاب إلى جبل الزيتون (جتسيماني)
+
+@choice:\C[18]Talk to a blonde woman in the Temple market
+\C[18]التحدّث مع امرأة شقراء في سوق الهيكل
+
+@choice:\C[18]Go to the pool in the lower city of Jerusalem.
+\C[18]الذهاب إلى البركة في مدينة أورشليم السفلى.
+
+@choice:\C[18]Run! Save yourself!
+\C[18]الهرب والنجاة!
+
+@choice:\C[18]Repair the bridge south of the Jordan
+\C[18]إصلاح الجسر جنوب الأردن
+
+@choice:\C[18]Go to Bethany (to the house of Martha and Mary)
+\C[18]الذهاب إلى بيت عنيا (بيت مرثا ومريم)
+
+@choice:\C[18]Go north
+\C[18]التوجّه شمالًا
+
+@choice:\C[18]Go to Bethany.
+\C[18]الذهاب إلى بيت عنيا.
+
+@choice:\C[18]OK.
+\C[18]حسنًا.
+
+@choice:Thank you!
+شكرًا!
+
+@choice:\C[18]Take the boat to Tiberias
+\C[18]ركوب القارب إلى طبرية
+
+@choice:\C[18]Take the boat to Bethsaida
+\C[18]ركوب القارب إلى بيت صيدا
+
+@choice:\C[18]Go to the synagogue
+\C[18]الذهاب إلى المجمع
+
+@choice:\C[18]Talk to people to get them out!
+\C[18]التحدّث مع الناس لإخراجهم!
+
+@choice:\C[18]Go up the narrow path
+\C[18]صعود الطريق الضيّق
+
+@choice:\C[18]Return to Jesus
+\C[18]العودة إلى يسوع
+
+@choice:\C[18]Head to the Temple
+\C[18]التوجّه إلى الهيكل
+
+@choice:\C[18]Talk to the people near the hippodrome
+\C[18]التحدّث مع الناس قرب ميدان السباق
+
+@choice:\C[18]Go to Egypt!
+\C[18]الذهاب إلى مصر!
+
+@choice:\C[18]Go to Nazareth
+\C[18]الذهاب إلى الناصرة
+
+@choice:\C[18]Go and baptize
+\C[18]الذهاب للتعميد
+
+@choice:\C[18]Go through Sychar (Samaria), but be careful.
+\C[18]المرور بسوخار (السامرة)، بحذر.
+
+@choice:\C[18]Go to the well.
+\C[18]الذهاب إلى البئر.
+
+@choice:\C[6]OK!
+\C[6]حسنًا!
+
+@choice:\C[18]Go to Cana, south.
+\C[18]الذهاب إلى قانا، جنوبًا.
+
+@choice:\C[18]Get on the boat.
+\C[18]ركوب القارب.
+
+@choice:\C[18]Now head to Gennesaret Beach.
+\C[18]التوجّه الآن إلى شاطئ جنيسارت.
+
+@choice:\C[18]Convert 5 people.
+\C[18]هداية 5 أشخاص.
+
+@choice:Try it!
+{جرّبها|جرّبيها}!
+
+@choice:\C[18]Got it.
+\C[18]فهمت.
+
+@choice:\C[18]Great!
+\C[18]رائع!
+
+@choice:\C[18]Get on the boat at Capernaum.
+\C[18]ركوب القارب في كفرناحوم.
+
+@choice:\C[18]Go to Bethsaida.
+\C[18]الذهاب إلى بيت صيدا.
+
+@choice:\C[18]Go to Peter's mother-in-law's house.
+\C[18]الذهاب إلى بيت حماة بطرس.
