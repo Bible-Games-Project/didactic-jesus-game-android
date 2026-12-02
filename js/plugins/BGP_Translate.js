@@ -76,21 +76,51 @@
     _Scene_Boot_create.call(this);
     loadLanguages();
   };
+  // The last language chosen (in the options file) is used on the title screen too.
+  ConfigManager.bgpLang = null;
+  const _ConfigManager_makeData = ConfigManager.makeData;
+  ConfigManager.makeData = function() {
+    const config = _ConfigManager_makeData.call(this);
+    config.bgpLang = this.bgpLang;
+    return config;
+  };
+  const _ConfigManager_applyData = ConfigManager.applyData;
+  ConfigManager.applyData = function(config) {
+    _ConfigManager_applyData.call(this, config);
+    this.bgpLang = typeof config.bgpLang === "string" ? config.bgpLang : null;
+  };
+  const offered = code => !!code && (window.$bgpLanguages || []).some(l => l.code === code);
+  function remember(code) {
+    if (ConfigManager.bgpLang === code) return;
+    ConfigManager.bgpLang = code;
+    ConfigManager.save();
+  }
+
   const _Scene_Boot_isReady = Scene_Boot.prototype.isReady;
   Scene_Boot.prototype.isReady = function() {
-    return _Scene_Boot_isReady.call(this) && window.$bgpLanguages !== null;
+    if (!_Scene_Boot_isReady.call(this) || window.$bgpLanguages === null) return false;
+    const code = ConfigManager.bgpLang;
+    if (!offered(code)) return true;
+    requestPack(code);
+    return packCode === code || failed === code;
   };
+
+  function useLanguage(code) {
+    $gameSystem._bgpLang = code || null;
+    if (!code) { restoreDatabase(); return; }
+    if (packCode === code) translateDatabase(); else requestPack(code);
+  }
 
   // A saved game remembers its language: load its translations before the map.
   const _DataManager_extractSaveContents = DataManager.extractSaveContents;
   DataManager.extractSaveContents = function(contents) {
     _DataManager_extractSaveContents.call(this, contents);
-    if (lang()) requestPack(lang()); else { restoreDatabase(); packCode = null; pack = null; }
+    useLanguage(lang());
   };
   const _DataManager_setupNewGame = DataManager.setupNewGame;
   DataManager.setupNewGame = function() {
     _DataManager_setupNewGame.call(this);
-    restoreDatabase(); pack = null; packCode = null;
+    useLanguage(offered(ConfigManager.bgpLang) ? ConfigManager.bgpLang : null);
   };
   const _Scene_Map_isReady = Scene_Map.prototype.isReady;
   Scene_Map.prototype.isReady = function() {
@@ -112,16 +142,13 @@
     const result = _Game_Interpreter_command102.call(this, params);
     const callback = $gameMessage._choiceCallback;
     $gameMessage._choiceCallback = n => {
-      if (n >= 3) {
-        $gameSystem._bgpLang = extra[n - 3].code;
-        this._bgpRetranslate = true;
-        requestPack($gameSystem._bgpLang);
-        n = 0; // the English branch
-      } else if ($gameSystem._bgpLang) {
-        $gameSystem._bgpLang = null;
-        restoreDatabase();
+      const code = n >= 3 ? extra[n - 3].code : null;
+      if (code !== lang()) {
+        useLanguage(code);
         this._bgpRetranslate = true;
       }
+      remember(code);
+      if (n >= 3) n = 0; // the English branch
       if (callback) callback(n);
     };
     return result;
@@ -229,11 +256,11 @@
         continue;
       }
       indexMap[i] = out.length;
-      if (c.code === 102) {
+      if (c.code === 102 && !c.parameters[0]._bgpMenu) {
         const p = c.parameters.slice();
         p[0] = p[0].map(s => tr("choices", s));
         out.push({ code: c.code, indent: c.indent, parameters: p });
-      } else if (c.code === 402) {
+      } else if (c.code === 402 && !BASE_CHOICES.includes(c.parameters[1])) {
         out.push({ code: c.code, indent: c.indent, parameters: [c.parameters[0], tr("choices", c.parameters[1])] });
       } else out.push(c);
       i++;
