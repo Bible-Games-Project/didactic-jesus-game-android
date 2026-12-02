@@ -1,0 +1,359 @@
+@choice:\C[18]Yes.
+\C[18]Tak.
+
+@choice:\C[18]Go to the synagogue.
+\C[18]Idź do synagogi.
+
+@choice:It means that you have to water the plants well.
+To znaczy, że trzeba dobrze podlewać rośliny.
+
+@choice:It means that many hear the message but don't follow it, so they bear no fruit.
+To znaczy, że wielu słucha orędzia, ale go nie wypełnia, więc nie wydaje owocu.
+
+@choice:It means that you have to give your time and money for the cause of Christ.
+To znaczy, że trzeba oddać swój czas i pieniądze dla sprawy Chrystusa.
+
+@choice:It means that Jesus is the Savior, and that only in Him can we be truly happy.
+To znaczy, że Jezus jest Zbawicielem i tylko w Nim możemy być naprawdę szczęśliwi.
+
+@choice:Read them again
+Przeczytaj jeszcze raz
+
+@choice:Go to the next session
+Przejdź do następnego spotkania
+
+@choice:Because he had to be in his Father's house.
+Bo musiał być w domu swego Ojca.
+
+@choice:Because he was afraid of being seen with his parents.
+Bo wstydził się, że ktoś go zobaczy z rodzicami.
+
+@choice:Because he wanted to learn more about the Scriptures from the teachers.
+Bo chciał się więcej nauczyć o Piśmie od nauczycieli.
+
+@choice:Because the teachers of the Law had kidnapped him.
+Bo uczeni w Piśmie go porwali.
+
+@choice:Turn stones into bread.
+Zamienić kamienie w chleb.
+
+@choice:Jump off a cliff.
+Skoczyć z urwiska.
+
+@choice:Swear an oath in God's name.
+Przysiąc na imię Boga.
+
+@choice:Kneel before Satan.
+Uklęknąć przed szatanem.
+
+@choice:Peter, Philip, John, James.
+Piotr, Filip, Jan, Jakub.
+
+@choice:Simon, Andrew, Bartholomew, John.
+Szymon, Andrzej, Bartłomiej, Jan.
+
+@choice:Peter, Philip, Bartholomew, Andrew.
+Piotr, Filip, Bartłomiej, Andrzej.
+
+@choice:Simon, John, Andrew, James.
+Szymon, Jan, Andrzej, Jakub.
+
+@choice:Because he already had it planned.
+Bo już wcześniej to zaplanował.
+
+@choice:Because his mother asked him to.
+Bo poprosiła Go o to Jego matka.
+
+@choice:Because he really likes wine.
+Bo bardzo lubi wino.
+
+@choice:Because the servants asked him to.
+Bo poprosili Go o to słudzy.
+
+@choice:The Samaritans.
+Samarytanie.
+
+@choice:The Hebrews.
+Hebrajczycy.
+
+@choice:The Greeks.
+Grecy.
+
+@choice:The Americans.
+Amerykanie.
+
+@choice:Great!
+Super!
+
+@choice:What a drag... Can I do something else?
+Ale nuda... Mogę robić coś innego?
+
+@choice:To save us from our sins.
+Żeby zbawić nas od grzechów.
+
+@choice:Because he missed us.
+Bo za nami tęsknił.
+
+@choice:To become famous.
+Żeby stać się sławnym.
+
+@choice:To judge us.
+Żeby nas osądzić.
+
+@choice:Jesus will be born of the Virgin Mary + his cousin will have a son named Zechariah.
+Jezus narodzi się z Maryi Panny + jej krewna urodzi syna o imieniu Zachariasz.
+
+@choice:Jesus will be conceived by the Holy Spirit + Elizabeth will have a son in her old age.
+Jezus pocznie się z Ducha Świętego + Elżbieta urodzi syna w starości.
+
+@choice:Jesus will be born in Nazareth + Elizabeth will have a son named Zechariah.
+Jezus narodzi się w Nazarecie + Elżbieta urodzi syna o imieniu Zachariasz.
+
+@choice:Jesus will be born in Bethlehem + Zechariah will have a son named Zechariah.
+Jezus narodzi się w Betlejem + Zachariasz będzie miał syna o imieniu Zachariasz.
+
+@choice:Jesus: Nazareth. John: Capernaum.
+Jezus: Nazaret. Jan: Kafarnaum.
+
+@choice:Jesus: Nazareth. John: Hebron.
+Jezus: Nazaret. Jan: Hebron.
+
+@choice:Jesus: Bethlehem. John: Capernaum.
+Jezus: Betlejem. Jan: Kafarnaum.
+
+@choice:Jesus: Bethlehem. John: Hebron.
+Jezus: Betlejem. Jan: Hebron.
+
+@choice:Herod wanted to meet Jesus, but his family didn't want to mix with royalty.
+Herod chciał poznać Jezusa, ale Jego rodzina nie chciała się zadawać z królami.
+
+@choice:The wise men told Herod where Jesus was so he could kill him, in exchange for a reward.
+Mędrcy za nagrodę powiedzieli Herodowi, gdzie jest Jezus, żeby mógł Go zabić.
+
+@choice:Herod ordered all the boys under two in and around Bethlehem to be killed.
+Herod kazał zabić wszystkich chłopców do lat dwóch w Betlejem i okolicy.
+
+@choice:They didn't flee. They just wanted to see Egypt.
+Nie uciekli. Po prostu chcieli zobaczyć Egipt.
+
+@choice:\C[18]Go home
+\C[18]Idź do domu
+
+@choice:Methuselah (son of Noah) / Mattathias (son of Abraham) / Isaac (son of David)
+Matuzalem (syn Noego) / Matatiasz (syn Abrahama) / Izaak (syn Dawida)
+
+@choice:Nahor (son of Noah) / Isaac (son of Abraham) / Terah (son of David)
+Nachor (syn Noego) / Izaak (syn Abrahama) / Terach (syn Dawida)
+
+@choice:Shem (son of Noah) / Isaac (son of Abraham) / Nathan (son of David)
+Sem (syn Noego) / Izaak (syn Abrahama) / Natan (syn Dawida)
+
+@choice:Do not be afraid. From now on you will catch men.
+Nie bój się. Odtąd będziesz łowił ludzi.
+
+@choice:Don't be afraid. With love, everything is possible.
+Nie bój się. Z miłością wszystko jest możliwe.
+
+@choice:Whoever follows me will be happy forever.
+Kto pójdzie za Mną, będzie szczęśliwy na zawsze.
+
+@choice:The boat sinks.
+Łódź tonie.
+
+@choice:Be silent! Come out of him!
+Milcz! Wyjdź z niego!
+
+@choice:Let us go on to the neighboring towns so I can preach there as well.
+Chodźmy do sąsiednich miasteczek, abym i tam mógł głosić.
+
+@choice:See that you don't tell anyone.
+Uważaj, nikomu nic nie mów.
+
+@choice:Your sins are forgiven.
+Twoje grzechy są odpuszczone.
+
+@choice:If one of you has a sheep and it falls into a pit on the Sabbath, will he not lift it out?
+Kto z was, mając owcę, która w szabat wpadnie do dołu, nie wyciągnie jej?
+
+@choice:Here is my servant, whom I have chosen, my beloved, in whom my soul delights.
+Oto mój sługa, którego wybrałem, mój umiłowany, w którym mam upodobanie.
+
+@choice:It is not the healthy who need a doctor, but the sick.
+Nie zdrowi potrzebują lekarza, lecz chorzy.
+
+@choice:He who is not with me is against me, and he who does not gather with me scatters.
+Kto nie jest ze Mną, jest przeciwko Mnie, a kto nie zbiera ze Mną, rozprasza.
+
+@choice:To a mustard seed.
+Do ziarnka gorczycy.
+
+@choice:To a hidden treasure.
+Do ukrytego skarbu.
+
+@choice:To a pearl of great value.
+Do bardzo cennej perły.
+
+@choice:All the answers are correct.
+Wszystkie odpowiedzi są poprawne.
+
+@choice:Legion.
+Legion.
+
+@choice:Bastion.
+Bastion.
+
+@choice:Beelzebul.
+Belzebub.
+
+@choice:Lucifer.
+Lucyfer.
+
+@choice:The salt of the earth and the light of the world
+Sól ziemi i światło świata
+
+@choice:The mustard and the light of the world
+Gorczyca i światło świata
+
+@choice:The salt and the seed of the world
+Sól i ziarno świata
+
+@choice:None of the above
+Żadne z powyższych
+
+@choice:An eye for an eye and a tooth for a tooth
+Oko za oko i ząb za ząb
+
+@choice:If someone slaps you on your right cheek, turn to him the other also
+Jeśli ktoś uderzy cię w prawy policzek, nadstaw mu i drugi
+
+@choice:Everything is yet to come
+Wszystko jest jeszcze przed nami
+
+@choice:Take revenge only for sins against the Holy Spirit
+Mścij się tylko za grzechy przeciw Duchowi Świętemu
+
+@choice:He is not welcomed
+Nie zostaje dobrze przyjęty
+
+@choice:They stone him
+Kamienują Go
+
+@choice:Everyone is amazed and learns from him
+Wszyscy są zachwyceni i uczą się od Niego
+
+@choice:None of these is correct
+Żadna z odpowiedzi nie jest poprawna
+
+@choice:I am sending you out like sheep in a pen
+Posyłam was jak owce w zagrodzie
+
+@choice:I am sending you out like angels in a world of darkness
+Posyłam was jak aniołów w świat ciemności
+
+@choice:I am sending you out like a light in a dark place
+Posyłam was jak światło w ciemne miejsce
+
+@choice:I am sending you out like sheep among wolves
+Posyłam was jak owce między wilki
+
+@choice:Herod didn't like John
+Herod nie lubił Jana
+
+@choice:Herod's wife had fallen in love with John
+Żona Heroda zakochała się w Janie
+
+@choice:To keep a promise he had made to his wife's daughter
+Żeby dotrzymać obietnicy danej córce swojej żony
+
+@choice:I'll go there
+Pójdę tam
+
+@choice:Zipporah and Rameses
+Sefora i Ramzes
+
+@choice:Abraham and Jacob
+Abraham i Jakub
+
+@choice:Joseph and Isaac
+Józef i Izaak
+
+@choice:Moses and Elijah
+Mojżesz i Eliasz
+
+@choice:He bent down and began to write on the ground with his finger.
+Schylił się i zaczął pisać palcem po ziemi.
+
+@choice:He told them: “Let him who is without sin among you be the first to cast a stone at her.”
+Powiedział im: „Kto z was jest bez grzechu, niech pierwszy rzuci w nią kamień”.
+
+@choice:He told the woman: “Now go and sin no more.”
+Powiedział kobiecie: „Idź i odtąd już nie grzesz”.
+
+@choice:All of these are correct.
+Wszystkie są poprawne.
+
+@choice:Hidden in his room
+Schowane w jego pokoju
+
+@choice:In the mouth of a fish
+W pyszczku ryby
+
+@choice:In Judas' pocket
+W kieszeni Judasza
+
+@choice:He didn't pay the tax
+Nie zapłacił podatku
+
+@choice:He leaves the 99 sheep and goes looking for the lost one.
+Zostawia 99 owiec i idzie szukać tej zagubionej.
+
+@choice:He stays with the rest of the flock and mourns the lost one.
+Zostaje z resztą stada i opłakuje zagubioną.
+
+@choice:He complains about the wolves that are killing his flock.
+Narzeka na wilki, które zabijają mu stado.
+
+@choice:None of the above.
+Żadne z powyższych.
+
+@choice:Take only a purse, a bag and sandals.
+Weźcie tylko trzos, torbę i sandały.
+
+@choice:I am sending you out like lambs among wolves.
+Posyłam was jak jagnięta między wilki.
+
+@choice:Whatever house you enter, begin by saying: “God bless you.”
+Do jakiegokolwiek domu wejdziecie, najpierw mówcie: „Niech was Bóg błogosławi”.
+
+@choice:Go and eat in the cafeteria.
+Idźcie zjeść w stołówce.
+
+@choice:Mary has chosen the worst portion, and it will not be taken away from her.
+Maria wybrała najgorszą cząstkę, której nie będzie pozbawiona.
+
+@choice:Martha, Martha, you are worried and upset about many things. Only one thing is necessary.
+Marto, Marto, martwisz się i niepokoisz o wiele, a potrzeba tylko jednego.
+
+@choice:Let him who is without sin be the first to cast a stone.
+Kto jest bez grzechu, niech pierwszy rzuci kamień.
+
+@choice:Jesus heals them all, but only one comes back to thank him.
+Jezus uzdrawia wszystkich, ale tylko jeden wraca, by Mu podziękować.
+
+@choice:Jesus doesn't heal them because their hearts are hard.
+Jezus ich nie uzdrawia, bo mają zatwardziałe serca.
+
+@choice:Jesus looks at them sadly and takes pity on some of them.
+Jezus patrzy na nich ze smutkiem i lituje się nad niektórymi.
+
+@choice:Jesus heals them, and they throw a party for him.
+Jezus ich uzdrawia, a oni urządzają dla Niego przyjęcie.
+
+@choice:Because he was a tax collector, and Jesus knew it.
+Bo był celnikiem, a Jezus o tym wiedział.
+
+@choice:Because the Pharisee had been harsh with him.
+Bo faryzeusz potraktował go surowo.
+
+@choice:Because he beat his breast and said: “God, have mercy on me, a sinner!”
+Bo bił się w piersi i mówił: „Boże, miej litość dla mnie, grzesznika!”.

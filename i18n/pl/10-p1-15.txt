@@ -1,0 +1,247 @@
+# Map060 — Jesus
+@ca613da9
+Królestwo niebieskie jest podobne do zaczynu, który kobieta wzięła i wmieszała w trzy miary mąki, aż wszystko się zakwasiło.
+
+# Map060
+@40289929
+\C[6]Wszystko to Jezus mówił do tłumów w przypowieściach i bez przypowieści niczego im nie mówił. Tak wypełniło się słowo proroka:
+
+# Map060
+@f330caed
+\C[6]„Otworzę usta w przypowieściach; wypowiem rzeczy ukryte od założenia świata”.
+
+# Map060
+@5b8682a3
+\C[6]Jezus odprawił tłum i \C[18]poszedł do domu teściowej Szymona (w Kafarnaum).
+
+# Map060 — \C[6]Teacher
+@0419f738
+\C[6]Potem Jezus zapytał:
+
+# Map060 — Jesus
+@b5b7f219
+Do czego porównamy królestwo Boże? Jaką przypowieścią je przedstawimy? Jest jak ziarnko gorczycy, najmniejsze ze wszystkich nasion na ziemi.
+
+# Map060 — Jesus
+@741cca67
+Lecz gdy zostanie zasiane, wyrasta i staje się największe ze wszystkich roślin w ogrodzie, i wypuszcza wielkie gałęzie, tak że ptaki podniebne gnieżdżą się w jego cieniu.
+
+# Map060 — \C[6]Teacher
+@b3d1ac4b
+\C[6]W wielu takich przypowieściach głosił im słowo, na ile byli w stanie je zrozumieć.
+
+# Map060
+@ada6ee35
+\C[6]Bez przypowieści nic im nie mówił. Ale swoim uczniom na osobności wszystko wyjaśniał.
+
+# Map061 — Jesus
+@5f18270d
+Inne ziarno padło między ciernie.
+
+# Map061 — Jesus
+@19495f81
+Ciernie wyrosły i zagłuszyły kiełki.
+
+# Map061 — Jesus
+@59c66973
+Jeszcze inne padło na dobrą ziemię i wydało plon: stokrotny, sześćdziesięciokrotny albo trzydziestokrotny.
+
+# Map061 — Jesus
+@2922c9db
+Kto ma uszy, niech słucha.
+
+# Map061 — \C[6]Teacher
+@f6f600c8
+\C[6]Wtedy uczniowie podeszli do Jezusa i zapytali: „Dlaczego mówisz do ludzi w przypowieściach?”
+
+# Map061 — Jesus
+@32a4ff60
+Wam dane jest poznać tajemnice królestwa niebieskiego, im zaś nie. || Kto ma, temu będzie dodane i będzie miał w obfitości. Kto nie ma, temu zabiorą nawet to, co ma. || Dlatego mówię do nich w przypowieściach: ‘Patrzą, a nie widzą; słuchają, a nie słyszą ani nie rozumieją’.
+
+# Map061 — \C[6]Teacher
+@032910da
+{Zrozumiałeś|Zrozumiałaś}, \C[11]\N[23]\C[0]?
+
+# Map061 — \C[6]Teacher
+@88949599
+\C[6]Jeśli odgadniesz znaczenie przypowieści, wygrasz 20 denarów.
+
+# Map061 — \C[6]Teacher
+@5be63a90
+\C[6]To nie tak. Nie martw się: wszyscy się uczymy, a Jezus kocha cię także wtedy, gdy popełniasz błędy.
+
+# Map061
+@165991c5
+\C[6]Świetnie!
+
+# Map061 — Jesus
+@ddc87c1f
+Siewca wyszedł siać ziarno.
+
+# Map061 — Jesus
+@143d3ac3
+A gdy siał, część ziarna padła na drogę, a ptaki przyleciały i je wydziobały.
+
+# Map061 — Jesus
+@deac0842
+Część padła na grunt skalisty, gdzie nie miała wiele ziemi. Szybko wzeszła, bo gleba była płytka.
+
+# Map061 — Jesus
+@5dfdfb31
+Ale gdy wzeszło słońce, kiełki zostały spalone i uschły, bo nie miały korzenia.
+
+# Map062 — Jesus
+@61e3a934
+Królestwo niebieskie podobne jest do człowieka, który posiał dobre nasienie na swoim polu.
+
+# Map062 — Jesus
+@901991e3
+Ale gdy wszyscy spali, przyszedł jego wróg, nasiał chwastów między pszenicę i odszedł.
+
+# Map062 — Jesus
+@afd1e916
+Gdy pszenica wyrosła i wypuściła kłosy, pojawiły się też chwasty.
+
+# Map062 — Jesus
+@53953bf4
+Słudzy gospodarza przyszli do niego i powiedzieli:
+
+# Map062
+@60232d7a
+Panie, czy nie posiałeś dobrego nasienia na swoim polu? Skąd więc wzięły się chwasty?
+
+# Map062
+@6e4de3fc
+Zrobił to wróg.
+
+# Map062
+@42be3f3d
+Chcesz, żebyśmy poszli i je wyrwali?
+
+# Map062
+@33337e3c
+Nie, bo wyrywając teraz chwasty, moglibyście wyrwać razem z nimi pszenicę. Niech jedno i drugie rośnie aż do żniwa. || W czasie żniwa powiem żniwiarzom: Zbierzcie najpierw chwasty i powiążcie je w snopki na spalenie, a pszenicę zwieźcie do mojego spichlerza.
+
+# Map063
+@0efe48c0
+Nie dotykaj moich owiec.
+
+# Map065
+@41e47078
+Czego chcesz? To pole jest moje. Nigdy nie będziesz mieć tyle pieniędzy, żeby je kupić.
+
+# Map065
+@7a2fd30b
+Skąd masz tyle pieniędzy?
+
+# Map065
+@52d3da60
+Kupię od ciebie to pole.
+
+# Map065
+@15d14044
+Na to nie mogę odmówić... jest twoje.
+
+# Map065
+@524e8952
+Skarb! Sprzedam wszystko, co mam, żeby kupić to pole, a wtedy skarb będzie mój.
+
+# Map065
+@e179a102
+{Znalazłeś|Znalazłaś} 20 denarów!
+
+# Map065
+@0e90519b
+Dzień dobry, w czym mogę pomóc?
+
+# Map065
+@335be99b
+Chcę sprzedać cały swój dobytek.
+
+# Map065
+@95394551
+(Zwariował chyba...)
+
+# Map065
+@030ad06e
+Dobrze, oto twoje pieniądze.
+
+# Map065 — Jesus
+@1bd1f5a1
+Królestwo niebieskie podobne jest do skarbu ukrytego w polu. || Pewien człowiek go znalazł i znowu ukrył, a potem z radości poszedł, sprzedał wszystko, co miał, i kupił to pole.
+
+# Map066 — Jesus
+@fdb58230
+Z królestwem Bożym jest jak z człowiekiem, który rzuca ziarno w ziemię.
+
+# Map066 — Jesus
+@6da02cee
+Śpi i wstaje, nocą i za dnia, a ziarno kiełkuje i rośnie, choć on nie wie jak.
+
+# Map066 — Jesus
+@e52957be
+Ziemia sama z siebie wydaje plon: najpierw źdźbło, potem kłos, a potem pełne ziarno w kłosie.
+
+# Map066 — Jesus
+@22996d43
+A gdy ziarno dojrzeje, zaraz zapuszcza sierp, bo nadeszło żniwo.
+
+# Map067 — \C[6]Adam
+@9dbe69b0
+\C[6]Najbardziej lubię się bawić. Lekcje są dla mnie naprawdę trudne...
+
+# Map067 — \C[6]Teacher
+@b35aca37
+\C[6]Cześć, \C[11]\N[23]\C[6], nie musisz mi się podlizywać.
+
+# Map067 — \C[6]Teacher
+@36c2ab43
+\C[6]Drodzy uczniowie, dziś mamy nową osobę w klasie.
+
+# Map067 — \C[6]Teacher
+@f2c9e7f5
+\C[6]Śmiało, nie bój się.
+
+# Map067
+@bc94b747
+\C[6]Cześć, jak masz na imię?
+
+# Map067
+@ea20fcab
+\C[6]Miło cię poznać, \C[11]\N[23].
+
+# Map067
+@ee588e89
+\C[6]Usiądź.
+
+# Map067 — \C[6]Nancy
+@ebaeec24
+\C[6]Kiedyś chcę zostać nauczycielką.
+
+# Map067 — \C[6]Oscar
+@56a21ba4
+\C[6]Chcę być szczęśliwy, ale nie zawsze mi się to udaje.
+
+# Map067 — \C[6]Alex
+@5e9c574d
+\C[6]Jeśli chcesz mieć przyjaciół, musisz przejść kilka prób.
+
+# Map067 — \C[6]Teacher
+@f83e829d
+\C[6]Dziś opowiem wam historię najważniejszej osoby wszech czasów.
+
+# Map067 — \C[6]Teacher
+@fbc86022
+\C[6]Gdzie jest Biblia?
+
+# Map067 — \C[6]Teacher
+@2f4355ff
+\C[6]Jest!
+
+# Map067 — \C[6]Teacher
+@5502622b
+\C[6]Zamknijcie oczy i uważajcie...
+
+# Map067 — \C[6]Teacher
+@492130bd
+\C[6]Wszyscy są. Witajcie z powrotem! Mam nadzieję, że święta Bożego Narodzenia były udane, a przede wszystkim, że zrozumieliście, że Boże Narodzenie bez Chrystusa... || \C[6]... jest jak przyjęcie urodzinowe bez solenizanta.

@@ -1,0 +1,479 @@
+# Map052 (Sychar (Samaria)) — Jesus
+@e0be321f
+Jestem nim Ja, który z tobą mówię.
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@200f7dbe
+\C[6]W tej chwili wrócili Jego uczniowie i dziwili się, że rozmawia z kobietą. || \C[6]Wtedy kobieta zostawiła swój dzban, poszła do miasta i powiedziała ludziom:
+
+# Map052 (Sychar (Samaria))
+@e46f8c45
+Chodźcie, zobaczcie człowieka, który powiedział mi wszystko, co zrobiłam. Czy to nie jest Mesjasz?
+
+# Map052 (Sychar (Samaria)) — James
+@afcfe598
+Rabbi, zjedz coś.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@eada0917
+Ja mam do jedzenia pokarm, o którym wy nie wiecie.
+
+# Map052 (Sychar (Samaria)) — Nathanael
+@f92b16c9
+Czy ktoś przyniósł Mu jedzenie?
+
+# Map052 (Sychar (Samaria))
+@0589024e
+\C[6]Wielu Samarytan z tego miasta uwierzyło w Jezusa dzięki świadectwu kobiety: „Powiedział mi wszystko, co zrobiłam”.
+
+# Map052 (Sychar (Samaria))
+@ba671b62
+Jezu, zostań z nami, prosimy!
+
+# Map052 (Sychar (Samaria))
+@82bf27b1
+\C[6]I Jezus pozostał tam dwa dni.
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@7d60f537
+\C[6]Uważaj na mieszkańców Samarii... nie żyją dobrze z Żydami. Trzymaj się od nich z daleka.
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@c6303a04
+\C[6]Po dwóch dniach Jezus wyruszył do Galilei. Sam bowiem zaświadczył, że prorok nie doznaje czci we własnej ojczyźnie.
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@d8caaaa1
+\C[18]Jezus wrócił do Kany Galilejskiej (na południu), gdzie przemienił wodę w wino.
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@cab49baa
+\C[6]Gdy wchodził do pewnej wioski, wyszło Mu naprzeciw dziesięciu trędowatych. Zatrzymali się z daleka i głośno wołali:
+
+# Map052 (Sychar (Samaria)) — Leper
+@73a42b6d
+Jezu, Mistrzu, zlituj się nad nami!
+
+# Map052 (Sychar (Samaria)) — Jesus
+@afa4b30a
+Idźcie, pokażcie się kapłanom.
+
+# Map052 (Sychar (Samaria))
+@feb547fa
+\C[6]A gdy szli, zostali oczyszczeni.
+
+# Map052 (Sychar (Samaria))
+@a2212309
+\C[6]Jeden z nich, widząc, że jest uzdrowiony, wrócił, głośno chwaląc Boga. Upadł na twarz u stóp Jezusa i dziękował Mu, a był to Samarytanin.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@d3d5cef1
+Czy nie dziesięciu zostało oczyszczonych? Gdzie jest pozostałych dziewięciu? Nikt nie wrócił, żeby oddać chwałę Bogu, tylko ten cudzoziemiec?
+
+# Map052 (Sychar (Samaria)) — Jesus
+@8ded48b7
+Wstań i idź; twoja wiara cię uzdrowiła!
+
+# Map052 (Sychar (Samaria))
+@c5117bea
+\C[18]Idź do Kafarnaum. Tam, na brzegu jeziora, porozmawiaj z grupą dzieci, które chcą usłyszeć jeszcze jedną przypowieść.
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@b0d567ca
+\C[6]Jezus znowu przyszedł do Kany Galilejskiej, gdzie przemienił wodę w wino.
+
+# Map053 (Gennesaret (Genesaret)) — \C[6]Teacher
+@a0ccead3
+\C[6]Pewnego razu Jezus stał nad Jeziorem Genezaret, a tłum cisnął się do Niego, aby słuchać słowa Bożego.
+
+# Map053 (Gennesaret (Genesaret))
+@95c95b95
+\C[6]Zobaczył dwie łodzie przy brzegu. Rybacy wyszli z nich i płukali sieci. || \C[6]Jezus wszedł do łodzi należącej do Szymona i poprosił go, żeby odpłynął kawałek od brzegu.
+
+# Map053 (Gennesaret (Genesaret)) — Jesus
+@ffc03e61
+Nawróćcie się od swoich grzechów, a będziecie zbawieni.
+
+# Map053 (Gennesaret (Genesaret)) — \C[6]Teacher
+@f5b59dac
+\C[6]Brawo, \C[11]\N[23]\C[6]! Świetnie ci idzie głoszenie Dobrej Nowiny.
+
+# Map053 (Gennesaret (Genesaret))
+@7e0ebc01
+\C[18]Misja: Głoś mieszkańcom Genezaret i nawróć jak najwięcej z nich.
+
+# Map053 (Gennesaret (Genesaret)) — Priest
+@c96a6dd6
+Modlimy się. Nie przeszkadzać.
+
+# Map053 (Gennesaret (Genesaret))
+@e059cb8d
+Jeśli chcesz łowić ryby, potrzebujesz pozwolenia na łódź. Chcesz podejść do egzaminu? \C[18]Idź w prawo.
+
+# Map053 (Gennesaret (Genesaret))
+@7d78d8d6
+Jeśli chcesz łowić ryby, potrzebujesz pozwolenia na łódź. Chcesz podejść do egzaminu? Każde podejście kosztuje 30 denarów.
+
+# Map054 — Philip
+@d7562b50
+Już mówiliśmy Nauczycielowi, że łowiliśmy całą noc...
+
+# Map054 — Andrew
+@17da5aca
+Nie ufa nam...?
+
+# Map054 — Jesus
+@6eae3a5b
+...
+
+# Map054 — \C[6]Teacher
+@7621aebe
+\C[6]Gdy to zrobili, złowili tak wielkie mnóstwo ryb, że sieci zaczęły się rwać. Dali więc znak wspólnikom w drugiej łodzi, aby przypłynęli im pomóc.
+
+# Map054
+@c0163ca1
+\C[6]Przypłynęli i napełnili obie łodzie tak, że zaczęły tonąć. Widząc to, Szymon Piotr upadł Jezusowi do kolan i powiedział:
+
+# Map054 — Simon
+@6b244bdd
+Odejdź ode mnie, Panie, bo jestem człowiekiem grzesznym.
+
+# Map054
+@864f3461
+\C[6]Bo on i jego towarzysze byli zdumieni połowem ryb, jakiego dokonali, podobnie jak jego wspólnicy, Jakub i Jan, synowie Zebedeusza. || \C[6]Jezus powiedział do Szymona:
+
+# Map054 — Jesus
+@7f4bd735
+Nie bój się. Odtąd będziesz łowił ludzi.
+
+# Map054
+@8a42fd43
+\C[6]Wyciągnęli łodzie na brzeg, zostawili wszystko i poszli za Nim.
+
+# Map055
+@5417dd94
+Nauczycielu, Twój krewny Jan Chrzciciel jest w więzieniu.
+
+# Map055 — \C[6]Teacher
+@143a2aa0
+\C[6]Gdy Jezus usłyszał, że Jan został uwięziony, usunął się do Galilei. || \C[6]Opuścił Nazaret i zamieszkał w Kafarnaum nad jeziorem, na pograniczu Zabulona i Neftalego.
+
+# Map055
+@05d205b2
+\C[6]Miało się wypełnić słowo proroka Izajasza: „Ziemia Zabulona i ziemia Neftalego, droga morska, Zajordanie, Galilea pogan || \C[6]lud, który żył w ciemności, ujrzał wielkie światło; nad mieszkańcami krainy cienia śmierci zajaśniało światło”.
+
+# Map055
+@95392323
+\C[6]Od tego czasu Jezus zaczął głosić: „Nawracajcie się, bo bliskie jest królestwo niebieskie”.
+
+# Map055
+@b7b3c806
+\C[18]Jezus poszedł do synagogi w Kafarnaum.
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@2219dfe1
+\C[6]Potem Jezus i Jego towarzysze przyszli do Kafarnaum. W szabat Jezus od razu wszedł do synagogi i zaczął nauczać. \C[18](Z bimy).
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@aee07f00
+Dziś chcę wam wyjaśnić sens Pism.
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@ede1a9f6
+\C[6]Ludzie zdumiewali się Jego nauką, bo uczył ich jak ten, który ma władzę, a nie jak uczeni w Piśmie.
+
+# Map057 (Synagogue (Sinagoga))
+@8ffb15ee
+\C[6]Nagle w synagodze zaczął krzyczeć człowiek opętany przez ducha nieczystego:
+
+# Map057 (Synagogue (Sinagoga)) — Possessed
+@d11e6e3b
+Czego chcesz od nas, Jezusie z Nazaretu? Przyszedłeś nas zniszczyć? Wiem, kim jesteś: Świętym Boga!
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@84dd4e06
+Milcz! Wyjdź z niego!
+
+# Map057 (Synagogue (Sinagoga)) — Evil
+@7509a217
+Złap mnie, jeśli potrafisz!
+
+# Map057 (Synagogue (Sinagoga))
+@32f563b3
+Czy to nie jest Syn Dawida?
+
+# Map057 (Synagogue (Sinagoga)) — Pharisee
+@89a0cd76
+On wyrzuca demony tylko mocą Belzebuba, władcy demonów.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@dc8e8417
+Każde królestwo wewnętrznie skłócone pustoszeje, a żadne miasto ani dom wewnętrznie skłócony się nie ostoi. || Jeśli szatan wyrzuca szatana, to sam z sobą jest skłócony. Jak więc ostoi się jego królestwo? || A jeśli Ja wyrzucam demony mocą Belzebuba, to czyją mocą wyrzucają je wasi uczniowie? Dlatego oni będą waszymi sędziami. || Jeśli jednak Ja wyrzucam demony mocą Ducha Bożego, to przyszło do was królestwo Boże.
+
+# Map057 (Synagogue (Sinagoga)) — Teacher of the Law
+@bf2608af
+Rzeczywiście, nikt nie może wejść do domu siłacza i zagrabić jego rzeczy, jeśli najpierw siłacza nie zwiąże. Dopiero wtedy ograbi jego dom.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@ed0bbe97
+Kto nie jest ze Mną, jest przeciwko Mnie, a kto nie zbiera ze Mną, rozprasza.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@50e01c9d
+Dlatego mówię wam: każdy grzech i bluźnierstwo będą ludziom odpuszczone, ale bluźnierstwo przeciwko Duchowi nie będzie odpuszczone. || Kto powie słowo przeciwko Synowi Człowieczemu, temu będzie odpuszczone, lecz kto mówi przeciwko Duchowi Świętemu, temu nie będzie odpuszczone ani w tym wieku, ani w przyszłym.
+
+# Map057 (Synagogue (Sinagoga)) — Teacher of the Law
+@6a753f43
+Taki pewny siebie... Chodź z nami, coś ci pokażemy.
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@7f3fa45f
+\C[6]Jezus znowu zaczął nauczać nad jeziorem.
+
+# Map057 (Synagogue (Sinagoga))
+@ace46825
+\C[6]Zebrał się wokół Niego tak wielki tłum, że wsiadł do łodzi i usiadł w niej, a cały lud stał na brzegu. || \C[6]I uczył ich wielu rzeczy w przypowieściach.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@bf0f5ed9
+Co wolno w szabat: czynić dobro czy zło, ratować życie czy je niszczyć?
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@2a692a90
+\C[6]Oni jednak milczeli. Jezus spojrzał na nich z gniewem, zasmucony zatwardziałością ich serc. || \C[6]Potem powiedział do tego człowieka:
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@51196045
+Wyciągnij rękę.
+
+# Map057 (Synagogue (Sinagoga))
+@89c08d7a
+\C[6]Wyciągnął ją, a ręka stała się znowu zdrowa.
+
+# Map057 (Synagogue (Sinagoga))
+@632c093a
+Dziękuję, Jezu!
+
+# Map057 (Synagogue (Sinagoga))
+@f9b3a6b1
+\C[6]Wtedy faryzeusze wyszli i zaczęli naradzać się ze zwolennikami Heroda, jak zabić Jezusa.
+
+# Map057 (Synagogue (Sinagoga))
+@b7fd8ae7
+\C[6]Jezus, wiedząc o tym, odszedł stamtąd. Szły za Nim wielkie tłumy, a On uzdrowił wszystkich, nakazując im, by Go nie rozgłaszali.
+
+# Map057 (Synagogue (Sinagoga))
+@1c25e1f4
+\C[6]Wtedy przyprowadzono do Jezusa opętanego, który był niewidomy i niemy, a On go uzdrowił, tak że mógł mówić i widzieć.
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@dba5b4b7
+\C[6]Był tam człowiek z bezwładną ręką. || \C[6]Śledzili Jezusa, czy uzdrowi go w szabat, żeby móc Go oskarżyć.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@022a5acd
+Stań tu pośrodku.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@8d27acfa
+Ty, odzyskaj wzrok i mowę.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@12fb7d38
+Wszystko w porządku?
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@a44122e9
+\C[6]Idź i przemów z mównicy.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@b929fc05
+Ja jestem chlebem żywym, który zstąpił z nieba. Kto spożywa ten chleb, będzie żył na wieki. || A chlebem, który Ja dam za życie świata, jest moje ciało.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@ca283858
+Każdy, kogo daje Mi Ojciec, przyjdzie do Mnie, a tego, kto do Mnie przychodzi, nigdy nie odrzucę. || Zstąpiłem bowiem z nieba nie po to, aby pełnić swoją wolę, lecz wolę Tego, który Mnie posłał.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@d21036e3
+A wolą Tego, który Mnie posłał, jest to, abym nie stracił nikogo z tych, których Mi dał, ale wskrzesił ich w dniu ostatecznym.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@bf4b020f
+Taka jest bowiem wola mojego Ojca, aby każdy, kto patrzy na Syna i wierzy w Niego, miał życie wieczne, a Ja go wskrzeszę w dniu ostatecznym.
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@7c8f576c
+\C[6]Wtedy Żydzi zaczęli szemrać przeciwko Jezusowi.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@2180e6f0
+Wysławiam Cię, Ojcze, Panie nieba i ziemi, że zakryłeś te sprawy przed mądrymi i uczonymi, a objawiłeś je maluczkim.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@58a5c5b6
+Tak, Ojcze, bo tak się Tobie spodobało. Wszystko przekazał Mi mój Ojciec. || Nikt nie zna Syna oprócz Ojca i nikt nie zna Ojca oprócz Syna i tych, którym Syn zechce Go objawić.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@a169d90c
+Przyjdźcie do Mnie wszyscy, którzy jesteście zmęczeni i obciążeni, a Ja dam wam wytchnienie. || Weźcie na siebie moje jarzmo i uczcie się ode Mnie, bo jestem łagodny i pokorny sercem, a znajdziecie odpoczynek dla waszych dusz. || Bo moje jarzmo jest słodkie, a moje brzemię lekkie.
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@16e3960e
+\C[6]Siedemdziesięciu dwóch wróciło z radością.
+
+# Map057 (Synagogue (Sinagoga))
+@8be70a26
+Panie, nawet demony podporządkowują się nam w Twoje imię.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@498f240e
+Widziałem szatana, jak spadał z nieba niczym błyskawica. || Oto dałem wam władzę, byście deptali po wężach i skorpionach, i nad całą mocą nieprzyjaciela. Nic wam nie zaszkodzi. || Jednak nie cieszcie się z tego, że duchy wam się poddają, ale cieszcie się, że wasze imiona są zapisane w niebie.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@ed1342a1
+Tak, Ojcze, bo tak się Tobie spodobało.
+
+# Map057 (Synagogue (Sinagoga)) — Priest
+@452c8294
+Nauczycielu, co mam robić, aby odziedziczyć życie wieczne?
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@e5551eed
+Co jest napisane w Prawie? Jak czytasz?
+
+# Map057 (Synagogue (Sinagoga))
+@8556fb12
+‘Będziesz kochał Pana, Boga swego, całym swoim sercem, całą swoją duszą, całą swoją mocą i całym swoim umysłem’, a ‘swego bliźniego jak siebie samego’.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@22a44356
+Dobrze odpowiedziałeś. Czyń to, a będziesz żył.
+
+# Map057 (Synagogue (Sinagoga))
+@d12bb434
+A kto jest moim bliźnim?
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@6d8d6427
+\C[6]Jezus odpowiedział:
+
+# Map057 (Synagogue (Sinagoga))
+@c6fbec74
+Co to jest? Nowa nauka z mocą! Rozkazuje nawet duchom nieczystym, a one są Mu posłuszne!
+
+# Map057 (Synagogue (Sinagoga))
+@90d16f13
+\C[6]I wieść o Jezusie szybko rozeszła się po całej okolicy Galilei.
+
+# Map057 (Synagogue (Sinagoga))
+@10e532bf
+\C[6]Zaraz po wyjściu z synagogi Jezus i Jego towarzysze poszli z Jakubem i Janem do domu Szymona i Andrzeja. \C[18](W Kafarnaum).
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@ccb9c21b
+\C[6]Teraz \C[18]idź do Betanii, miasteczka, gdzie mieszkają przyjaciele Jezusa: Maria, Marta i Łazarz. Znajdź ich i porozmawiaj z Martą. \C[6]Dobrze?
+
+# Map058 — \C[6]Teacher
+@35f2bda2
+\C[6]Wtedy przyszedł do Jezusa trędowaty i błagał Go na kolanach:
+
+# Map058 — Leper
+@36864c68
+Jeśli chcesz, możesz mnie oczyścić.
+
+# Map058
+@fa6b4d79
+\C[6]Jezus, zdjęty litością, wyciągnął rękę i dotknął go.
+
+# Map058 — Jesus
+@678f7e1e
+Chcę. Bądź oczyszczony!
+
+# Map058 — Leper
+@93bae66a
+Uzdrowiłeś mnie!
+
+# Map058
+@8bd7c971
+\C[6]Natychmiast trąd go opuścił i człowiek ten został oczyszczony. Jezus zaraz go odprawił, surowo go upominając:
+
+# Map058 — Jesus
+@8c59df7a
+Uważaj, nikomu nic nie mów. Ale idź, pokaż się kapłanowi i złóż za swoje oczyszczenie ofiarę, którą nakazał Mojżesz, na świadectwo dla nich.
+
+# Map058
+@3afbc265
+\C[6]On jednak po wyjściu zaczął wszystkim opowiadać i rozgłaszać to, co się stało. || \C[6]Przez to Jezus nie mógł już jawnie wejść do miasta, lecz przebywał na pustkowiu. A ludzie zewsząd przychodzili do Niego.
+
+# Map058
+@991ff75e
+\C[18]Wróć do Kafarnaum, do domu teściowej Szymona.
+
+# Map058 — \C[6]Teacher
+@e47a3f90
+\C[6]Uważaj na trąd! Przenosi się przez powietrze. Możesz kupić maseczkę. To COVID sprzed 2000 lat. Dobrze?
+
+# Map058 — \C[6]Teacher
+@ad4aeb28
+\C[6]Nie dotykaj trędowatych. Przed nimi nie ochroni cię nawet maseczka!
+
+# Map059 — \C[6]Teacher
+@48b1a109
+\C[6]Później, gdy Jezus siedział przy stole w domu Mateusza, wielu celników i grzeszników przyszło i jadło razem z Nim i z Jego uczniami.
+
+# Map059
+@7963038d
+Dlaczego wasz nauczyciel jada z celnikami i grzesznikami?
+
+# Map059 — Jesus
+@ab6453dc
+Nie zdrowi potrzebują lekarza, lecz chorzy. || Idźcie i nauczcie się, co znaczy: ‘Miłosierdzia chcę, a nie ofiary’.
+
+# Map059 — \C[6]Teacher
+@c32ce626
+\C[6]Jezus znowu wszedł do synagogi.
+
+# Map060 — Jesus
+@e60efd86
+Słuchajcie! Opowiem wam kilka przypowieści.
+
+# Map060 — Jesus
+@3a08004f
+Chce Mi się spać.
+
+# Map060 — Jesus
+@4b651451
+Zzz...
+
+# Map060 — \C[6]Teacher
+@453347a3
+\C[6]Nagle zerwała się gwałtowna burza, a fale wlewały się do łodzi, tak że już się napełniała.
+
+# Map060
+@94e52eb1
+\C[6]A Jezus spał na rufie, na poduszce.
+
+# Map060 — Peter
+@fbed07d4
+Nauczycielu, nic Cię to nie obchodzi, że giniemy?
+
+# Map060 — Jesus
+@5edf871a
+Milcz! Ucisz się!
+
+# Map060 — Jesus
+@b0f12523
+Dlaczego tak się boicie? Jeszcze nie macie wiary?
+
+# Map060 — Andrew
+@e8b7dda0
+Kim On jest, że nawet wiatr i jezioro są Mu posłuszne?
+
+# Map060
+@e0c21c15
+\C[6]Po drugiej stronie jeziora przybyli do kraju Gerazeńczyków.
+
+# Map060 — \C[6]Teacher
+@73584589
+\C[6]Opowiedział im jeszcze inną przypowieść:

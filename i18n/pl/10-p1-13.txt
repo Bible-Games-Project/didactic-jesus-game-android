@@ -1,0 +1,479 @@
+# Map043 (Capernaum (Cafarnaún))
+@e7b56df7
+\C[6]Uczniowie zebrali dwanaście pełnych koszy ułomków chleba i ryb. A tych, którzy jedli chleby, było pięć tysięcy mężczyzn.
+
+# Map043 (Capernaum (Cafarnaún))
+@90f60696
+\C[6]Zaraz potem Jezus kazał uczniom wsiąść do łodzi i płynąć przed Nim do Betsaidy, a sam odprawiał tłum. || \C[6]Gdy się z nimi pożegnał, odszedł na górę, aby się modlić.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@d8539e37
+\C[6]Kiedy ludzie odnaleźli Jezusa po drugiej stronie jeziora, zapytali Go:
+
+# Map043 (Capernaum (Cafarnaún)) — Disciple
+@e142f5d7
+Rabbi, kiedy tu przybyłeś?
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@3d4c34de
+Zaprawdę, zaprawdę, mówię wam: szukacie Mnie nie dlatego, że widzieliście znaki, ale dlatego, że najedliście się chleba do syta.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@ece77c04
+Zabiegajcie nie o pokarm, który przemija, ale o pokarm, który trwa na życie wieczne.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@ac94204a
+Ten pokarm da wam Syn Człowieczy. Jego bowiem Bóg Ojciec naznaczył swoją pieczęcią.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@37052393
+\C[6]Od tego czasu wielu Jego uczniów się wycofało i już z Nim nie chodziło. Zapytał więc Dwunastu:
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@de49bfac
+Czy i wy chcecie odejść?
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@9836183e
+Panie, do kogo pójdziemy? Ty masz słowa życia wiecznego. A my uwierzyliśmy i wiemy, że Ty jesteś Świętym Boga.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@53a8e3f5
+Czyż nie wybrałem was, Dwunastu? A jeden z was jest diabłem!
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@1cec31b8
+\C[6]Mówił o Judaszu, synu Szymona Iskarioty. Choć bowiem Judasz był jednym z Dwunastu, miał później zdradzić Jezusa.
+
+# Map043 (Capernaum (Cafarnaún))
+@a392baeb
+\C[6]W wiosce zostało jeszcze kilka demonów.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@7d8b34b7
+\C[6]Wczesnym rankiem, gdy było jeszcze ciemno, Jezus wstał i wyszedł na pustkowie, aby się modlić.
+
+# Map043 (Capernaum (Cafarnaún)) — Simon
+@ded3426b
+Wszyscy Cię szukają!
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@c28eb74a
+Chodźmy gdzie indziej, do sąsiednich miasteczek, abym i tam głosił naukę, bo po to przyszedłem.
+
+# Map043 (Capernaum (Cafarnaún))
+@82161f11
+Jeśli chcesz łowić ryby, potrzebujesz pozwolenia na łódź. Dostaniesz je tylko na wybrzeżu Genezaret.
+
+# Map043 (Capernaum (Cafarnaún))
+@77d1aa1b
+\C[6]Gdy przybyli do Kafarnaum, poborcy podatku dwudrachmowego podeszli do Piotra i zapytali:
+
+# Map043 (Capernaum (Cafarnaún)) — Tax collector
+@34d19753
+Czy wasz Nauczyciel nie płaci dwóch drachm?
+
+# Map043 (Capernaum (Cafarnaún))
+@fc57c277
+\C[6]Kiedy Piotr wszedł do domu, Jezus odezwał się do niego pierwszy.
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@099fa23b
+Proszę, to za Nauczyciela i za mnie.
+
+# Map043 (Capernaum (Cafarnaún))
+@e3f88602
+Dobrze.
+
+# Map043 (Capernaum (Cafarnaún))
+@344ad83b
+x1:\I[260] Ryba x4:\I[314] Drachma
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@906fa065
+Posyłam cię!
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@81d0411c
+\C[18]Idź do synagogi w tym mieście. Tam podejdź do miejsca zwanego „arką”, \C[6]gdzie przechowuje się zwoje Tory. Jasne?
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@888e4580
+Uważajcie, żebyście nie gardzili żadnym z tych małych. Bo mówię wam, że ich aniołowie w niebie zawsze oglądają oblicze mojego Ojca, który jest w niebie.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@c68aad0a
+Jak wam się zdaje...?
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@b2d39ff3
+\C[6]Wtedy Piotr podszedł do Jezusa i zapytał:
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@67fed842
+Panie, ile razy mam przebaczyć mojemu bratu, który zgrzeszy przeciwko mnie? Aż siedem razy?
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@36e12419
+Mówię ci, nie siedem razy, ale siedemdziesiąt siedem razy!
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@c08040ee
+Dlatego...
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@e1ff9af0
+\C[6]Potem Pan wyznaczył jeszcze innych siedemdziesięciu dwóch i wysłał ich po dwóch przed sobą do każdego miasta i miejsca, do którego sam zamierzał przyjść. || \C[6]I powiedział do nich:
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@216ffe52
+Proście Pana żniwa, aby posłał robotników na swoje żniwo.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@6b479bed
+Idźcie! Posyłam was jak owce między wilki.
+
+# Map043 (Capernaum (Cafarnaún))
+@ccb7a945
+\C[18]Porozmawiaj z wybranymi i wyślij ich, by głosili Dobrą Nowinę.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@f2ab8815
+\C[6]Potem Jezus opowiedział im przypowieść o tym, że zawsze trzeba się modlić i nie ustawać.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@c55b5eb6
+\C[6]Później, nad Jeziorem Tyberiadzkim, Jezus znowu ukazał się uczniom. A ukazał się tak:
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@81454439
+Dzieci, macie coś do jedzenia?
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@a2ae957a
+Zarzućcie sieć po prawej stronie łodzi, a znajdziecie.
+
+# Map043 (Capernaum (Cafarnaún)) — John
+@551499e9
+To Pan!
+
+# Map043 (Capernaum (Cafarnaún))
+@7a121089
+\C[6]Gdy Szymon Piotr usłyszał, że to Pan, narzucił na siebie wierzchnią szatę (bo ją zdjął) i rzucił się do wody.
+
+# Map043 (Capernaum (Cafarnaún))
+@8583968f
+\C[6]Pozostali uczniowie przypłynęli łodzią, ciągnąc sieć pełną ryb, bo nie byli daleko od brzegu, tylko około stu metrów.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@7a6cec6e
+Przynieście trochę ryb, które właśnie złowiliście.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@44d951e0
+Szymonie, synu Jana, czy kochasz Mnie bardziej niż ci?
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@838884cf
+Tak, Panie, Ty wiesz, że Cię kocham.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@d68792d1
+Paś moje baranki.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@5a6b049e
+Szymonie, synu Jana, czy Mnie kochasz?
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@91733931
+Bądź pasterzem moich owiec.
+
+# Map043 (Capernaum (Cafarnaún))
+@bcc90f50
+Panie, Ty wszystko wiesz. Ty wiesz, że Cię kocham.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@a8cecb96
+Paś moje owce. || Zaprawdę, zaprawdę, mówię ci: gdy byłeś młodszy, sam się przepasywałeś i chodziłeś, dokąd chciałeś; || lecz gdy się zestarzejesz, wyciągniesz ręce, a inny cię przepasze i zaprowadzi tam, dokąd nie chcesz.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@dccf7691
+\C[6]Powiedział to, aby zaznaczyć, jaką śmiercią Piotr uwielbi Boga.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@fa3af125
+Pójdź za Mną!
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@569837df
+Panie, a co z nim?
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@644709c0
+Jeśli chcę, żeby pozostał, aż wrócę, co tobie do tego? Ty pójdź za Mną!
+
+# Map043 (Capernaum (Cafarnaún))
+@38785bf8
+\C[6]Jedenastu uczniów udało się do Galilei, na górę, którą wskazał im Jezus. Gdy Go ujrzeli, oddali Mu pokłon, niektórzy jednak wątpili. || \C[6]Wtedy Jezus podszedł do nich i powiedział:
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@a14e435c
+\C[6]Po kilku dniach Jezus wrócił do Kafarnaum. || \C[6]Gdy ludzie usłyszeli, że jest w domu, zebrało się ich tylu, że nie było już miejsca nawet przed drzwiami, a On głosił im słowo.
+
+# Map043 (Capernaum (Cafarnaún))
+@e21f46ab
+\C[6]Idź do Betsaidy.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@6d30ae61
+\C[6]Żołnierze nie wpuszczą cię do nowego miasta Jerozolimy.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@3831293b
+\C[6]Żydzi szukali Go więc podczas święta. || \C[18]Idź do Świątyni. \C[6]Dojdziesz do niej schodami na północnym wschodzie dolnego miasta Jerozolimy.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@34548f11
+Ten Jezus... to dobry człowiek.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@20ee7c5e
+Ten Jezus... nic dobrego. Zwodzi ludzi.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@ff546965
+\C[6]Przechodząc, Jezus zobaczył człowieka niewidomego od urodzenia.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Peter
+@57d7e38f
+Rabbi, kto zgrzeszył, że urodził się niewidomy: on czy jego rodzice?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@45bb7942
+Ani on nie zgrzeszył, ani jego rodzice, ale stało się tak, aby objawiły się w nim dzieła Boże.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@23bce225
+Dopóki jest dzień, musimy wykonywać dzieła Tego, który Mnie posłał. Nadchodzi noc, kiedy nikt nie może działać. || Dopóki jestem na świecie, jestem światłością świata.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@82f635de
+\C[6]Po tych słowach Jezus splunął na ziemię, zrobił trochę błota i nałożył je na oczy tego człowieka. Potem powiedział mu:
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@feb14f62
+Idź, obmyj się w sadzawce Siloe.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@f2371970
+\C[6]Poszedł więc, obmył się i wrócił, widząc. || \C[6]Sąsiedzi i ci, którzy wcześniej widzieli go żebrzącego, zaczęli pytać: „Czy to nie ten, który siedział i żebrał?”
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@0daac241
+\C[6]Teraz możesz pójść do \C[18]grupy Żydów, \C[6]którzy mają wątpliwości. Są \C[18]na zachód od hipodromu, w dolnym mieście Jerozolimy.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@c447c04b
+Zaprawdę, zaprawdę, mówię wam...
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@7736a90e
+\I[314] {Znalazłeś|Znalazłaś} 14 denarów!
+
+# Map045 — Angel
+@c89788ad
+Wstań! Weź Dziecko i Jego Matkę i uciekaj do Egiptu. Zostań tam, dopóki ci nie powiem, bo Herod będzie szukał Dziecka, aby Je zabić.
+
+# Map045 — Joseph
+@70a57a0d
+Maryjo, obudź się! Idziemy do Egiptu (na południowy zachód od Izraela). Herod chce zabić Jezusa.
+
+# Map045 — \C[6]Teacher
+@899ddb34
+\C[6]Tak wypełniło się to, co Pan powiedział przez proroka: „Z Egiptu wezwałem mojego Syna”.
+
+# Map045
+@e1d6be95
+\C[6]Gdy Herod zobaczył, że Mędrcy go przechytrzyli, wpadł we wściekłość.
+
+# Map045
+@f725e706
+\C[6]Wydał rozkaz i zabił w Betlejem i okolicy wszystkich chłopców w wieku do dwóch lat, zgodnie z czasem, którego dowiedział się od Mędrców.
+
+# Map045
+@cb5fefb2
+\C[6]„W Rama słychać głos, płacz i wielki lament: Rachel opłakuje swoje dzieci i nie chce przyjąć pociechy, bo ich już nie ma”.
+
+# Map045
+@3a0824c8
+\C[6]Szybko! Żołnierze po was idą! Uciekajcie do Egiptu.
+
+# Map046 (Egypt (Egipto)) — \C[6]Teacher
+@06d833d6
+\C[6]Po śmierci Heroda anioł Pański ukazał się we śnie Józefowi w Egipcie:
+
+# Map046 (Egypt (Egipto))
+@e999ef6c
+\C[6]„Wstań! Weź Dziecko i Jego Matkę i idź do ziemi Izraela, bo ci, którzy czyhali na życie Dziecka, już nie żyją”. || \C[6]Józef wstał, wziął Dziecko i Jego Matkę i wrócił do ziemi Izraela.
+
+# Map046 (Egypt (Egipto))
+@74fb519c
+\C[6]Kiedy jednak usłyszał, że w Judei panuje Archelaos w miejsce swego ojca Heroda, bał się tam iść. || \C[6]Ostrzeżony we śnie, udał się w strony Galilei i zamieszkał w mieście zwanym Nazaret. || \C[6]Tak wypełniło się słowo proroków: „Będzie nazwany Nazarejczykiem”.
+
+# Map046 (Egypt (Egipto)) — \C[6]Teacher
+@6870991e
+\C[6]Idź do Nazaretu. Tam wróć do domu (teraz to będzie dom Józefa czy Maryi?).
+
+# Map046 (Egypt (Egipto))
+@cccd184b
+\C[6]Uważaj na węże! Są jadowite.
+
+# Map047 (Inn (Posada)) — Joseph
+@0df3b199
+Szukamy miejsca do zamieszkania. Możemy zapłacić. Zostaniemy na długo (aż Herod umrze i przestaną nas prześladować).
+
+# Map047 (Inn (Posada))
+@ba309e7b
+Hmm... Został nam jeden pokój. Płatność z góry: 70 denarów. Jeśli zostaniecie dłużej, dopłacicie. Chcecie zostać?
+
+# Map047 (Inn (Posada))
+@ca07e67e
+\C[6]Wasz pokój jest w piwnicy. To tylny pokój po lewej.
+
+# Map047 (Inn (Posada)) — Slave
+@36f5f2c5
+Jestem niewolnikiem, nie rozmawiaj ze mną.
+
+# Map048 — Mary
+@b6d70088
+Dziękuję Ci, Panie, że troszczysz się o naszą rodzinę.
+
+# Map048 — Angel
+@c8da4594
+Wstań! Weź Dziecko i Jego Matkę i idź do ziemi Izraela, bo ci, którzy czyhali na życie Dziecka, już nie żyją.
+
+# Map049 (Inn (Posada)) — \C[6]Teacher
+@5608a618
+\C[6]Potem Jezus udał się z uczniami do ziemi judzkiej, przebywał tam z nimi i chrzcił. \C[18](Nad rzeką Jordan). Idź tam.
+
+# Map050 (Jordan river (Río Jordan))
+@fad79a26
+Jezu! Chcę przyjąć chrzest.
+
+# Map050 (Jordan river (Río Jordan)) — Jesus
+@04860ef8
+Witaj w rodzinie synów i córek Bożych.
+
+# Map050 (Jordan river (Río Jordan)) — Jesus
+@c31b15a7
+Niech zrobi to jeden z moich uczniów.
+
+# Map050 (Jordan river (Río Jordan)) — Jesus
+@84bf7784
+Gratulacje, jesteś już {ochrzczony|ochrzczona}.
+
+# Map050 (Jordan river (Río Jordan)) — \C[6]Teacher
+@d7112fe1
+\C[6]Jan także chrzcił w Ainon, niedaleko Salim, bo było tam dużo wody, a ludzie przychodzili i przyjmowali chrzest.
+
+# Map050 (Jordan river (Río Jordan)) — \C[6]Teacher
+@4e4c4d57
+\C[6]Jezus i Jego uczniowie przez jakiś czas chrzcili.
+
+# Map050 (Jordan river (Río Jordan))
+@1329011d
+\I[314] {Znalazłeś|Znalazłaś} 13 denarów!
+
+# Map051 (Aenon (Enón)) — \C[6]Teacher
+@8afe0b4a
+\C[6]Wtedy między uczniami Jana a pewnym Żydem powstał spór o oczyszczenie.
+
+# Map051 (Aenon (Enón))
+@9c2769a7
+Rabbi, Ten, który był z tobą za Jordanem i o którym dawałeś świadectwo, teraz chrzci, a wszyscy idą do Niego.
+
+# Map051 (Aenon (Enón)) — John
+@3d8c763c
+Człowiek może otrzymać tylko to, co zostało mu dane z nieba. Sami jesteście świadkami, że powiedziałem: ‘Ja nie jestem Mesjaszem, ale zostałem posłany przed Nim’.
+
+# Map051 (Aenon (Enón))
+@902eda3b
+Panna młoda należy do pana młodego. Przyjaciel pana młodego stoi i słucha go, i cieszy się bardzo, słysząc jego głos. || Ta radość jest moja i teraz jest pełna. On musi wzrastać, a ja się umniejszać.
+
+# Map051 (Aenon (Enón))
+@df5dd88b
+\C[6]Tymi i wieloma innymi wezwaniami Jan głosił ludowi dobrą nowinę. Potem Herod zamknął Jana w więzieniu.
+
+# Map051 (Aenon (Enón)) — \C[6]Teacher
+@4441f59e
+\C[6]Faryzeusze dowiedzieli się, że Jezus pozyskuje i chrzci więcej uczniów niż Jan (choć w rzeczywistości nie chrzcił sam Jezus, lecz Jego uczniowie).
+
+# Map051 (Aenon (Enón))
+@fcae952c
+\C[6]Gdy Jezus się o tym dowiedział, opuścił Judeę i wrócił do Galilei.
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@3fe435b9
+\C[6]Była tam studnia Jakuba. Jezus, zmęczony drogą, usiadł przy studni. Było około południa.
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@72038f13
+\C[6]Przyszła kobieta z Samarii, aby zaczerpnąć wody. (Jego uczniowie poszli do miasta kupić żywność).
+
+# Map052 (Sychar (Samaria)) — Jesus
+@d08a583a
+Daj Mi pić.
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@61ee5f5b
+\C[6]Żydzi bowiem nie utrzymują kontaktów z Samarytanami.
+
+# Map052 (Sychar (Samaria)) — Samaritan
+@9fa5520c
+Jesteś Żydem. Jak możesz prosić o wodę mnie, Samarytankę?
+
+# Map052 (Sychar (Samaria)) — Jesus
+@66cb9582
+Gdybyś znała dar Boży i wiedziała, kto prosi cię o wodę, sama prosiłabyś Go, a dałby ci wody żywej.
+
+# Map052 (Sychar (Samaria)) — Samaritan
+@98ce9fd2
+Panie, nie masz czym zaczerpnąć, a studnia jest głęboka. Skąd więc weźmiesz tę żywą wodę? || Czy jesteś większy od naszego ojca Jakuba, który dał nam tę studnię i sam z niej pił, a także jego synowie i jego stada?
+
+# Map052 (Sychar (Samaria)) — Jesus
+@60bc8da5
+Każdy, kto pije tę wodę, znowu będzie spragniony. Kto jednak napije się wody, którą Ja mu dam, nigdy nie zazna pragnienia.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@85393f81
+Woda, którą Ja mu dam, stanie się w nim źródłem wody tryskającej ku życiu wiecznemu.
+
+# Map052 (Sychar (Samaria)) — Samaritan
+@a529ebd5
+Panie, daj mi tej wody, abym już nie odczuwała pragnienia i nie musiała tu przychodzić czerpać.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@3680356f
+Idź, zawołaj swojego męża i wróć tutaj.
+
+# Map052 (Sychar (Samaria)) — Samaritan
+@78fae1e9
+Nie mam męża.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@b051cc30
+Dobrze powiedziałaś, że nie masz męża. Miałaś bowiem pięciu mężów, a ten, z którym teraz jesteś, nie jest twoim mężem. Powiedziałaś prawdę.
+
+# Map052 (Sychar (Samaria)) — Samaritan
+@26c1ede7
+Panie, widzę, że jesteś prorokiem. Nasi ojcowie oddawali cześć Bogu na tej górze, a wy, Żydzi, mówicie, że miejsce, gdzie należy Go czcić, jest w Jerozolimie.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@c2e95b37
+Wierz Mi, kobieto, nadchodzi godzina, kiedy ani na tej górze, ani w Jerozolimie nie będziecie czcić Ojca. || Wy czcicie to, czego nie znacie; my czcimy to, co znamy, bo zbawienie pochodzi od Żydów. || Ale nadchodzi godzina, i już jest, kiedy prawdziwi czciciele będą oddawać cześć Ojcu w duchu i prawdzie, bo takich czcicieli szuka Ojciec. || Bóg jest duchem, a ci, którzy Go czczą, muszą czcić Go w duchu i prawdzie.
+
+# Map052 (Sychar (Samaria))
+@f3559831
+Wiem, że przyjdzie Mesjasz. Kiedy przyjdzie, wszystko nam wyjaśni.

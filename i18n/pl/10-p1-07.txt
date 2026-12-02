@@ -1,0 +1,479 @@
+# Common events — \C[6]Teacher
+@9dde16c8
+\C[6]Nie udało ci się... ale Jezus nigdy nie zawodzi.
+
+# Common events — \C[6]Teacher
+@d96ce696
+\C[6]Udało ci się! Dzięki twoim modlitwom i egzorcyzmom złe duchy uciekły. Teraz możesz wrócić do Mistrza.
+
+# Common events
+@7115da02
+Trzęsienie ziemi! Schowaj się!
+
+# Common events
+@676d0d34
+Zaraz się skończy.
+
+# Common events
+@e663da25
+Już po wszystkim...
+
+# Common events
+@cb5c22e9
+Pospiesz się!
+
+# Common events
+@f6ea273a
+Nie udało ci się... ale Jezus nigdy nie zawodzi. Musisz jeszcze poćwiczyć.
+
+# Map001 — John the Baptist
+@22192ad5
+Nawróćcie się do Boga, wyznajcie grzechy i przyjmijcie chrzest...
+
+# Map001
+@10740f36
+Oto Baranek Boży, który gładzi grzech świata! || To jest Ten, o którym powiedziałem: „Po mnie przyjdzie Mąż, który mnie przewyższył, bo był wcześniej ode mnie”. || Ja Go nie znałem, ale przyszedłem chrzcić wodą po to, aby On został objawiony Izraelowi.
+
+# Map001
+@0240c5ec
+To ja potrzebuję chrztu od Ciebie, a Ty przychodzisz do mnie?
+
+# Map001 — Jesus
+@adf6a5ca
+Pozwól teraz, bo godzi się nam w ten sposób wypełnić wszystko, co sprawiedliwe.
+
+# Map001
+@ccf6ef3f
+Na pewno chcesz, żebym Cię ochrzcił?
+
+# Map001 — God the Father
+@0cd91d53
+To jest mój Syn umiłowany, w którym mam upodobanie!
+
+# Map001
+@0baafaf1
+Ujrzałem Ducha, który zstępował z nieba jak gołębica i spoczął na Nim. || Ja Go nie znałem, ale Ten, który mnie posłał, abym chrzcił wodą, powiedział do mnie: || „Ten, nad którym ujrzysz Ducha zstępującego i spoczywającego na Nim, jest Tym, który chrzci Duchem Świętym”. || Ja to ujrzałem i daję świadectwo, że On jest Synem Bożym.
+
+# Map001 — \C[6]Teacher
+@f98a588f
+\C[6]Zaraz potem Duch wyprowadził Jezusa \C[18]na pustynię (koło Jerycha). \C[6]Przebywał tam czterdzieści dni, kuszony przez szatana. || \C[6]Żył wśród dzikich zwierząt, a aniołowie Mu usługiwali.
+
+# Map001 — Priest of Jerusalem
+@c71f447d
+Kim jesteś?
+
+# Map001 — John the Baptist
+@83fde78a
+Ja nie jestem Mesjaszem.
+
+# Map001
+@da0f93f8
+Kim więc jesteś? Czy jesteś Eliaszem?
+
+# Map001
+@b6fd3c76
+Nie jestem.
+
+# Map001
+@1844d0ac
+Czy jesteś prorokiem?
+
+# Map001 — John the Baptist
+@b8b9f136
+Nie.
+
+# Map001
+@8b21b200
+Kim jesteś? Musimy dać odpowiedź tym, którzy nas wysłali. Co mówisz sam o sobie?
+
+# Map001
+@e8ae07b5
+Jak napisano w księdze mów proroka Izajasza: „Głos wołającego na pustyni: «Przygotujcie drogę Panu, prostujcie dla Niego ścieżki! || Każda dolina niech będzie wypełniona, każda góra i pagórek zrównane. Drogi kręte niech się staną prostymi, a wyboiste – gładkimi. || I wszyscy ludzie ujrzą zbawienie Boże»”.
+
+# Map001
+@f36e9a7b
+Czemu więc chrzcisz, skoro nie jesteś ani Mesjaszem, ani Eliaszem, ani prorokiem?
+
+# Map001
+@77ec2feb
+Ja was chrzczę wodą, ale przyjdzie mocniejszy ode mnie, któremu nie jestem godzien rozwiązać rzemyka u sandałów. || On was będzie chrzcił Duchem Świętym i ogniem.
+
+# Map001 — \C[6]Teacher
+@f66a5ce9
+\C[6]Jan nosił odzienie z sierści wielbłądziej i skórzany pas wokół bioder. Jego pokarmem była szarańcza i miód leśny.
+
+# Map001
+@3a7f7766
+\C[6]Ciągnęli do niego ludzie z Jerozolimy, z całej Judei i z całej okolicy nad Jordanem. Wyznawali swoje grzechy, a on chrzcił ich w rzece Jordan.
+
+# Map001
+@d074f05b
+\C[6]Gdy Jan zobaczył, że wielu faryzeuszów i saduceuszów przychodzi do chrztu, powiedział do nich:
+
+# Map001
+@38147b89
+Plemię żmijowe, kto wam pokazał, jak uciec przed nadchodzącym gniewem? Wydajcie więc owoc godny nawrócenia. || I nie myślcie, że możecie mówić sobie: „Abrahama mamy za ojca”. Bo mówię wam, że Bóg z tych kamieni może wzbudzić dzieci Abrahamowi.
+
+# Map001
+@9c715a8f
+\C[6]Jezus, rozpoczynając swoją działalność, miał około trzydziestu lat. || \C[6]Uważano Go za syna Józefa, syna Helego, syna Mattata, syna Lewiego, syna Melchiego, syna Jannaja, syna Józefa, || \C[6]syna Matatiasza, syna Amosa, syna Nahuma, syna Chesliego, syna Naggaja...
+
+# Map002 (Jericho Desert (Desierto de Jericó))
+@95297ded
+Jeśli jesteś Synem Bożym, powiedz, żeby te kamienie stały się chlebem.
+
+# Map002
+@f73b2a5e
+{Uległeś|Uległaś} pokusie! (Jezus nigdy nie uległ żadnej pokusie). Teraz walcz z moimi demonami! Potem znowu poszukaj mnie w tych górach.
+
+# Map002
+@505ffb2c
+\C[6]Uważaj. Z demonami walczy się modlitwą i wiarą!
+
+# Map002 — Jesus
+@e7273f9c
+Napisane jest: „Nie samym chlebem żyje człowiek, lecz każdym słowem, które pochodzi z ust Bożych”.
+
+# Map002
+@240f18c6
+Do licha! Sprytny jest... Zmierz się z moimi demonami! Potem znowu poszukaj mnie w tych górach.
+
+# Map002
+@8a4050b7
+\C[6]Uważaj. Z demonami walczy się modlitwą i wiarą! \C[18]Wypędź wszystkie demony. Cel: nie ulec pokusie.
+
+# Map002
+@83c12aa9
+\C[6]Wtedy Duch wyprowadził Jezusa na pustynię, aby był kuszony przez diabła. A gdy przepościł czterdzieści dni i czterdzieści nocy, odczuł głód.
+
+# Map002
+@66b9027e
+\C[6]Wtedy przystąpił do Niego kusiciel.
+
+# Map002
+@746c3aba
+\I[128]Nic ci się nie stało: masz ochronę!
+
+# Map002
+@4a7b1e0d
+\C[6]Lepiej kup sobie świecznik! Strasznie tu...
+
+# Map002 — Devil
+@5d72917c
+Jeśli jesteś Synem Bożym, rzuć się w dół. Jest bowiem napisane: || „Aniołom swoim rozkaże o tobie, a oni będą cię nosić na rękach, abyś nie uraził swej nogi o kamień”.
+
+# Map002
+@a37021c6
+{Uległeś|Uległaś} pokusie! Teraz się z nią zmierz! Potem przyjdź do jaskini na ostatnią pokusę.
+
+# Map002 — Jesus
+@a1dbd17b
+Ale napisane jest także: „Nie będziesz wystawiał na próbę Pana, Boga swego”.
+
+# Map002
+@dd991d4f
+Do licha! Sprytny jest... Zmierz się z moimi demonami. Potem przyjdź do jaskini na ostatnią pokusę.
+
+# Map002
+@79024c1f
+\C[18]Druga pokusa została uruchomiona. Znajdź ją, ale uważaj...
+
+# Map002
+@a2e95625
+\C[18]Trzecia pokusa została uruchomiona. Znajdź ją, ale uważaj...
+
+# Map002
+@8a04773c
+Nie uciekaj: wypędź demony. Jesteś {silniejszy|silniejsza}!
+
+# Map002
+@f791302b
+\I[314] {Znalazłeś|Znalazłaś} 35 denarów!
+
+# Map003
+@e7206885
+Dam Ci to wszystko, jeśli upadniesz i oddasz mi pokłon.
+
+# Map003
+@724eca67
+{Uległeś|Uległaś} pokusie! Teraz walcz z moją armią!
+
+# Map003 — Jesus
+@e145c291
+Idź precz, szatanie! Jest bowiem napisane: „Panu, Bogu swemu, będziesz oddawał pokłon i tylko Jemu służyć będziesz”.
+
+# Map003
+@0909ef29
+Ty utrapieńcze... Teraz walcz z moją armią!
+
+# Map003 — \C[6]Teacher
+@fc7281f6
+\C[18]Potem Jezus znów wyruszył w drogę, na północ od Jerycha.
+
+# Map004 — Jesus
+@947b53af
+Szymonie, chodź, pójdź za Mną, a uczynię cię rybakiem ludzi.
+
+# Map004 — Simon
+@ffd97702
+Już idę!
+
+# Map004 — Jesus
+@5498ad38
+Andrzeju, ty też chodź.
+
+# Map004 — Andrew
+@8210a480
+Jak chcesz, Nauczycielu.
+
+# Map004 — \C[6]Teacher
+@461af06e
+\C[6]Natychmiast zostawili sieci i poszli za Nim. Idąc dalej, ujrzał dwóch innych braci, Jakuba, syna Zebedeusza, i jego brata Jana.
+
+# Map004
+@85ac69a9
+\C[6]Byli w łodzi z ojcem Zebedeuszem i naprawiali sieci. || \C[6]Jezus ich powołał, a oni natychmiast zostawili łódź i ojca i poszli za Nim.
+
+# Map004 — Jesus
+@e2be7645
+Janie, chodź, pójdź za Mną, a uczynię cię rybakiem ludzi.
+
+# Map004 — John
+@f58abdfe
+Tak, Nauczycielu!
+
+# Map004 — Jesus
+@decdd7b1
+Ty też, Jakubie.
+
+# Map004 — \C[6]Teacher
+@e8f61240
+\C[6]Następnego dnia Jezus postanowił udać się do Galilei.
+
+# Map004 — \C[6]Teacher
+@b73d7c33
+\C[6]Gdy Jezus przechodził obok Jeziora Galilejskiego, ujrzał dwóch braci, Szymona, zwanego Piotrem, i jego brata Andrzeja. || \C[6]Zarzucali sieć w jezioro, byli bowiem rybakami.
+
+# Map004
+@ca370dbb
+x5:\I[295] Drewno
+
+# Map004
+@62876a3f
+x0:\I[5]Do rąbania drewna potrzebujesz siekiery
+
+# Map004
+@9c32474a
+x10:\I[260] Ryby
+
+# Map004
+@ab73ad7f
+x0:\I[5]Do łowienia ryb potrzebujesz sieci
+
+# Map005 (Nain) — Jesus
+@cbf14b40
+Nie płacz.
+
+# Map005 (Nain)
+@88e104aa
+Jak śmiesz mówić jej, żeby nie płakała...?
+
+# Map005 (Nain) — Jesus
+@98107105
+Młodzieńcze, tobie mówię, wstań!
+
+# Map005 (Nain)
+@3174ab78
+\C[6]Wszystkich ogarnął lęk i wielbili Boga.
+
+# Map005 (Nain)
+@303bf638
+Wielki prorok powstał wśród nas!
+
+# Map005 (Nain)
+@2e5ea878
+Bóg nawiedził swój lud!
+
+# Map005 (Nain)
+@5548d8e5
+\C[6]I wieść o Jezusie rozeszła się po całej Judei i po całej okolicy.
+
+# Map005 (Nain)
+@764c437c
+\C[6]Gdy zbliżył się do bramy miasta, właśnie wynoszono umarłego, jedynego syna matki, która była wdową. || \C[6]Towarzyszył jej spory tłum z miasta. Na jej widok Pan zlitował się nad nią i rzekł do niej:
+
+# Map005 (Nain)
+@2b76ba50
+\C[6]Gdy ci ludzie przyszli do Jezusa, powiedzieli:
+
+# Map005 (Nain)
+@d0dbfac6
+Jan Chrzciciel przysłał nas do Ciebie z pytaniem: „Czy Ty jesteś Tym, który ma przyjść, czy mamy czekać na innego?”.
+
+# Map005 (Nain)
+@81fa7855
+\C[6]W tym właśnie czasie Jezus uzdrowił wielu z chorób, dolegliwości i złych duchów, a wielu niewidomym przywrócił wzrok.
+
+# Map005 (Nain)
+@37a40d4d
+\C[6]Uzdrów jak najwięcej chorych. Tak przekonasz uczniów Jana, że Jezus jest Mesjaszem. || \C[6]Ale się pospiesz: jeśli szybko ich nie przekonasz, odejdą.
+
+# Map005 (Nain) — Evil
+@23414c65
+Jezu, nic nie możesz mi zrobić. \C[18]Przyjdź po mnie, jeśli się odważysz.
+
+# Map005 (Nain)
+@35c6371d
+x3:\I[278] Warzywa
+
+# Map005 (Nain)
+@84a9d1be
+x0:\I[5]Do zbierania warzyw potrzebujesz sierpa.
+
+# Map005 (Nain)
+@56d93124
+x5:\I[275] Mleko
+
+# Map005 (Nain)
+@1cbc2dc7
+x0:\I[5]Do zdobycia mleka potrzebujesz dojarki
+
+# Map006 (Synagogue) — \C[6]Teacher
+@58ad2b97
+\C[6]Odpowiedział wysłannikom Jana:
+
+# Map006 — Jesus
+@f7282e07
+Idźcie i oznajmijcie Janowi to, co widzieliście i słyszeliście: || niewidomi wzrok odzyskują, chromi chodzą, trędowaci zostają oczyszczeni, głusi słyszą, umarli zmartwychwstają, a ubogim głosi się Dobrą Nowinę.
+
+# Map006 — \C[6]Teacher
+@bdde9202
+\C[6]Gdy wysłannicy Jana odeszli, Jezus zaczął mówić do tłumów o Janie:
+
+# Map006 — Jesus
+@e5013e8d
+Co wyszliście oglądać na pustyni? Trzcinę kołyszącą się na wietrze? Co więc wyszliście zobaczyć? Człowieka w wytwornych szatach?
+
+# Map006 — Jesus
+@671ceec4
+Oto ci, którzy noszą wspaniałe szaty i żyją w zbytku, są na dworach królewskich. Co więc wyszliście zobaczyć? Proroka? || Tak, mówię wam, nawet więcej niż proroka.
+
+# Map006 — Jesus
+@66c47b79
+To jest ten, o którym napisano: „Oto Ja posyłam mojego wysłańca przed Tobą, który przygotuje Ci drogę”. || Mówię wam, między narodzonymi z niewiast nie ma większego od Jana, a jednak najmniejszy w królestwie Bożym jest większy niż on.
+
+# Map006 — Jesus
+@49ffb166
+Wszyscy ludzie, którzy tego słuchali, nawet celnicy, uznali sprawiedliwość Boga, bo przyjęli chrzest Janowy.
+
+# Map006 — Jesus
+@64f8b3d8
+Lecz faryzeusze i znawcy Prawa udaremnili zamiar Boży względem siebie, bo nie przyjęli chrztu od Jana.
+
+# Map006
+@e729404d
+\C[6]Potem \C[18]Jezus przyszedł do Nazaretu, gdzie się wychował.
+
+# Map007 — Jesus
+@8b6d9a07
+Weź Mnie za rękę i wstań.
+
+# Map007 — Simon's mother-in-law
+@f1472188
+Cud! Jestem zdrowa!
+
+# Map007 — \C[6]Teacher
+@2a0e0d81
+\C[6]Wieczorem, gdy słońce zaszło, przynoszono do Jezusa wszystkich chorych i opętanych, || \C[6]a całe miasto zebrało się u drzwi.
+
+# Map007
+@a133b091
+\C[6]I Jezus uzdrowił wielu dotkniętych różnymi chorobami i wypędził wiele złych duchów. \C[18]Wyjdź z domu i uzdrów jak najwięcej chorych i opętanych.
+
+# Map007 — \C[6]Teacher
+@8b7199d6
+\C[6]Teściowa Szymona leżała w gorączce, a zaraz powiedziano Jezusowi o niej.
+
+# Map007 — \C[6]Teacher
+@95ac90da
+\C[6]Właśnie wtedy przynieśli Mu paralityka leżącego na noszach. Jezus, widząc ich wiarę, rzekł do paralityka:
+
+# Map007 — Jesus
+@c6e24b36
+Ufaj, synu! Odpuszczone są twoje grzechy.
+
+# Map007
+@adc797b5
+\C[6]Na to niektórzy z uczonych w Piśmie pomyśleli sobie:
+
+# Map007 — Teacher of the Law
+@8cb1fbd2
+(On bluźni!)
+
+# Map007
+@4f7bc109
+\C[6]Lecz Jezus znał ich myśli i rzekł:
+
+# Map007 — Jesus
+@875faaed
+Dlaczego złe myśli nosicie w sercach? Cóż bowiem jest łatwiej powiedzieć: „Odpuszczone są twoje grzechy”, czy powiedzieć: „Wstań i chodź”?
+
+# Map007 — Jesus
+@d216a3e7
+Lecz abyście wiedzieli, że Syn Człowieczy ma na ziemi władzę odpuszczania grzechów...
+
+# Map007 — Jesus
+@323e0195
+Wstań, weź swoje nosze i idź do domu.
+
+# Map007
+@5d9549d1
+\C[6]A on wstał i poszedł do domu. Tłumy, widząc to, zdjęte lękiem wielbiły Boga, który dał ludziom taką władzę.
+
+# Map007 — \C[6]Teacher
+@f9d056ff
+\C[6]Odchodząc stamtąd, Jezus ujrzał człowieka imieniem Mateusz, siedzącego w komorze celnej. \C[18](Na brzegu jeziora, w Kafarnaum).
+
+# Map007 — John
+@6f6ccdb8
+Wyjaśnij nam przypowieść o chwaście na polu.
+
+# Map007 — Jesus
+@5abe8cff
+Tym, który sieje dobre nasienie, jest Syn Człowieczy. Polem jest świat, a dobrym nasieniem są synowie królestwa. || Chwastem są synowie Złego, a nieprzyjacielem, który go sieje, jest diabeł. || Żniwem jest koniec świata, a żeńcami są aniołowie.
+
+# Map007 — Jesus
+@104e856a
+Jak więc zbiera się chwast i spala w ogniu, tak będzie przy końcu świata. || Syn Człowieczy pośle swoich aniołów, a oni zbiorą z Jego królestwa wszystko, co prowadzi do grzechu, i tych, którzy dopuszczają się nieprawości.
+
+# Map007 — Jesus
+@45181435
+I wrzucą ich w piec rozpalony; tam będzie płacz i zgrzytanie zębów. || Wtedy sprawiedliwi jaśnieć będą jak słońce w królestwie swego Ojca. Kto ma uszy, niechaj słucha!
+
+# Map007 — Simon
+@c81b4130
+(Dalej niewiele rozumiem...)
+
+# Map007
+@79aca20c
+A ty, czy teraz już rozumiesz? Kto odpowie dobrze, wygrywa nagrodę.
+
+# Map007 — \C[6]Teacher
+@1388072b
+\C[6]Oto twoja nagroda: brawa!
+
+# Map007
+@8d6ea1d2
+\C[6]Niestety, nie. Nie martw się... stopniowo zrozumiesz.
+
+# Map007 — Nathanael
+@33a5844c
+Chcemy jeszcze jedną przypowieść, uwielbiam je!
+
+# Map007 — Jesus
+@b68a63a5
+Oto przypowieść o ukrytym skarbie:
+
+# Map007 — Jesus
+@b2c82f82
+Dalej, królestwo niebieskie podobne jest do kupca, który szukał pięknych pereł. || Gdy znalazł jedną bardzo cenną perłę, poszedł, sprzedał wszystko, co miał, i kupił ją.

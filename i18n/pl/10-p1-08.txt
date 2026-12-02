@@ -1,0 +1,479 @@
+# Map007 — Jesus
+@79997683
+Dalej, królestwo niebieskie podobne jest do sieci zarzuconej w jezioro, która zagarnęła ryby wszelkiego rodzaju. || Gdy była pełna, wyciągnięto ją na brzeg. Potem usiedli, dobre ryby zebrali w naczynia, a złe wyrzucili. || Tak będzie przy końcu świata: wyjdą aniołowie i oddzielą złych od sprawiedliwych...
+
+# Map007 — Jesus
+@3cbe0605
+...i wrzucą ich w piec rozpalony; tam będzie płacz i zgrzytanie zębów.
+
+# Map007 — Jesus
+@cea40c2a
+Czy zrozumieliście to wszystko?
+
+# Map007 — Simon
+@c53c562d
+Tak.
+
+# Map007 — Jesus
+@ff0d328b
+Dlatego każdy uczony w Piśmie, który stał się uczniem królestwa niebieskiego, podobny jest do gospodarza, który ze swego skarbca wydobywa rzeczy nowe i stare.
+
+# Map007 — \C[6]Teacher
+@f915d7b9
+\C[6]Gdy Jezus dokończył tych przypowieści, odszedł stamtąd i powiedział:
+
+# Map007 — Jesus
+@80eaa079
+Przeprawmy się na drugi brzeg jeziora.
+
+# Map007
+@d47812fe
+\C[6]Zwyczaj nakazuje oczyścić się przed wejściem.
+
+# Map007
+@5786022e
+x0:\I[7]Nic nie daje, ale jest pyszne.
+
+# Map007 — Jesus
+@f7d09d6d
+Jak ci się zdaje, Szymonie? Od kogo królowie ziemscy pobierają cła i podatki: od swoich synów czy od obcych?
+
+# Map007 — Peter
+@745794d2
+Od obcych.
+
+# Map007 — Jesus
+@b7e7e917
+A zatem synowie są wolni. Żebyśmy jednak nie dali im powodu do zgorszenia, idź nad jezioro i zarzuć wędkę.
+
+# Map007 — Jesus
+@0a116b90
+Weź pierwszą rybę, którą złowisz \C[18]w tej wiosce, \C[0]a gdy otworzysz jej pyszczek, znajdziesz monetę czterodrachmową. Rozumiesz? \C[18]To czerwona ryba.
+
+# Map007 — Jesus
+@7e61006a
+Weź ją i daj im za Mnie i za siebie. Potem wróć tutaj.
+
+# Map007 — Peter
+@79710624
+Zrobione, Mistrzu.
+
+# Map007 — Jesus
+@54138b72
+Dziękuję, Piotrze.
+
+# Map007
+@ecf06483
+\I[260] {Znalazłeś|Znalazłaś} sieć!
+
+# Map008 (Inn (Posada))
+@5e829df4
+Nocleg kosztuje 35 denarów. Chcesz zostać?
+
+# Map008 (Inn (Posada))
+@031ed66a
+Nie masz dość pieniędzy.
+
+# Map008 (Inn (Posada))
+@79341ef4
+\C[6]Uczniowie Jana donieśli mu (Janowi Chrzcicielowi) o tym wszystkim. Wtedy Jan przywołał dwóch spośród swoich uczniów i wysłał ich do Pana.
+
+# Map009 (Synagogue) — \C[6]Teacher
+@5e8b2066
+\C[6]Gdy powstał, aby czytać, podano Mu księgę proroka Izajasza.
+
+# Map009
+@39fb74d2
+\C[6]...Rozwinąwszy ją, znalazł miejsce, gdzie było napisane:
+
+# Map009 — Jesus
+@e41242b6
+Duch Pana jest nade Mną, bo Mnie namaścił, abym głosił ubogim dobrą nowinę. || Posłał Mnie, abym ogłaszał więźniom wolność, a niewidomym odzyskanie wzroku,
+
+# Map009
+@23606584
+abym uciśnionych wypuszczał na wolność i ogłaszał rok łaski Pana.
+
+# Map009
+@53008199
+\C[6]Potem zwinął księgę, oddał słudze i usiadł.
+
+# Map009
+@2b1d645d
+\C[6]Oczy wszystkich w synagodze były w Nim utkwione, a On zaczął mówić:
+
+# Map009
+@546b0ba8
+Dziś spełniły się te słowa Pisma, które słyszeliście.
+
+# Map009
+@e009ecac
+\C[6]Wszyscy dobrze o Nim mówili i podziwiali pełne łaski słowa, które wychodziły z Jego ust.
+
+# Map009
+@a4243a1f
+Czy to nie jest syn Józefa?
+
+# Map009
+@e68ecfd2
+Na pewno powiecie Mi to przysłowie: „Lekarzu, ulecz samego siebie! || Dokonaj i tu, w swojej ojczyźnie, tego, o czym słyszeliśmy, że się stało w Kafarnaum”.
+
+# Map009
+@714fbd81
+Zaprawdę, mówię wam: żaden prorok nie jest mile widziany w swojej ojczyźnie.
+
+# Map009
+@dd978f04
+\C[6]Słysząc to, wszyscy w synagodze wpadli w gniew. || \C[6]Porwali się z miejsc, wyrzucili Go z miasta i wyprowadzili aż na stok góry, na której zbudowano ich miasto, aby Go strącić w przepaść.
+
+# Map009
+@1a8001ee
+\C[6]Ale Jezus przeszedł przez środek tłumu i poszedł swoją drogą.
+
+# Map009 — \C[6]Teacher
+@f98d3567
+\C[6]W dzień szabatu, według swego zwyczaju, wszedł do synagogi i powstał, aby czytać.
+
+# Map010 — \C[6]Teacher
+@a06effd7
+\C[6]Potem Jezus obchodził okoliczne wsie i nauczał ludzi.
+
+# Map010
+@83923baa
+\C[6]Przywołał do siebie Dwunastu i zaczął ich wysyłać po dwóch. Dał im władzę nad duchami nieczystymi. || \C[6]Wysłał ich z takimi wskazaniami:
+
+# Map010 — Jesus
+@0c57b508
+Nie idźcie do pogan i nie wstępujcie do żadnego miasta samarytańskiego. Idźcie raczej do owiec, które poginęły z domu Izraela. || Idźcie i głoście: „Bliskie już jest królestwo niebieskie”. Uzdrawiajcie chorych, wskrzeszajcie umarłych, oczyszczajcie trędowatych, wypędzajcie złe duchy.
+
+# Map010 — Jesus
+@68d275f7
+Darmo otrzymaliście, darmo dawajcie.
+
+# Map010 — \C[6]Teacher
+@6b88b79f
+\C[6]Idź z Tadeuszem i Judaszem i wypełnij pierwszą część wskazań Jezusa. \C[18]Wybierz jedną z 6 dróg na południe.
+
+# Map010 — Jesus
+@e735b434
+Oto Ja was posyłam jak owce między wilki. Bądźcie więc roztropni jak węże, a nieskazitelni jak gołębie.
+
+# Map010 — \C[6]Teacher
+@2d6ef44a
+\C[6]Idź z Jakubem, synem Alfeusza, i z Mateuszem i wypełnij drugą część wskazań Jezusa. \C[18]Wybierz inną z 6 dróg na południe.
+
+# Map010 — Jesus
+@cf07cb95
+Ach!
+
+# Map010 — Jesus
+@3d8b0095
+Nie bierzcie na drogę nic oprócz laski: ani chleba, ani torby, ani pieniędzy w trzosie. Idźcie obuci w sandały, ale nie wkładajcie dwóch sukien.
+
+# Map010 — Jesus
+@d1e7bed9
+Gdy wejdziecie do jakiegoś domu, zostańcie tam, aż stamtąd odejdziecie.
+
+# Map010 — Jesus
+@17a2e156
+Jeśli w jakimś miejscu was nie przyjmą i nie będą was słuchać, wychodząc stamtąd, strząśnijcie proch z nóg na świadectwo dla nich.
+
+# Map010 — Jesus
+@ef079709
+Nie bójcie się tych, którzy zabijają ciało, lecz duszy zabić nie mogą. Bójcie się raczej Tego, który duszę i ciało może zatracić w piekle.
+
+# Map010 — Jesus
+@1e0b9e1f
+Nie bójcie się ich więc. Nie ma bowiem nic zakrytego, co nie wyjdzie na jaw, ani nic ukrytego, co nie stanie się znane. || Co mówię wam w ciemności, powtarzajcie na świetle; a co słyszycie na ucho, rozgłaszajcie na dachach.
+
+# Map010
+@1aad3ab4
+\C[6]Idź z braćmi Janem i Jakubem i wypełnij trzecią część wskazań Jezusa. \C[18]Wybierz inną z 6 dróg na południe.
+
+# Map010 — Jesus
+@c37c1cea
+Do każdego więc, który się przyzna do Mnie przed ludźmi, przyznam się i Ja przed moim Ojcem, który jest w niebie. || Lecz kto się Mnie zaprze przed ludźmi, tego zaprę się i Ja przed moim Ojcem, który jest w niebie.
+
+# Map010
+@a22961d0
+\C[6]Idź z Filipem i Natanaelem i wypełnij czwartą część wskazań Jezusa. \C[18]Wybierz inną z 6 dróg na południe.
+
+# Map010 — Jesus
+@42d6ffe2
+Kto was przyjmuje, Mnie przyjmuje, a kto Mnie przyjmuje, przyjmuje Tego, który Mnie posłał. || Kto przyjmuje proroka, dlatego że jest prorokiem, nagrodę proroka otrzyma.
+
+# Map010 — Jesus
+@13b1c227
+A kto przyjmuje sprawiedliwego, dlatego że jest sprawiedliwy, nagrodę sprawiedliwego otrzyma.
+
+# Map010 — Jesus
+@f5dc178f
+Kto poda kubek zimnej wody do picia jednemu z tych najmniejszych, dlatego że jest moim uczniem, zaprawdę, mówię wam, nie straci swojej nagrody.
+
+# Map010
+@51cca216
+\C[6]Gdy Jezus skończył dawać wskazania dwunastu swoim uczniom, odszedł stamtąd, aby nauczać i głosić w ich miastach.
+
+# Map010 — \C[6]Teacher
+@2627c73c
+\C[6]Usłyszał o tym król Herod, gdyż imię Jezusa stało się głośne.
+
+# Map010
+@8e61710f
+\C[6]Mówiono: „Jan Chrzciciel powstał z martwych i dlatego moce cudotwórcze działają w nim”. || \C[6]Inni mówili: „To jest Eliasz”, a jeszcze inni: „To prorok, jak jeden z dawnych proroków”. || \C[6]Herod zaś, słysząc to, mówił: „To Jan, którego ściąć kazałem, powstał z martwych!”.
+
+# Map010
+@8a791150
+\C[6]Sam Herod kazał bowiem pojmać Jana, związać go i wtrącić do więzienia z powodu Herodiady, żony swego brata Filipa, którą poślubił. || \C[6]Jan bowiem mówił Herodowi: „Nie wolno ci mieć żony twego brata!”.
+
+# Map010
+@aba881ba
+\I[110] {Znalazłeś|Znalazłaś} młotek!
+
+# Map011 (Inn (Posada))
+@76e55d20
+\I[314] {Znalazłeś|Znalazłaś} 43 denary!
+
+# Map012 (ISRAEL)
+@d0c1ff70
+Panie, czy tylko nieliczni będą zbawieni?
+
+# Map012 (ISRAEL) — Jesus
+@489fbc8d
+Starajcie się ze wszystkich sił wejść przez wąskie drzwi. Bo wielu, mówię wam, będzie próbowało wejść, ale nie zdoła.
+
+# Map012 (ISRAEL) — Joan Sabé
+@41377752
+Cześć! Nazywam się Joan Sabé i jestem twórcą Bible Games Project. Miło mi cię poznać i bardzo dziękuję, że grasz w moją pierwszą chrześcijańską grę.
+
+# Map012 (ISRAEL) — Joan Sabé
+@7087ba6a
+Masz jakieś pytania?
+
+# Map012 (ISRAEL) — Joan Sabé
+@d4502e6d
+Chcę pomóc ludziom poznać, jak bardzo Bóg nas kocha. Bóg żyje i nas kocha! Dlatego tworzę chrześcijańskie gry: żeby ludzie poznali Jezusa. || Mam nadzieję, że ta gra pomoże ludziom czytać Ewangelię. Wiem, że jest tu dużo tekstu, ale... nie uważasz, że warto choć raz w życiu przeczytać Ewangelię?
+
+# Map012 (ISRAEL) — Joan Sabé
+@9220e8aa
+Możesz mi pomóc na kilka sposobów. Oto niektóre z nich:
+
+# Map012 (ISRAEL) — Joan Sabé
+@ea63134e
+Powiedz razem ze mną: „Jezu, prosimy, żeby to nie była zwykła gra, ale żeby przybliżała nas do Ciebie. Pomóż nam Cię poznać, kochać i iść za Tobą. Prosimy o to w Twoje imię. Amen”.
+
+# Map012 (ISRAEL) — Joan Sabé
+@9ba8988c
+Chcesz teraz zacząć mnie obserwować?
+
+# Map012 (ISRAEL) — Joan Sabé
+@91bb2666
+Świetnie!
+
+# Map012 (ISRAEL) — Joan Sabé
+@ed250db5
+Podaj mi swój e-mail, a dam ci znać, kiedy zrobię nowe gry. Obiecuję, że nie będę wysyłał spamu. Możesz się zapisać na www.biblegamesproject.com. || Chcesz to zrobić teraz?
+
+# Map012 (ISRAEL) — Joan Sabé
+@ab23a776
+Musisz otworzyć swoją pocztę. Mój adres to biblegamesproject@gmail.com.
+
+# Map012 (ISRAEL) — Joan Sabé
+@318fe50e
+Wydałem na tę grę ponad 800 dolarów i ponad 600 godzin pracy. Pieniądze pozwalają mi kupować lepsze zasoby (muzykę, postacie, programy, pomoc...). || Już zacząłem pracę nad kolejną grą. Nie przegap jej! || Każda pomoc się liczy i z góry dziękuję. Możesz wesprzeć projekt przez dwie platformy (na obu wybierzesz jednorazową albo comiesięczną wpłatę):
+
+# Map012 (ISRAEL) — Joan Sabé
+@b4888f21
+Chcesz wiedzieć, kto sprawił, że ta gra powstała? || Przede wszystkim dziękuję Bogu za to, że tak bardzo mnie kocha. Bez Niego nic bym nie zdziałał, a nic z tego, co zrobiłem, nie miałoby sensu. || Po drugie, dziękuję żonie i dzieciom za wsparcie i za cały czas, który mi dali na pracę nad grą (szacuję, że spędziłem nad nią ponad 600 godzin). || Dziękuję mojemu uczniowi M.O., który podsunął mi pomysł chrześcijańskiej gry na lekcji religii. Bardzo ci dziękuję. || Dziękuję dalszej rodzinie, przyjaciołom i uczniom. Wszyscy uczynili mnie tym, kim dziś jestem, i bez nich nic nie byłoby takie samo. || Dziękuję osobom, które wsparły mnie finansowo: Yorse, Diamond Kelley i Harknessgal. Dziękuję, że uwierzyliście we mnie i w ten projekt. Pomogliście mi marzyć. || Na koniec chcę podziękować tym, dzięki którym powstał ten przekład Biblii:
+
+# Map012 (ISRAEL)
+@623c22ee
+Cytaty biblijne zostały oparte na Berean Standard Bible (BSB), którą jej tłumacze przekazali do domeny publicznej. Więcej na BereanBible.com.
+
+# Map012 (ISRAEL)
+@aac730b9
+Do naprawy mostu potrzebujesz 50 sztuk drewna.
+
+# Map012 (ISRAEL)
+@2690ffa8
+Do naprawy potrzebujesz 50 sztuk drewna i młotka. Najlepsze młotki sprzedają w Betanii.
+
+# Map012 (ISRAEL) — Jesus
+@d80a2a16
+Za kogo uważają Mnie ludzie?
+
+# Map012 (ISRAEL) — Nathanael
+@029ce2a1
+Jedni za Jana Chrzciciela, inni za Eliasza, a jeszcze inni za jednego z proroków.
+
+# Map012 (ISRAEL) — Jesus
+@0a71ca09
+A wy, za kogo Mnie uważacie?
+
+# Map012 (ISRAEL) — Peter
+@32380511
+Ty jesteś Mesjasz.
+
+# Map012 (ISRAEL)
+@8a99cd52
+\C[6]Wtedy Jezus surowo im przykazał, żeby nikomu o Nim nie mówili.
+
+# Map012 (ISRAEL)
+@3b6e14e1
+\I[314] {Znalazłeś|Znalazłaś} 11 denarów!
+
+# Map012 (ISRAEL)
+@22914813
+\C[6]Lepiej kup sobie świecznik. Chodzenie po ciemku jest niebezpieczne.
+
+# Map012 (ISRAEL) — Mary
+@5b16bde6
+Józefie, pomóż mi, razem odsuniemy ten kamień.
+
+# Map012 (ISRAEL)
+@b8ced8e5
+Chcę przyjąć chrzest... gdzie jest Jezus?
+
+# Map012 (ISRAEL) — Jesus
+@47608e07
+Wypłyń na głębię i zarzućcie sieci na połów.
+
+# Map012 (ISRAEL) — Simon
+@296f164d
+Mistrzu, całą noc pracowaliśmy i nic nie złowiliśmy. Ale na Twoje słowo zarzucę sieci.
+
+# Map012 (ISRAEL)
+@6dbea993
+Jeśli chcesz łowić w Morzu Czerwonym, mogę ci pożyczyć moją łódź rybacką. Ale najpierw musisz mieć patent sternika z miasta Genezaret.
+
+# Map012 (ISRAEL)
+@a8ff2bc8
+Jeśli chcesz, mogę ci wynająć moją łódź rybacką. To tylko 3 denary.
+
+# Map012 (ISRAEL)
+@5ae63469
+Port jest pełny. Nie wpłyniemy łodzią.
+
+# Map012 (ISRAEL) — Jesus
+@ab0e12ea
+Chodźcie ze Mną na osobność, w samotne miejsce, i trochę odpocznijcie.
+
+# Map012 (ISRAEL)
+@995ead42
+\C[6]Tak wielu bowiem przychodziło i odchodziło, że nawet na posiłek nie mieli czasu. Odpłynęli więc łodzią na miejsce pustynne, osobno.
+
+# Map012 (ISRAEL) — \C[6]Teacher
+@13102905
+\C[6]Dobra robota. Teraz idź do Kafarnaum, na wschód od miasteczka.
+
+# Map012 (ISRAEL) — \C[6]Teacher
+@68d0715b
+\C[6]Przyprowadzono Mu głuchoniemego i proszono Go, żeby położył na niego rękę.
+
+# Map012 (ISRAEL)
+@a6e42e67
+\C[6]Potem było święto żydowskie i Jezus udał się do Jerozolimy. || \C[6]W Jerozolimie, przy Bramie Owczej, jest sadzawka z pięcioma krytymi krużgankami, po hebrajsku zwana Betesda.
+
+# Map012 (ISRAEL) — Peter
+@ff00ba73
+Wyjdź stąd i idź do Judei, aby i Twoi uczniowie zobaczyli dzieła, których dokonujesz.
+
+# Map012 (ISRAEL) — John
+@afcb9ad7
+Nikt bowiem nie działa w ukryciu, jeśli chce być znany. Skoro takie rzeczy czynisz, pokaż się światu.
+
+# Map012 (ISRAEL) — \C[6]Teacher
+@5394fb71
+\C[6]Nawet bowiem Jego bracia nie wierzyli w Niego.
+
+# Map012 (ISRAEL) — Jesus
+@b1a11578
+Dla was zawsze jest odpowiednia pora, ale mój czas jeszcze nie nadszedł. Was świat nie może nienawidzić, ale Mnie nienawidzi, bo świadczę o nim, że jego czyny są złe.
+
+# Map012 (ISRAEL) — Jesus
+@2d9edcf8
+Wy idźcie na święto. Ja nie idę na to święto, bo mój czas jeszcze się nie wypełnił.
+
+# Map012 (ISRAEL)
+@98118c25
+\C[6]Powiedziawszy to, Jezus pozostał w Galilei. Ale gdy Jego bracia udali się na święto, wtedy i On poszedł – nie jawnie, lecz potajemnie.
+
+# Map012 (ISRAEL) — \C[6]Teacher
+@3aa3156a
+\C[6]Nazajutrz, gdy wyszli z Betanii, Jezus poczuł głód.
+
+# Map012 (ISRAEL)
+@7ed92f98
+\C[6]Widząc z daleka drzewo figowe pokryte liśćmi, podszedł zobaczyć, czy nie znajdzie na nim owoców. || \C[6]Lecz gdy do niego podszedł, nie znalazł nic prócz liści, bo nie był to czas na figi. Wtedy rzekł do drzewa:
+
+# Map012 (ISRAEL) — Jesus
+@b2dbd943
+Niech nikt już nigdy nie je z ciebie owocu.
+
+# Map012 (ISRAEL)
+@d8f69483
+\C[6]Gdy zbliżali się do Jerozolimy, do Betfage i Betanii przy Górze Oliwnej, Jezus posłał dwóch spośród swoich uczniów i rzekł do nich:
+
+# Map012 (ISRAEL) — Jesus
+@fe83809f
+Idźcie do wsi, która jest przed wami (\C[18]Betfage\C[0]), a zaraz przy wejściu do niej || znajdziecie uwiązanego oślego źrebaka, na którym jeszcze nikt nie siedział. Odwiążcie go i przyprowadźcie.
+
+# Map012 (ISRAEL) — Jesus
+@9d5f34c6
+A gdyby was ktoś pytał: „Czemu to robicie?”, powiedzcie: „Pan go potrzebuje i zaraz go tu odeśle”.
+
+# Map012 (ISRAEL) — \C[6]Teacher
+@c39a2c2f
+\C[6]Przyprowadzili więc źrebię do Jezusa, zarzucili na nie swe płaszcze, a On wsiadł na nie.
+
+# Map012 (ISRAEL)
+@a1677cef
+\C[6]Wielu słało swe płaszcze na drodze, a inni gałązki ścięte na polach.
+
+# Map012 (ISRAEL)
+@aecabb57
+Hosanna! Błogosławiony, który przychodzi w imię Pańskie! Błogosławione królestwo ojca naszego Dawida, które przychodzi! Hosanna na wysokościach!
+
+# Map012 (ISRAEL) — \C[6]Teacher
+@11a5cb8c
+\C[6]Rano, przechodząc obok, ujrzeli drzewo figowe uschnięte od korzeni. Piotr przypomniał sobie i rzekł:
+
+# Map012 (ISRAEL) — Peter
+@401da110
+Rabbi, patrz, drzewo figowe, które przekląłeś, uschło.
+
+# Map012 (ISRAEL) — Jesus
+@c7b7178c
+Miejcie wiarę w Boga! Zaprawdę, mówię wam: kto powie tej górze: „Podnieś się i rzuć w morze”, || a nie zwątpi w sercu, lecz uwierzy, że się stanie to, co mówi, to mu się stanie.
+
+# Map012 (ISRAEL) — Jesus
+@7c1c81f9
+Dlatego mówię wam: wszystko, o co w modlitwie prosicie, wierzcie, że otrzymaliście, a będzie wam dane.
+
+# Map012 (ISRAEL) — Jesus
+@e4c8eba0
+A kiedy stajecie do modlitwy, przebaczcie, jeśli macie coś przeciw komuś, aby także Ojciec wasz, który jest w niebie, przebaczył wam wasze przewinienia.
+
+# Map012 (ISRAEL)
+@d6d5bf88
+\C[6]Przejdź przez jaskinię, potem wejdź do synagogi i uzdrów chorą kobietę.
+
+# Map013 — \C[6]Teacher
+@b095a615
+\C[6]Między trzecią a szóstą nad ranem Jezus przyszedł do nich, krocząc po jeziorze.
+
+# Map013
+@f5e3a0f1
+\C[6]Uczniowie, zobaczywszy Go kroczącego po jeziorze, zlękli się:
+
+# Map013 — James
+@02296b7f
+To zjawa!
+
+# Map013 — Jesus
+@0748d055
+Odwagi! To Ja jestem, nie bójcie się!
+
+# Map013 — \C[6]Teacher
+@6b07c068
+\C[6]A gdy wsiedli do łodzi, wiatr się uciszył. Ci zaś, którzy byli w łodzi, oddali Mu pokłon.

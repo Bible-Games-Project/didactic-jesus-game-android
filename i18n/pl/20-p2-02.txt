@@ -1,0 +1,359 @@
+@6bdd7043
+\C[3]ZACZNIJ OD SESJI 3:
+
+@79bb198d
+\C[6]Jeśli zaczniesz grę od sesji 3, twoja ocena początkowa wyniesie 10 punktów. Jeśli wolisz zachować swoją ocenę, wróć i kontynuuj zapisaną grę.
+
+@6daa5e70
+\C[3]ZACZNIJ OD SESJI 1:
+
+@574755b7
+\C[6]Cześć, jestem Bóg. Chcesz zacząć od początku?
+
+@d5b717e4
+\C[6]To od której sesji chcesz zacząć?
+
+@0af1cf63
+\C[3]ZACZNIJ OD SESJI 4:
+
+@86dba066
+\C[6]Jeśli zaczniesz grę od sesji 4, twoja ocena początkowa wyniesie 10 punktów. Jeśli wolisz zachować swoją ocenę, wróć i kontynuuj zapisaną grę.
+
+@e42fef40
+\C[3]ZACZNIJ OD SESJI 5:
+
+@bc868231
+\C[6]Jeśli zaczniesz grę od sesji 5, twoja ocena początkowa wyniesie 10 punktów. Jeśli wolisz zachować swoją ocenę, wróć i kontynuuj zapisaną grę.
+
+@449bb480
+\C[3]ZACZNIJ OD SESJI 6:
+
+@003c9589
+\C[6]Jeśli zaczniesz grę od sesji 6, twoja ocena początkowa wyniesie 10 punktów. Jeśli wolisz zachować swoją ocenę, wróć i kontynuuj zapisaną grę.
+
+@64b40ccc
+\C[3]ZACZNIJ OD SESJI 7:
+
+@7dba0bc0
+\C[6]Jeśli zaczniesz grę od sesji 7, twoja ocena początkowa wyniesie 10 punktów. Jeśli wolisz zachować swoją ocenę, wróć i kontynuuj zapisaną grę.
+
+@cf236ca3
+Wy jesteście światłem świata. Nie może się ukryć miasto położone na górze. || Nie zapala się też lampy i nie stawia pod korcem, ale na świeczniku, i świeci wszystkim, którzy są w domu.
+
+@50691920
+Tak niech świeci wasze światło przed ludźmi, żeby widzieli wasze dobre czyny i chwalili waszego Ojca, który jest w niebie.
+
+@3920e5b0
+Wy jesteście solą ziemi.
+
+@689678f0
+Ale jeśli sól straci smak, czym ją na nowo osolić? Na nic się już nie przyda, tylko na wyrzucenie i podeptanie przez ludzi.
+
+@866624cf
+\C[18]Nie daj się podeptać, bo stracisz smak. Ten świat potrzebuje dobrych chrześcijan.
+
+@6eb17a75
+\C[6]{Zostałeś|Zostałaś} {podeptany|podeptana}. Chyba nie {zrozumiałeś|zrozumiałaś} tego o soli. Jezusowi chodziło o to, żebyśmy nie dawali się sprowadzić na złą drogę złym ludziom.
+
+@46c2d7c5
+Bo mówię wam: jeśli wasza sprawiedliwość nie będzie większa niż sprawiedliwość uczonych w Piśmie i faryzeuszy, nigdy nie wejdziecie do królestwa niebieskiego.
+
+@bfbc3b54
+Słyszeliście, że powiedziano przodkom: „Nie zabijaj”, a „kto zabije, podlega sądowi”. || A ja wam mówię: każdy, kto gniewa się na swojego brata, podlega sądowi. || A kto powie swojemu bratu: „Nicponiu”, podlega Sanhedrynowi. A kto powie: „Głupcze!”, podlega ogniowi piekła.
+
+@884f0afb
+Jeśli więc przynosisz swój dar do ołtarza i tam przypomnisz sobie, że twój brat ma coś przeciwko tobie, zostaw tam swój dar przed ołtarzem. || Najpierw idź i pojednaj się ze swoim bratem, a potem przyjdź i złóż swój dar.
+
+@3d28e20d
+Pamiętaj, abyś dzień święty święcił.
+
+@f2060ad2
+\C[11]\N[23]\C[6], czy myślisz, że to następne przykazanie?
+
+@193400e0
+\C[6]To zła odpowiedź... Tracisz 10 denarów.
+
+@b5e67fed
+\C[6]Bardzo dobrze! Szukaj dalej właściwego.
+
+@bd5470de
+\C[6]Bardzo dobrze! Teraz zbierz zwoje.
+
+@8e88595b
+\C[6]To zła odpowiedź. Tracisz 10 denarów. Ale skoro już ci powiedziałam odpowiedź, i tak zbierz zwoje.
+
+@4b487497
+Nie będziesz brał imienia Pana Boga twego nadaremno.
+
+@3373d510
+Nie będziesz miał bogów cudzych przede mną.
+
+@b3d1779c
+\C[11]\N[23]\C[6], czy myślisz, że to pierwsze przykazanie?
+
+@4e258add
+\C[6]Bardzo dobrze! Teraz zbierz zwoje i zanieś je do skrzyni.
+
+@d8a2893b
+Czcij ojca swego i matkę swoją.
+
+@aa46c81b
+Nie zabijaj.
+
+@f2767861
+Nie cudzołóż.
+
+@2ba4ac1e
+Nie kradnij.
+
+@8369ccdb
+Nie mów fałszywego świadectwa przeciw bliźniemu swemu.
+
+@5880fec0
+Nie pożądaj żony bliźniego swego.
+
+@284aa42c
+Ani żadnej rzeczy, która jego jest.
+
+@e9a772a2
+\C[6]Nieaktywne, pospiesz się.
+
+@9d953f9c
+Nie myślcie, że przyszedłem znieść Prawo albo Proroków. Nie przyszedłem znieść, ale wypełnić. || Bo zaprawdę mówię wam: dopóki niebo i ziemia nie przeminą, ani jedna jota, ani jedna kreska nie zniknie z Prawa, aż wszystko się stanie.
+
+@b35da496
+Kto więc złamie jedno z tych najmniejszych przykazań i będzie uczył tak innych, będzie nazwany najmniejszym w królestwie niebieskim.
+
+@968096ff
+A kto je wypełnia i uczy ich, będzie nazwany wielkim w królestwie niebieskim.
+
+@4b4752de
+\C[6]Chcę być nazwana wielką w królestwie niebieskim. Dlatego uczę was 10 przykazań.
+
+@50f368e8
+\C[6]Zacznij od pierwszego. \C[18]Za każdy błąd stracisz 10 denarów.
+
+@e60309cd
+Bracie... przebacz mi.
+
+@aa69b9e7
+Nie martw się... wiesz, że wszyscy popełniamy błędy. Przebaczam ci.
+
+@49c699c8
+Na pewno?!
+
+@d9db0fa6
+Pogódź się szybko ze swoim przeciwnikiem, póki jesteś z nim jeszcze w drodze do sądu. || Inaczej przeciwnik wyda cię sędziemu, a sędzia strażnikowi, i wtrącą cię do więzienia. || Zaprawdę mówię ci: nie wyjdziesz stamtąd, dopóki nie oddasz ostatniego grosza.
+
+@34cc2a69
+Słyszeliście, że powiedziano: „Nie cudzołóż”. || A ja wam mówię: każdy, kto patrzy na kobietę, żeby jej pożądać, już popełnił z nią cudzołóstwo w swoim sercu.
+
+@0072951b
+Jeśli twoje prawe oko prowadzi cię do grzechu, wyłup je i odrzuć od siebie. Lepiej dla ciebie stracić jedną część ciała, niż żeby całe twoje ciało zostało wrzucone do piekła.
+
+@9fec2502
+I jeśli twoja prawa ręka prowadzi cię do grzechu, odetnij ją i odrzuć od siebie. Lepiej dla ciebie stracić jedną część ciała, niż żeby całe twoje ciało poszło do piekła.
+
+@2499384f
+\C[6]Patrzenie na ludzi z pożądaniem jest grzechem, czy to w internecie, czy na ulicy. Oto wyzwanie:
+
+@a131ad64
+Powiedziano też: „Kto oddala swoją żonę, niech jej da list rozwodowy”. || A ja wam mówię: każdy, kto oddala swoją żonę, poza przypadkiem nierządu, naraża ją na cudzołóstwo.
+
+@4d55bd92
+Brzydzę się tobą. Chcę się rozstać.
+
+@2b65e7b1
+Czy ktoś chce się ze mną ożenić?
+
+@b7281773
+A kto poślubia oddaloną, popełnia cudzołóstwo.
+
+@6d2c9388
+\C[6]{Spojrzałeś|Spojrzałaś} na kobietę z pożądaniem. {Zgrzeszyłeś|Zgrzeszyłaś}... to nie jest droga Pana.
+
+@3cf5d9a0
+Wyjdziesz za mnie?
+
+@8522a957
+{Popełniłeś|Popełniłaś} cudzołóstwo. Jezus mówi, że kto poślubia oddaloną, popełnia cudzołóstwo. Zapłać 20 denarów za to, że nie {zrozumiałeś|zrozumiałaś} słowa Bożego.
+
+@36a39f30
+\C[6]Gratulacje! {Zrozumiałeś|Zrozumiałaś}, jakiego wysiłku wymaga miłość.
+
+@fd525558
+Uważajcie, żebyście nie spełniali swoich dobrych uczynków przed ludźmi po to, żeby was widzieli. Inaczej nie otrzymacie nagrody od waszego Ojca, który jest w niebie.
+
+@fc272e08
+Kiedy więc dajesz jałmużnę, nie trąb przed sobą, jak robią obłudnicy w synagogach i na ulicach...
+
+@756b3c70
+...żeby ich chwalili ludzie.
+
+@eba6bd9f
+Patrzcie, jaki jestem dobry! Dam pieniądze tej potrzebującej kobiecie.
+
+@36586797
+Ale kiedy ty dajesz jałmużnę, niech twoja lewa ręka nie wie, co robi prawa, aby twoja jałmużna pozostała w ukryciu. || A twój Ojciec, który widzi w ukryciu, odpłaci ci.
+
+@9340e1d8
+Słyszeliście, że powiedziano: „Będziesz miłował swego bliźniego”, a „nienawidził swego nieprzyjaciela”. || A ja wam mówię: miłujcie waszych nieprzyjaciół i módlcie się za tych, którzy was prześladują, abyście byli synami waszego Ojca, który jest w niebie. || On sprawia, że jego słońce wschodzi nad złymi i nad dobrymi, i zsyła deszcz na sprawiedliwych i niesprawiedliwych. || Jeśli kochacie tych, którzy was kochają, jaką macie nagrodę? Czy celnicy nie robią tego samego? || A jeśli pozdrawiacie tylko swoich braci, cóż szczególnego robicie? Czy poganie nie robią tego samego?
+
+@3c49c541
+Bądźcie więc doskonali, jak doskonały jest wasz Ojciec niebieski.
+
+@5783ed97
+Przebaczcie mi, bracia... Jezus pomógł mi zrozumieć, że przemoc nie jest rozwiązaniem.
+
+@fd70899d
+\C[18]Nadchodzą wrogowie, żeby cię skrzywdzić... Jak myślisz, jak {powinieneś|powinnaś} zareagować?
+
+@c655cb56
+Jeśli ktoś chce się z tobą sądzić i wziąć twoją tunikę, oddaj mu i płaszcz; || a jeśli ktoś cię zmusza, żebyś szedł z nim jedną milę, idź z nim dwie.
+
+@30a24ca5
+Daj temu, kto cię prosi, i nie odwracaj się od tego, kto chce od ciebie pożyczyć.
+
+@7e92f852
+Jezus chce, żebyśmy byli doskonali i dobrze czynili tym, którzy nas krzywdzą... Nie wiem, czy dam radę.
+
+@95d1988c
+Słyszeliście, że powiedziano: „Oko za oko i ząb za ząb”.
+
+@45e4a119
+A ja wam mówię: nie stawiajcie oporu złemu. Jeśli ktoś uderzy cię w prawy policzek, nadstaw mu i drugi.
+
+@8fab2737
+Chyba nie robię tego, czego chce Jezus. Prawda jest taka, że za każdym razem, gdy kogoś krzywdzę, tracę pokój w sercu...
+
+@f7597d98
+Dasz mi kawałek chleba?
+
+@59884277
+Hmm... no dobrze.
+
+@13e773d2
+W czym mogę ci pomóc?
+
+@6007496c
+\C[6]Nie udało ci się osiągnąć celu.
+
+@878d697f
+A kiedy się modlicie, nie bądźcie jak obłudnicy. Oni lubią modlić się, stojąc w synagogach i na rogach ulic, żeby ich ludzie widzieli.
+
+@39856f6f
+Zaprawdę mówię wam: już otrzymali swoją nagrodę.
+
+@b9c8fd3b
+Ale ty, kiedy się modlisz, wejdź do swojej izdebki, zamknij drzwi i módl się do swojego Ojca, który jest w ukryciu. A twój Ojciec, który widzi w ukryciu, odpłaci ci.
+
+@10bdf56c
+A kiedy się modlicie, nie gadajcie wiele jak poganie, bo oni myślą, że zostaną wysłuchani dzięki swojemu wielomówstwu.
+
+@85f3d389
+Nie bądźcie do nich podobni, bo wasz Ojciec wie, czego potrzebujecie, zanim go poprosicie.
+
+@87a690b1
+Gromadźcie sobie raczej skarby w niebie, gdzie ani mól, ani rdza nie niszczą i gdzie złodzieje nie włamują się i nie kradną. || Bo gdzie jest twój skarb, tam będzie i twoje serce.
+
+@49605b1f
+\C[18]Zbierz bogactwa ziemi i zanieś je do nieba.
+
+@af2f57ef
+\C[18]Otwórz skrzynię raz za każdą zebraną skrzynię.
+
+@3bb2a6bb
+Światłem ciała jest oko. Jeśli twoje oczy są zdrowe, całe twoje ciało będzie pełne światła. || Ale jeśli twoje oczy są chore, całe twoje ciało będzie w ciemności. Jeśli więc światło, które jest w tobie, jest ciemnością, jakże wielka to ciemność!
+
+@c7838c92
+Nikt nie może służyć dwóm panom: albo jednego będzie nienawidził, a drugiego kochał, albo z jednym będzie trzymał, a drugim wzgardzi. || Nie możecie służyć Bogu i pieniądzom.
+
+@5e5ee22b
+\C[6]Nie ulegaj pokusie pieniędzy. Jeśli diabeł cię dotknie, przegrywasz.
+
+@46428a4f
+Jestem drogą szczęścia i miłości. Dobrze {wybrałeś|wybrałaś}. Teraz przejdź do następnej lekcji mojego Syna.
+
+@75c2f399
+Strzeż się pokusy pieniędzy.
+
+@a6ff6b32
+{Uległeś|Uległaś} pokusie pieniędzy. Przegrywasz.
+
+@b6869026
+Dlatego mówię wam: nie martwcie się o swoje życie, co będziecie jeść albo pić, ani o swoje ciało, w co będziecie się ubierać. || Czy życie nie jest czymś więcej niż pokarm, a ciało czymś więcej niż ubranie?
+
+@dd5b54cd
+Przypatrzcie się ptakom w powietrzu: nie sieją ani nie żną, ani nie zbierają do spichlerzy, a wasz Ojciec niebieski je karmi.
+
+@4a80e583
+\C[18]Zbieraj owoce, które Bóg Ojciec daje ptakom na pokarm. Ale uważaj, żeby nie zjadły cię sowy.
+
+@c624369c
+Nie sądźcie, abyście nie byli sądzeni. Bo jakim sądem sądzicie, takim was osądzą, i jaką miarą mierzycie, taką wam odmierzą. || Dlaczego widzisz drzazgę w oku swojego brata, a belki we własnym oku nie dostrzegasz?
+
+@ae5f2a53
+Jak możesz mówić swojemu bratu: „Pozwól, że wyjmę ci drzazgę z oka”, kiedy w twoim oku jest belka? Obłudniku!
+
+@468afe98
+Wyjmij najpierw belkę ze swojego oka, a wtedy przejrzysz, żeby wyjąć drzazgę z oka swojego brata.
+
+@34f4a38a
+Siostro, widziałaś tę drzazgę w swoim oku? Pozwól, że ci ją wyjmę.
+
+@fb647d94
+Czemu mi przeszkadzasz, skoro nie widzisz belki we własnym oku?
+
+@7b6edceb
+Obłudniku! Wyjmij najpierw belkę ze swojego oka, a wtedy przejrzysz, żeby wyjąć drzazgę z oka swojego brata.
+
+@b30b4386
+Nie dawajcie psom tego, co święte, i nie rzucajcie swoich pereł przed świnie, bo mogą je podeptać nogami, a potem odwrócić się i was poszarpać.
+
+@cbb51e0b
+Mamo, mogę prosić kawałek chleba?
+
+@7319647c
+Jasne, synku.
+
+@badf71fb
+Proście, a będzie wam dane; szukajcie, a znajdziecie; kołaczcie, a otworzą wam. Bo każdy, kto prosi, otrzymuje.
+
+@4dc7a33d
+Cześć, mamo!
+
+@3758537e
+Mamo, mógłbym zjeść trochę owoców morza?
+
+@6881b259
+x1:\I[260]{Dostałeś|Dostałaś} półmisek owoców morza.
+
+@6099787d
+Wszystko więc, co chcielibyście, żeby ludzie wam czynili, i wy im czyńcie. Bo na tym polega Prawo i Prorocy.
+
+@816d788f
+Strzeżcie się fałszywych proroków. Przychodzą do was w owczej skórze, a wewnątrz są drapieżnymi wilkami.
+
+@df3e2486
+Po ich owocach ich poznacie. Czy zbiera się winogrona z cierni albo figi z ostu? || Tak każde dobre drzewo wydaje dobre owoce, a złe drzewo wydaje złe owoce.
+
+@b7a4e771
+Dobre drzewo nie może wydać złych owoców ani złe drzewo nie może wydać dobrych owoców.
+
+@ac741e46
+\C[18]Zbieraj dobre owoce z dobrych drzew. Ale strzeż się fałszywych proroków. Tak naprawdę to wilki.
+
+@62361d8d
+\C[18]Stań w kolejce.
+
+@98dfb52a
+Następny.
+
+@4a72b17c
+Panie, Panie, czy nie prorokowaliśmy w twoim imieniu i w twoim imieniu nie wyrzucaliśmy demonów, i nie czyniliśmy wielu cudów?
+
+@90c81c1f
+Nigdy was nie znałem; odejdźcie ode mnie wy, którzy czynicie bezprawie!
+
+@909f8309
+Każdy więc, kto słucha tych moich słów i wypełnia je, jest podobny do człowieka mądrego, który zbudował swój dom na skale.

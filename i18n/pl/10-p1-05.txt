@@ -1,0 +1,359 @@
+@db:Melchior (Melchor)
+Melchior
+
+@db:Gaspar
+Kacper
+
+@db:Balthazar (Baltasar)
+Baltazar
+
+@db:Philip (Felipe)
+Filip
+
+@db:Nathanael (Natanael)
+Natanael
+
+@db:Bartholomew (Bartolomé)
+Bartłomiej
+
+@db:Bird (Ave)
+Ptak
+
+@db:Thief (Ladrón)
+Złodziej
+
+@db:Sheep (Oveja)
+Owca
+
+@db:Farmer (Granjero)
+Rolnik
+
+@db:Teacher (Maestra)
+Nauczycielka
+
+@db:Student
+Uczeń
+
+@db:Salt (Sal)
+Sól
+
+@db:Thomas (Tomás)
+Tomasz
+
+@db:James son of Alphaeus (Santiago hijo de Alfeo)
+Jakub, syn Alfeusza
+
+@db:Thaddeus (Tadeo)
+Tadeusz
+
+@db:Simon the Canaanite (Simón el Cananeo)
+Szymon Kananejczyk
+
+@db:Judas Iscariot (Judas Iscariote)
+Judasz Iskariota
+
+@db:Light (Luz)
+Światło
+
+@db:Car (Coche)
+Samochód
+
+@db:Sister (Hermana)
+Siostra
+
+@db:Glorious Jesus (Jesús Glorioso)
+Jezus w chwale
+
+@db:Herod Antipas (Herodes Antipas)
+Herod Antypas
+
+@db:The tetrarch (El Tetrarca)
+Tetrarcha
+
+@db:Donkey (Burro)
+Osioł
+
+@db:Ball (Pelota)
+Piłka
+
+@db:Alex
+Alex
+
+@db:Kate
+Kate
+
+@db:Adam
+Adam
+
+@db:Mary Magdalene (María Magdalena)
+Maria Magdalena
+
+@db:King (Rey)
+Król
+
+@db:Joan (Juana)
+Joanna
+
+@db:Cuza's wife
+Żona Chuzy
+
+@db:Cuza, her husband, is Herod's steward\n(Cuza, su marido, es el administrador de Herodes)
+Jej mąż Chuza jest rządcą Heroda
+
+@db:Suzanne (Susana)
+Zuzanna
+
+@db:Soldier (Soldado)
+Żołnierz
+
+@db:Horse soldier (Soldado a cavallo)
+Jeździec
+
+@db:Simon of Cyrene (Simón de Cirene)
+Szymon z Cyreny
+
+@db:Cross (Cruz)
+Krzyż
+
+@db:Anne
+Anna
+
+@db:Wise Man (Reyes Magos)
+Mędrzec
+
+@db:Player (Jugador)
+Gracz
+
+@db:Son of God (Hijo de Dios)
+Syn Boży
+
+@db:Family of Jesus (Família de Jesús)
+Rodzina Jezusa
+
+@db:Apostle (Apóstol)
+Apostoł
+
+@db:Heavenly (Celestial)
+Niebiański
+
+@db:Storyteller (Narrador)
+Narrator
+
+@db:Random
+Losowy
+
+@db:Students (Alumnos)
+Uczniowie
+
+@db:Coke (Coca-cola)
+Cola
+
+@db:This has no effect\n(No tiene ningún efecto)
+To nic nie daje
+
+@db:Chicken (Pollo)
+Kurczak
+
+@db:Bread (Pan)
+Chleb
+
+@db:Treasure / Tesoro
+Skarb
+
+@db:Wood (Madera)
+Drewno
+
+@db:This is used to repair bridges\n(Se utiliza para reparar puentes)
+Służy do naprawy mostów
+
+@db:Cat food (Comida para gato)
+Karma dla kota
+
+@db:Seafood / Marisco
+Owoce morza
+
+@db:Heaven Shards (Fragmento del Cielo)
+Okruch Nieba
+
+@db:If you collect 10 Heaven Shards, you'll get a hefty prize.\n(Si consigues 10 fragmentos del Cielo, tendrás un suculento premio)
+Jeśli zbierzesz 10 Okruchów Nieba,\ndostaniesz wspaniałą nagrodę.
+
+@db:Death Note
+Death Note
+
+@db:There is written evidence of the crime\n(Hay escritas pruebas del delito)
+Są tu zapisane dowody przestępstwa
+
+@db:Chandelier (Candelabro)
+Świecznik
+
+@db:This is necessary to see in the dark\n(Esto es necesario para ver en la oscuridad)
+Potrzebny, by widzieć w ciemności
+
+@db:Map of Israel (Mapa de Israel)
+Mapa Izraela
+
+@db:Map of Israel at the time of Jesus\n(Mapa de Israel en tiempos de Jesús)
+Mapa Izraela w czasach Jezusa
+
+@db:Boat Driving License (Carné de conducir bote)
+Patent sternika łodzi
+
+@db:This is necessary for boat fishing\n(Necesario para pescar con bote)
+Potrzebny do łowienia ryb z łodzi
+
+@db:Fish (Pescado)
+Ryba
+
+@db:It can be exchanged for money\n(Se puede cambiar por dinero)
+Można to wymienić na pieniądze
+
+@db:Fruit (Fruta)
+Owoce
+
+@db:Vegetables (Hortalizas)
+Warzywa
+
+@db:Milk (Leche)
+Mleko
+
+@db:Botella de agua
+Butelka wody
+
+@db:Wine bottle (Botella de vino)
+Butelka wina
+
+@db:Dove (Pichón)
+Gołąb
+
+@db:(Animal used for sacrifice and offerings to God)\nAnimal utilizado para el sacrificio y las ofrendas a Dios
+Zwierzę składane Bogu w ofierze
+
+@db:Pigeon (Tórtola)
+Synogarlica
+
+@db:Cerdo
+Świnia
+
+@db:Oveja
+Owca
+
+@db:Egypt Prison Key (Llave Prisión Egipto)
+Klucz do więzienia w Egipcie
+
+@db:This is used to open the prison cells\n(Esto sirve para abrir las celdas de la prisión)
+Służy do otwierania cel więziennych
+
+@db:Drachm (Dracma)
+Drachma
+
+@db:Currency. Every year, each person had to pay a didrachma (= 2 drachmas) for the Temple.\n(Moneda. Cada año, cada persona tenía que pagar un didracma (= 2 dracmas) para el Templo.)
+Moneta. Co roku każdy musiał zapłacić\ndidrachmę (= 2 drachmy) na Świątynię.
+
+@db:Sickle (Hoz)
+Sierp
+
+@db:This is necessary to collect vegetables\n(Esto es necesario para recoger las hortalizas)
+Potrzebny do zbierania warzyw
+
+@db:Breast pump (Saca leches)
+Dojarka
+
+@db:This is used to get milk from animals\n(Esto se utiliza para sacar la leche de los animales)
+Służy do dojenia zwierząt
+
+@db:Net (Red)
+Sieć
+
+@db:This is for catching fish\n(Sirve para pescar peces)
+Służy do łowienia ryb
+
+@db:Ax (Hacha)
+Siekiera
+
+@db:It is used to cut wood\n(Sirve para cortar madera)
+Służy do rąbania drewna
+
+@db:Hammer (Martillo)
+Młotek
+
+@db:It is used to repair things: bridges, houses...\n(Sirve para reparar cosas: puentes, casas...
+Służy do naprawiania: mostów, domów...
+
+@db:Belt (Cinturón)
+Pas
+
+@db:Good for preventing robberies from thieves\n(Bueno para evitar robos de ladrones)
+Chroni przed złodziejami
+
+@db:Holy water (Agua bendita)
+Woda święcona
+
+@db:Repellent against spirits\n(Repelente contra espíritus)
+Odstrasza złe duchy
+
+@db:Shoes (Zapatos)
+Buty
+
+@db:Perfect for not pricking your feet\n(Perfecto para no pinchar tus pies)
+Żeby nie pokłuć sobie stóp
+
+@db:Wolf Breastplate (Coraza de lobos)
+Pancerz na wilki
+
+@db:Good for repelling wolf attacks\n(Bueno para repelar ataques de lobos)
+Chroni przed atakami wilków
+
+@db:Shield (Escudo)
+Tarcza
+
+@db:Good against snakes\n(Bueno contra serpientes)
+Chroni przed wężami
+
+@db:Face mask (Mascarilla)
+Maseczka
+
+@db:Repellent against leprosy: the Covid of the time\n(Repelente contra la lepra: el Covid de la época)
+Chroni przed trądem, ówczesnym covidem
+
+@db:Lobo
+Wilk
+
+@db:Posesión
+Opętanie
+
+@db:Leví
+Lewi
+
+@db:Fariseo
+Faryzeusz
+
+@db:Fiera desierto
+Dzikie zwierzę pustyni
+
+@db:Niña ocupa casa María
+Dziewczynka w domu Maryi
+
+@db:Maestro de la ley
+Uczony w Piśmie
+
+@db:Demonio
+Demon
+
+@db:Judío 1
+Żyd 1
+
+@db:Judío 2
+Żyd 2
+
+@db:Judía 1
+Żydówka 1
+
+@db:Judía 2
+Żydówka 2
+
+@db:Level (Nivel)
+Poziom
+
+@db:Lv.
+Poz.

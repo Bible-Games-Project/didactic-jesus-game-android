@@ -1,0 +1,479 @@
+# Map035 — Zechariah
+@7cfe719a
+Maryjo, idź do pokoju gościnnego i odpocznij; jest już bardzo późno. Dobrze?
+
+# Map035 — \C[6]Teacher
+@6a6dc88d
+\C[6]Maryja została u Elżbiety około trzech miesięcy, a potem wróciła do domu. || \C[6]Gdy nadszedł dla Elżbiety czas porodu, urodziła syna.
+
+# Map035
+@d1cb98c9
+\C[6]Jej sąsiedzi i krewni usłyszeli, że Pan okazał jej wielkie miłosierdzie, i cieszyli się razem z nią. || \C[6]Ósmego dnia przyszli obrzezać dziecko i chcieli nadać mu imię po ojcu, Zachariasz.
+
+# Map035 — Mary
+@0eee8b1f
+Idę zobaczyć obrzezanie. Pewnie są w domu jakiegoś przyjaciela tutaj, w Hebronie.
+
+# Map035
+@da3ef00b
+Ta lalka jest trochę straszna...
+
+# Map036 — Neighbor
+@e3e8d6b5
+Powinien nosić imię po ojcu, Zachariasz.
+
+# Map036 — Elizabeth
+@4cc18433
+Nie! Będzie miał na imię Jan.
+
+# Map036
+@da67ae51
+Ależ nikt z twoich krewnych nie nosi tego imienia! Zachariaszu, co ty na to?
+
+# Map036
+@8a8af04c
+A, prawda, nie możesz mówić... Napisz to.
+
+# Map036 — Elizabeth
+@c91ea164
+Napisał: „Jan jest jego imię”.
+
+# Map036
+@ccdfbdaa
+\C[6]Natychmiast otworzyły się usta Zachariasza i rozwiązał się jego język, i zaczął mówić, wielbiąc Boga.
+
+# Map036 — Zechariah
+@099d359a
+Mogę mówić!
+
+# Map036
+@2c57ab62
+\C[6]Wtedy Zachariasz, ojciec Jana, został napełniony Duchem Świętym i prorokował:
+
+# Map036
+@00687258
+Błogosławiony Pan, Bóg Izraela, bo nawiedził swój lud i przyniósł mu odkupienie. || Wzbudził nam potężnego Zbawcę w domu swego sługi Dawida, jak zapowiedział przez usta swoich świętych proroków od dawnych czasów, || wybawienie od naszych wrogów i z ręki wszystkich, którzy nas nienawidzą, by okazać miłosierdzie naszym ojcom i pamiętać o swoim świętym przymierzu, || o przysiędze złożonej naszemu ojcu Abrahamowi, że wyrwie nas z rąk wrogów, abyśmy bez lęku Mu służyli || w świętości i sprawiedliwości przed Nim przez wszystkie dni naszego życia. A ty, dziecię, zostaniesz nazwane prorokiem Najwyższego; || pójdziesz bowiem przed Panem, aby przygotować Mu drogę i dać Jego ludowi poznanie zbawienia przez odpuszczenie grzechów, || dzięki serdecznemu miłosierdziu naszego Boga, przez które nawiedzi nas z wysoka Wschodzące Słońce, || by zajaśnieć tym, którzy żyją w ciemności i w cieniu śmierci, i skierować nasze kroki na drogę pokoju.
+
+# Map036 — \C[6]Teacher
+@e1eefc1c
+\C[6]Maryja została u Elżbiety około trzech miesięcy, a potem wróciła do domu, do Nazaretu.
+
+# Map037 — \C[6]Teacher
+@f1024474
+\C[6]Gdy Józef to rozważał, we śnie ukazał mu się anioł Pański i powiedział:
+
+# Map037 — Angel Gabriel
+@04d92544
+Józefie, synu Dawida, nie bój się przyjąć do siebie Maryi, swojej żony, bo to, co się w Niej poczęło, pochodzi od Ducha Świętego.
+
+# Map037
+@642e647a
+Urodzi Syna, a ty nadasz Mu imię Jezus, bo On zbawi swój lud od jego grzechów.
+
+# Map037
+@d6ac5e94
+\C[6]Wszystko to się stało, aby wypełniło się to, co Pan powiedział przez proroka: || \C[6]„Oto dziewica pocznie i urodzi Syna, i nazwą Go Emmanuel”
+
+# Map037
+@6b74daad
+\C[6](to znaczy: „Bóg z nami”).
+
+# Map037
+@34c30156
+\C[6]Kiedy Józef się obudził, zrobił tak, jak mu polecił anioł Pański, i przyjął do siebie Maryję jako żonę. Nie zbliżał się jednak do Niej, dopóki nie urodziła Syna. || \C[6]I nadał Mu imię Jezus.
+
+# Map037 — \C[6]Teacher
+@40f3bd92
+\C[6]W tamtych dniach cezar August wydał dekret, by przeprowadzić spis ludności w całym cesarstwie. || \C[6]Był to pierwszy spis, przeprowadzony, gdy Kwiryniusz był namiestnikiem Syrii.
+
+# Map037
+@ff07cd9d
+\C[6]Wszyscy szli więc zapisać się, każdy do swojego miasta. || \C[6]Także Józef wyruszył z Nazaretu w Galilei do Judei, do miasta Dawida, zwanego Betlejem, bo pochodził z domu i rodu Dawida. || \C[6]Poszedł tam, aby zapisać się razem z Maryją, swoją małżonką, która była brzemienna.
+
+# Map037 — Joseph
+@2158a4a4
+\C[6]Muszę pójść po Maryję do Jej domu. Potem pójdziemy do Betlejem. Jasne, \C[11]\N[23]\C[6]?
+
+# Map038 (Bethlehem (Belén)) — Joseph
+@d240e5a1
+Przepraszam, panie. Czy byłbyś tak dobry i dał nam miejsce do spania?
+
+# Map038 (Bethlehem (Belén))
+@965e2a19
+Mój dom jest pełny. Mogę wam dać tylko stajnię na górze.
+
+# Map038 (Bethlehem (Belén)) — Mary
+@f2ec2337
+Dziękuję, panie.
+
+# Map038 (Bethlehem (Belén)) — \C[6]Teacher
+@bc04968f
+\C[18]Poszukaj miejsca na nocleg.
+
+# Map038 (Bethlehem (Belén)) — \C[6]Teacher
+@241aa946
+\C[6]Kiedy przebywali w Betlejem, nadszedł dla Maryi czas porodu.
+
+# Map038 (Bethlehem (Belén))
+@2dd05b5d
+\C[6]I urodziła swojego pierworodnego Syna. Owinęła Go w pieluszki i położyła w żłobie, bo nie było dla nich miejsca w gospodzie.
+
+# Map038 (Bethlehem (Belén))
+@5d12da88
+\C[6]Nagle stanął przed nimi anioł Pański, chwała Pana zajaśniała wokół nich, a oni bardzo się przestraszyli. Lecz anioł powiedział do nich:
+
+# Map038 (Bethlehem (Belén)) — Angel
+@1d41d52e
+Nie bójcie się! Oto przynoszę wam dobrą nowinę o wielkiej radości, która będzie udziałem całego ludu: || Dziś w mieście Dawida narodził się wam Zbawiciel. To Chrystus, Pan! || A to będzie dla was znak: znajdziecie Niemowlę owinięte w pieluszki i leżące w żłobie.
+
+# Map038 (Bethlehem (Belén)) — Angels
+@d42fa5a1
+Chwała Bogu na wysokościach, a na ziemi pokój ludziom, w których ma upodobanie!
+
+# Map038 (Bethlehem (Belén))
+@9aacc30e
+Chodźmy do Betlejem i zobaczmy to, co się stało, o czym oznajmił nam Pan.
+
+# Map038 (Bethlehem (Belén))
+@d3d84ce5
+\C[6]Poszli więc w pośpiechu i znaleźli Maryję, Józefa i Niemowlę leżące w żłobie. || \C[6]Gdy Je zobaczyli, opowiedzieli, co im zostało powiedziane o tym Dziecku. || \C[6]A wszyscy, którzy to słyszeli, dziwili się temu, co mówili im pasterze. Maryja zaś zachowywała wszystkie te sprawy i rozważała je w swoim sercu.
+
+# Map038 (Bethlehem (Belén))
+@178bd208
+\C[6]Pasterze wrócili, chwaląc i wielbiąc Boga za wszystko, co usłyszeli i zobaczyli, tak jak im zostało powiedziane.
+
+# Map038 (Bethlehem (Belén))
+@2103076a
+\C[6]W tym czasie do Jerozolimy przybyli Mędrcy ze Wschodu.
+
+# Map038 (Bethlehem (Belén)) — Roman Soldier
+@0526f27d
+Każdy mężczyzna musi zapisać swoją rodzinę w miejscu, z którego pochodzi. || Chcesz się zapisać?
+
+# Map038 (Bethlehem (Belén)) — \C[6]Teacher
+@2c4e2719
+\C[6]Weszli do domu, zobaczyli Dziecko z Jego Matką, Maryją, upadli na twarz i oddali Mu pokłon.
+
+# Map038 (Bethlehem (Belén))
+@4ab7d676
+\C[6]Potem otworzyli swoje skarby i ofiarowali Mu dary: złoto, kadzidło i mirrę.
+
+# Map038 (Bethlehem (Belén))
+@c030ca84
+\C[6]Gdy upłynęło osiem dni i nadszedł czas Jego obrzezania, nadano Mu imię Jezus, którym nazwał Go anioł, zanim został poczęty. || \C[6]A gdy minęły dni oczyszczenia według Prawa Mojżesza, rodzice przynieśli Go do Jerozolimy, aby przedstawić Go Panu. || \C[6]Jak jest napisane w Prawie Pańskim: „Każdy pierworodny chłopiec będzie poświęcony Panu”. || \C[6]Poszli więc złożyć ofiarę wymaganą przez Prawo Pańskie: „Parę synogarlic albo dwa młode gołębie”.
+
+# Map039 — Mary
+@b1907cf7
+Nie mają już wina.
+
+# Map039 — Jesus
+@617da76d
+Kobieto, co to ma do Mnie i do ciebie? Jeszcze nie nadeszła moja godzina.
+
+# Map039
+@37fd963a
+Zróbcie wszystko, cokolwiek wam powie.
+
+# Map039 — \C[6]Teacher
+@481934b8
+\C[6]Stało tam sześć kamiennych stągwi na wodę, przeznaczonych do żydowskich obrzędów oczyszczenia. Każda mieściła od osiemdziesięciu do stu dwudziestu litrów.
+
+# Map039 — Jesus
+@23a74f63
+Napełnijcie stągwie wodą.
+
+# Map039
+@ee5d85f7
+Niesamowite!
+
+# Map039 — Jesus
+@a71a5f3b
+Teraz zaczerpnijcie i zanieście staroście weselnemu.
+
+# Map039
+@be423665
+\C[6]Zrobili tak, a starosta weselny skosztował wody, która stała się winem. || \C[6]Nie wiedział, skąd ono pochodzi, ale słudzy, którzy czerpali wodę, wiedzieli. Wtedy zawołał pana młodego na bok i powiedział:
+
+# Map039
+@1c1fa4a2
+Każdy podaje najpierw dobre wino, a gdy goście sobie podpiją, to gorsze. A ty zachowałeś dobre wino aż do teraz!
+
+# Map039
+@68387199
+\C[6]Taki był początek znaków, których Jezus dokonał w Kanie Galilejskiej. Objawił w ten sposób swoją chwałę, a Jego uczniowie uwierzyli w Niego.
+
+# Map039
+@210365dd
+\C[6]Potem Jezus zszedł do Kafarnaum razem ze swoją Matką, braćmi i uczniami, i pozostali tam kilka dni.
+
+# Map039 — \C[6]Teacher
+@4b83aed9
+\C[6]Była tam Matka Jezusa.
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Herod I, the Great
+@6a983f04
+Witajcie, mędrcy ze Wschodu.
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Balthazar
+@e2039957
+Dziękujemy bardzo, Wasza Wysokość.
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Melchior
+@aabf28a5
+Gdzie jest nowo narodzony Król Żydowski? Zobaczyliśmy Jego gwiazdę na Wschodzie i przybyliśmy oddać Mu pokłon.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@b823bed6
+\C[6]Gdy usłyszał to król Herod, zaniepokoił się, a z nim cała Jerozolima. || \C[6]Zebrał wszystkich arcykapłanów i uczonych ludu i wypytywał ich:
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Herod I, the Great
+@d72b296b
+Gdzie ma się narodzić Mesjasz?
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Priest
+@21103420
+W Betlejem w Judei. || Tak bowiem napisał prorok:
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@f1bd4dad
+‘A ty, Betlejem, ziemio Judy, wcale nie jesteś najmniejsze wśród władców Judy, bo z ciebie wyjdzie władca, który będzie pasterzem mojego ludu, Izraela’.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@0c555161
+\C[6]Wtedy Herod potajemnie przywołał Mędrców i dowiedział się od nich dokładnie, kiedy ukazała się gwiazda. || \C[6]Posyłając ich do Betlejem, powiedział:
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@e60a08e2
+Idźcie i dokładnie wypytajcie o Dziecko, a gdy Je znajdziecie, donieście mi, abym i ja mógł pójść i oddać Mu pokłon.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@e68d9729
+\C[6]Wysłuchawszy króla, ruszyli w drogę, a gwiazda, którą widzieli na Wschodzie, prowadziła ich, aż zatrzymała się nad miejscem, gdzie było Dziecko. || \C[6]Kiedy ujrzeli gwiazdę, ogromnie się ucieszyli.
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — \C[6]Teacher
+@8eec59e4
+\C[6]Herodiada żywiła urazę do Jana i chciała go zabić, ale nie mogła, bo Herod bał się Jana i go chronił, || \C[6]wiedząc, że to człowiek sprawiedliwy i święty. Kiedy słuchał Jana, był bardzo zakłopotany, a jednak chętnie go słuchał.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@0eedfd6d
+\C[6]Gdy córka Herodiady weszła i zatańczyła, spodobała się Herodowi i jego gościom, a król powiedział do dziewczyny:
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Herod Antipas
+@799bc5bd
+Proś mnie, o co chcesz, a dam ci. Przysięgam: o cokolwiek mnie poprosisz, dam ci, nawet połowę mojego królestwa!
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@8a4695a2
+\C[6]Wyszła więc i zapytała matkę:
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Herod's daughter
+@637345ea
+O co mam poprosić?
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Herod's wife
+@83797d27
+O głowę Jana Chrzciciela.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@d00d14ff
+\C[6]Dziewczyna natychmiast pośpieszyła do króla ze swoją prośbą:
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@fdfe0bdd
+Chcę, abyś mi zaraz dał na misie głowę Jana Chrzciciela.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@a760c848
+\C[6]Król bardzo się zasmucił, ale ze względu na przysięgę i gości nie chciał jej odmówić.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@1c110c09
+\C[6]Bez zwłoki rozkazał więc przynieść głowę Jana.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@0a2b35db
+\C[6]Posłał kata, który poszedł i ściął Jana w więzieniu. Przyniósł jego głowę na misie i dał dziewczynie, a ona dała ją swojej matce. || \C[6]Gdy uczniowie Jana się o tym dowiedzieli, przyszli, zabrali jego ciało i złożyli je w grobie.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@e999fc00
+\C[6]Tymczasem apostołowie zebrali się wokół Jezusa i opowiedzieli Mu o wszystkim, co zdziałali i czego nauczali.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@d35db4fb
+\I[314] {Znalazłeś|Znalazłaś} 10 denarów!
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — \C[6]Teacher
+@63f7d316
+\C[6]Herod bardzo się ucieszył na widok Jezusa. Od dawna chciał Go zobaczyć, bo dużo o Nim słyszał, i miał nadzieję, że zobaczy jakiś cud zdziałany przez Niego.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@09634643
+\C[6]Herod długo wypytywał Jezusa, ale Jezus nic mu nie odpowiedział. A arcykapłani i uczeni w Piśmie stali tam i zawzięcie Go oskarżali.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@0cf6e6ea
+\C[6]Także Herod ze swoimi żołnierzami wyszydził Go i wyśmiał. Ubrali Go w lśniący płaszcz i odesłali z powrotem do Piłata.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@ade0381f
+\C[6]Tego dnia Herod i Piłat zostali przyjaciółmi; wcześniej byli wrogami.
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Roman Soldier
+@d304d4cc
+Czemu do mnie mówisz? Chcesz zginąć?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@05e45ade
+Zachariaszu, dziś twoja kolej, by pełnić służbę przed Bogiem. Musisz sam wejść do przybytku i złożyć ofiarę kadzenia. My będziemy się modlić na zewnątrz.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@fab79ce7
+Czemu tak długo?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@e9ef659a
+Co się stało?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@40567ff2
+Musiał mieć widzenie od Pana!
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@51558ce3
+\C[6]Gdy skończyły się dni jego służby, Zachariasz wrócił do domu. || \C[6]Po tych dniach jego żona Elżbieta poczęła i przez pięć miesięcy się ukrywała.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Zechariah
+@9494ac45
+Tak uczynił mi Pan. W tych dniach okazał mi łaskę i zdjął ze mnie hańbę wśród ludzi.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@3f15e57c
+\C[6]...W szóstym miesiącu Bóg posłał anioła Gabriela do miasta w Galilei, zwanego Nazaret, || \C[6]do dziewicy poślubionej mężowi imieniem Józef, z domu Dawida. A dziewicy było na imię Maryja.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@e6f47fdd
+\C[6]Za czasów Heroda, króla Judei, żył kapłan imieniem Zachariasz z oddziału kapłańskiego Abiasza.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@697e7bc8
+\C[6]Jego żona Elżbieta pochodziła z rodu Aarona. || \C[6]Oboje byli sprawiedliwi przed Bogiem i nienagannie przestrzegali wszystkich przykazań i przepisów Pana.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@c1612bb9
+\C[6]Nie mieli jednak dzieci, bo Elżbieta była niepłodna, a oboje byli już w podeszłym wieku.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@dcb62a97
+Zachariaszu, baranek ofiarny uciekł. Złap go i natychmiast przyjdź do ołtarza.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@1497c63b
+Oto wyzdrowiałeś. Nie grzesz więcej, żeby nie przydarzyło ci się coś gorszego.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@3898ae88
+\C[6]Człowiek ten odszedł i powiedział Żydom, że to Jezus go uzdrowił. || \C[6]A ponieważ Jezus robił takie rzeczy w szabat, Żydzi zaczęli Go prześladować.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@03260b6e
+\C[6]On zaś im odpowiedział:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@6248894e
+Mój Ojciec działa aż do tej chwili i Ja też działam.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@15170293
+\C[6]Dlatego Żydzi jeszcze bardziej chcieli Go zabić. || \C[6]Nie tylko łamał szabat, ale nawet nazywał Boga swoim Ojcem, czyniąc się równym Bogu.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jew
+@5cf67e8f
+A teraz walcz!
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@e478a050
+\C[18]Uciekaj przed Żydami, aż skończy się czas, nie wychodząc ze Świątyni.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Zechariah (priest)
+@ccd8d64b
+Adonai (Panie), dziś ofiarujemy Ci życie tego baranka w imieniu rodziny, która go przyniosła. Pobłogosław tę rodzinę.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@78be3684
+Dobrze. Teraz wejdź do przybytku. Kapłani czekają na ciebie przy wejściu.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@7272edee
+Każdy pierworodny chłopiec ma być poświęcony Panu. Musicie złożyć ofiarę wymaganą przez Prawo Pańskie: parę synogarlic albo dwa młode gołębie. || Idźcie je kupić.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@8a1049f6
+\C[6]Żył wtedy w Jerozolimie człowiek imieniem Symeon, sprawiedliwy i pobożny. Wyczekiwał pociechy Izraela, a Duch Święty spoczywał na nim.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@43fa4f2c
+\C[6]Duch Święty objawił mu, że nie umrze, zanim nie zobaczy Mesjasza Pańskiego.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@b5d94286
+\C[6]Prowadzony przez Ducha, Symeon przyszedł do świątyni. A gdy rodzice wnosili Dzieciątko Jezus, aby wypełnić wobec Niego zwyczaj Prawa...
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@d5d3107c
+\C[6]Symeon wziął Je w ramiona i błogosławił Boga, mówiąc:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Simeon
+@87720fa7
+Władco, Panie, jak obiecałeś, teraz pozwalasz odejść swemu słudze w pokoju. Bo moje oczy ujrzały Twoje zbawienie, || które przygotowałeś wobec wszystkich ludów: światło na oświecenie pogan i chwałę Twojego ludu, Izraela.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Simeon
+@f361b6fb
+Oto to Dziecko jest przeznaczone na upadek i powstanie wielu w Izraelu i na znak, któremu będą się sprzeciwiać, || aby wyszły na jaw myśli wielu serc. A Twoją duszę przeniknie miecz.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@812cfbe6
+\C[6]Była tam też prorokini Anna, córka Fanuela, z pokolenia Asera, w bardzo podeszłym wieku.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@b8f14f9b
+\C[6]Po siedmiu latach małżeństwa owdowiała i żyła jako wdowa aż do osiemdziesięciu czterech lat. Nie opuszczała świątyni, służąc Bogu dniem i nocą w postach i modlitwach. || \C[6]Przyszła właśnie w tej chwili i dziękowała Bogu:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Anna (daughter of Phanuel)
+@4d107606
+Dzięki Bogu za to Dziecko!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@60213d89
+Widzę, że już je kupiliście. Teraz złożę ofiarę. Możecie odejść.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@0196f622
+\C[18]Maryja, Józef i Jezus wrócili do Betlejem. Tym razem zamieszkali w domu człowieka, który użyczył im stajni. \C[6]Dobrze?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@75025119
+Potrzebujesz czegoś?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@9b1d56bb
+Tato, mamo, przejdę się po Świątyni.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Mary
+@859633b5
+Dobrze, synku. Ale uważaj na siebie.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@bf69365b
+\C[6]Gdy te dni minęły i wracali do domu, chłopiec Jezus pozostał w Jerozolimie, a Jego rodzice o tym nie wiedzieli.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@f12d4ffe
+\C[6]Sądząc, że jest wśród towarzyszy podróży, uszli dzień drogi, zanim zaczęli Go szukać wśród krewnych i znajomych. || \C[6]Nie znalazłszy Go, wrócili do Jerozolimy, żeby Go szukać.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@cf60344a
+Idę głosić Dobrą Nowinę nauczycielom Prawa! \C[11]\N[23]\C[0], pomożesz mi? Rozmawiaj z każdym, kogo spotkasz, ale uważaj...
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0f5e72c3
+Witaj, nauczycielu Prawa. Pozwolisz, że wyjaśnię ci sens Pism?

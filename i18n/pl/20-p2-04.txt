@@ -1,0 +1,359 @@
+@697d4d68
+\C[6]Tak sobie... ale czuję w środku pustkę.
+
+@7e64bf52
+\C[6]Po prawej. To pierwsze drzwi, na które trafisz.
+
+@00a1818b
+\C[6]Na drugim piętrze.
+
+@0fa2324f
+\C[6]Ale ekscytujące! Mam nadzieję, że lekcje dobrze ci pójdą.
+
+@23d39348
+\C[6]Tak, bardzo ekscytujące...
+
+@4f139528
+\C[6]Mogę zapytać, dlaczego nie jesteś na lekcji? W twoim wieku Jezus nie marnował czasu...
+
+@9b8dc8f7
+\C[6]Przepraszam... {Spóźniłem|Spóźniłam} się.
+
+@060a6f70
+Uwielbiam się uczyć. To niesamowite. Nie uważasz?
+
+@45770aaa
+\C[6]Jedzenie nie jest zbyt dobre...
+
+@610d755b
+\C[6]Umieram z głodu!
+
+@8c14f9bb
+\C[6]Chcesz usiąść ze mną?
+
+@55ff4cce
+\C[6]Poszukam sobie miejsca.
+
+@a05c37f7
+\C[6]Cześć, Anne! Mogę się dosiąść?
+
+@dc3e1718
+\C[6]Jasne!
+
+@cbea3446
+\C[6]To, co robi Alex, nie jest w porządku. Przypomina mi to kobietę przyłapaną na cudzołóstwie w świątyni. Co zrobiłby Jezus?
+
+@78984853
+\C[6]Chyba wiem...
+
+@af24955a
+\C[6]Czego chcesz, \N[23]?
+
+@fb3fafee
+\C[6]Wepchnąłeś się bez kolejki. To nie w porządku. Ktoś musi ci to powiedzieć.
+
+@6b2798a5
+\C[6]To bolało... i nic z tego nie {miałem|miałam}.
+
+@617d9c10
+\C[6]Ale jednocześnie czuję się {szczęśliwy|szczęśliwa}. Chyba uczę się żyć tak jak Jezus!
+
+@383acdcf
+\C[6]Przerwa obiadowa się skończyła.
+
+@8a174cb3
+\C[29]GRATULACJE! {DOTARŁEŚ|DOTARŁAŚ} DO KOŃCA ROZDZIAŁU 5 GRY.
+
+@ee1d0b9a
+\N[23], zapraszam cię teraz, żebyś {pomyślał|pomyślała} o tym, co zobaczyliśmy w tej sesji. Zapisz w zeszycie następujące pytania:
+
+@ffec1b58
+1. Wyobraź sobie, że widzisz Przemienienie. Jak byś się {czuł|czuła}? 2. Jezus zostawia 99 owiec, żeby szukać ciebie. Co o tym myślisz? 3. Co najbardziej ci się podobało w tej sesji? 4. Czy modlisz się do Jezusa? || Myślisz, że {powinieneś|powinnaś} modlić się więcej?
+
+@1b496b2d
+\C[6]Teraz udekoruję dom.
+
+@00612b7a
+A kiedy was wydadzą, nie martwcie się, jak ani co macie mówić. W tej godzinie będzie wam dane, co macie mówić. || Bo to nie wy będziecie mówić, ale Duch waszego Ojca będzie mówił przez was.
+
+@c2fae4e0
+Strzeżcie się ludzi, bo będą was wydawać sądom i biczować w swoich synagogach.
+
+@0fc2c8c7
+Z mojego powodu będą was wodzić przed namiestników i królów, na świadectwo dla nich i dla pogan.
+
+@c7222dd2
+Brat wyda brata na śmierć i ojciec swoje dziecko; dzieci powstaną przeciw rodzicom i przyprawią ich o śmierć.
+
+@e9ca90ec
+Będziecie znienawidzeni przez wszystkich z powodu mojego imienia, ale kto wytrwa do końca, będzie zbawiony. || Gdy was prześladują w jednym mieście, uciekajcie do drugiego.
+
+@64f1d846
+Zaprawdę mówię wam: nie zdążycie obejść miast Izraela, zanim przyjdzie Syn Człowieczy.
+
+@238488ec
+\C[6]Szybko, uciekaj do innego miasta!
+
+@d7c63fb1
+Nie możesz przejść.
+
+@b0b60855
+Uczeń nie przewyższa nauczyciela ani sługa swego pana. Wystarczy, jeśli uczeń będzie jak jego nauczyciel, a sługa jak jego pan.
+
+@30267d7a
+Jeśli gospodarza nazwali Belzebubem, o ileż bardziej jego domowników!
+
+@3322e1bd
+\C[6]Gratulacje, {ukończyłeś|ukończyłaś} drugą część pouczeń Jezusa.
+
+@e39e6868
+Potrzebujemy pomocy! W nocy pojawiają się tu złe duchy. Pomożecie nam?
+
+@57e3ccc4
+Oczywiście. Pobłogosławimy wodę ze studni i modlitwą je pokonamy. Musisz pościć.
+
+@63644cbd
+Czy nie sprzedaje się dwóch wróbli za grosz? A jednak żaden z nich nie spadnie na ziemię bez woli waszego Ojca.
+
+@e1a1ada7
+Nawet włosy na waszej głowie są wszystkie policzone. Nie bójcie się więc: jesteście więcej warci niż wiele wróbli.
+
+@ff835315
+Panie, pobłogosław tę wodę, której użyjemy do uzdrawiania ciał i wypędzania złych duchów.
+
+@2874641f
+Nadchodzi diabeł... Przygotujmy się do modlitwy jak nigdy dotąd.
+
+@fa8f9a4d
+Córko, dokąd idziesz? Chyba nie idziesz za tymi uczniami Jezusa? Bardzo się rozgniewam...
+
+@d005d654
+Nie myślcie, że przyszedłem przynieść pokój na ziemię; nie przyszedłem przynieść pokoju, ale miecz.
+
+@ca68c9ca
+Przyszedłem bowiem poróżnić „syna z jego ojcem, córkę z matką, synową z teściową. || I wrogami człowieka będą jego domownicy”.
+
+@9a728bcc
+Jesteście uczniami Chrystusa, prawda?
+
+@a8e75745
+Ja też chcę iść za nim, ale mój ojciec się na mnie rozgniewa. Co mam zrobić?
+
+@7db78388
+Jezus powiedział: „Kto kocha ojca albo matkę bardziej niż mnie, nie jest mnie godny; || kto kocha syna albo córkę bardziej niż mnie, nie jest mnie godny”.
+
+@3b5fb289
+Powiedział też: „Kto nie bierze swojego krzyża i nie idzie za mną, nie jest mnie godny. || Kto znalazł swoje życie, straci je, a kto stracił swoje życie z mojego powodu, znajdzie je”.
+
+@d742f8f4
+Pójdę z wami!
+
+@2af54b1d
+I wy tak niczego nie rozumiecie? Nie pojmujecie? Nic, co wchodzi do człowieka z zewnątrz, nie może go uczynić nieczystym...
+
+@590abcd2
+...bo nie wchodzi do jego serca, ale do żołądka i zostaje wydalone.
+
+@0de3448c
+Tadeuszu, muszę się przespać. Mogę skorzystać z twojego łóżka?
+
+@cd251bc9
+Oczywiście, Nauczycielu!
+
+@1d4731b2
+\C[18]Wejdź do ukrytego domu w zachodniej części Tyru.
+
+@1b231826
+\C[6]Nie chciał, żeby ktoś wiedział, że tam jest, więc wszedł do domu, ale nie zdołał się ukryć.
+
+@bc3c99eb
+\C[6]Potem Jezus opuścił okolice Tyru i przez Sydon przyszedł nad Jezioro Galilejskie, w okolice Dekapolu.
+
+@0f57dc52
+\C[6]Pewna kobieta, której córeczka miała ducha nieczystego, wkrótce usłyszała o Jezusie, przyszła i upadła mu do nóg. || \C[6]Była to Greczynka, z pochodzenia Syrofenicjanka.
+
+@62120387
+\C[6]Prosiła Jezusa, żeby wyrzucił demona z jej córki. Ale Jezus powiedział:
+
+@107f1910
+Pozwól najpierw nasycić się dzieciom. Bo nie dobrze jest zabrać chleb dzieciom i rzucić psom.
+
+@7b8a6e9c
+Tak, Panie, ale i psy pod stołem jedzą okruchy dzieci.
+
+@ab2ca011
+Ze względu na tę odpowiedź idź. Demon opuścił twoją córkę.
+
+@184eb63a
+Dziękuję!
+
+@c996ed6a
+Czemu wyrzuciłeś mnie z ciała dziewczynki? Teraz walcz ze mną!
+
+@a86807e7
+\C[6]Uważaj na wilki! Jest ich mnóstwo. Lepiej kup napierśnik, bo cię rozszarpią...
+
+@09fc9a66
+\C[6]A spojrzawszy w niebo, westchnął głęboko i powiedział do niego:
+
+@f6e6dc63
+Effatha! (to znaczy: „Otwórz się!”)
+
+@36ad027b
+\C[6]Natychmiast otworzyły się uszy tego człowieka, rozwiązał się jego język i zaczął mówić wyraźnie. || \C[6]Jezus nakazał im, żeby nikomu nie mówili. Ale im bardziej im nakazywał, tym bardziej to rozgłaszali. || \C[6]Ludzie byli bardzo zdumieni i mówili: „Dobrze wszystko uczynił!”.
+
+@46f18fa2
+\C[6]Jezus wszedł na górę i tam usiadł.
+
+@5cb221a3
+\C[6]Jezus wziął go na bok, z dala od tłumu, i włożył palce w jego uszy. Potem splunął i dotknął jego języka.
+
+@1ef1e29c
+\C[6]Przyszły do niego wielkie tłumy, przynosząc chromych, niewidomych, ułomnych, niemych i wielu innych, i kładły ich u jego stóp, a on ich uzdrawiał.
+
+@9e0afdf8
+\C[6]Tłum zdumiewał się, widząc, że niemi mówią, ułomni są zdrowi, chromi chodzą, a niewidomi widzą. I wielbili Boga Izraela.
+
+@d99b60dd
+Żal mi tego tłumu, bo już trzy dni są ze mną, a nie mają co jeść. || Nie chcę ich odprawić głodnych, żeby nie zasłabli w drodze.
+
+@b0822eea
+Skąd na tym pustkowiu weźmiemy tyle chleba, żeby nakarmić taki tłum?
+
+@18f918da
+Ile macie chlebów?
+
+@a95f6a08
+Siedem i kilka małych rybek.
+
+@d3552d41
+\C[6]Jezus polecił tłumowi usiąść na ziemi. Potem wziął siedem chlebów i ryby.
+
+@1aadcc27
+\C[6]Odmówił dziękczynienie i połamał je. Potem dawał uczniom, a uczniowie ludziom.
+
+@cefff7de
+\C[6]Wszyscy jedli do syta, a uczniowie zebrali siedem koszy pozostałych ułomków. || \C[6]Jedzących było cztery tysiące mężczyzn, nie licząc kobiet i dzieci.
+
+@1e7cd91f
+\C[6]Kiedy Jezus odprawił tłumy, wsiadł do łodzi i przybył w okolice \C[18]Magadanu. Tam znajdziesz faryzeuszy i uczonych w Piśmie.
+
+@ff64f5fe
+\C[6]Wtedy niektórzy z uczonych w Piśmie i faryzeuszy powiedzieli do niego:
+
+@bff9fc90
+Nauczycielu, chcemy zobaczyć od ciebie znak.
+
+@2877ed39
+Plemię przewrotne i wiarołomne żąda znaku, ale żaden znak nie będzie mu dany, oprócz znaku proroka Jonasza.
+
+@203a17cd
+Bo jak Jonasz był trzy dni i trzy noce we wnętrzu wielkiej ryby, tak Syn Człowieczy będzie trzy dni i trzy noce w łonie ziemi.
+
+@8d79b21f
+\C[6]Teraz możesz iść do Betsaidy. Tam poszukaj niewidomego przy drodze.
+
+@b19b6943
+\C[6]Jezioro jest wzburzone. Lepiej nie płyń łodzią.
+
+@8b87a434
+Nie rozumiem, czemu żołnierze Heroda muszą nas tak pilnować... Przynajmniej rzymskich żołnierzy dziś nie ma.
+
+@fdc39d70
+\C[6]Idź do domu Natanaela.
+
+@7224a39a
+\C[6]Wtedy Jezus zaczął pouczać uczniów, że Syn Człowieczy musi wiele cierpieć || \C[6]i zostać odrzucony przez starszych, arcykapłanów i uczonych w Piśmie, że musi zostać zabity...
+
+@d95c3757
+\C[6]...i po trzech dniach zmartwychwstać. Mówił o tym zupełnie otwarcie.
+
+@50215945
+\C[6]Piotr wziął go na bok i zaczął go upominać.
+
+@65ef0991
+Zejdź mi z oczu, szatanie! Bo myślisz nie o tym, co Boże, ale o tym, co ludzkie.
+
+@60bea9e7
+Jeśli ktoś chce iść za mną, niech się zaprze samego siebie, niech weźmie swój krzyż i niech mnie naśladuje.
+
+@b5507b7c
+Bo kto chce zachować swoje życie, straci je, a kto straci swoje życie z mojego powodu i dla Ewangelii, zachowa je.
+
+@f731788d
+\C[6]Sześć dni później Jezus udał się na wysoką górę.
+
+@3ad48d62
+\C[6]Podczas wspinaczki uważaj na ptaki.
+
+@0e7fa2e8
+\C[6]Po sześciu dniach Jezus wziął ze sobą Piotra, Jakuba i Jana i zaprowadził ich samych na wysoką górę.
+
+@4aae2015
+\C[6]Tam przemienił się wobec nich.
+
+@766d0149
+\C[6]Jego szaty stały się lśniąco białe, tak że żaden folusznik na ziemi nie zdołałby ich tak wybielić.
+
+@1269f4b4
+\C[6]I ukazali się im Eliasz i Mojżesz, którzy rozmawiali z Jezusem.
+
+@59c9f912
+Rabbi, dobrze, że tu jesteśmy. Postawmy trzy namioty: jeden dla ciebie, jeden dla Mojżesza i jeden dla Eliasza.
+
+@b63c9a0c
+\C[6]Wszyscy bowiem byli tak przerażeni, że Piotr nie wiedział, co powiedzieć. Wtedy pojawił się obłok i okrył ich, a z obłoku rozległ się głos:
+
+@161d5813
+To jest mój Syn umiłowany. Jego słuchajcie!
+
+@a00cff69
+\C[6]I nagle, rozejrzawszy się, nikogo już nie widzieli przy sobie, tylko Jezusa.
+
+@59c3ff90
+\C[6]Gdy schodzili z góry, Jezus przykazał im, żeby nikomu nie opowiadali o tym, co widzieli, dopóki Syn Człowieczy nie powstanie z martwych.
+
+@d4987100
+Dlaczego uczeni w Piśmie mówią, że najpierw musi przyjść Eliasz?
+
+@fd90d82e
+Eliasz rzeczywiście przychodzi najpierw i wszystko naprawia. Ale dlaczego jest napisane, że Syn Człowieczy musi wiele cierpieć i być odrzucony?
+
+@877c3854
+Ale mówię wam, że Eliasz już przyszedł i zrobili z nim, co chcieli, tak jak o nim napisano.
+
+@b4c3b7b6
+\C[6]Kiedy wrócili do pozostałych uczniów, zobaczyli wokół nich wielki tłum i uczonych w Piśmie, którzy się z nimi spierali.
+
+@78a52983
+\C[6]Gdy tylko cały tłum zobaczył Jezusa, ogarnęło ich zdumienie i podbiegli, żeby go pozdrowić.
+
+@466a6297
+O co się z nimi spieracie?
+
+@bc087a81
+\C[6]Ktoś z tłumu odpowiedział:
+
+@57579258
+Nauczycielu, przyprowadziłem do ciebie mojego syna, który ma ducha niemego. || Ilekroć go chwyci, rzuca go na ziemię. Toczy pianę z ust...
+
+@65fbb313
+...zgrzyta zębami i sztywnieje. Prosiłem twoich uczniów, żeby go wyrzucili, ale nie mogli.
+
+@b6135228
+O plemię niewierne! Dopóki mam być z wami? Dopóki mam was znosić? Przyprowadźcie chłopca do mnie.
+
+@d506fbc2
+\C[6]Przyprowadzili go, a duch, widząc Jezusa, natychmiast wstrząsnął chłopcem. Upadł on na ziemię i tarzał się z pianą na ustach.
+
+@4862b2be
+\C[6]Jezus zapytał ojca chłopca:
+
+@dfc0e04f
+Od jak dawna to mu się zdarza?
+
+@0184fd8c
+Od dzieciństwa. Często wrzucał go w ogień albo w wodę, żeby go zabić. || Ale jeśli coś możesz, zlituj się nad nami i pomóż nam.
+
+@82d215d2
+Jeśli możesz? Wszystko jest możliwe dla tego, kto wierzy!

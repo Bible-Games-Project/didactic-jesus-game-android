@@ -1,0 +1,360 @@
+# Speaker names, choices and database texts
+@speaker:\C[6]Teacher
+\C[6]Nauczycielka
+
+@speaker:John the Baptist
+Jan Chrzciciel
+
+@speaker:Jesus
+Jezus
+
+@speaker:God the Father
+Bóg Ojciec
+
+@speaker:Priest of Jerusalem
+Kapłan z Jerozolimy
+
+@speaker:Devil
+Diabeł
+
+@speaker:Simon
+Szymon
+
+@speaker:Andrew
+Andrzej
+
+@speaker:John
+Jan
+
+@speaker:Evil
+Zło
+
+@speaker:Simon's mother-in-law
+Teściowa Szymona
+
+@speaker:Teacher of the Law
+Uczony w Piśmie
+
+@speaker:Nathanael
+Natanael
+
+@speaker:Peter
+Piotr
+
+@speaker:Joan Sabé
+Joan Sabé
+
+@speaker:Mary
+Maryja
+
+@speaker:James
+Jakub
+
+@speaker:Thaddeus
+Tadeusz
+
+@speaker:\C[6]Mother
+\C[6]Mama
+
+@speaker:\C[6]Older Sister
+\C[6]Starsza siostra
+
+@speaker:\C[6]Father
+\C[6]Tata
+
+@speaker:\C[6]Police
+\C[6]Policja
+
+@speaker:\C[6]Alex
+\C[6]Alex
+
+@speaker:Oriol Sabé
+Oriol Sabé
+
+@speaker:\C[6]\N[23]
+\C[6]\N[23]
+
+@speaker:Man with Evil Spirits
+Opętany przez złe duchy
+
+@speaker:Mob
+Tłum
+
+@speaker:Alex
+Alex
+
+@speaker:\C[6]Kate
+\C[6]Kate
+
+@speaker:\C[6]Mom
+\C[6]Mama
+
+@speaker:\C[6]Dad
+\C[6]Tata
+
+@speaker:Thaddeus, apostle
+Tadeusz, apostoł
+
+@speaker:Bartimaeus
+Bartymeusz
+
+@speaker:Philip
+Filip
+
+@speaker:Holy Spirit
+Duch Święty
+
+@speaker:Angel Gabriel
+Anioł Gabriel
+
+@speaker:Groom
+Pan młody
+
+@speaker:Bride
+Panna młoda
+
+@speaker:Priest
+Kapłan
+
+@speaker:Government official
+Urzędnik królewski
+
+@speaker:Zechariah
+Zachariasz
+
+@speaker:Archangel Gabriel
+Archanioł Gabriel
+
+@speaker:Joseph
+Józef
+
+@speaker:Anne
+Anna
+
+@speaker:Joachim
+Joachim
+
+@speaker:Squatter
+Dzika lokatorka
+
+@speaker:Elizabeth
+Elżbieta
+
+@speaker:Neighbor
+Sąsiad
+
+@speaker:Angel
+Anioł
+
+@speaker:Angels
+Aniołowie
+
+@speaker:Roman Soldier
+Rzymski żołnierz
+
+@speaker:Herod I, the Great
+Herod I Wielki
+
+@speaker:Balthazar
+Baltazar
+
+@speaker:Melchior
+Melchior
+
+@speaker:Herod Antipas
+Herod Antypas
+
+@speaker:Herod's daughter
+Córka Heroda
+
+@speaker:Herod's wife
+Żona Heroda
+
+@speaker:Jew
+Żyd
+
+@speaker:Zechariah (priest)
+Zachariasz (kapłan)
+
+@speaker:Simeon
+Symeon
+
+@speaker:Anna (daughter of Phanuel)
+Anna (córka Fanuela)
+
+@speaker:Pharisee
+Faryzeusz
+
+@speaker:Mary of Magdala
+Maria Magdalena
+
+@speaker:Roman Centurion
+Rzymski setnik
+
+@speaker:Matthew
+Mateusz
+
+@speaker:Thomas
+Tomasz
+
+@speaker:Levi
+Lewi
+
+@speaker:Disciple
+Uczeń
+
+@speaker:Tax collector
+Celnik
+
+@speaker:Slave
+Niewolnik
+
+@speaker:Samaritan
+Samarytanin
+
+@speaker:Leper
+Trędowaty
+
+@speaker:Possessed
+Opętany
+
+@speaker:\C[6]Adam
+\C[6]Adam
+
+@speaker:\C[6]Nancy
+\C[6]Nancy
+
+@speaker:\C[6]Oscar
+\C[6]Oscar
+
+@speaker:\C[29]GOD
+\C[29]BÓG
+
+@speaker:\C[6]Rodrigo
+\C[6]Rodrigo
+
+@speaker:\C[6]God
+\C[6]Bóg
+
+@speaker:Judas Iscariot
+Judasz Iskariota
+
+@speaker:Young Jesus
+Młody Jezus
+
+@speaker:Rich man
+Bogacz
+
+@speaker:Jairus
+Jair
+
+@speaker:\C[6]Sister
+\C[6]Siostra
+
+@speaker:God
+Bóg
+
+@speaker:\C[6]Receptionist
+\C[6]Recepcjonistka
+
+@speaker:Diamond
+Diament
+
+@speaker:\C[6]Anne
+\C[6]Anna
+
+@speaker:Evil Spirit
+Zły duch
+
+@speaker:Police
+Policja
+
+@speaker:Nurse
+Pielęgniarka
+
+@speaker:Zacchaeus
+Zacheusz
+
+@speaker:King
+Król
+
+@speaker:Martha
+Marta
+
+@speaker:Nicodemus
+Nikodem
+
+@speaker:Servant
+Sługa
+
+@speaker:Caiaphas
+Kajfasz
+
+@speaker:Judge
+Sędzia
+
+@speaker:Simon (Pharisee)
+Szymon (faryzeusz)
+
+@speaker:Prodigal son
+Syn marnotrawny
+
+@speaker:Father
+Ojciec
+
+@speaker:Older brother
+Starszy brat
+
+@speaker:Pilate
+Piłat
+
+@speaker:Joan
+Joan
+
+@speaker:Criminal
+Złoczyńca
+
+@speaker:Dimas
+Dyzma
+
+@speaker:Roman centurion
+Rzymski setnik
+
+@speaker:...
+...
+
+@speaker:Pontius Pilate
+Poncjusz Piłat
+
+@speaker:Cleopas
+Kleofas
+
+@speaker:\C[6]Faith educator
+\C[6]Katecheta
+
+@choice:Yes
+Tak
+
+@choice:No
+Nie
+
+@choice:\C[18]Go to the desert of Jericho
+\C[18]Idź na pustynię koło Jerycha
+
+@choice:Turn them into bread
+Zamień je w chleb
+
+@choice:Don't turn them into bread
+Nie zamieniaj ich w chleb
+
+@choice:Jump
+Skocz
+
+@choice:Don't jump
+Nie skacz
+
+@choice:Kneel
+Uklęknij
+
+@choice:Stay standing
+Zostań na nogach

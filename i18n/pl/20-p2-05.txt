@@ -1,0 +1,359 @@
+@b45f12cc
+Wierzę; zaradź memu niedowiarstwu!
+
+@a57cbdc5
+\C[6]Gdy Jezus zobaczył, że zbiega się tłum, zgromił ducha nieczystego.
+
+@b8f86e1a
+Duchu niemy i głuchy, rozkazuję ci, wyjdź z niego i nigdy więcej w niego nie wchodź.
+
+@a1e48d11
+\C[6]A duch, krzycząc i gwałtownie nim szarpiąc, wyszedł. Chłopiec stał się jak martwy, tak że wielu mówiło: „Umarł”.
+
+@f8c97f0b
+\C[6]Ale Jezus ujął go za rękę i podniósł, a on wstał.
+
+@70434352
+\C[6]O nie! Duch, którego {wyrzuciłeś|wyrzuciłaś}, idzie po ciebie!
+
+@1fffb6db
+\C[6]Brawo! Teraz możesz zejść z góry.
+
+@dbf3b34e
+\C[6]Potem Jezus obchodził Galileę. Nie chciał chodzić po Judei, bo Żydzi tam chcieli go zabić.
+
+@b268e325
+\C[6]Zbliżało się żydowskie Święto Namiotów, więc bracia Jezusa powiedzieli do niego:
+
+@c3da5e59
+Można tu przejść tylko z pozwoleniem. Zapytaj w recepcji szpitala.
+
+@9d8dd35f
+\C[6]Potrzebujesz lekarza?
+
+@ec5e34c4
+Dzień dobry. W czym mogę pomóc?
+
+@072f756c
+Tak. Ale uważaj, żeby nie hałasować.
+
+@690ca371
+Myślę, że tak. A ty? Myślisz, że to prawda?
+
+@2b3d2fe6
+Proszę, nie opowiadaj bzdur.
+
+@5ed6bd54
+\C[6]Czy mój tata wyzdrowieje?
+
+@303f951e
+\C[6]Pomodlisz się za mnie? Chcę pójść do nieba.
+
+@bf0a79d7
+\C[6]Już stąd nie wyjdę...
+
+@eade64ea
+\C[6]W tym szpitalu jest kasyno, co jest dziwne. Jest tam sejf, a Adam zna szyfr. Jego tata jest policjantem.
+
+@0ed3ab8f
+\C[6]Tak, mój tata jest najlepszy. Mam nadzieję, że się nie wścieknie...
+
+@47940d2a
+\C[6]Dawaj, idziemy do kasyna!
+
+@a8242ece
+Nie możesz wejść do tego budynku. Jest dla małych dzieci.
+
+@053e6c85
+\C[6]Ćśś! Nie hałasuj. Nie chcę iść na lekcje. Nie pozwól, żeby mnie zobaczyli!
+
+@b6455f66
+\C[6]Nikt mi nie podaje piłki...
+
+@8f6f90b0
+\C[6]Wygramy ten mecz!
+
+@facce2bb
+\C[6]Nasza klasa jest beznadziejna... macie szczęście, że jestem w drużynie.
+
+@ec28265f
+\C[6]Jesteśmy najlepszą klasą.
+
+@8e2ce62f
+\C[6]Gooooool!!!
+
+@589a267c
+\C[6]Jesteśmy najlepszą klasą. Ale z was cienizny...
+
+@df0645b7
+\C[6](Dziwne... {Wygrałem|Wygrałam}, ale wcale nie czuję się lepiej. Czy to przez historię Jezusa i Samarytanki? Czy lepiej nie mieć wrogów?)
+
+@75433e90
+\C[6]Wszyscy na lekcje!
+
+@bbd0906b
+\C[6]Co tu robisz? {Powinieneś|Powinnaś} być na lekcji.
+
+@80342574
+\C[11]\N[23],\C[6] gramy klasa A przeciwko klasie B. To ostatnia akcja meczu i potrzebujemy cię! Wbij piłkę do bramki po lewej, a wygramy.
+
+@3514b3be
+\C[6]{Zgubiłeś|Zgubiłaś} się?
+
+@2ca8b9ad
+Oczywiście... że nie.
+
+@0d7e68f7
+Na planecie Ziemia.
+
+@6fb3222e
+\C[6]Chcesz się ze mną pobawić?
+
+@4ca4fffe
+\C[6]Dziś mam szczęśliwy dzień.
+
+@0488fc28
+\C[6]Ależ mi się chciało jeść!
+
+@47bdc2c5
+\C[6]Dzień dobry, możemy w czymś pomóc?
+
+@89769b52
+\C[6]Nie czuję się najlepiej... ale dziękuję za odwiedziny.
+
+@a77e3a3c
+\C[6]Nie. Ale już od samego słuchania tych słów czuję się lepiej. Dziękuję.
+
+@92bcc8b2
+\C[6]Mój syn z tego wyjdzie, zobaczysz! Ufam Bogu, który daje mi siłę.
+
+@2d255552
+\C[6]Co tu robisz? Ta strefa jest dla pacjentów. Proszę wyjść.
+
+@93e1c978
+\C[6]Dzień dobry, jak samopoczucie?
+
+@7c740556
+\C[6]Bywało lepiej. Ale dziękuję, że pytasz. Jesteś bardzo {miły|miła}!
+
+@ef1de734
+{Znalazłeś|Znalazłaś} mnóstwo pieniędzy!
+
+@0d0b1149
+\C[6]Czy to nie była Anne?
+
+@d8b3bb76
+\C[6]Słuchajcie, do jutra. Muszę coś załatwić.
+
+@6746f1df
+\C[6]Nic dziwnego, że nie masz przyjaciół. Zachowujesz się naprawdę dziwnie...
+
+@0218568c
+\C[6]Do jutra.
+
+@c33e48d9
+\C[6]Co Anne tu robi?
+
+@21b82552
+\C[6]Cześć, Anne! Co tu robisz?
+
+@bc22ccb1
+\C[6]Ale mnie {wystraszyłeś|wystraszyłaś}! Cześć, \N[23]. Odwiedzam chorych, tak jak Jezus. On zawsze troszczył się o potrzeby ludzi, zwłaszcza chorych. A ty?
+
+@8b69b308
+\C[6]({Przyszedłem|Przyszłam} tu kraść... i wcale nie czuję się {szczęśliwy|szczęśliwa}. A Anne wygląda na taką szczęśliwą...)
+
+@a5298766
+\C[6]{Przyszedłem|Przyszłam} tu, bo się {zgubiłem|zgubiłam}. Mogę ci pomóc odwiedzać chorych?
+
+@1ef89c16
+\C[6]Jasne!
+
+@9f2ef7c2
+\C[6]\N[23], było mi bardzo miło. Pomaganie ludziom to jest Droga. Muszę już iść. Do jutra.
+
+@b9ca2553
+\C[6]Co za dziwne uczucie... Jestem bardzo {szczęśliwy|szczęśliwa}. Ciekawe dlaczego?
+
+@547cf3a7
+\C[6]Ale późno! \C[18]Muszę wrócić do domu i iść spać. \C[6]Jutro mam szkołę.
+
+@dab86c68
+\C[6]Nie wydaje mi się, żeby ktoś z twojej rodziny leżał w tym szpitalu...
+
+@028aa7f7
+\C[6]Nie przeszkadzaj ludziom. Idź do szkoły.
+
+@219e3806
+Opisuję przypadek. Nie przeszkadzaj mi.
+
+@77c881b4
+\C[6]Wszyscy umrzemy...
+
+@6346737a
+\C[6]Bardzo boli mnie łokieć...
+
+@e123322d
+\C[6]Wynoś się stąd! To teren prywatny.
+
+@b89ce524
+\C[6]{Spóźniłem|Spóźniłam} się! To, co zrobili temu biednemu psu, jest okropne!
+
+@5b28d64a
+\C[6]Wszystko zdemolowali...
+
+@40ba35eb
+\C[6]Dzień dobry. Chcesz usiąść? Mojej żony jeszcze nie ma.
+
+@560522bd
+Ostrożnie! Możesz się poparzyć...
+
+@1c44e277
+Co robisz w moim domu?!
+
+@ecd957b1
+{Dostałeś|Dostałaś} karmę dla kota!
+
+@06c7bb83
+\C[6]Cześć, kotku... głodny jesteś? Zjedz to.
+
+@f8a51fbc
+Ten kot nie pozwala mi skupić się na kazaniu. Jeśli go uspokoisz, dam ci nagrodę, \C[11]\N[23]\C[0]. Chyba jest głodny.
+
+@6d5016ef
+\C[6]Bardzo dziękuję, \N[23]! Twoją nagrodą są oklaski naszej wspólnoty!
+
+@ebbb9570
+\C[6]Te ślady... wyglądają jak te w strasznym domu. Czy ta podejrzana osoba, którą {widziałem|widziałam} w tamtym domu, może być gdzieś tutaj...?
+
+@e840736a
+\C[6]Chyba już mnie nie śledzą... Iść za Jezusem jest naprawdę trudno.
+
+@0cc5fc75
+\C[6]Znowu Anne? Zapytam ją, co tu robi.
+
+@9c800140
+\C[6]Cześć, \N[23]! Jak miło cię widzieć w kościele. {Przyszedłeś|Przyszłaś} się pomodlić?
+
+@cd9a14d6
+\C[6]Idę teraz na spotkanie parafialnej grupy młodzieżowej. Jeśli chcesz przyjść, będziemy w sali na górze.
+
+@9c7b5e64
+\C[6]Pójść na spotkanie chrześcijańskiej grupy młodzieżowej?
+
+@6be0c12f
+\I[189]{Zdobyłeś|Zdobyłaś} Notatnik Śmierci!
+
+@a2991cfc
+\C[6]To Notatnik Śmierci! Jest w nim imię tego, kto zdemolował straszny dom. To dowód przestępstwa.
+
+@64b8fc5c
+\C[6]Cześć, \C[11]\N[23]\C[6], to nie twoja klasa.
+
+@891ecdae
+\C[6]Uwielbiam czytać. A ty?
+
+@7e40dbcd
+\C[6]Moglibyśmy się kiedyś spotkać i razem poczytać.
+
+@c594e149
+\C[6]Dlaczego zawsze mnie karzą?
+
+@19e5a35d
+\C[6]Cześć, \N[23]. Co tu robisz?
+
+@962388ae
+W środku nic nie ma...
+
+@930d53ae
+Co robisz w moim domu? Chcesz mnie okraść?
+
+@36f30b02
+O rany...
+
+@1cad7a31
+Proszę nam nie przeszkadzać. Moja żona śpi.
+
+@a94b910a
+„Z rozkazu króla Heroda właściciele tego domu zostają skazani na śmierć za uporczywe niepłacenie podatków. Niech wszyscy przyjmą to do wiadomości. Król Herod”
+
+@b570bb15
+Co robisz w moim domu? Chcesz, żebym wezwał straż Heroda, żeby cię zabiła?
+
+@2d1368c6
+Ćśś, nie rozmawiaj ze mną. Mąż nie pozwala mi rozmawiać z obcymi... Czuję się jak jego służąca. Czy kobiety i mężczyźni będą kiedyś równi?
+
+@8bbfaac5
+Zamknięte.
+
+@f372f105
+Sufit się wali. Uciekaj!
+
+@c7568a54
+\C[6]A wszyscy, którzy to widzieli, szemrali: „Poszedł w gościnę do grzesznika!”. Ale Zacheusz stanął i powiedział do Pana:
+
+@cbd245f1
+Panie, oto połowę mojego majątku daję ubogim, a jeśli kogoś w czymś skrzywdziłem, oddaję poczwórnie.
+
+@78918380
+Dziś zbawienie przyszło do tego domu, bo i on jest synem Abrahama. Syn Człowieczy przyszedł bowiem szukać i zbawić to, co zginęło.
+
+@3535abb8
+\C[6]Gdy ludzie tego słuchali, Jezus opowiedział im jeszcze przypowieść, || \C[6]ponieważ był blisko Jerozolimy, a oni myśleli, że królestwo Boże zaraz się objawi.
+
+@1a3e8fe5
+\C[6]Powiedział więc:
+
+@d450974f
+Złodziej uciekł!
+
+@38fa120e
+\I[314] Znajdujesz 17 denarów!
+
+@2eb413d5
+Przykro mi, nic już nie zostało. Ludzie za dużo piją, nie uważasz?
+
+@772d8484
+To zwycięska latarnia! Gratulacje, {zdałeś|zdałaś} test.
+
+@104e32f6
+Jest 15 latarni. Masz minutę, żeby znaleźć zwycięską.
+
+@5b186b7c
+\C[6]Jezus udał się na Górę Oliwną.
+
+@9508d419
+Dziękuję ci, Ojcze...
+
+@038b2cab
+Usiądźcie tutaj, a ja pójdę tam i będę się modlił.
+
+@eb1714f5
+Smutna jest moja dusza aż do śmierci. Zostańcie tutaj i czuwajcie ze mną.
+
+@6dc2c8d9
+Nie mogliście jednej godziny czuwać ze mną? Czuwajcie i módlcie się, abyście nie ulegli pokusie. || Duch wprawdzie ochoczy, ale ciało słabe. Wciąż śpicie i odpoczywacie? || Oto nadeszła godzina i Syn Człowieczy zostaje wydany w ręce grzeszników. Wstańcie, chodźmy! Oto zbliża się ten, który mnie wydaje!
+
+@84d8ee14
+\C[6]Gdy Jezus jeszcze mówił, przyszedł Judasz, jeden z Dwunastu, a z nim wielki tłum z mieczami i kijami, || \C[6]wysłany przez arcykapłanów i starszych ludu. Zdrajca dał im znak:
+
+@a25c1be7
+Ten, którego pocałuję, to on; pojmijcie go.
+
+@0a845dec
+Witaj, Rabbi!
+
+@40298b94
+Przyjacielu, rób, po co przyszedłeś.
+
+@20b0bb80
+\C[6]Wtedy podeszli, rzucili się na Jezusa i pojmali go. || \C[6]A jeden z towarzyszy Jezusa dobył miecza, uderzył sługę arcykapłana i odciął mu ucho.
+
+@acb645c8
+Czy myślisz, że nie mogę poprosić mojego Ojca, a on zaraz postawi do mojej dyspozycji więcej niż dwanaście legionów aniołów?
+
+@d3b47076
+Jakże więc wypełniłyby się Pisma, że tak musi się stać?
+
+@8a876467
+Wyszliście z mieczami i kijami, żeby mnie pojmać jak złoczyńcę? Codziennie siedziałem w świątyni i nauczałem, a nie pojmaliście mnie. || Ale to wszystko się stało, aby wypełniły się pisma proroków.
