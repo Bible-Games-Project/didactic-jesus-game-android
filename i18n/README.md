@@ -56,4 +56,5 @@ language is kept in the save (`$gameSystem._bgpLang`).
    and `data/i18n/languages.json` (the languages the menu offers). Build, commit.
 
 When the English changes, its message ids change too: `todo.mjs` lists those again.
-Arabic still needs right-to-left drawing in the message window before it can be offered.
+Arabic: the engine draws it right to left by itself (the face goes to the right). The game font
+has no Arabic, Korean or some Chinese characters: the device font is used for them.
