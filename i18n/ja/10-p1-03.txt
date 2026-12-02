@@ -1,0 +1,359 @@
+@choice:\C[18]Yes.
+\C[18]はい。
+
+@choice:\C[18]Go to the synagogue.
+\C[18]会堂へ行く。
+
+@choice:It means that you have to water the plants well.
+植物にしっかり水をやらなければならないということ。
+
+@choice:It means that many hear the message but don't follow it, so they bear no fruit.
+多くの人が教えを聞いても従わないので、実を結ばないということ。
+
+@choice:It means that you have to give your time and money for the cause of Christ.
+キリストのために時間とお金をささげなければならないということ。
+
+@choice:It means that Jesus is the Savior, and that only in Him can we be truly happy.
+イエスは救い主で、イエスの中でだけ本当に幸せになれるということ。
+
+@choice:Read them again
+もう一度読む
+
+@choice:Go to the next session
+次の回へ進む
+
+@choice:Because he had to be in his Father's house.
+自分の父の家にいなければならなかったから。
+
+@choice:Because he was afraid of being seen with his parents.
+両親といっしょにいるのを見られたくなかったから。
+
+@choice:Because he wanted to learn more about the Scriptures from the teachers.
+学者たちから聖書をもっと学びたかったから。
+
+@choice:Because the teachers of the Law had kidnapped him.
+律法学者たちにさらわれたから。
+
+@choice:Turn stones into bread.
+石をパンに変えること。
+
+@choice:Jump off a cliff.
+がけから飛び降りること。
+
+@choice:Swear an oath in God's name.
+神の名にかけて誓うこと。
+
+@choice:Kneel before Satan.
+サタンの前にひれ伏すこと。
+
+@choice:Peter, Philip, John, James.
+ペトロ、フィリポ、ヨハネ、ヤコブ。
+
+@choice:Simon, Andrew, Bartholomew, John.
+シモン、アンデレ、バルトロマイ、ヨハネ。
+
+@choice:Peter, Philip, Bartholomew, Andrew.
+ペトロ、フィリポ、バルトロマイ、アンデレ。
+
+@choice:Simon, John, Andrew, James.
+シモン、ヨハネ、アンデレ、ヤコブ。
+
+@choice:Because he already had it planned.
+もともとそうするつもりだったから。
+
+@choice:Because his mother asked him to.
+母マリアにたのまれたから。
+
+@choice:Because he really likes wine.
+ぶどう酒が大好きだから。
+
+@choice:Because the servants asked him to.
+召し使いたちにたのまれたから。
+
+@choice:The Samaritans.
+サマリア人。
+
+@choice:The Hebrews.
+ヘブライ人。
+
+@choice:The Greeks.
+ギリシア人。
+
+@choice:The Americans.
+アメリカ人。
+
+@choice:Great!
+いいね！
+
+@choice:What a drag... Can I do something else?
+めんどうだなあ……ほかのことをしてもいい？
+
+@choice:To save us from our sins.
+わたしたちを罪から救うため。
+
+@choice:Because he missed us.
+わたしたちに会いたかったから。
+
+@choice:To become famous.
+有名になるため。
+
+@choice:To judge us.
+わたしたちを裁くため。
+
+@choice:Jesus will be born of the Virgin Mary + his cousin will have a son named Zechariah.
+イエスはおとめマリアから生まれる＋親類にザカリアという子が生まれる。
+
+@choice:Jesus will be conceived by the Holy Spirit + Elizabeth will have a son in her old age.
+イエスは聖霊によって宿る＋エリサベトは年をとってから男の子を産む。
+
+@choice:Jesus will be born in Nazareth + Elizabeth will have a son named Zechariah.
+イエスはナザレで生まれる＋エリサベトにザカリアという子が生まれる。
+
+@choice:Jesus will be born in Bethlehem + Zechariah will have a son named Zechariah.
+イエスはベツレヘムで生まれる＋ザカリアにザカリアという子が生まれる。
+
+@choice:Jesus: Nazareth. John: Capernaum.
+イエス：ナザレ。ヨハネ：カファルナウム。
+
+@choice:Jesus: Nazareth. John: Hebron.
+イエス：ナザレ。ヨハネ：ヘブロン。
+
+@choice:Jesus: Bethlehem. John: Capernaum.
+イエス：ベツレヘム。ヨハネ：カファルナウム。
+
+@choice:Jesus: Bethlehem. John: Hebron.
+イエス：ベツレヘム。ヨハネ：ヘブロン。
+
+@choice:Herod wanted to meet Jesus, but his family didn't want to mix with royalty.
+ヘロデはイエスに会いたかったが、家族は王家と関わりたくなかった。
+
+@choice:The wise men told Herod where Jesus was so he could kill him, in exchange for a reward.
+博士たちはほうびと引きかえに、イエスの居場所をヘロデに教えた。
+
+@choice:Herod ordered all the boys under two in and around Bethlehem to be killed.
+ヘロデはベツレヘムとその周りの2歳以下の男の子を皆殺しにさせた。
+
+@choice:They didn't flee. They just wanted to see Egypt.
+にげたのではない。エジプトを見てみたかっただけ。
+
+@choice:\C[18]Go home
+\C[18]家に帰る
+
+@choice:Methuselah (son of Noah) / Mattathias (son of Abraham) / Isaac (son of David)
+メトシェラ（ノアの子）／マタティア（アブラハムの子）／イサク（ダビデの子）
+
+@choice:Nahor (son of Noah) / Isaac (son of Abraham) / Terah (son of David)
+ナホル（ノアの子）／イサク（アブラハムの子）／テラ（ダビデの子）
+
+@choice:Shem (son of Noah) / Isaac (son of Abraham) / Nathan (son of David)
+セム（ノアの子）／イサク（アブラハムの子）／ナタン（ダビデの子）
+
+@choice:Do not be afraid. From now on you will catch men.
+恐れなくてよい。これからは人をとる漁師になる。
+
+@choice:Don't be afraid. With love, everything is possible.
+こわがらないで。愛があれば何でもできる。
+
+@choice:Whoever follows me will be happy forever.
+わたしに従う人はいつまでも幸せになる。
+
+@choice:The boat sinks.
+舟がしずむ。
+
+@choice:Be silent! Come out of him!
+だまれ！この人から出て行け！
+
+@choice:Let us go on to the neighboring towns so I can preach there as well.
+近くのほかの町へ行こう。そこでも教えを宣べ伝えるために。
+
+@choice:See that you don't tell anyone.
+だれにも話さないように気をつけなさい。
+
+@choice:Your sins are forgiven.
+あなたの罪はゆるされた。
+
+@choice:If one of you has a sheep and it falls into a pit on the Sabbath, will he not lift it out?
+羊が安息日に穴に落ちたら、引き上げてやらない者がいるだろうか。
+
+@choice:Here is my servant, whom I have chosen, my beloved, in whom my soul delights.
+見よ、わたしが選んだしもべ、わたしの心が喜ぶ、愛する者。
+
+@choice:It is not the healthy who need a doctor, but the sick.
+医者が必要なのは、じょうぶな人ではなく病人だ。
+
+@choice:He who is not with me is against me, and he who does not gather with me scatters.
+わたしの味方でない者はわたしに反対し、わたしと集めない者は散らす。
+
+@choice:To a mustard seed.
+からし種。
+
+@choice:To a hidden treasure.
+かくされた宝。
+
+@choice:To a pearl of great value.
+高価な真珠。
+
+@choice:All the answers are correct.
+全部正しい。
+
+@choice:Legion.
+レギオン。
+
+@choice:Bastion.
+バスティオン。
+
+@choice:Beelzebul.
+ベルゼブル。
+
+@choice:Lucifer.
+ルシファー。
+
+@choice:The salt of the earth and the light of the world
+地の塩、世の光
+
+@choice:The mustard and the light of the world
+からしと世の光
+
+@choice:The salt and the seed of the world
+塩と世の種
+
+@choice:None of the above
+どれもちがう
+
+@choice:An eye for an eye and a tooth for a tooth
+目には目を、歯には歯を
+
+@choice:If someone slaps you on your right cheek, turn to him the other also
+だれかが右のほおを打つなら、もう一方のほおも向けなさい
+
+@choice:Everything is yet to come
+すべてはこれから
+
+@choice:Take revenge only for sins against the Holy Spirit
+聖霊に対する罪にだけ仕返しをしなさい
+
+@choice:He is not welcomed
+受け入れられない
+
+@choice:They stone him
+石を投げつけられる
+
+@choice:Everyone is amazed and learns from him
+みんなおどろいて、イエスから学ぶ
+
+@choice:None of these is correct
+どれも正しくない
+
+@choice:I am sending you out like sheep in a pen
+囲いの中の羊のように、あなたがたを送り出す
+
+@choice:I am sending you out like angels in a world of darkness
+やみの世の天使のように、あなたがたを送り出す
+
+@choice:I am sending you out like a light in a dark place
+暗い所の光のように、あなたがたを送り出す
+
+@choice:I am sending you out like sheep among wolves
+おおかみの中に羊を送るように、あなたがたを送り出す
+
+@choice:Herod didn't like John
+ヘロデはヨハネがきらいだった
+
+@choice:Herod's wife had fallen in love with John
+ヘロデの妻がヨハネを好きになった
+
+@choice:To keep a promise he had made to his wife's daughter
+妻の娘にした約束を守るため
+
+@choice:I'll go there
+そこへ行く
+
+@choice:Zipporah and Rameses
+ツィポラとラメセス
+
+@choice:Abraham and Jacob
+アブラハムとヤコブ
+
+@choice:Joseph and Isaac
+ヨセフとイサク
+
+@choice:Moses and Elijah
+モーセとエリヤ
+
+@choice:He bent down and began to write on the ground with his finger.
+かがみこんで、指で地面に何か書き始めた。
+
+@choice:He told them: “Let him who is without sin among you be the first to cast a stone at her.”
+「あなたがたの中で罪のない者が、まずこの女に石を投げなさい」と言った。
+
+@choice:He told the woman: “Now go and sin no more.”
+女に「行きなさい。もう罪をおかしてはいけない」と言った。
+
+@choice:All of these are correct.
+全部正しい。
+
+@choice:Hidden in his room
+自分の部屋にかくしてあった
+
+@choice:In the mouth of a fish
+魚の口の中
+
+@choice:In Judas' pocket
+ユダのポケットの中
+
+@choice:He didn't pay the tax
+税金をおさめなかった
+
+@choice:He leaves the 99 sheep and goes looking for the lost one.
+99匹を残して、いなくなった1匹を探しに行く。
+
+@choice:He stays with the rest of the flock and mourns the lost one.
+残りの群れといっしょにいて、いなくなった1匹を悲しむ。
+
+@choice:He complains about the wolves that are killing his flock.
+群れをおそうおおかみについて文句を言う。
+
+@choice:None of the above.
+どれもちがう。
+
+@choice:Take only a purse, a bag and sandals.
+財布と袋とサンダルだけを持って行く。
+
+@choice:I am sending you out like lambs among wolves.
+おおかみの中に小羊を送るように、あなたがたを送り出す。
+
+@choice:Whatever house you enter, begin by saying: “God bless you.”
+どの家に入っても、まず「神の祝福がありますように」と言いなさい。
+
+@choice:Go and eat in the cafeteria.
+食堂へ行って食べなさい。
+
+@choice:Mary has chosen the worst portion, and it will not be taken away from her.
+マリアはいちばん悪いほうを選んだ。それを取り上げてはならない。
+
+@choice:Martha, Martha, you are worried and upset about many things. Only one thing is necessary.
+マルタ、マルタ、あなたは多くのことで心を乱している。必要なことはただ一つだ。
+
+@choice:Let him who is without sin be the first to cast a stone.
+罪のない者が、まず石を投げなさい。
+
+@choice:Jesus heals them all, but only one comes back to thank him.
+イエスは全員をいやすが、お礼を言いにもどったのは一人だけ。
+
+@choice:Jesus doesn't heal them because their hearts are hard.
+心がかたくななので、イエスはいやさない。
+
+@choice:Jesus looks at them sadly and takes pity on some of them.
+イエスは悲しそうに見つめ、何人かをあわれむ。
+
+@choice:Jesus heals them, and they throw a party for him.
+イエスがいやすと、みんながイエスのためにパーティーを開く。
+
+@choice:Because he was a tax collector, and Jesus knew it.
+徴税人で、イエスがそれを知っていたから。
+
+@choice:Because the Pharisee had been harsh with him.
+ファリサイ派の人が彼にきびしかったから。
+
+@choice:Because he beat his breast and said: “God, have mercy on me, a sinner!”
+胸を打ちながら「神様、罪人のわたしをあわれんでください」と言ったから。

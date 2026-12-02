@@ -1,0 +1,359 @@
+@choice:Because God would rather forgive a tax collector than a Pharisee.
+神はファリサイ派の人より徴税人をゆるしたいから。
+
+@choice:Give your body and soul to God. That way, no one can blame you for anything.
+体も心も神にささげなさい。そうすればだれにも責められない。
+
+@choice:Give money to your neighbors and bury your dead, and you will have treasure in heaven.
+隣人にお金をあげ、死者を葬りなさい。そうすれば天に宝を積む。
+
+@choice:Sell everything you own and give to the poor... Then come, follow me.
+持ち物をすべて売り、貧しい人々に与えなさい……それから、わたしに従いなさい。
+
+@choice:Zacchaeus, hurry down, for I must stay at your house today.
+ザアカイ、急いで降りて来なさい。今日はあなたの家に泊まることにしている。
+
+@choice:Today salvation has come to this house... The Son of Man came to seek and to save the lost.
+今日、この家に救いが来た……人の子は、失われたものを探して救うために来た。
+
+@choice:He told him and the crowd the parable of the gold coins.
+ザアカイと群衆に金貨のたとえを話した。
+
+@choice:\C[6]Go home
+\C[6]家に帰る
+
+@choice:Sit here while I go over there and pray.
+わたしが向こうで祈っている間、ここに座っていなさい。
+
+@choice:My soul is consumed with sorrow to the point of death.
+わたしは死ぬほど悲しい。
+
+@choice:My Father, if it is possible, let this cup pass from me.
+父よ、できることなら、この杯をわたしから過ぎ去らせてください。
+
+@choice:I came to testify to the truth. Everyone who belongs to the truth listens to my voice.
+わたしは真理をあかしするために来た。真理に属する人はみな、わたしの声を聞く。
+
+@choice:My kingdom is in this world, and I will send an army of angels to defend me.
+わたしの国はこの世にある。天使の軍団を送ってわたしを守らせる。
+
+@choice:You Romans have no authority to crucify me.
+ローマ人には、わたしを十字架につける権限はない。
+
+@choice:None of these is correct.
+どれも正しくない。
+
+@choice:My God, my God, why have you forsaken me?
+わが神、わが神、なぜわたしを見捨てたのですか。
+
+@choice:I am thirsty.
+のどがかわく。
+
+@choice:Father, forgive them, for they do not know what they are doing.
+父よ、彼らをおゆるしください。自分が何をしているのか知らないのです。
+
+@choice:What are you discussing so intently as you walk along?
+歩きながら、熱心に何を話し合っているのですか。
+
+@choice:Peace be with you.
+あなたがたに平和があるように。
+
+@choice:O foolish ones, and slow of heart to believe all that the prophets have spoken!
+ああ、物分かりが悪く、預言者の言ったことを信じるのがおそい者たちよ！
+
+@choice:All authority in heaven and on earth has been given to me.
+わたしは天と地のいっさいの権能を授けられている。
+
+@choice:Therefore go and make disciples of all nations.
+だから、行って、すべての民をわたしの弟子にしなさい。
+
+@choice:And surely I am with you always, even to the end of the age.
+わたしは世の終わりまで、いつもあなたがたとともにいる。
+
+@choice:\C[18]Take a screenshot
+\C[18]スクリーンショットをとる
+
+@choice:\C[18]Go to the Temple and talk to the man who was healed
+\C[18]神殿へ行き、いやされた人と話す
+
+@choice:Session 2: (1st year) Baptism, temptations, first miracle, disciples
+第2回：（1年目）洗礼、誘惑、最初の奇跡、弟子たち
+
+@choice:Session 3: Stay in Capernaum, miracles, parables, exorcisms
+第3回：カファルナウム滞在、奇跡、たとえ話、悪霊追い出し
+
+@choice:Session 4: (2nd year) Jerusalem, the Twelve, Beatitudes, miracles, John the Baptist dies
+第4回：（2年目）エルサレム、12人、山上の説教、奇跡、ヨハネの死
+
+@choice:Session 5: (3rd year) Healings, Transfiguration, Feast of Tabernacles, parables, prayer
+第5回：（3年目）いやし、変容、仮庵祭、たとえ話、祈り
+
+@choice:Session 6: Bethany, Feast of Dedication, healings, parables, Lazarus, Zacchaeus, Bartimaeus
+第6回：ベタニア、神殿奉献記念祭、いやし、たとえ話、ラザロ、ザアカイ、バルティマイ
+
+@choice:Session 7: Holy Thursday, Passion, Resurrection, Ascension
+第7回：聖木曜日、受難、復活、昇天
+
+@choice:\C[18]Light all the lamps. You have 25 seconds.
+\C[18]ランプを全部ともそう。制限時間は25秒。
+
+@choice:\C[18]Put the 10 commandments in order
+\C[18]十戒を正しい順番にならべる
+
+@choice:\C[18]Don't look at any woman in the pool. Run!
+\C[18]池の女の人たちを見ないで。走れ！
+
+@choice:\C[18]Buy some bread for someone in need.
+\C[18]困っている人のためにパンを買う。
+
+@choice:\C[18]Pick up the sword.
+\C[18]剣を拾う。
+
+@choice:\C[18]I'll try!
+\C[18]やってみる！
+
+@choice:\C[18]Head to Capernaum
+\C[18]カファルナウムへ向かう
+
+@choice:\C[18]Pick some heads of wheat.
+\C[18]麦の穂をつむ。
+
+@choice:\C[18]Talk to the people between Gennesaret and Magdala
+\C[18]ゲネサレトとマグダラの間の人々と話す
+
+@choice:\C[18]Head to Gergesea.
+\C[18]ゲルゲサへ向かう。
+
+@choice:\C[18]The mountain is north of Gergesea.
+\C[18]山はゲルゲサの北にある。
+
+@choice:\C[18]Go to the house east of Gergesea.
+\C[18]ゲルゲサの東の家へ行く。
+
+@choice:\C[18]Go to eat.
+\C[18]食事に行く。
+
+@choice:\C[18]Go to Mount Ginosar
+\C[18]ギノサル山へ行く
+
+@choice:\C[18]Find him.
+\C[18]彼を探す。
+
+@choice:\C[18]Go back up Mount Ginosar.
+\C[18]もう一度ギノサル山にのぼる。
+
+@choice:\C[18]Go to the house of the synagogue official.
+\C[18]会堂長の家へ行く。
+
+@choice:\C[18]Head to Capernaum.
+\C[18]カファルナウムへ向かう。
+
+@choice:\C[18]Go to Nain.
+\C[18]ナインへ行く。
+
+@choice:Go to school
+学校へ行く
+
+@choice:Back to bed
+ベッドにもどる
+
+@choice:Back to sleep
+また寝る
+
+@choice:\C[6]Where's my classroom?
+\C[6]わたしの教室はどこ？
+
+@choice:\C[6]Can I go home?
+\C[6]家に帰ってもいい？
+
+@choice:\C[6]Are you happy?
+\C[6]あなたは幸せ？
+
+@choice:\C[6]Where's the playground?
+\C[6]校庭はどこ？
+
+@choice:\C[6]Where's the cafeteria?
+\C[6]食堂はどこ？
+
+@choice:\C[18]I think I'll sit next to Anne!
+\C[18]アンのとなりに座ろうかな！
+
+@choice:\C[18]Go talk to Alex.
+\C[18]アレックスと話しに行く。
+
+@choice:Go to class.
+授業に行く。
+
+@choice:\C[18]Go to sleep.
+\C[18]寝る。
+
+@choice:\C[18]Go through Sidon, and follow the road.
+\C[18]シドンを通って、道を進む。
+
+@choice:\C[18]Go to Magadan and talk to the Pharisees.
+\C[18]マガダンへ行き、ファリサイ派の人々と話す。
+
+@choice:\C[18]Go to Bethsaida and look for a blind man.
+\C[18]ベトサイダへ行き、目の見えない人を探す。
+
+@choice:\C[18]It's late. Sleep in the guest bed.
+\C[18]もうおそい。お客さん用のベッドで寝る。
+
+@choice:\C[18]Go to Mount Tabor.
+\C[18]タボル山へ行く。
+
+@choice:\C[18]Enter the cave.
+\C[18]洞くつに入る。
+
+@choice:Can I visit my sick grandmother?
+病気のおばあちゃんのお見まいに行ってもいい？
+
+@choice:Is Jesus alive?
+イエスは生きているの？
+
+@choice:Can I steal something?
+何か盗んでもいい？
+
+@choice:\C[18]Go to the casino
+\C[18]カジノへ行く
+
+@choice:\C[18]OK
+\C[18]OK
+
+@choice:Can you give me some money?
+お金をちょうだい？
+
+@choice:Where are we?
+ここはどこ？
+
+@choice:\C[18]Go to see her
+\C[18]彼女に会いに行く
+
+@choice:\C[18]Visit as many patients as you can
+\C[18]できるだけ多くの患者さんをお見まいする
+
+@choice:\C[18]Go to my room and sleep
+\C[18]自分の部屋で寝る
+
+@choice:\C[18]Go out partying
+\C[18]遊びに出かける
+
+@choice:\C[6]Follow Anne.
+\C[6]アンについて行く。
+
+@choice:\C[18]I'm going to talk to the police!
+\C[18]警察に話しに行く！
+
+@choice:Me too
+わたしも
+
+@choice:I don't like it
+好きじゃない
+
+@choice:Read something
+何か読む
+
+@choice:Play Didactic Jesus Game
+Didactic Jesus Gameをする
+
+@choice:\C[18]Find a comfortable place and pray a little.
+\C[18]落ち着ける場所を見つけて、少し祈る。
+
+@choice:\C[6]And in the morning \C[18]he returned to the Temple.
+\C[6]そして朝早く、\C[18]イエスは再び神殿に入った。
+
+@choice:\C[18]Talk to Peter.
+\C[18]ペトロと話す。
+
+@choice:\C[18]Go to Peter's house.
+\C[18]ペトロの家へ行く。
+
+@choice:\C[18]Go to the Temple.
+\C[18]神殿へ行く。
+
+@choice:\C[18]Let's go.
+\C[18]行こう。
+
+@choice:\C[6]Okay.
+\C[6]わかった。
+
+@choice:\C[18]Get out of the house.
+\C[18]家から出る。
+
+@choice:\C[18]Head to Jericho.
+\C[18]エリコへ向かう。
+
+@choice:\C[18]Look for the tomb of Lazarus.
+\C[18]ラザロの墓を探す。
+
+@choice:\C[18]Go to Ephraim's inn, north of Jerusalem
+\C[18]エルサレムの北、エフライムの宿屋へ行く
+
+@choice:\C[18]Go to the Antonia Fortress (new city of Jerusalem)
+\C[18]アントニア要塞（エルサレムの新市街）へ行く
+
+@choice:\C[6]Understood.
+\C[6]わかりました。
+
+@choice:\C[18]Go to Perea.
+\C[18]ペレアへ行く。
+
+@choice:\C[18]Go to Jericho.
+\C[18]エリコへ行く。
+
+@choice:\C[18]Leave Jericho by the north road.
+\C[18]北の道からエリコを出る。
+
+@choice:\C[18]Go to Bethany
+\C[18]ベタニアへ行く
+
+@choice:\C[18]Go to the Mount of Olives
+\C[18]オリーブ山へ行く
+
+@choice:\C[18]Go to Herod's palace (Upper City of Jerusalem).
+\C[18]ヘロデの宮殿（エルサレムの上町）へ行く。
+
+@choice:\C[18]Take Jesus and have him whipped.
+\C[18]イエスを連れて行き、むち打たせる。
+
+@choice:Yeeeeeeees
+はーーーーーい
+
+@db:Jesus (Jesús)
+イエス
+
+@db:Young Jesus (Jesús Joven)
+少年イエス
+
+@db:Simon (Simón)
+シモン
+
+@db:Peter (Pedro)
+ペトロ
+
+@db:Andrew (Andrés)
+アンデレ
+
+@db:James (Santiago)
+ヤコブ
+
+@db:John (Juan)
+ヨハネ
+
+@db:Matthew (Mateo)
+マタイ
+
+@db:Levi
+レビ
+
+@db:Zacharias (Zacarías)
+ザカリア
+
+@db:Mary (María)
+マリア
+
+@db:Joseph (José)
+ヨセフ
+
+@db:Baby Jesus (Jesús Bebé)
+幼子イエス

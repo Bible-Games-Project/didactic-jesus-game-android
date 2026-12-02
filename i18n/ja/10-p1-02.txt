@@ -1,0 +1,359 @@
+@choice:\C[18]Ok!
+\C[18]オーケー！
+
+@choice:\C[18]Go to Cana.
+\C[18]カナへ行く。
+
+@choice:\C[18]Go to rest at the inn in Nain.
+\C[18]ナインの宿屋で休む。
+
+@choice:\C[18]Talk with her.
+\C[18]彼女と話す。
+
+@choice:\C[6]Heal as many sick people as you can, here in Nain.
+\C[6]ここナインで、できるだけ多くの病人をいやす。
+
+@choice:\C[18]Go to the synagogue in Nazareth.
+\C[18]ナザレの会堂へ行く。
+
+@choice:\C[18]Talk to Levi on the lakeshore
+\C[18]湖のほとりでレビと話す
+
+@choice:It means that God does not sow evil. It is the evil one who does it.
+神は悪をまかない。悪をまくのは悪い者だということ。
+
+@choice:It means that Jesus comes to earth to sow seed, and the devil picks it up.
+イエスが地上に種をまきに来て、悪魔がそれを拾うということ。
+
+@choice:It means that the righteous and sinners live together, but we will all go to Heaven.
+正しい人と罪人はいっしょに生きるが、みんな天国へ行けるということ。
+
+@choice:\C[18]Board the boat in Capernaum
+\C[18]カファルナウムで舟に乗る
+
+@choice:\C[18]Catch the red fish!
+\C[18]赤い魚をつかまえよう！
+
+@choice:\C[18]Pay the tax.
+\C[18]税金をおさめる。
+
+@choice:Why did you make the game?
+どうしてこのゲームを作ったの？
+
+@choice:How can I help?
+どうすれば手伝える？
+
+@choice:Who helped you?
+だれが手伝ってくれたの？
+
+@choice:No, thank you.
+いいえ、けっこうです。
+
+@choice:Pray for me and the project:
+わたしとこのプロジェクトのために祈る：
+
+@choice:Follow me on social media:
+SNSでフォローする：
+
+@choice:Sign up with your email:
+メールで登録する：
+
+@choice:Send me suggestions, questions, requests...
+提案、質問、リクエストを送る……
+
+@choice:Donate to help improve the games:
+ゲームをよくするために寄付する：
+
+@choice:Twitter
+Twitter
+
+@choice:Instagram
+Instagram
+
+@choice:Patreon
+Patreon
+
+@choice:Tumblr
+Tumblr
+
+@choice:--Maybe another time--
+――また今度――
+
+@choice:PayPal
+PayPal
+
+@choice:\C[18]Board the boat in Magadan (Magdala) and head to Capernaum
+\C[18]マガダン（マグダラ）で舟に乗り、カファルナウムへ
+
+@choice:\C[18]Let's go!
+\C[18]行こう！
+
+@choice:\C[18]Go to Bethesda (north of Jerusalem)
+\C[18]ベトザタ（エルサレムの北）へ行く
+
+@choice:\C[18]Go to Jerusalem, in the lower city.
+\C[18]エルサレムの下町へ行く。
+
+@choice:\C[18]Go to Jerusalem, to the upper city.
+\C[18]エルサレムの上町へ行く。
+
+@choice:\C[18]Go to Bethphage (near Bethany)
+\C[18]ベトファゲ（ベタニアの近く）へ行く
+
+@choice:\C[18]Repair the Capernaum bridge
+\C[18]カファルナウムの橋を直す
+
+@choice:Accept the money
+お金を受け取る
+
+@choice:Don't accept the money
+お金を受け取らない
+
+@choice:Go to church whenever I can
+行けるときはいつも教会に行く
+
+@choice:Go from time to time
+ときどき行く
+
+@choice:Only on special occasions
+特別なときだけ行く
+
+@choice:Never go
+まったく行かない
+
+@choice:Give him the proof
+証拠をわたす
+
+@choice:Keep the proof
+証拠をわたさない
+
+@choice:\C[6]Go to the church
+\C[6]教会へ行く
+
+@choice:I'm going to ask
+聞いてみる
+
+@choice:I'd better not say anything
+何も言わないでおこう
+
+@choice:Follow the footprints
+足あとをたどる
+
+@choice:Forgive
+ゆるす
+
+@choice:Condemn
+罪に定める
+
+@choice:\C[18]Go south.
+\C[18]南へ行く。
+
+@choice:Girl
+女の子
+
+@choice:Boy
+男の子
+
+@choice:OK
+OK
+
+@choice:Yes. I love you, Mom.
+うん。大好きだよ、お母さん。
+
+@choice:Where?
+どこ？
+
+@choice:OK. I love you, Dad.
+わかった。大好きだよ、お父さん。
+
+@choice:I'm not sleepy...
+まだ眠くないよ……
+
+@choice:Watch TV
+テレビを見る
+
+@choice:Talk to my family
+家族と話す
+
+@choice:\C[18]Go and talk to Mom
+\C[18]お母さんと話しに行く
+
+@choice:\C[18]Go to Thaddeus' house, here in Bethsaida
+\C[18]ここベトサイダのタダイの家へ行く
+
+@choice:\C[18]Go to Tyre.
+\C[18]ティルスへ行く。
+
+@choice:\C[18]Go to Caesarea Philippi.
+\C[18]フィリポ・カイサリアへ行く。
+
+@choice:\C[18]Talk to Bartimaeus
+\C[18]バルティマイと話す
+
+@choice:I will!
+やるよ！
+
+@choice:\C[18]Perfect!
+\C[18]ばっちり！
+
+@choice:\C[18]Flee to the cliff (west) and heal the sick
+\C[18]がけ（西）へのがれて病人をいやす
+
+@choice:\C[18]Go to the mountain between Nazareth and Cana
+\C[18]ナザレとカナの間の山へ行く
+
+@choice:\C[18]Capture the donkey
+\C[18]ろばをつかまえる
+
+@choice:\C[18]Go to Hebron.
+\C[18]ヘブロンへ行く。
+
+@choice:\C[18]Go to the Temple in Jerusalem
+\C[18]エルサレムの神殿へ行く
+
+@choice:\C[18]Go to where Joseph used to live
+\C[18]ヨセフが住んでいた所へ行く
+
+@choice:\C[18]Yes
+\C[18]はい
+
+@choice:\C[18]Go to the neighbor's house.
+\C[18]となりの家へ行く。
+
+@choice:\C[18]Go to see Joseph.
+\C[18]ヨセフに会いに行く。
+
+@choice:\C[18]Go to Mary's house.
+\C[18]マリアの家へ行く。
+
+@choice:\C[18]Make the offering in the Temple.
+\C[18]神殿でささげ物をする。
+
+@choice:\C[18]Go to sleep at the Capernaum inn.
+\C[18]カファルナウムの宿屋で眠る。
+
+@choice:\C[18]Talk to Mary.
+\C[18]マリアと話す。
+
+@choice:\C[18]Go and see Jesus in the stable in Bethlehem
+\C[18]ベツレヘムの馬小屋のイエスに会いに行く
+
+@choice:\C[18]Meet Jesus near Nazareth
+\C[18]ナザレの近くでイエスに会う
+
+@choice:\C[18]Take him to Pilate
+\C[18]ピラトのところへ連れて行く
+
+@choice:\C[18]Run away!
+\C[18]にげろ！
+
+@choice:\C[18]Buy 2 doves or pigeons (in the Temple market)
+\C[18]山鳩か家鳩を2羽買う（神殿の市場で）
+
+@choice:\C[18]Preach to the teachers of the Law
+\C[18]律法学者たちに教えを説く
+
+@choice:\C[18]Go to the road between Jerusalem and Samaria. You will find a Pharisee spying on you.
+\C[18]エルサレムとサマリアの間の道へ。ファリサイ派の人が見張っている。
+
+@choice:\C[18]Go to the Mount of Olives (Gethsemane)
+\C[18]オリーブ山（ゲツセマネ）へ行く
+
+@choice:\C[18]Talk to a blonde woman in the Temple market
+\C[18]神殿の市場で金髪の女の人と話す
+
+@choice:\C[18]Go to the pool in the lower city of Jerusalem.
+\C[18]エルサレムの下町の池へ行く。
+
+@choice:\C[18]Run! Save yourself!
+\C[18]走って！にげて！
+
+@choice:\C[18]Repair the bridge south of the Jordan
+\C[18]ヨルダン川の南の橋を直す
+
+@choice:\C[18]Go to Bethany (to the house of Martha and Mary)
+\C[18]ベタニア（マルタとマリアの家）へ行く
+
+@choice:\C[18]Go north
+\C[18]北へ行く
+
+@choice:\C[18]Go to Bethany.
+\C[18]ベタニアへ行く。
+
+@choice:\C[18]OK.
+\C[18]わかった。
+
+@choice:Thank you!
+ありがとう！
+
+@choice:\C[18]Take the boat to Tiberias
+\C[18]舟でティベリアスへ行く
+
+@choice:\C[18]Take the boat to Bethsaida
+\C[18]舟でベトサイダへ行く
+
+@choice:\C[18]Go to the synagogue
+\C[18]会堂へ行く
+
+@choice:\C[18]Talk to people to get them out!
+\C[18]人々に話して外に出てもらおう！
+
+@choice:\C[18]Go up the narrow path
+\C[18]細い道をのぼる
+
+@choice:\C[18]Return to Jesus
+\C[18]イエスのところへもどる
+
+@choice:\C[18]Head to the Temple
+\C[18]神殿へ向かう
+
+@choice:\C[18]Talk to the people near the hippodrome
+\C[18]競技場の近くの人々と話す
+
+@choice:\C[18]Go to Egypt!
+\C[18]エジプトへ行こう！
+
+@choice:\C[18]Go to Nazareth
+\C[18]ナザレへ行く
+
+@choice:\C[18]Go and baptize
+\C[18]洗礼をさずけに行く
+
+@choice:\C[18]Go through Sychar (Samaria), but be careful.
+\C[18]シカル（サマリア）を通る。でも気をつけて。
+
+@choice:\C[18]Go to the well.
+\C[18]井戸へ行く。
+
+@choice:\C[6]OK!
+\C[6]わかった！
+
+@choice:\C[18]Go to Cana, south.
+\C[18]南のカナへ行く。
+
+@choice:\C[18]Get on the boat.
+\C[18]舟に乗る。
+
+@choice:\C[18]Now head to Gennesaret Beach.
+\C[18]さあ、ゲネサレトの浜へ向かおう。
+
+@choice:\C[18]Convert 5 people.
+\C[18]5人を回心させる。
+
+@choice:Try it!
+やってみる！
+
+@choice:\C[18]Got it.
+\C[18]わかった。
+
+@choice:\C[18]Great!
+\C[18]いいね！
+
+@choice:\C[18]Get on the boat at Capernaum.
+\C[18]カファルナウムで舟に乗る。
+
+@choice:\C[18]Go to Bethsaida.
+\C[18]ベトサイダへ行く。
+
+@choice:\C[18]Go to Peter's mother-in-law's house.
+\C[18]ペトロのしゅうとめの家へ行く。

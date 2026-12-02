@@ -1,0 +1,360 @@
+# Speaker names, choices and database texts
+@speaker:\C[6]Teacher
+\C[6]先生
+
+@speaker:John the Baptist
+洗礼者ヨハネ
+
+@speaker:Jesus
+イエス
+
+@speaker:God the Father
+父なる神
+
+@speaker:Priest of Jerusalem
+エルサレムの祭司
+
+@speaker:Devil
+悪魔
+
+@speaker:Simon
+シモン
+
+@speaker:Andrew
+アンデレ
+
+@speaker:John
+ヨハネ
+
+@speaker:Evil
+悪
+
+@speaker:Simon's mother-in-law
+シモンのしゅうとめ
+
+@speaker:Teacher of the Law
+律法学者
+
+@speaker:Nathanael
+ナタナエル
+
+@speaker:Peter
+ペトロ
+
+@speaker:Joan Sabé
+ジョアン・サベ
+
+@speaker:Mary
+マリア
+
+@speaker:James
+ヤコブ
+
+@speaker:Thaddeus
+タダイ
+
+@speaker:\C[6]Mother
+\C[6]お母さん
+
+@speaker:\C[6]Older Sister
+\C[6]お姉ちゃん
+
+@speaker:\C[6]Father
+\C[6]お父さん
+
+@speaker:\C[6]Police
+\C[6]警察官
+
+@speaker:\C[6]Alex
+\C[6]アレックス
+
+@speaker:Oriol Sabé
+オリオル・サベ
+
+@speaker:\C[6]\N[23]
+\C[6]\N[23]
+
+@speaker:Man with Evil Spirits
+悪霊に取りつかれた男
+
+@speaker:Mob
+群衆
+
+@speaker:Alex
+アレックス
+
+@speaker:\C[6]Kate
+\C[6]ケイト
+
+@speaker:\C[6]Mom
+\C[6]お母さん
+
+@speaker:\C[6]Dad
+\C[6]お父さん
+
+@speaker:Thaddeus, apostle
+使徒タダイ
+
+@speaker:Bartimaeus
+バルティマイ
+
+@speaker:Philip
+フィリポ
+
+@speaker:Holy Spirit
+聖霊
+
+@speaker:Angel Gabriel
+天使ガブリエル
+
+@speaker:Groom
+花婿
+
+@speaker:Bride
+花嫁
+
+@speaker:Priest
+神父
+
+@speaker:Government official
+役人
+
+@speaker:Zechariah
+ザカリア
+
+@speaker:Archangel Gabriel
+大天使ガブリエル
+
+@speaker:Joseph
+ヨセフ
+
+@speaker:Anne
+アンナ
+
+@speaker:Joachim
+ヨアキム
+
+@speaker:Squatter
+住みついた男
+
+@speaker:Elizabeth
+エリサベト
+
+@speaker:Neighbor
+近所の人
+
+@speaker:Angel
+天使
+
+@speaker:Angels
+天使たち
+
+@speaker:Roman Soldier
+ローマ兵
+
+@speaker:Herod I, the Great
+ヘロデ大王
+
+@speaker:Balthazar
+バルタザール
+
+@speaker:Melchior
+メルキオール
+
+@speaker:Herod Antipas
+ヘロデ・アンティパス
+
+@speaker:Herod's daughter
+ヘロデの娘
+
+@speaker:Herod's wife
+ヘロデの妻
+
+@speaker:Jew
+ユダヤ人
+
+@speaker:Zechariah (priest)
+ザカリア（祭司）
+
+@speaker:Simeon
+シメオン
+
+@speaker:Anna (daughter of Phanuel)
+アンナ（ファヌエルの娘）
+
+@speaker:Pharisee
+ファリサイ派の人
+
+@speaker:Mary of Magdala
+マグダラのマリア
+
+@speaker:Roman Centurion
+ローマの百人隊長
+
+@speaker:Matthew
+マタイ
+
+@speaker:Thomas
+トマス
+
+@speaker:Levi
+レビ
+
+@speaker:Disciple
+弟子
+
+@speaker:Tax collector
+徴税人
+
+@speaker:Slave
+奴隷
+
+@speaker:Samaritan
+サマリア人
+
+@speaker:Leper
+重い皮膚病の人
+
+@speaker:Possessed
+悪霊に取りつかれた人
+
+@speaker:\C[6]Adam
+\C[6]アダム
+
+@speaker:\C[6]Nancy
+\C[6]ナンシー
+
+@speaker:\C[6]Oscar
+\C[6]オスカー
+
+@speaker:\C[29]GOD
+\C[29]神
+
+@speaker:\C[6]Rodrigo
+\C[6]ロドリゴ
+
+@speaker:\C[6]God
+\C[6]神
+
+@speaker:Judas Iscariot
+イスカリオテのユダ
+
+@speaker:Young Jesus
+少年イエス
+
+@speaker:Rich man
+金持ちの男
+
+@speaker:Jairus
+ヤイロ
+
+@speaker:\C[6]Sister
+\C[6]妹
+
+@speaker:God
+神
+
+@speaker:\C[6]Receptionist
+\C[6]受付の人
+
+@speaker:Diamond
+ダイヤモンド
+
+@speaker:\C[6]Anne
+\C[6]アン
+
+@speaker:Evil Spirit
+悪霊
+
+@speaker:Police
+警察官
+
+@speaker:Nurse
+看護師
+
+@speaker:Zacchaeus
+ザアカイ
+
+@speaker:King
+王
+
+@speaker:Martha
+マルタ
+
+@speaker:Nicodemus
+ニコデモ
+
+@speaker:Servant
+召し使い
+
+@speaker:Caiaphas
+カイアファ
+
+@speaker:Judge
+裁判官
+
+@speaker:Simon (Pharisee)
+シモン（ファリサイ派）
+
+@speaker:Prodigal son
+放蕩息子
+
+@speaker:Father
+父親
+
+@speaker:Older brother
+兄
+
+@speaker:Pilate
+ピラト
+
+@speaker:Joan
+ジョアン
+
+@speaker:Criminal
+犯罪人
+
+@speaker:Dimas
+ディスマス
+
+@speaker:Roman centurion
+ローマの百人隊長
+
+@speaker:...
+……
+
+@speaker:Pontius Pilate
+ポンティオ・ピラト
+
+@speaker:Cleopas
+クレオパ
+
+@speaker:\C[6]Faith educator
+\C[6]カテキスタ
+
+@choice:Yes
+はい
+
+@choice:No
+いいえ
+
+@choice:\C[18]Go to the desert of Jericho
+\C[18]エリコの荒れ野へ行く
+
+@choice:Turn them into bread
+石をパンに変える
+
+@choice:Don't turn them into bread
+パンに変えない
+
+@choice:Jump
+飛び降りる
+
+@choice:Don't jump
+飛び降りない
+
+@choice:Kneel
+ひれ伏す
+
+@choice:Stay standing
+立ったままでいる

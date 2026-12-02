@@ -1,0 +1,359 @@
+@db:Melchior (Melchor)
+メルキオール
+
+@db:Gaspar
+カスパール
+
+@db:Balthazar (Baltasar)
+バルタザール
+
+@db:Philip (Felipe)
+フィリポ
+
+@db:Nathanael (Natanael)
+ナタナエル
+
+@db:Bartholomew (Bartolomé)
+バルトロマイ
+
+@db:Bird (Ave)
+鳥
+
+@db:Thief (Ladrón)
+どろぼう
+
+@db:Sheep (Oveja)
+羊
+
+@db:Farmer (Granjero)
+農夫
+
+@db:Teacher (Maestra)
+先生
+
+@db:Student
+生徒
+
+@db:Salt (Sal)
+塩
+
+@db:Thomas (Tomás)
+トマス
+
+@db:James son of Alphaeus (Santiago hijo de Alfeo)
+アルファイの子ヤコブ
+
+@db:Thaddeus (Tadeo)
+タダイ
+
+@db:Simon the Canaanite (Simón el Cananeo)
+熱心党のシモン
+
+@db:Judas Iscariot (Judas Iscariote)
+イスカリオテのユダ
+
+@db:Light (Luz)
+光
+
+@db:Car (Coche)
+車
+
+@db:Sister (Hermana)
+妹
+
+@db:Glorious Jesus (Jesús Glorioso)
+栄光のイエス
+
+@db:Herod Antipas (Herodes Antipas)
+ヘロデ・アンティパス
+
+@db:The tetrarch (El Tetrarca)
+領主
+
+@db:Donkey (Burro)
+ろば
+
+@db:Ball (Pelota)
+ボール
+
+@db:Alex
+アレックス
+
+@db:Kate
+ケイト
+
+@db:Adam
+アダム
+
+@db:Mary Magdalene (María Magdalena)
+マグダラのマリア
+
+@db:King (Rey)
+王
+
+@db:Joan (Juana)
+ヨハナ
+
+@db:Cuza's wife
+クザの妻
+
+@db:Cuza, her husband, is Herod's steward\n(Cuza, su marido, es el administrador de Herodes)
+夫のクザは\nヘロデの家令
+
+@db:Suzanne (Susana)
+スザンナ
+
+@db:Soldier (Soldado)
+兵士
+
+@db:Horse soldier (Soldado a cavallo)
+騎兵
+
+@db:Simon of Cyrene (Simón de Cirene)
+キレネ人シモン
+
+@db:Cross (Cruz)
+十字架
+
+@db:Anne
+アン
+
+@db:Wise Man (Reyes Magos)
+博士
+
+@db:Player (Jugador)
+プレイヤー
+
+@db:Son of God (Hijo de Dios)
+神の子
+
+@db:Family of Jesus (Família de Jesús)
+イエスの家族
+
+@db:Apostle (Apóstol)
+使徒
+
+@db:Heavenly (Celestial)
+天の者
+
+@db:Storyteller (Narrador)
+語り手
+
+@db:Random
+ランダム
+
+@db:Students (Alumnos)
+生徒たち
+
+@db:Coke (Coca-cola)
+コーラ
+
+@db:This has no effect\n(No tiene ningún efecto)
+何の効果もない
+
+@db:Chicken (Pollo)
+チキン
+
+@db:Bread (Pan)
+パン
+
+@db:Treasure / Tesoro
+宝物
+
+@db:Wood (Madera)
+木材
+
+@db:This is used to repair bridges\n(Se utiliza para reparar puentes)
+橋を直すのに使う
+
+@db:Cat food (Comida para gato)
+キャットフード
+
+@db:Seafood / Marisco
+魚介類
+
+@db:Heaven Shards (Fragmento del Cielo)
+天のかけら
+
+@db:If you collect 10 Heaven Shards, you'll get a hefty prize.\n(Si consigues 10 fragmentos del Cielo, tendrás un suculento premio)
+天のかけらを10個集めると、\nすごいごほうびがもらえる。
+
+@db:Death Note
+デスノート
+
+@db:There is written evidence of the crime\n(Hay escritas pruebas del delito)
+犯罪の証拠が書いてある
+
+@db:Chandelier (Candelabro)
+燭台
+
+@db:This is necessary to see in the dark\n(Esto es necesario para ver en la oscuridad)
+暗い所を見るのに必要
+
+@db:Map of Israel (Mapa de Israel)
+イスラエルの地図
+
+@db:Map of Israel at the time of Jesus\n(Mapa de Israel en tiempos de Jesús)
+イエスの時代のイスラエルの地図
+
+@db:Boat Driving License (Carné de conducir bote)
+舟の免許証
+
+@db:This is necessary for boat fishing\n(Necesario para pescar con bote)
+舟で漁をするのに必要
+
+@db:Fish (Pescado)
+魚
+
+@db:It can be exchanged for money\n(Se puede cambiar por dinero)
+お金と交換できる
+
+@db:Fruit (Fruta)
+くだもの
+
+@db:Vegetables (Hortalizas)
+野菜
+
+@db:Milk (Leche)
+ミルク
+
+@db:Botella de agua
+水のボトル
+
+@db:Wine bottle (Botella de vino)
+ぶどう酒のびん
+
+@db:Dove (Pichón)
+家鳩
+
+@db:(Animal used for sacrifice and offerings to God)\nAnimal utilizado para el sacrificio y las ofrendas a Dios
+神へのいけにえと\nささげ物に使う動物
+
+@db:Pigeon (Tórtola)
+山鳩
+
+@db:Cerdo
+ぶた
+
+@db:Oveja
+羊
+
+@db:Egypt Prison Key (Llave Prisión Egipto)
+エジプトの牢屋のかぎ
+
+@db:This is used to open the prison cells\n(Esto sirve para abrir las celdas de la prisión)
+牢屋を開けるのに使う
+
+@db:Drachm (Dracma)
+ドラクメ
+
+@db:Currency. Every year, each person had to pay a didrachma (= 2 drachmas) for the Temple.\n(Moneda. Cada año, cada persona tenía que pagar un didracma (= 2 dracmas) para el Templo.)
+お金。毎年ひとりひとりが神殿のために\n2ドラクメ銀貨（＝2ドラクメ）を1枚おさめた。
+
+@db:Sickle (Hoz)
+かま
+
+@db:This is necessary to collect vegetables\n(Esto es necesario para recoger las hortalizas)
+野菜を収穫するのに必要
+
+@db:Breast pump (Saca leches)
+搾乳器
+
+@db:This is used to get milk from animals\n(Esto se utiliza para sacar la leche de los animales)
+動物の乳をしぼるのに使う
+
+@db:Net (Red)
+網
+
+@db:This is for catching fish\n(Sirve para pescar peces)
+魚をとるための道具
+
+@db:Ax (Hacha)
+おの
+
+@db:It is used to cut wood\n(Sirve para cortar madera)
+木を切るのに使う
+
+@db:Hammer (Martillo)
+かなづち
+
+@db:It is used to repair things: bridges, houses...\n(Sirve para reparar cosas: puentes, casas...
+橋や家など、物を直すのに使う
+
+@db:Belt (Cinturón)
+帯
+
+@db:Good for preventing robberies from thieves\n(Bueno para evitar robos de ladrones)
+どろぼうから身を守る
+
+@db:Holy water (Agua bendita)
+聖水
+
+@db:Repellent against spirits\n(Repelente contra espíritus)
+悪霊よけ
+
+@db:Shoes (Zapatos)
+くつ
+
+@db:Perfect for not pricking your feet\n(Perfecto para no pinchar tus pies)
+足をけがしないのにぴったり
+
+@db:Wolf Breastplate (Coraza de lobos)
+おおかみよけの胸当て
+
+@db:Good for repelling wolf attacks\n(Bueno para repelar ataques de lobos)
+おおかみの攻撃をふせぐ
+
+@db:Shield (Escudo)
+盾
+
+@db:Good against snakes\n(Bueno contra serpientes)
+へびから身を守る
+
+@db:Face mask (Mascarilla)
+マスク
+
+@db:Repellent against leprosy: the Covid of the time\n(Repelente contra la lepra: el Covid de la época)
+重い皮膚病よけ。\n当時のコロナのような病気
+
+@db:Lobo
+おおかみ
+
+@db:Posesión
+悪霊
+
+@db:Leví
+レビ
+
+@db:Fariseo
+ファリサイ派の人
+
+@db:Fiera desierto
+荒れ野の獣
+
+@db:Niña ocupa casa María
+マリアの家に住みついた少女
+
+@db:Maestro de la ley
+律法学者
+
+@db:Demonio
+悪魔
+
+@db:Judío 1
+ユダヤ人の男1
+
+@db:Judío 2
+ユダヤ人の男2
+
+@db:Judía 1
+ユダヤ人の女1
+
+@db:Judía 2
+ユダヤ人の女2
+
+@db:Level (Nivel)
+レベル
+
+@db:Lv.
+Lv.

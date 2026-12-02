@@ -1,0 +1,365 @@
+@db:Life (Vida)
+ライフ
+
+@db:Lf.
+LF
+
+@db:Mark (Nota)
+点数
+
+@db:Mrk.
+点
+
+@db:Object (Objeto)
+持ち物
+
+@db:Formation (Formación)
+並び替え
+
+@db:Save (Guardar)
+セーブ
+
+@db:Quit (Salir)
+ゲーム終了
+
+@db:Options (Opciones)
+オプション
+
+@db:Weapon (Arma)
+武器
+
+@db:Armor (Armadura)
+防具
+
+@db:Key object (Objeto clave)
+大事なもの
+
+@db:Equip
+装備
+
+@db:New Game (Partida Nueva)
+ニューゲーム
+
+@db:Continue (Continuar)
+コンティニュー
+
+@db:Go to Title (Ir al Título)
+タイトルへ
+
+@db:Cancel (Cancelar)
+やめる
+
+@db:Buy (Comprar)
+買う
+
+@db:Sell (Vender)
+売る
+
+@db:Max. Life (Vida)
+最大ライフ
+
+@db:Max. Mark (Nota)
+最大点数
+
+@db:Always run (Correr siempre)
+常時ダッシュ
+
+@db:Recordar comando
+コマンド記憶
+
+@db:IU táctil
+タッチUI
+
+@db:(Music volume) Volumen de música 
+BGM音量
+
+@db:Environment volume (Volumen de ambiente)
+環境音の音量
+
+@db:Melody volume (Volumen de melodía)
+ME音量
+
+@db:Effects volume (Volumen de efectos)
+効果音の音量
+
+@db:Have (Tienes)
+持っている数
+
+@db:Where do you want to save? (¿Dónde quieres guardar?)
+どこにセーブしますか？
+
+@db:Select which file to upload (Seleccione qué archivo cargar)
+どのファイルをロードしますか？
+
+@db:File (Archivo)
+ファイル
+
+@db:Autosave (Autoguardado)
+オートセーブ
+
+@db:%1 ha perdido.
+%1は戦いに敗れた。
+
+@db:¡Recibes %1 %2!
+%1の%2を獲得！
+
+@db:¡Obtienes %1\G!
+お金を%1\G手に入れた！
+
+@db:¡Obtienes %1!
+%1を手に入れた！
+
+@db:¡%1 está ahora a %2 %3!
+%1は%2%3に上がった！
+
+@db:¡Ha aprendido %1!
+%1を覚えた！
+
+@db:¡%1 usa %2!
+%1は%2を使った！
+
+@db:¡Un golpe impresionante!
+会心の一撃！
+
+@db:¡Un golpe doloroso!
+痛恨の一撃！
+
+@db:¡%1 ha recibido un daño de %2!
+%1は%2のダメージを受けた！
+
+@db:¡%1 ha recuperado %3 %2!
+%1の%2が%3回復した！
+
+@db:¡%1 ha obtenido %3 %2!
+%1の%2が%3増えた！
+
+@db:¡%1 ha perdido %3 %2!
+%1の%2が%3減った！
+
+@db:¡A %1 le han drenado %3 %2!
+%1は%2を%3奪われた！
+
+@db:¡%1 no ha recibido ningún daño!
+%1はダメージを受けていない！
+
+@db:¡Fallo! ¡%1 no ha recibido ningún daño!
+ミス！%1はダメージを受けていない！
+
+@db:¡%1 ha esquivado el ataque!
+%1は攻撃をかわした！
+
+@db:¡%1 ha anulado la magia!
+%1は魔法を打ち消した！
+
+@db:¡%1 ha reflejado la magia!
+%1は魔法をはね返した！
+
+@db:¡%1 ha contraatacado!
+%1の反撃！
+
+@db:¡%1 ha protegido a %2!
+%1が%2をかばった！
+
+@db:¡Ha subido %2 de %1!
+%1の%2が上がった！
+
+@db:¡Ha bajado %2 de %1!
+%1の%2が下がった！
+
+@db:¡%2 de %1 ha vuelto a la normalidad!
+%1の%2が元にもどった！
+
+@db:¡No ha tenido efecto en %1!
+%1には効かなかった！
+
+@db:Bethany of Transjordan (Betania de Transjordania)
+ヨルダン川の向こう側のベタニア
+
+@db:Jericho Desert (Desierto de Jericó)
+エリコの荒れ野
+
+@db:Nain
+ナイン
+
+@db:Synagogue (Sinagoga)
+会堂
+
+@db:Inn (Posada)
+宿屋
+
+@db:ISRAEL
+イスラエル
+
+@db:Town (Pueblo)
+町
+
+@db:Shop (Tienda)
+店
+
+@db:Gerash (Gerasa)
+ゲラサ
+
+@db:Home (Hogar)
+家
+
+@db:Bethsaida
+ベトサイダ
+
+@db:Jericho (Jericó)
+エリコ
+
+@db:Heaven (Cielo)
+天国
+
+@db:Cana (Caná)
+カナ
+
+@db:Inside the Temple (Interior del Templo)
+神殿の中
+
+@db:Nazareth (Nazaret)
+ナザレ
+
+@db:Hebron
+ヘブロン
+
+@db:Bethlehem (Belén)
+ベツレヘム
+
+@db:Herod's Palace (Palacio de Herodes)
+ヘロデの宮殿
+
+@db:Outside of the Temple (Exterior del Templo)
+神殿の外
+
+@db:Jerusalem (upper city) / Jerusalén (ciudad alta)
+エルサレム（上町）
+
+@db:Capernaum (Cafarnaún)
+カファルナウム
+
+@db:Jerusalem (Lower City) / Jerusalén (Ciudad Baja)
+エルサレム（下町）
+
+@db:Egypt (Egipto)
+エジプト
+
+@db:Jordan river (Río Jordan)
+ヨルダン川
+
+@db:Aenon (Enón)
+アイノン
+
+@db:Sychar (Samaria)
+シカル（サマリア）
+
+@db:Gennesaret (Genesaret)
+ゲネサレト
+
+@db:Betzata Pool (Piscina de Betzatá)
+ベトザタの池
+
+@db:Beatitudes (Bienaventuranzas)
+山上の説教
+
+@db:Gergesea
+ゲルゲサ
+
+@db:Mount Ginosar (Monte Ginosar)
+ギノサル山
+
+@db:Tiberias (Tiberíades)
+ティベリアス
+
+@db:School (Escuela)
+学校
+
+@db:Tyre (Tiro)
+ティルス
+
+@db:Sidon
+シドン
+
+@db:Magdala (Magadán)
+マグダラ
+
+@db:Caesarea Philippi (Cesarea de Filip)
+フィリポ・カイサリア
+
+@db:Mount Tabor (Monte Tabor)
+タボル山
+
+@db:Hospital
+病院
+
+@db:Creepy house (Casa espeluznante)
+不気味な家
+
+@db:Church (Iglesia)
+教会
+
+@db:Prison (Prisión)
+牢屋
+
+@db:Mount of Olives (Monte de los Olivos)
+オリーブ山
+
+@db:Bethany (Betania)
+ベタニア
+
+@db:House of the pharisee (Casa del fariseo)
+ファリサイ派の人の家
+
+@db:House of Caiaphas (Casa de Caifás)
+カイアファの屋敷
+
+@db:Ephraim (Efraín)
+エフライム
+
+@db:Casa Simón el Fariseo
+ファリサイ派のシモンの家
+
+@db:Bethfague (Betfagué) 
+ベトファゲ
+
+@db:Cenacle (Cenáculo)
+最後の晩餐の部屋
+
+@db:Jerusalem (New City) / Jerusalén (Ciudad Nueva)
+エルサレム（新市街）
+
+@db:Antonia Fortress (Fortaleza Antonia)
+アントニア要塞
+
+@db:Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)
+されこうべの丘（ゴルゴタ）
+
+@db:Sheol
+よみの国
+
+@db:Emmaus (Emmaús)
+エマオ
+
+# Common events — \C[6]Teacher
+@9dde16c8
+\C[6]失敗しちゃったね……でも、イエスは決して失敗しないよ。
+
+# Common events — \C[6]Teacher
+@d96ce696
+\C[6]やったね！あなたの祈りと悪霊追い出しで、悪霊たちはにげて行ったよ。さあ、イエスのところへもどろう。
+
+# Common events
+@7115da02
+地震だ！身を守れ！
+
+# Common events
+@676d0d34
+すぐにおさまるよ。
+
+# Common events
+@e663da25
+終わった……
+
+# Common events
+@cb5c22e9
+急いで！
