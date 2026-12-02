@@ -24,6 +24,10 @@
   "name": "日本語"
  },
  {
+  "code": "tr",
+  "name": "Türkçe"
+ },
+ {
   "code": "zh-Hans",
   "name": "简体中文"
  }
