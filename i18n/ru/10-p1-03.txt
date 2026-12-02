@@ -1,0 +1,359 @@
+@choice:\C[18]Yes.
+\C[18]Да.
+
+@choice:\C[18]Go to the synagogue.
+\C[18]Пойти в синагогу.
+
+@choice:It means that you have to water the plants well.
+Это значит, что растения нужно хорошо поливать.
+
+@choice:It means that many hear the message but don't follow it, so they bear no fruit.
+Многие слышат весть, но не следуют ей, и потому не приносят плода.
+
+@choice:It means that you have to give your time and money for the cause of Christ.
+Это значит, что нужно отдавать время и деньги на дело Христа.
+
+@choice:It means that Jesus is the Savior, and that only in Him can we be truly happy.
+Иисус — Спаситель, и только в Нём мы можем быть по-настоящему счастливы.
+
+@choice:Read them again
+Прочитать ещё раз
+
+@choice:Go to the next session
+Перейти к следующему занятию
+
+@choice:Because he had to be in his Father's house.
+Потому что Ему нужно было быть в доме Своего Отца.
+
+@choice:Because he was afraid of being seen with his parents.
+Потому что Он стеснялся, что Его увидят с родителями.
+
+@choice:Because he wanted to learn more about the Scriptures from the teachers.
+Потому что Он хотел больше узнать о Писании от учителей.
+
+@choice:Because the teachers of the Law had kidnapped him.
+Потому что книжники Его похитили.
+
+@choice:Turn stones into bread.
+Превратить камни в хлебы.
+
+@choice:Jump off a cliff.
+Прыгнуть с обрыва.
+
+@choice:Swear an oath in God's name.
+Поклясться именем Бога.
+
+@choice:Kneel before Satan.
+Встать на колени перед сатаной.
+
+@choice:Peter, Philip, John, James.
+Пётр, Филипп, Иоанн, Иаков.
+
+@choice:Simon, Andrew, Bartholomew, John.
+Симон, Андрей, Варфоломей, Иоанн.
+
+@choice:Peter, Philip, Bartholomew, Andrew.
+Пётр, Филипп, Варфоломей, Андрей.
+
+@choice:Simon, John, Andrew, James.
+Симон, Иоанн, Андрей, Иаков.
+
+@choice:Because he already had it planned.
+Потому что Он уже это запланировал.
+
+@choice:Because his mother asked him to.
+Потому что Его попросила Мать.
+
+@choice:Because he really likes wine.
+Потому что Он очень любит вино.
+
+@choice:Because the servants asked him to.
+Потому что Его попросили слуги.
+
+@choice:The Samaritans.
+Самаряне.
+
+@choice:The Hebrews.
+Евреи.
+
+@choice:The Greeks.
+Греки.
+
+@choice:The Americans.
+Американцы.
+
+@choice:Great!
+Здорово!
+
+@choice:What a drag... Can I do something else?
+Скукота... А можно что-нибудь другое?
+
+@choice:To save us from our sins.
+Чтобы спасти нас от грехов.
+
+@choice:Because he missed us.
+Потому что Он по нам скучал.
+
+@choice:To become famous.
+Чтобы прославиться.
+
+@choice:To judge us.
+Чтобы нас судить.
+
+@choice:Jesus will be born of the Virgin Mary + his cousin will have a son named Zechariah.
+Иисус родится от Девы Марии + у Его родственницы будет сын Захария.
+
+@choice:Jesus will be conceived by the Holy Spirit + Elizabeth will have a son in her old age.
+Иисус будет зачат от Святого Духа + Елисавета родит сына в старости.
+
+@choice:Jesus will be born in Nazareth + Elizabeth will have a son named Zechariah.
+Иисус родится в Назарете + у Елисаветы будет сын Захария.
+
+@choice:Jesus will be born in Bethlehem + Zechariah will have a son named Zechariah.
+Иисус родится в Вифлееме + у Захарии будет сын Захария.
+
+@choice:Jesus: Nazareth. John: Capernaum.
+Иисус: Назарет. Иоанн: Капернаум.
+
+@choice:Jesus: Nazareth. John: Hebron.
+Иисус: Назарет. Иоанн: Хеврон.
+
+@choice:Jesus: Bethlehem. John: Capernaum.
+Иисус: Вифлеем. Иоанн: Капернаум.
+
+@choice:Jesus: Bethlehem. John: Hebron.
+Иисус: Вифлеем. Иоанн: Хеврон.
+
+@choice:Herod wanted to meet Jesus, but his family didn't want to mix with royalty.
+Ирод хотел увидеть Иисуса, но семья не хотела знаться с царями.
+
+@choice:The wise men told Herod where Jesus was so he could kill him, in exchange for a reward.
+Волхвы за награду сказали Ироду, где Иисус, чтобы он Его убил.
+
+@choice:Herod ordered all the boys under two in and around Bethlehem to be killed.
+Ирод велел убить всех мальчиков до двух лет в Вифлееме и окрестностях.
+
+@choice:They didn't flee. They just wanted to see Egypt.
+Они не бежали. Просто хотели посмотреть Египет.
+
+@choice:\C[18]Go home
+\C[18]Пойти домой
+
+@choice:Methuselah (son of Noah) / Mattathias (son of Abraham) / Isaac (son of David)
+Мафусаил (сын Ноя) / Маттафия (сын Авраама) / Исаак (сын Давида)
+
+@choice:Nahor (son of Noah) / Isaac (son of Abraham) / Terah (son of David)
+Нахор (сын Ноя) / Исаак (сын Авраама) / Фарра (сын Давида)
+
+@choice:Shem (son of Noah) / Isaac (son of Abraham) / Nathan (son of David)
+Сим (сын Ноя) / Исаак (сын Авраама) / Нафан (сын Давида)
+
+@choice:Do not be afraid. From now on you will catch men.
+Не бойся: отныне будешь ловить людей.
+
+@choice:Don't be afraid. With love, everything is possible.
+Не бойся. С любовью всё возможно.
+
+@choice:Whoever follows me will be happy forever.
+Кто последует за Мной, будет счастлив вовек.
+
+@choice:The boat sinks.
+Лодка тонет.
+
+@choice:Be silent! Come out of him!
+Замолчи и выйди из него!
+
+@choice:Let us go on to the neighboring towns so I can preach there as well.
+Пойдём в соседние селения, чтобы Мне и там проповедовать.
+
+@choice:See that you don't tell anyone.
+Смотри, никому не говори.
+
+@choice:Your sins are forgiven.
+Прощаются тебе грехи твои.
+
+@choice:If one of you has a sheep and it falls into a pit on the Sabbath, will he not lift it out?
+Если у кого овца упадёт в яму в субботу, разве он её не вытащит?
+
+@choice:Here is my servant, whom I have chosen, my beloved, in whom my soul delights.
+Вот Мой Отрок, которого Я избрал, Мой возлюбленный, в Ком радуется душа Моя.
+
+@choice:It is not the healthy who need a doctor, but the sick.
+Не здоровые нуждаются во враче, а больные.
+
+@choice:He who is not with me is against me, and he who does not gather with me scatters.
+Кто не со Мной, тот против Меня; и кто не собирает со Мной, тот расточает.
+
+@choice:To a mustard seed.
+С горчичным зерном.
+
+@choice:To a hidden treasure.
+С сокровищем, спрятанным в поле.
+
+@choice:To a pearl of great value.
+С драгоценной жемчужиной.
+
+@choice:All the answers are correct.
+Все ответы верны.
+
+@choice:Legion.
+Легион.
+
+@choice:Bastion.
+Бастион.
+
+@choice:Beelzebul.
+Веельзевул.
+
+@choice:Lucifer.
+Люцифер.
+
+@choice:The salt of the earth and the light of the world
+Соль земли и свет мира
+
+@choice:The mustard and the light of the world
+Горчица и свет мира
+
+@choice:The salt and the seed of the world
+Соль и семя мира
+
+@choice:None of the above
+Ничего из перечисленного
+
+@choice:An eye for an eye and a tooth for a tooth
+Око за око и зуб за зуб
+
+@choice:If someone slaps you on your right cheek, turn to him the other also
+Кто ударит тебя в правую щёку, подставь ему и другую
+
+@choice:Everything is yet to come
+Всё ещё впереди
+
+@choice:Take revenge only for sins against the Holy Spirit
+Мстить только за грехи против Святого Духа
+
+@choice:He is not welcomed
+Его не принимают
+
+@choice:They stone him
+Его побивают камнями
+
+@choice:Everyone is amazed and learns from him
+Все изумляются и учатся у Него
+
+@choice:None of these is correct
+Ни один ответ не верен
+
+@choice:I am sending you out like sheep in a pen
+Я посылаю вас, как овец в загон
+
+@choice:I am sending you out like angels in a world of darkness
+Я посылаю вас, как ангелов в мир тьмы
+
+@choice:I am sending you out like a light in a dark place
+Я посылаю вас, как свет во тьму
+
+@choice:I am sending you out like sheep among wolves
+Я посылаю вас, как овец среди волков
+
+@choice:Herod didn't like John
+Ироду не нравился Иоанн
+
+@choice:Herod's wife had fallen in love with John
+Жена Ирода влюбилась в Иоанна
+
+@choice:To keep a promise he had made to his wife's daughter
+Чтобы сдержать обещание, данное дочери жены
+
+@choice:I'll go there
+Я туда пойду
+
+@choice:Zipporah and Rameses
+Сепфора и Рамсес
+
+@choice:Abraham and Jacob
+Авраам и Иаков
+
+@choice:Joseph and Isaac
+Иосиф и Исаак
+
+@choice:Moses and Elijah
+Моисей и Илия
+
+@choice:He bent down and began to write on the ground with his finger.
+Он наклонился и стал писать пальцем на земле.
+
+@choice:He told them: “Let him who is without sin among you be the first to cast a stone at her.”
+Он сказал им: «Кто из вас без греха, первый брось в неё камень».
+
+@choice:He told the woman: “Now go and sin no more.”
+Он сказал женщине: «Иди и впредь не греши».
+
+@choice:All of these are correct.
+Всё это верно.
+
+@choice:Hidden in his room
+В тайнике в его комнате
+
+@choice:In the mouth of a fish
+Во рту у рыбы
+
+@choice:In Judas' pocket
+В кармане у Иуды
+
+@choice:He didn't pay the tax
+Он не платил подать
+
+@choice:He leaves the 99 sheep and goes looking for the lost one.
+Оставляет 99 овец и идёт искать пропавшую.
+
+@choice:He stays with the rest of the flock and mourns the lost one.
+Остаётся со стадом и горюет о пропавшей.
+
+@choice:He complains about the wolves that are killing his flock.
+Жалуется на волков, которые губят его стадо.
+
+@choice:None of the above.
+Ничего из перечисленного.
+
+@choice:Take only a purse, a bag and sandals.
+Брать с собой только кошелёк, сумку и сандалии.
+
+@choice:I am sending you out like lambs among wolves.
+Я посылаю вас, как ягнят среди волков.
+
+@choice:Whatever house you enter, begin by saying: “God bless you.”
+В какой дом войдёте, сначала скажите: «Благослови вас Бог».
+
+@choice:Go and eat in the cafeteria.
+Идите поешьте в столовой.
+
+@choice:Mary has chosen the worst portion, and it will not be taken away from her.
+Мария избрала худшую долю, которая не отнимется у неё.
+
+@choice:Martha, Martha, you are worried and upset about many things. Only one thing is necessary.
+Марфа, Марфа! Ты заботишься и суетишься о многом, а нужно лишь одно.
+
+@choice:Let him who is without sin be the first to cast a stone.
+Кто без греха, пусть первым бросит камень.
+
+@choice:Jesus heals them all, but only one comes back to thank him.
+Иисус исцеляет всех, но благодарить возвращается лишь один.
+
+@choice:Jesus doesn't heal them because their hearts are hard.
+Иисус не исцеляет их, потому что их сердца жестоки.
+
+@choice:Jesus looks at them sadly and takes pity on some of them.
+Иисус печально смотрит на них и жалеет некоторых.
+
+@choice:Jesus heals them, and they throw a party for him.
+Иисус исцеляет их, и они устраивают Ему праздник.
+
+@choice:Because he was a tax collector, and Jesus knew it.
+Потому что он был мытарем, и Иисус это знал.
+
+@choice:Because the Pharisee had been harsh with him.
+Потому что фарисей был с ним суров.
+
+@choice:Because he beat his breast and said: “God, have mercy on me, a sinner!”
+Потому что он бил себя в грудь и говорил: «Боже, будь милостив ко мне, грешнику!»

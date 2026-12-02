@@ -1,0 +1,359 @@
+@choice:Because God would rather forgive a tax collector than a Pharisee.
+Потому что Бог охотнее прощает мытаря, чем фарисея.
+
+@choice:Give your body and soul to God. That way, no one can blame you for anything.
+Отдай Богу тело и душу. Тогда никто ни в чём тебя не упрекнёт.
+
+@choice:Give money to your neighbors and bury your dead, and you will have treasure in heaven.
+Раздай деньги соседям и похорони своих умерших, и будет у тебя сокровище на небе.
+
+@choice:Sell everything you own and give to the poor... Then come, follow me.
+Продай всё, что имеешь, и раздай бедным... Потом приходи и следуй за Мной.
+
+@choice:Zacchaeus, hurry down, for I must stay at your house today.
+Закхей, сойди скорее, ибо сегодня Мне надо быть у тебя в доме.
+
+@choice:Today salvation has come to this house... The Son of Man came to seek and to save the lost.
+Ныне пришло спасение дому сему... Сын Человеческий пришёл найти и спасти погибшее.
+
+@choice:He told him and the crowd the parable of the gold coins.
+Он рассказал ему и народу притчу о минах.
+
+@choice:\C[6]Go home
+\C[6]Пойти домой
+
+@choice:Sit here while I go over there and pray.
+Посидите здесь, пока Я пойду помолюсь там.
+
+@choice:My soul is consumed with sorrow to the point of death.
+Душа Моя скорбит смертельно.
+
+@choice:My Father, if it is possible, let this cup pass from me.
+Отец Мой! Если возможно, пусть минует Меня эта чаша.
+
+@choice:I came to testify to the truth. Everyone who belongs to the truth listens to my voice.
+Я пришёл свидетельствовать об истине. Всякий, кто от истины, слушает Мой голос.
+
+@choice:My kingdom is in this world, and I will send an army of angels to defend me.
+Моё Царство от мира сего, и Я пошлю войско ангелов защитить Меня.
+
+@choice:You Romans have no authority to crucify me.
+У вас, римлян, нет власти распять Меня.
+
+@choice:None of these is correct.
+Ни один ответ не верен.
+
+@choice:My God, my God, why have you forsaken me?
+Боже Мой, Боже Мой, почему Ты Меня оставил?
+
+@choice:I am thirsty.
+Жажду.
+
+@choice:Father, forgive them, for they do not know what they are doing.
+Отче, прости им, ибо не знают, что делают.
+
+@choice:What are you discussing so intently as you walk along?
+О чём это вы так горячо беседуете по дороге?
+
+@choice:Peace be with you.
+Мир вам.
+
+@choice:O foolish ones, and slow of heart to believe all that the prophets have spoken!
+О несмысленные и медлительные сердцем, чтобы верить всему, что говорили пророки!
+
+@choice:All authority in heaven and on earth has been given to me.
+Дана Мне всякая власть на небе и на земле.
+
+@choice:Therefore go and make disciples of all nations.
+Итак, идите, научите все народы.
+
+@choice:And surely I am with you always, even to the end of the age.
+И Я с вами во все дни до скончания века.
+
+@choice:\C[18]Take a screenshot
+\C[18]Сделать снимок экрана
+
+@choice:\C[18]Go to the Temple and talk to the man who was healed
+\C[18]Пойти в храм и поговорить с исцелённым
+
+@choice:Session 2: (1st year) Baptism, temptations, first miracle, disciples
+Занятие 2: (1-й год) Крещение, искушения, первое чудо, ученики
+
+@choice:Session 3: Stay in Capernaum, miracles, parables, exorcisms
+Занятие 3: В Капернауме, чудеса, притчи, изгнание бесов
+
+@choice:Session 4: (2nd year) Jerusalem, the Twelve, Beatitudes, miracles, John the Baptist dies
+Занятие 4: (2-й год) Иерусалим, Двенадцать, блаженства, чудеса, гибель Крестителя
+
+@choice:Session 5: (3rd year) Healings, Transfiguration, Feast of Tabernacles, parables, prayer
+Занятие 5: (3-й год) Исцеления, Преображение, праздник Кущей, притчи, молитва
+
+@choice:Session 6: Bethany, Feast of Dedication, healings, parables, Lazarus, Zacchaeus, Bartimaeus
+Занятие 6: Вифания, праздник Обновления, исцеления, притчи, Лазарь, Закхей, Вартимей
+
+@choice:Session 7: Holy Thursday, Passion, Resurrection, Ascension
+Занятие 7: Великий четверг, Страсти, Воскресение, Вознесение
+
+@choice:\C[18]Light all the lamps. You have 25 seconds.
+\C[18]Зажги все светильники. У тебя 25 секунд.
+
+@choice:\C[18]Put the 10 commandments in order
+\C[18]Расставить 10 заповедей по порядку
+
+@choice:\C[18]Don't look at any woman in the pool. Run!
+\C[18]Не смотри ни на одну женщину в купальне. Беги!
+
+@choice:\C[18]Buy some bread for someone in need.
+\C[18]Купить хлеба для нуждающегося.
+
+@choice:\C[18]Pick up the sword.
+\C[18]Поднять меч.
+
+@choice:\C[18]I'll try!
+\C[18]Попробую!
+
+@choice:\C[18]Head to Capernaum
+\C[18]Направиться в Капернаум
+
+@choice:\C[18]Pick some heads of wheat.
+\C[18]Сорвать несколько колосьев.
+
+@choice:\C[18]Talk to the people between Gennesaret and Magdala
+\C[18]Поговорить с людьми между Геннисаретом и Магдалой
+
+@choice:\C[18]Head to Gergesea.
+\C[18]Направиться в Гергесу.
+
+@choice:\C[18]The mountain is north of Gergesea.
+\C[18]Гора к северу от Гергесы.
+
+@choice:\C[18]Go to the house east of Gergesea.
+\C[18]Пойти к дому к востоку от Гергесы.
+
+@choice:\C[18]Go to eat.
+\C[18]Пойти поесть.
+
+@choice:\C[18]Go to Mount Ginosar
+\C[18]Пойти на гору Гиносар
+
+@choice:\C[18]Find him.
+\C[18]Найти его.
+
+@choice:\C[18]Go back up Mount Ginosar.
+\C[18]Снова подняться на гору Гиносар.
+
+@choice:\C[18]Go to the house of the synagogue official.
+\C[18]Пойти в дом начальника синагоги.
+
+@choice:\C[18]Head to Capernaum.
+\C[18]Направиться в Капернаум.
+
+@choice:\C[18]Go to Nain.
+\C[18]Отправиться в Наин.
+
+@choice:Go to school
+Пойти в школу
+
+@choice:Back to bed
+Обратно в кровать
+
+@choice:Back to sleep
+Спать дальше
+
+@choice:\C[6]Where's my classroom?
+\C[6]Где мой класс?
+
+@choice:\C[6]Can I go home?
+\C[6]Можно мне домой?
+
+@choice:\C[6]Are you happy?
+\C[6]Вы счастливы?
+
+@choice:\C[6]Where's the playground?
+\C[6]Где школьный двор?
+
+@choice:\C[6]Where's the cafeteria?
+\C[6]Где столовая?
+
+@choice:\C[18]I think I'll sit next to Anne!
+\C[18]Сяду-ка я рядом с Анной!
+
+@choice:\C[18]Go talk to Alex.
+\C[18]Пойти поговорить с Алексом.
+
+@choice:Go to class.
+Пойти на урок.
+
+@choice:\C[18]Go to sleep.
+\C[18]Лечь спать.
+
+@choice:\C[18]Go through Sidon, and follow the road.
+\C[18]Пройти через Сидон и идти дальше по дороге.
+
+@choice:\C[18]Go to Magadan and talk to the Pharisees.
+\C[18]Пойти в Магадан и поговорить с фарисеями.
+
+@choice:\C[18]Go to Bethsaida and look for a blind man.
+\C[18]Пойти в Вифсаиду и найти слепого.
+
+@choice:\C[18]It's late. Sleep in the guest bed.
+\C[18]Уже поздно. Лечь в гостевой кровати.
+
+@choice:\C[18]Go to Mount Tabor.
+\C[18]Отправиться на гору Фавор.
+
+@choice:\C[18]Enter the cave.
+\C[18]Войти в пещеру.
+
+@choice:Can I visit my sick grandmother?
+Можно навестить больную бабушку?
+
+@choice:Is Jesus alive?
+Иисус жив?
+
+@choice:Can I steal something?
+Можно что-нибудь украсть?
+
+@choice:\C[18]Go to the casino
+\C[18]Пойти в казино
+
+@choice:\C[18]OK
+\C[18]Хорошо
+
+@choice:Can you give me some money?
+Дашь мне немного денег?
+
+@choice:Where are we?
+Где мы?
+
+@choice:\C[18]Go to see her
+\C[18]Навестить её
+
+@choice:\C[18]Visit as many patients as you can
+\C[18]Навестить как можно больше больных
+
+@choice:\C[18]Go to my room and sleep
+\C[18]Пойти к себе и лечь спать
+
+@choice:\C[18]Go out partying
+\C[18]Пойти тусоваться
+
+@choice:\C[6]Follow Anne.
+\C[6]Идти за Анной.
+
+@choice:\C[18]I'm going to talk to the police!
+\C[18]Я пойду в полицию!
+
+@choice:Me too
+Я тоже
+
+@choice:I don't like it
+Мне не нравится
+
+@choice:Read something
+Почитать что-нибудь
+
+@choice:Play Didactic Jesus Game
+Играть в Didactic Jesus Game
+
+@choice:\C[18]Find a comfortable place and pray a little.
+\C[18]Найти удобное место и немного помолиться.
+
+@choice:\C[6]And in the morning \C[18]he returned to the Temple.
+\C[6]А утром \C[18]Он снова пришёл в храм.
+
+@choice:\C[18]Talk to Peter.
+\C[18]Поговорить с Петром.
+
+@choice:\C[18]Go to Peter's house.
+\C[18]Пойти в дом Петра.
+
+@choice:\C[18]Go to the Temple.
+\C[18]Пойти в храм.
+
+@choice:\C[18]Let's go.
+\C[18]Идём.
+
+@choice:\C[6]Okay.
+\C[6]Хорошо.
+
+@choice:\C[18]Get out of the house.
+\C[18]Выйти из дома.
+
+@choice:\C[18]Head to Jericho.
+\C[18]Направиться в Иерихон.
+
+@choice:\C[18]Look for the tomb of Lazarus.
+\C[18]Найти гробницу Лазаря.
+
+@choice:\C[18]Go to Ephraim's inn, north of Jerusalem
+\C[18]Пойти на постоялый двор в Ефраиме, к северу от Иерусалима
+
+@choice:\C[18]Go to the Antonia Fortress (new city of Jerusalem)
+\C[18]Пойти в крепость Антония (новый город Иерусалима)
+
+@choice:\C[6]Understood.
+\C[6]Понятно.
+
+@choice:\C[18]Go to Perea.
+\C[18]Отправиться в Перею.
+
+@choice:\C[18]Go to Jericho.
+\C[18]Отправиться в Иерихон.
+
+@choice:\C[18]Leave Jericho by the north road.
+\C[18]Выйти из Иерихона по северной дороге.
+
+@choice:\C[18]Go to Bethany
+\C[18]Пойти в Вифанию
+
+@choice:\C[18]Go to the Mount of Olives
+\C[18]Пойти на Елеонскую гору
+
+@choice:\C[18]Go to Herod's palace (Upper City of Jerusalem).
+\C[18]Пойти во дворец Ирода (верхний город Иерусалима).
+
+@choice:\C[18]Take Jesus and have him whipped.
+\C[18]Взять Иисуса и бичевать Его.
+
+@choice:Yeeeeeeees
+Дааааааааа
+
+@db:Jesus (Jesús)
+Иисус
+
+@db:Young Jesus (Jesús Joven)
+Юный Иисус
+
+@db:Simon (Simón)
+Симон
+
+@db:Peter (Pedro)
+Пётр
+
+@db:Andrew (Andrés)
+Андрей
+
+@db:James (Santiago)
+Иаков
+
+@db:John (Juan)
+Иоанн
+
+@db:Matthew (Mateo)
+Матфей
+
+@db:Levi
+Левий
+
+@db:Zacharias (Zacarías)
+Захария
+
+@db:Mary (María)
+Мария
+
+@db:Joseph (José)
+Иосиф
+
+@db:Baby Jesus (Jesús Bebé)
+Младенец Иисус

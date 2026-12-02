@@ -1,0 +1,359 @@
+@db:Melchior (Melchor)
+Мельхиор
+
+@db:Gaspar
+Каспар
+
+@db:Balthazar (Baltasar)
+Валтасар
+
+@db:Philip (Felipe)
+Филипп
+
+@db:Nathanael (Natanael)
+Нафанаил
+
+@db:Bartholomew (Bartolomé)
+Варфоломей
+
+@db:Bird (Ave)
+Птица
+
+@db:Thief (Ladrón)
+Вор
+
+@db:Sheep (Oveja)
+Овца
+
+@db:Farmer (Granjero)
+Крестьянин
+
+@db:Teacher (Maestra)
+Учительница
+
+@db:Student
+Ученик
+
+@db:Salt (Sal)
+Соль
+
+@db:Thomas (Tomás)
+Фома
+
+@db:James son of Alphaeus (Santiago hijo de Alfeo)
+Иаков Алфеев
+
+@db:Thaddeus (Tadeo)
+Фаддей
+
+@db:Simon the Canaanite (Simón el Cananeo)
+Симон Кананит
+
+@db:Judas Iscariot (Judas Iscariote)
+Иуда Искариот
+
+@db:Light (Luz)
+Свет
+
+@db:Car (Coche)
+Машина
+
+@db:Sister (Hermana)
+Сестра
+
+@db:Glorious Jesus (Jesús Glorioso)
+Прославленный Иисус
+
+@db:Herod Antipas (Herodes Antipas)
+Ирод Антипа
+
+@db:The tetrarch (El Tetrarca)
+Тетрарх
+
+@db:Donkey (Burro)
+Ослик
+
+@db:Ball (Pelota)
+Мяч
+
+@db:Alex
+Алекс
+
+@db:Kate
+Кейт
+
+@db:Adam
+Адам
+
+@db:Mary Magdalene (María Magdalena)
+Мария Магдалина
+
+@db:King (Rey)
+Царь
+
+@db:Joan (Juana)
+Иоанна
+
+@db:Cuza's wife
+Жена Хузы
+
+@db:Cuza, her husband, is Herod's steward\n(Cuza, su marido, es el administrador de Herodes)
+Её муж Хуза —\nуправитель Ирода
+
+@db:Suzanne (Susana)
+Сусанна
+
+@db:Soldier (Soldado)
+Воин
+
+@db:Horse soldier (Soldado a cavallo)
+Всадник
+
+@db:Simon of Cyrene (Simón de Cirene)
+Симон Киринеянин
+
+@db:Cross (Cruz)
+Крест
+
+@db:Anne
+Анна
+
+@db:Wise Man (Reyes Magos)
+Волхв
+
+@db:Player (Jugador)
+Игрок
+
+@db:Son of God (Hijo de Dios)
+Сын Божий
+
+@db:Family of Jesus (Família de Jesús)
+Семья Иисуса
+
+@db:Apostle (Apóstol)
+Апостол
+
+@db:Heavenly (Celestial)
+Небесный
+
+@db:Storyteller (Narrador)
+Рассказчик
+
+@db:Random
+Случайный
+
+@db:Students (Alumnos)
+Ученики
+
+@db:Coke (Coca-cola)
+Кола
+
+@db:This has no effect\n(No tiene ningún efecto)
+Ничего не делает
+
+@db:Chicken (Pollo)
+Курица
+
+@db:Bread (Pan)
+Хлеб
+
+@db:Treasure / Tesoro
+Сокровище
+
+@db:Wood (Madera)
+Древесина
+
+@db:This is used to repair bridges\n(Se utiliza para reparar puentes)
+Нужна, чтобы чинить мосты
+
+@db:Cat food (Comida para gato)
+Корм для кошек
+
+@db:Seafood / Marisco
+Морепродукты
+
+@db:Heaven Shards (Fragmento del Cielo)
+Небесные осколки
+
+@db:If you collect 10 Heaven Shards, you'll get a hefty prize.\n(Si consigues 10 fragmentos del Cielo, tendrás un suculento premio)
+Собери 10 небесных осколков —\nи получишь отличный приз.
+
+@db:Death Note
+Тетрадь смерти
+
+@db:There is written evidence of the crime\n(Hay escritas pruebas del delito)
+Здесь записаны доказательства преступления
+
+@db:Chandelier (Candelabro)
+Светильник
+
+@db:This is necessary to see in the dark\n(Esto es necesario para ver en la oscuridad)
+Нужен, чтобы видеть в темноте
+
+@db:Map of Israel (Mapa de Israel)
+Карта Израиля
+
+@db:Map of Israel at the time of Jesus\n(Mapa de Israel en tiempos de Jesús)
+Карта Израиля во времена Иисуса
+
+@db:Boat Driving License (Carné de conducir bote)
+Права на лодку
+
+@db:This is necessary for boat fishing\n(Necesario para pescar con bote)
+Нужны, чтобы рыбачить с лодки
+
+@db:Fish (Pescado)
+Рыба
+
+@db:It can be exchanged for money\n(Se puede cambiar por dinero)
+Можно обменять на деньги
+
+@db:Fruit (Fruta)
+Фрукты
+
+@db:Vegetables (Hortalizas)
+Овощи
+
+@db:Milk (Leche)
+Молоко
+
+@db:Botella de agua
+Бутылка воды
+
+@db:Wine bottle (Botella de vino)
+Бутылка вина
+
+@db:Dove (Pichón)
+Голубь
+
+@db:(Animal used for sacrifice and offerings to God)\nAnimal utilizado para el sacrificio y las ofrendas a Dios
+Животное для жертв\nи приношений Богу
+
+@db:Pigeon (Tórtola)
+Горлица
+
+@db:Cerdo
+Свинья
+
+@db:Oveja
+Овца
+
+@db:Egypt Prison Key (Llave Prisión Egipto)
+Ключ от египетской тюрьмы
+
+@db:This is used to open the prison cells\n(Esto sirve para abrir las celdas de la prisión)
+Открывает тюремные камеры
+
+@db:Drachm (Dracma)
+Драхма
+
+@db:Currency. Every year, each person had to pay a didrachma (= 2 drachmas) for the Temple.\n(Moneda. Cada año, cada persona tenía que pagar un didracma (= 2 dracmas) para el Templo.)
+Монета. Каждый год все платили на храм\nдидрахму (= 2 драхмы).
+
+@db:Sickle (Hoz)
+Серп
+
+@db:This is necessary to collect vegetables\n(Esto es necesario para recoger las hortalizas)
+Нужен, чтобы собирать овощи
+
+@db:Breast pump (Saca leches)
+Подойник
+
+@db:This is used to get milk from animals\n(Esto se utiliza para sacar la leche de los animales)
+Чтобы доить животных
+
+@db:Net (Red)
+Сеть
+
+@db:This is for catching fish\n(Sirve para pescar peces)
+Для ловли рыбы
+
+@db:Ax (Hacha)
+Топор
+
+@db:It is used to cut wood\n(Sirve para cortar madera)
+Чтобы рубить дрова
+
+@db:Hammer (Martillo)
+Молоток
+
+@db:It is used to repair things: bridges, houses...\n(Sirve para reparar cosas: puentes, casas...
+Чтобы чинить мосты, дома...
+
+@db:Belt (Cinturón)
+Пояс
+
+@db:Good for preventing robberies from thieves\n(Bueno para evitar robos de ladrones)
+Защищает от воров
+
+@db:Holy water (Agua bendita)
+Святая вода
+
+@db:Repellent against spirits\n(Repelente contra espíritus)
+Отгоняет злых духов
+
+@db:Shoes (Zapatos)
+Обувь
+
+@db:Perfect for not pricking your feet\n(Perfecto para no pinchar tus pies)
+Чтобы не колоть ноги
+
+@db:Wolf Breastplate (Coraza de lobos)
+Нагрудник от волков
+
+@db:Good for repelling wolf attacks\n(Bueno para repelar ataques de lobos)
+Защищает от нападений волков
+
+@db:Shield (Escudo)
+Щит
+
+@db:Good against snakes\n(Bueno contra serpientes)
+Помогает против змей
+
+@db:Face mask (Mascarilla)
+Маска
+
+@db:Repellent against leprosy: the Covid of the time\n(Repelente contra la lepra: el Covid de la época)
+Защищает от проказы —\nковида тех времён
+
+@db:Lobo
+Волк
+
+@db:Posesión
+Одержимость
+
+@db:Leví
+Левий
+
+@db:Fariseo
+Фарисей
+
+@db:Fiera desierto
+Пустынный зверь
+
+@db:Niña ocupa casa María
+Девочка в доме Марии
+
+@db:Maestro de la ley
+Книжник
+
+@db:Demonio
+Демон
+
+@db:Judío 1
+Иудей 1
+
+@db:Judío 2
+Иудей 2
+
+@db:Judía 1
+Иудейка 1
+
+@db:Judía 2
+Иудейка 2
+
+@db:Level (Nivel)
+Уровень
+
+@db:Lv.
+Ур.

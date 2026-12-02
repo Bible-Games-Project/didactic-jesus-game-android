@@ -1,0 +1,360 @@
+# Speaker names, choices and database texts
+@speaker:\C[6]Teacher
+\C[6]Учительница
+
+@speaker:John the Baptist
+Иоанн Креститель
+
+@speaker:Jesus
+Иисус
+
+@speaker:God the Father
+Бог Отец
+
+@speaker:Priest of Jerusalem
+Священник из Иерусалима
+
+@speaker:Devil
+Дьявол
+
+@speaker:Simon
+Симон
+
+@speaker:Andrew
+Андрей
+
+@speaker:John
+Иоанн
+
+@speaker:Evil
+Зло
+
+@speaker:Simon's mother-in-law
+Тёща Симона
+
+@speaker:Teacher of the Law
+Книжник
+
+@speaker:Nathanael
+Нафанаил
+
+@speaker:Peter
+Пётр
+
+@speaker:Joan Sabé
+Жоан Сабе
+
+@speaker:Mary
+Мария
+
+@speaker:James
+Иаков
+
+@speaker:Thaddeus
+Фаддей
+
+@speaker:\C[6]Mother
+\C[6]Мама
+
+@speaker:\C[6]Older Sister
+\C[6]Старшая сестра
+
+@speaker:\C[6]Father
+\C[6]Папа
+
+@speaker:\C[6]Police
+\C[6]Полиция
+
+@speaker:\C[6]Alex
+\C[6]Алекс
+
+@speaker:Oriol Sabé
+Ориол Сабе
+
+@speaker:\C[6]\N[23]
+\C[6]\N[23]
+
+@speaker:Man with Evil Spirits
+Одержимый бесами
+
+@speaker:Mob
+Толпа
+
+@speaker:Alex
+Алекс
+
+@speaker:\C[6]Kate
+\C[6]Кейт
+
+@speaker:\C[6]Mom
+\C[6]Мама
+
+@speaker:\C[6]Dad
+\C[6]Папа
+
+@speaker:Thaddeus, apostle
+Фаддей, апостол
+
+@speaker:Bartimaeus
+Вартимей
+
+@speaker:Philip
+Филипп
+
+@speaker:Holy Spirit
+Святой Дух
+
+@speaker:Angel Gabriel
+Ангел Гавриил
+
+@speaker:Groom
+Жених
+
+@speaker:Bride
+Невеста
+
+@speaker:Priest
+Священник
+
+@speaker:Government official
+Царедворец
+
+@speaker:Zechariah
+Захария
+
+@speaker:Archangel Gabriel
+Архангел Гавриил
+
+@speaker:Joseph
+Иосиф
+
+@speaker:Anne
+Анна
+
+@speaker:Joachim
+Иоаким
+
+@speaker:Squatter
+Захватчица
+
+@speaker:Elizabeth
+Елисавета
+
+@speaker:Neighbor
+Сосед
+
+@speaker:Angel
+Ангел
+
+@speaker:Angels
+Ангелы
+
+@speaker:Roman Soldier
+Римский воин
+
+@speaker:Herod I, the Great
+Ирод I Великий
+
+@speaker:Balthazar
+Валтасар
+
+@speaker:Melchior
+Мельхиор
+
+@speaker:Herod Antipas
+Ирод Антипа
+
+@speaker:Herod's daughter
+Дочь Ирода
+
+@speaker:Herod's wife
+Жена Ирода
+
+@speaker:Jew
+Иудей
+
+@speaker:Zechariah (priest)
+Захария (священник)
+
+@speaker:Simeon
+Симеон
+
+@speaker:Anna (daughter of Phanuel)
+Анна (дочь Фануила)
+
+@speaker:Pharisee
+Фарисей
+
+@speaker:Mary of Magdala
+Мария Магдалина
+
+@speaker:Roman Centurion
+Римский сотник
+
+@speaker:Matthew
+Матфей
+
+@speaker:Thomas
+Фома
+
+@speaker:Levi
+Левий
+
+@speaker:Disciple
+Ученик
+
+@speaker:Tax collector
+Мытарь
+
+@speaker:Slave
+Раб
+
+@speaker:Samaritan
+Самарянин
+
+@speaker:Leper
+Прокажённый
+
+@speaker:Possessed
+Одержимый
+
+@speaker:\C[6]Adam
+\C[6]Адам
+
+@speaker:\C[6]Nancy
+\C[6]Нэнси
+
+@speaker:\C[6]Oscar
+\C[6]Оскар
+
+@speaker:\C[29]GOD
+\C[29]БОГ
+
+@speaker:\C[6]Rodrigo
+\C[6]Родриго
+
+@speaker:\C[6]God
+\C[6]Бог
+
+@speaker:Judas Iscariot
+Иуда Искариот
+
+@speaker:Young Jesus
+Юный Иисус
+
+@speaker:Rich man
+Богач
+
+@speaker:Jairus
+Иаир
+
+@speaker:\C[6]Sister
+\C[6]Сестра
+
+@speaker:God
+Бог
+
+@speaker:\C[6]Receptionist
+\C[6]Администратор
+
+@speaker:Diamond
+Даймонд
+
+@speaker:\C[6]Anne
+\C[6]Анна
+
+@speaker:Evil Spirit
+Нечистый дух
+
+@speaker:Police
+Полиция
+
+@speaker:Nurse
+Медсестра
+
+@speaker:Zacchaeus
+Закхей
+
+@speaker:King
+Царь
+
+@speaker:Martha
+Марфа
+
+@speaker:Nicodemus
+Никодим
+
+@speaker:Servant
+Слуга
+
+@speaker:Caiaphas
+Каиафа
+
+@speaker:Judge
+Судья
+
+@speaker:Simon (Pharisee)
+Симон (фарисей)
+
+@speaker:Prodigal son
+Блудный сын
+
+@speaker:Father
+Отец
+
+@speaker:Older brother
+Старший брат
+
+@speaker:Pilate
+Пилат
+
+@speaker:Joan
+Жоан
+
+@speaker:Criminal
+Разбойник
+
+@speaker:Dimas
+Дисмас
+
+@speaker:Roman centurion
+Римский сотник
+
+@speaker:...
+...
+
+@speaker:Pontius Pilate
+Понтий Пилат
+
+@speaker:Cleopas
+Клеопа
+
+@speaker:\C[6]Faith educator
+\C[6]Катехизатор
+
+@choice:Yes
+Да
+
+@choice:No
+Нет
+
+@choice:\C[18]Go to the desert of Jericho
+\C[18]Отправиться в Иерихонскую пустыню
+
+@choice:Turn them into bread
+Превратить их в хлеб
+
+@choice:Don't turn them into bread
+Не превращать их в хлеб
+
+@choice:Jump
+Прыгнуть
+
+@choice:Don't jump
+Не прыгать
+
+@choice:Kneel
+Встать на колени
+
+@choice:Stay standing
+Остаться стоять

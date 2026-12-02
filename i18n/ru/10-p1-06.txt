@@ -1,0 +1,365 @@
+@db:Life (Vida)
+Жизнь
+
+@db:Lf.
+Ж.
+
+@db:Mark (Nota)
+Оценка
+
+@db:Mrk.
+Оц.
+
+@db:Object (Objeto)
+Предметы
+
+@db:Formation (Formación)
+Построение
+
+@db:Save (Guardar)
+Сохранить
+
+@db:Quit (Salir)
+Выйти
+
+@db:Options (Opciones)
+Настройки
+
+@db:Weapon (Arma)
+Оружие
+
+@db:Armor (Armadura)
+Броня
+
+@db:Key object (Objeto clave)
+Важные предметы
+
+@db:Equip
+Снаряжение
+
+@db:New Game (Partida Nueva)
+Новая игра
+
+@db:Continue (Continuar)
+Продолжить
+
+@db:Go to Title (Ir al Título)
+В главное меню
+
+@db:Cancel (Cancelar)
+Отмена
+
+@db:Buy (Comprar)
+Купить
+
+@db:Sell (Vender)
+Продать
+
+@db:Max. Life (Vida)
+Макс. жизнь
+
+@db:Max. Mark (Nota)
+Макс. оценка
+
+@db:Always run (Correr siempre)
+Всегда бегать
+
+@db:Recordar comando
+Запоминать команду
+
+@db:IU táctil
+Сенсорный интерфейс
+
+@db:(Music volume) Volumen de música 
+Громкость музыки
+
+@db:Environment volume (Volumen de ambiente)
+Громкость фона
+
+@db:Melody volume (Volumen de melodía)
+Громкость мелодий
+
+@db:Effects volume (Volumen de efectos)
+Громкость эффектов
+
+@db:Have (Tienes)
+Есть
+
+@db:Where do you want to save? (¿Dónde quieres guardar?)
+Куда сохранить игру?
+
+@db:Select which file to upload (Seleccione qué archivo cargar)
+Выбери файл для загрузки
+
+@db:File (Archivo)
+Файл
+
+@db:Autosave (Autoguardado)
+Автосохранение
+
+@db:%1 ha perdido.
+%1 терпит поражение.
+
+@db:¡Recibes %1 %2!
+Получено: %1 %2!
+
+@db:¡Obtienes %1\G!
+Получено: %1\G!
+
+@db:¡Obtienes %1!
+Получено: %1!
+
+@db:¡%1 está ahora a %2 %3!
+%1 теперь: %2 %3!
+
+@db:¡Ha aprendido %1!
+Изучено: %1!
+
+@db:¡%1 usa %2!
+%1 использует: %2!
+
+@db:¡Un golpe impresionante!
+Мощный удар!
+
+@db:¡Un golpe doloroso!
+Болезненный удар!
+
+@db:¡%1 ha recibido un daño de %2!
+%1 получает урон: %2!
+
+@db:¡%1 ha recuperado %3 %2!
+%1 восстанавливает: %3 %2!
+
+@db:¡%1 ha obtenido %3 %2!
+%1 получает: %3 %2!
+
+@db:¡%1 ha perdido %3 %2!
+%1 теряет: %3 %2!
+
+@db:¡A %1 le han drenado %3 %2!
+%1 лишается: %3 %2!
+
+@db:¡%1 no ha recibido ningún daño!
+%1 не получает урона!
+
+@db:¡Fallo! ¡%1 no ha recibido ningún daño!
+Промах! %1 не получает урона!
+
+@db:¡%1 ha esquivado el ataque!
+%1 уклоняется от атаки!
+
+@db:¡%1 ha anulado la magia!
+%1 отменяет магию!
+
+@db:¡%1 ha reflejado la magia!
+%1 отражает магию!
+
+@db:¡%1 ha contraatacado!
+%1 контратакует!
+
+@db:¡%1 ha protegido a %2!
+%1 защищает: %2!
+
+@db:¡Ha subido %2 de %1!
+%1: %2 повышается!
+
+@db:¡Ha bajado %2 de %1!
+%1: %2 понижается!
+
+@db:¡%2 de %1 ha vuelto a la normalidad!
+%1: %2 снова в норме!
+
+@db:¡No ha tenido efecto en %1!
+%1: без эффекта!
+
+@db:Bethany of Transjordan (Betania de Transjordania)
+Вифания Заиорданская
+
+@db:Jericho Desert (Desierto de Jericó)
+Иерихонская пустыня
+
+@db:Nain
+Наин
+
+@db:Synagogue (Sinagoga)
+Синагога
+
+@db:Inn (Posada)
+Постоялый двор
+
+@db:ISRAEL
+ИЗРАИЛЬ
+
+@db:Town (Pueblo)
+Селение
+
+@db:Shop (Tienda)
+Лавка
+
+@db:Gerash (Gerasa)
+Гераса
+
+@db:Home (Hogar)
+Дом
+
+@db:Bethsaida
+Вифсаида
+
+@db:Jericho (Jericó)
+Иерихон
+
+@db:Heaven (Cielo)
+Небеса
+
+@db:Cana (Caná)
+Кана
+
+@db:Inside the Temple (Interior del Templo)
+Внутри храма
+
+@db:Nazareth (Nazaret)
+Назарет
+
+@db:Hebron
+Хеврон
+
+@db:Bethlehem (Belén)
+Вифлеем
+
+@db:Herod's Palace (Palacio de Herodes)
+Дворец Ирода
+
+@db:Outside of the Temple (Exterior del Templo)
+У стен храма
+
+@db:Jerusalem (upper city) / Jerusalén (ciudad alta)
+Иерусалим (верхний город)
+
+@db:Capernaum (Cafarnaún)
+Капернаум
+
+@db:Jerusalem (Lower City) / Jerusalén (Ciudad Baja)
+Иерусалим (нижний город)
+
+@db:Egypt (Egipto)
+Египет
+
+@db:Jordan river (Río Jordan)
+Река Иордан
+
+@db:Aenon (Enón)
+Енон
+
+@db:Sychar (Samaria)
+Сихарь (Самария)
+
+@db:Gennesaret (Genesaret)
+Геннисарет
+
+@db:Betzata Pool (Piscina de Betzatá)
+Купальня Вифезда
+
+@db:Beatitudes (Bienaventuranzas)
+Гора Блаженств
+
+@db:Gergesea
+Гергеса
+
+@db:Mount Ginosar (Monte Ginosar)
+Гора Гиносар
+
+@db:Tiberias (Tiberíades)
+Тивериада
+
+@db:School (Escuela)
+Школа
+
+@db:Tyre (Tiro)
+Тир
+
+@db:Sidon
+Сидон
+
+@db:Magdala (Magadán)
+Магдала
+
+@db:Caesarea Philippi (Cesarea de Filip)
+Кесария Филиппова
+
+@db:Mount Tabor (Monte Tabor)
+Гора Фавор
+
+@db:Hospital
+Больница
+
+@db:Creepy house (Casa espeluznante)
+Жуткий дом
+
+@db:Church (Iglesia)
+Церковь
+
+@db:Prison (Prisión)
+Тюрьма
+
+@db:Mount of Olives (Monte de los Olivos)
+Елеонская гора
+
+@db:Bethany (Betania)
+Вифания
+
+@db:House of the pharisee (Casa del fariseo)
+Дом фарисея
+
+@db:House of Caiaphas (Casa de Caifás)
+Дом Каиафы
+
+@db:Ephraim (Efraín)
+Ефраим
+
+@db:Casa Simón el Fariseo
+Дом Симона-фарисея
+
+@db:Bethfague (Betfagué) 
+Виффагия
+
+@db:Cenacle (Cenáculo)
+Горница
+
+@db:Jerusalem (New City) / Jerusalén (Ciudad Nueva)
+Иерусалим (новый город)
+
+@db:Antonia Fortress (Fortaleza Antonia)
+Крепость Антония
+
+@db:Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)
+Лобное место (Голгофа)
+
+@db:Sheol
+Шеол
+
+@db:Emmaus (Emmaús)
+Эммаус
+
+# Common events — \C[6]Teacher
+@9dde16c8
+\C[6]Не получилось... но Иисус никогда не подводит.
+
+# Common events — \C[6]Teacher
+@d96ce696
+\C[6]Получилось! Твои молитвы и изгнания прогнали злых духов. Теперь можно вернуться к Учителю.
+
+# Common events
+@7115da02
+Землетрясение! Укройся!
+
+# Common events
+@676d0d34
+Скоро всё закончится.
+
+# Common events
+@e663da25
+Всё закончилось...
+
+# Common events
+@cb5c22e9
+Скорее!
