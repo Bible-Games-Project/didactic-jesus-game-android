@@ -35,3 +35,25 @@ kept as faithful as possible (no paraphrase that changes the meaning):
 `node scripts/i18n/bible.mjs [--es] "John 3:16"` prints verses;
 `node scripts/i18n/bible-match.mjs <lang> Map077.json` finds the passage behind each run
 (for es/ca, through the English run in the same place of the event).
+
+## More languages (fr, de, it, pt-BR, pl, ru, ja, ko, tr, ar, zh-Hans)
+
+They are not in the events: `js/plugins/BGP_Translate.js` swaps the English text while the
+game runs, so events and switches stay as they are. The language menu at the start
+(English / Español / Català) gets one more option per language with a pack; choosing one
+runs the English branches (switch 562) and the plugin shows the translation instead. The
+language is kept in the save (`$gameSystem._bgpLang`).
+
+1. `node scripts/i18n/todo.mjs fr --parts 2 --out /tmp/fr-todo`: what is still missing, as
+   batch files with the English in place (part 1 also has speaker names, choices and the
+   database texts: item names, descriptions, menu terms, map names).
+2. Replace the English with the translation and save it as `i18n/fr/NN-name.txt`. Keep the
+   `@` lines and the control codes; `||` = new box, `¶` = new line, `{prêt|prête}` = the
+   boy's / girl's form (switch 415 = girl), one word each. Line breaks are made by the
+   plugin, measured with the game's font (44/56 "M" widths, 4 lines per box; Chinese and
+   Japanese wrap per character).
+3. `node scripts/i18n/pack.mjs fr`: checks the control codes and writes `data/i18n/fr.json`
+   and `data/i18n/languages.json` (the languages the menu offers). Build, commit.
+
+When the English changes, its message ids change too: `todo.mjs` lists those again.
+Arabic still needs right-to-left drawing in the message window before it can be offered.

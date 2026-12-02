@@ -24,5 +24,6 @@ var $plugins =
 {"name":"CGMZ_Core","status":true,"description":"Core CGMZ Plugin, should be placed above all other CGMZ Plugins.","parameters":{"Check for Updates":"true","Dev Tools on Start":"false","Show FPS Counter":"false","Fullscreen":"false","Simulate Production Env":"false"}},
 {"name":"--------------------------","status":false,"description":"---------------------------------------------------------------------","parameters":{}},
 {"name":"CGMZ_GameOver","status":true,"description":"Provides more flexibility to the Game Over scene","parameters":{"Custom Images and Music Options":"","GameOver Image Variable":"1","GameOver Music Variable":"2","Images":"[]","Music":"[]","Command Window Options":"","Show Command Window":"true","Command Continue":"Continue","Command Title":"To Title"}},
-{"name":"--------------------------","status":false,"description":"---------------------------------------------------------------------","parameters":{}}
+{"name":"--------------------------","status":false,"description":"---------------------------------------------------------------------","parameters":{}},
+{"name":"BGP_Translate","status":true,"description":"More languages: swaps the English text at display time.","parameters":{}}
 ];

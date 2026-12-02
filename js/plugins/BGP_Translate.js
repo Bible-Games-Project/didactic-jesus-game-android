@@ -1,0 +1,390 @@
+//=============================================================================
+// BGP_Translate.js
+//=============================================================================
+/*:
+ * @target MZ
+ * @plugindesc More languages: swaps the English text at display time.
+ * @author Bible Games Project
+ *
+ * @help
+ * The game keeps English, Spanish and Catalan in its events (switches 562, 563,
+ * 564). This plugin adds more languages without touching events or switches:
+ *
+ * - The first language menu (English / Español / Català) also lists every
+ *   language in data/i18n/languages.json. Choosing one turns on the English
+ *   switch, as English does, and remembers the language in the save.
+ * - While such a language is on, every English message, choice, speaker name
+ *   and database text found in data/i18n/<code>.json is shown translated.
+ *   Messages are laid out again to fit the window (4 lines per box, as many
+ *   boxes as needed); "||" in a translation starts a new box.
+ *
+ * The translation files are made by scripts/i18n/pack.mjs from i18n/<code>/.
+ */
+
+(() => {
+  "use strict";
+
+  const BASE_CHOICES = ["English", "Español", "Català"];
+  const NO_SPACES = /^(ja|zh)/; // wrap anywhere, not only at spaces
+  const NO_LINE_START = "、。，．,.!?！？：；:;)）]］」』】〉》…ー〜ぁぃぅぇぉっゃゅょァィゥェォッャュョ";
+
+  window.$bgpLanguages = null; // [{code, name}]
+  let pack = null;             // translations of the current language
+  let packCode = null;
+  let loading = null;          // code being loaded
+  let failed = null;           // code whose file could not be loaded
+  const listCache = new Map(); // code -> WeakMap(list -> translated list)
+
+  const norm = s => String(s).replace(/\u200B/g, "").replace(/\s+/g, " ").trim();
+  const lang = () => ($gameSystem && $gameSystem._bgpLang) || null;
+  const active = () => !!(lang() && pack && packCode === lang());
+
+  //---------------------------------------------------------------------------
+  // Loading
+  //---------------------------------------------------------------------------
+  function loadJson(src, onLoad, onError) {
+    const xhr = new XMLHttpRequest();
+    xhr.open("GET", "data/i18n/" + src);
+    xhr.overrideMimeType("application/json");
+    xhr.onload = () => (xhr.status < 400 ? onLoad(JSON.parse(xhr.responseText)) : onError());
+    xhr.onerror = onError;
+    xhr.send();
+  }
+
+  function loadLanguages() {
+    loadJson("languages.json", data => { window.$bgpLanguages = data; }, () => { window.$bgpLanguages = []; });
+  }
+
+  function requestPack(code) {
+    if (!code || packCode === code || loading === code) return;
+    loading = code;
+    loadJson(code + ".json", data => {
+      if (loading !== code) return;
+      pack = data; packCode = code; loading = null;
+      translateDatabase();
+    }, () => { loading = null; failed = code; });
+  }
+
+  const isPackReady = () => !lang() || packCode === lang() || failed === lang();
+
+  const _Scene_Boot_create = Scene_Boot.prototype.create;
+  Scene_Boot.prototype.create = function() {
+    _Scene_Boot_create.call(this);
+    loadLanguages();
+  };
+  const _Scene_Boot_isReady = Scene_Boot.prototype.isReady;
+  Scene_Boot.prototype.isReady = function() {
+    return _Scene_Boot_isReady.call(this) && window.$bgpLanguages !== null;
+  };
+
+  // A saved game remembers its language: load its translations before the map.
+  const _DataManager_extractSaveContents = DataManager.extractSaveContents;
+  DataManager.extractSaveContents = function(contents) {
+    _DataManager_extractSaveContents.call(this, contents);
+    if (lang()) requestPack(lang()); else { restoreDatabase(); packCode = null; pack = null; }
+  };
+  const _DataManager_setupNewGame = DataManager.setupNewGame;
+  DataManager.setupNewGame = function() {
+    _DataManager_setupNewGame.call(this);
+    restoreDatabase(); pack = null; packCode = null;
+  };
+  const _Scene_Map_isReady = Scene_Map.prototype.isReady;
+  Scene_Map.prototype.isReady = function() {
+    return _Scene_Map_isReady.call(this) && isPackReady();
+  };
+
+  //---------------------------------------------------------------------------
+  // The language menu
+  //---------------------------------------------------------------------------
+  const isBaseMenu = choices => choices.length === 3 && choices.every((c, i) => c === BASE_CHOICES[i]);
+
+  const _Game_Interpreter_command102 = Game_Interpreter.prototype.command102;
+  Game_Interpreter.prototype.command102 = function(params) {
+    const extra = window.$bgpLanguages || [];
+    // (the message plugin passes copies of the choices: look at the command itself)
+    const cmd = this._list && this._list[this._index];
+    const isMenu = cmd && cmd.code === 102 && cmd.parameters[0]._bgpMenu;
+    if (!isMenu || !extra.length) return _Game_Interpreter_command102.call(this, params);
+    const result = _Game_Interpreter_command102.call(this, params);
+    const callback = $gameMessage._choiceCallback;
+    $gameMessage._choiceCallback = n => {
+      if (n >= 3) {
+        $gameSystem._bgpLang = extra[n - 3].code;
+        this._bgpRetranslate = true;
+        requestPack($gameSystem._bgpLang);
+        n = 0; // the English branch
+      } else if ($gameSystem._bgpLang) {
+        $gameSystem._bgpLang = null;
+        restoreDatabase();
+        this._bgpRetranslate = true;
+      }
+      if (callback) callback(n);
+    };
+    return result;
+  };
+
+  // The message plugin reads the choices from the event list itself, so the list gets them.
+  const menuCache = new WeakMap();
+  function withLanguageMenu(list) {
+    const extra = window.$bgpLanguages || [];
+    if (!list || !extra.length || !list.some(c => c.code === 102 && isBaseMenu(c.parameters[0]))) return list;
+    if (!menuCache.has(list)) {
+      menuCache.set(list, list.map(c => {
+        if (c.code !== 102 || !isBaseMenu(c.parameters[0])) return c;
+        const choices = BASE_CHOICES.concat(extra.map(l => l.name));
+        choices._bgpMenu = true;
+        const p = c.parameters.slice();
+        p[0] = choices;
+        p[1] = -1; // no cancel
+        return { code: 102, indent: c.indent, parameters: p };
+      }));
+    }
+    return menuCache.get(list);
+  }
+
+  // After a language is chosen, the rest of the running event is shown in it.
+  const _Game_Interpreter_updateWait = Game_Interpreter.prototype.updateWait;
+  Game_Interpreter.prototype.updateWait = function() {
+    if (this._bgpRetranslate) {
+      if (!isPackReady()) return true;
+      this._bgpRetranslate = false;
+      if (this._bgpSource) {
+        const t = translatedList(this._bgpSource);
+        const map = t.indexMap;
+        this._index = this._list.indexMap ? map[this._list.indexMap.indexOf(this._index)] ?? this._index : map[this._index] ?? this._index;
+        this._list = t;
+      }
+    }
+    return _Game_Interpreter_updateWait.call(this);
+  };
+
+  //---------------------------------------------------------------------------
+  // Event commands
+  //---------------------------------------------------------------------------
+  const _Game_Interpreter_setup = Game_Interpreter.prototype.setup;
+  Game_Interpreter.prototype.setup = function(list, eventId) {
+    list = withLanguageMenu(list);
+    _Game_Interpreter_setup.call(this, list, eventId);
+    this._bgpSource = list;
+    if (list && active()) this._list = translatedList(list);
+  };
+
+  function translatedList(list) {
+    if (!active()) {
+      const plain = list.slice();
+      plain.indexMap = list.map((_, i) => i);
+      return plain;
+    }
+    if (!listCache.has(packCode)) listCache.set(packCode, new WeakMap());
+    const cache = listCache.get(packCode);
+    if (!cache.has(list)) cache.set(list, buildList(list));
+    return cache.get(list);
+  }
+
+  const tr = (table, s) => {
+    if (!pack || !pack[table] || s == null) return s;
+    const t = pack[table][norm(s)];
+    return t != null ? t : s;
+  };
+
+  function buildList(list) {
+    const out = [];
+    const indexMap = new Array(list.length);
+    let i = 0;
+    while (i < list.length) {
+      const c = list[i];
+      if (c.code === 101) {
+        const key = JSON.stringify(c.parameters);
+        const boxes = [];
+        let j = i;
+        while (j < list.length && list[j].code === 101 && JSON.stringify(list[j].parameters) === key && list[j].indent === c.indent) {
+          const lines = [];
+          indexMap[j] = out.length;
+          j++;
+          while (j < list.length && list[j].code === 401) { indexMap[j] = out.length; lines.push(list[j++].parameters[0]); }
+          boxes.push(lines);
+        }
+        const text = boxes.map(b => norm(b.join(" "))).join(" || ");
+        const t = pack.runs && pack.runs[norm(text)];
+        const params = c.parameters.slice();
+        if (params[4]) params[4] = tr("names", params[4]);
+        const start = out.length;
+        if (t != null) {
+          for (const box of layout(t, !!params[0])) {
+            out.push({ code: 101, indent: c.indent, parameters: params });
+            for (const line of box) out.push({ code: 401, indent: c.indent, parameters: [line] });
+          }
+        } else {
+          for (const box of boxes) {
+            out.push({ code: 101, indent: c.indent, parameters: params });
+            for (const line of box) out.push({ code: 401, indent: c.indent, parameters: [line] });
+          }
+        }
+        for (let k = i; k < j; k++) if (indexMap[k] !== undefined) indexMap[k] = start;
+        i = j;
+        continue;
+      }
+      indexMap[i] = out.length;
+      if (c.code === 102) {
+        const p = c.parameters.slice();
+        p[0] = p[0].map(s => tr("choices", s));
+        out.push({ code: c.code, indent: c.indent, parameters: p });
+      } else if (c.code === 402) {
+        out.push({ code: c.code, indent: c.indent, parameters: [c.parameters[0], tr("choices", c.parameters[1])] });
+      } else out.push(c);
+      i++;
+    }
+    out.indexMap = indexMap;
+    return out;
+  }
+
+  //---------------------------------------------------------------------------
+  // Laying a translated message out in boxes
+  //---------------------------------------------------------------------------
+  // "{boy|girl}" in a translation: the form for the player's gender (switch 415 = girl).
+  const GENDER = /\{([^{}|\\]*)\|([^{}\\]*)\}/g;
+  const isGirl = () => !!($gameSwitches && $gameSwitches.value(415));
+  const _Window_Base_convertEscapeCharacters = Window_Base.prototype.convertEscapeCharacters;
+  Window_Base.prototype.convertEscapeCharacters = function(text) {
+    if (text && text.includes("{")) text = text.replace(GENDER, (_, boy, girl) => (isGirl() ? girl : boy));
+    return _Window_Base_convertEscapeCharacters.call(this, text);
+  };
+
+  let measurer = null;
+  function textWidth(s) {
+    s = s.replace(GENDER, (_, a, b) => (a.length > b.length ? a : b));
+    if (!measurer) measurer = new Bitmap(1, 1);
+    measurer.fontFace = $gameSystem.mainFontFace();
+    measurer.fontSize = $gameSystem.mainFontSize();
+    let icons = 0;
+    const plain = s.replace(/\\I\[\d+\]/gi, () => { icons++; return ""; })
+      .replace(/\\[A-Za-z]+\[[^\]]*\]/g, "").replace(/\\[.|!<>^{}$]/g, "");
+    return measurer.measureTextWidth(plain) + icons * (ImageManager.iconWidth + 4);
+  }
+  let maxCache = {};
+  function maxWidth(hasFace) {
+    const k = hasFace ? "f" : "n";
+    if (maxCache[k] == null) maxCache[k] = textWidth("M".repeat(hasFace ? 44 : 56));
+    return maxCache[k];
+  }
+
+  function tokens(text) {
+    const parts = [];
+    const re = /\\[A-Za-z]+\[[^\]]*\]|\\[.|!<>^{}$]|[\u3000-\u9fff\uff00-\uffef]|[^\s\\\u3000-\u9fff\uff00-\uffef]+|\\|\s+/g;
+    let m;
+    while ((m = re.exec(text))) parts.push(m[0]);
+    return parts;
+  }
+
+  function layout(text, hasFace) {
+    const max = maxWidth(hasFace);
+    const cjk = NO_SPACES.test(packCode || "");
+    const boxes = [];
+    let colour = "";
+    for (const segment of String(text).split("||")) {
+      const lines = [];
+      // "¶" starts a new line (lists)
+      for (const paragraph of segment.split("\u00B6")) {
+      const words = cjk ? tokens(paragraph.trim()) : paragraph.trim().split(/\s+/).filter(Boolean);
+      let line = "";
+      for (const w of words) {
+        const sep = cjk || !line ? "" : " ";
+        if (cjk && /^\s+$/.test(w)) { if (line) line += " "; continue; }
+        const cand = line + sep + w;
+        if (line && textWidth(cand) > max) {
+          if (cjk && NO_LINE_START.includes(w)) {
+            // keep the punctuation with the previous character
+            const last = Array.from(line).pop();
+            lines.push(line.slice(0, line.length - last.length));
+            line = last + w;
+          } else {
+            lines.push(line.trimEnd());
+            line = w;
+          }
+        } else line = cand;
+      }
+      if (line.trim()) lines.push(line.trim());
+      }
+      for (let k = 0; k < lines.length; k += 4) {
+        const box = lines.slice(k, k + 4);
+        if (colour && !/^\\C\[\d+\]/i.test(box[0])) box[0] = colour + box[0];
+        boxes.push(box);
+        for (const l of box) {
+          const codes = l.match(/\\C\[\d+\]/gi);
+          if (codes) colour = /\\C\[0\]/i.test(codes[codes.length - 1]) ? "" : codes[codes.length - 1];
+        }
+      }
+    }
+    return boxes.length ? boxes : [[""]];
+  }
+
+  //---------------------------------------------------------------------------
+  // Database and system terms
+  //---------------------------------------------------------------------------
+  let originals = null;
+  const DB = () => [
+    [$dataActors, ["name", "nickname", "profile"]],
+    [$dataClasses, ["name"]],
+    [$dataSkills, ["name", "description", "message1", "message2"]],
+    [$dataItems, ["name", "description"]],
+    [$dataWeapons, ["name", "description"]],
+    [$dataArmors, ["name", "description"]],
+    [$dataEnemies, ["name"]],
+    [$dataStates, ["name", "message1", "message2", "message3", "message4"]],
+  ];
+
+  function snapshot() {
+    if (originals) return;
+    originals = {
+      db: DB().map(([arr, keys]) => arr.map(o => o && Object.fromEntries(keys.map(k => [k, o[k]])))),
+      terms: JSON.parse(JSON.stringify($dataSystem.terms)),
+      title: $dataSystem.gameTitle,
+    };
+  }
+
+  // Party members keep their own copy of the name: follow the database unless an event renamed them.
+  let shown = {};
+  function syncActors() {
+    if (!$gameActors || !originals) return;
+    const now = {};
+    $gameActors._data.forEach((a, id) => {
+      if (!a) return;
+      const db = a.actor(), prev = shown[id];
+      for (const k of ["name", "nickname", "profile"]) {
+        const own = "_" + k, orig = originals.db[0][id] && originals.db[0][id][k];
+        if (a[own] === orig || (prev && a[own] === prev[k])) a[own] = db[k];
+      }
+      now[id] = { name: db.name, nickname: db.nickname, profile: db.profile };
+    });
+    shown = now;
+  }
+
+  function restoreDatabase() {
+    if (!originals) return;
+    DB().forEach(([arr], i) => arr.forEach((o, j) => { if (o) Object.assign(o, originals.db[i][j]); }));
+    $dataSystem.terms = JSON.parse(JSON.stringify(originals.terms));
+    $dataSystem.gameTitle = originals.title;
+    syncActors();
+  }
+
+  function translateDatabase() {
+    snapshot();
+    restoreDatabase();
+    if (!active()) return;
+    const t = s => (typeof s === "string" && s ? tr("db", s).replace(/\\n(?!\[)/g, "\n") : s);
+    DB().forEach(([arr, keys]) => arr.forEach(o => { if (o) for (const k of keys) o[k] = t(o[k]); }));
+    const terms = $dataSystem.terms;
+    for (const k of ["basic", "commands", "params"]) terms[k] = terms[k].map(t);
+    for (const k of Object.keys(terms.messages)) terms.messages[k] = t(terms.messages[k]);
+    syncActors();
+  }
+
+  const _Game_Map_displayName = Game_Map.prototype.displayName;
+  Game_Map.prototype.displayName = function() {
+    const name = _Game_Map_displayName.call(this);
+    return active() && name ? tr("db", name) : name;
+  };
+
+  // For checks from the browser console: BGP_Translate.layout("text", true)
+  window.BGP_Translate = { layout, get pack() { return pack; }, get code() { return packCode; }, requestPack };
+})();
