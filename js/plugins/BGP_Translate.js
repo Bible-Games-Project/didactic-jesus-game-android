@@ -46,7 +46,11 @@
     const xhr = new XMLHttpRequest();
     xhr.open("GET", "data/i18n/" + src);
     xhr.overrideMimeType("application/json");
-    xhr.onload = () => (xhr.status < 400 ? onLoad(JSON.parse(xhr.responseText)) : onError());
+    xhr.onload = () => {
+      let data = null;
+      try { data = xhr.status < 400 ? JSON.parse(xhr.responseText) : null; } catch (e) { data = null; }
+      return data ? onLoad(data) : onError();
+    };
     xhr.onerror = onError;
     xhr.send();
   }
