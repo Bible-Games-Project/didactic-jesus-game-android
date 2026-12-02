@@ -1,0 +1,479 @@
+# Map036 — Elizabeth
+@4cc18433
+안 됩니다! 요한이라고 불러야 합니다.
+
+# Map036
+@da67ae51
+친척 가운데 그런 이름을 가진 사람이 아무도 없잖아요! 즈카르야, 당신 생각은 어때요?
+
+# Map036
+@8a8af04c
+아, 맞다. 말을 못 하지요... 글로 써 주세요.
+
+# Map036 — Elizabeth
+@c91ea164
+“그의 이름은 요한”이라고 썼어요.
+
+# Map036
+@ccdfbdaa
+\C[6]그러자 즉시 즈카르야의 입이 열리고 혀가 풀려, 그는 말을 하며 하느님을 찬미했어.
+
+# Map036 — Zechariah
+@099d359a
+말을 할 수 있다!
+
+# Map036
+@2c57ab62
+\C[6]요한의 아버지 즈카르야는 성령으로 가득 차 이렇게 예언했어.
+
+# Map036
+@00687258
+찬미받으소서, 주 이스라엘의 하느님! 그분께서는 당신 백성을 찾아와 속량하셨다. || 당신 종 다윗 집안에서 우리를 위하여 힘센 구원자를 일으키셨으니, 예로부터 당신의 거룩한 예언자들의 입을 통하여 말씀하신 대로이다. || 우리 원수들에게서, 우리를 미워하는 모든 자의 손에서 구원하셨다. 우리 조상들에게 자비를 베푸시고 당신의 거룩한 계약을 기억하셨으니, || 우리 조상 아브라함에게 하신 맹세대로, 우리를 원수들 손에서 구하시어 두려움 없이 당신을 섬기게 하셨다. || 우리 한평생 당신 앞에서 거룩하고 의롭게 살게 하셨다. 그리고 아기야, 너는 지극히 높으신 분의 예언자라 불리리니, || 주님 앞에 앞서가 그분의 길을 준비하고, 죄를 용서받아 구원됨을 그분의 백성에게 깨우쳐 주려는 것이다. || 우리 하느님의 크신 자비로 높은 곳에서 떠오르는 태양이 우리를 찾아오시어, || 어둠과 죽음의 그늘에 앉아 있는 이들을 비추시고, 우리 발을 평화의 길로 이끌어 주실 것이다.
+
+# Map036 — \C[6]Teacher
+@e1eefc1c
+\C[6]마리아는 석 달가량 엘리사벳과 함께 지내다가 나자렛 집으로 돌아갔어.
+
+# Map037 — \C[6]Teacher
+@f1024474
+\C[6]요셉이 그렇게 하기로 생각을 굳혔을 때, 주님의 천사가 꿈에 나타나 말했어.
+
+# Map037 — Angel Gabriel
+@04d92544
+다윗의 자손 요셉아, 두려워하지 말고 마리아를 아내로 맞아들여라. 그 몸에 잉태된 아기는 성령으로 말미암은 것이다.
+
+# Map037
+@642e647a
+마리아가 아들을 낳으리니 그 이름을 예수라 하여라. 그가 자기 백성을 죄에서 구원할 것이다.
+
+# Map037
+@d6ac5e94
+\C[6]이 모든 일은 주님께서 예언자를 통하여 하신 말씀이 이루어지려고 일어난 거야. || \C[6]“보아라, 동정녀가 잉태하여 아들을 낳으리니 그 이름을 임마누엘이라 하리라.”
+
+# Map037
+@6b74daad
+\C[6](이는 ‘하느님께서 우리와 함께 계신다.’는 뜻이야.)
+
+# Map037
+@34c30156
+\C[6]요셉은 잠에서 깨어나 주님의 천사가 명령한 대로 마리아를 아내로 맞아들였어. 그러나 아들을 낳을 때까지 동침하지 않았지. || \C[6]그리고 아기의 이름을 예수라고 하였어.
+
+# Map037 — \C[6]Teacher
+@40f3bd92
+\C[6]그 무렵 아우구스투스 황제에게서 온 세상에 호적 등록을 하라는 칙령이 내렸어. || \C[6]이 첫 번째 호적 등록은 퀴리니우스가 시리아 총독으로 있을 때에 실시되었지.
+
+# Map037
+@ff07cd9d
+\C[6]그래서 모두 호적 등록을 하러 저마다 자기 본고장으로 갔어. || \C[6]요셉도 다윗 집안의 자손이었으므로, 갈릴래아 나자렛에서 유다 지방, 베들레헴이라고 하는 다윗 고을로 올라갔지. || \C[6]그는 약혼한 아내 마리아와 함께 호적 등록을 하러 갔는데, 마리아는 아기를 가지고 있었어.
+
+# Map037 — Joseph
+@2158a4a4
+\C[6]마리아의 집에 가서 마리아를 데려와야 해. 그다음에 베들레헴으로 가자. 알겠지, \C[11]\N[23]\C[6]?
+
+# Map038 (Bethlehem (Belén)) — Joseph
+@d240e5a1
+실례합니다, 주인장. 저희가 잘 곳을 좀 내주실 수 있겠습니까?
+
+# Map038 (Bethlehem (Belén))
+@965e2a19
+집이 꽉 찼소. 내줄 수 있는 건 위층 마구간뿐이오.
+
+# Map038 (Bethlehem (Belén)) — Mary
+@f2ec2337
+고맙습니다, 주인장.
+
+# Map038 (Bethlehem (Belén)) — \C[6]Teacher
+@bc04968f
+\C[18]밤을 지낼 곳을 찾아봐.
+
+# Map038 (Bethlehem (Belén)) — \C[6]Teacher
+@241aa946
+\C[6]그들이 베들레헴에 있을 때에 마리아는 해산날이 되었어.
+
+# Map038 (Bethlehem (Belén))
+@2dd05b5d
+\C[6]그래서 첫아들을 낳아 포대기에 싸서 구유에 뉘었지. 여관에는 그들이 들어갈 자리가 없었거든.
+
+# Map038 (Bethlehem (Belén))
+@5d12da88
+\C[6]그때 주님의 천사가 목자들 앞에 나타나고 주님의 영광이 그들의 둘레를 비추어, 그들은 몹시 두려워했어. 그러자 천사가 그들에게 말했지.
+
+# Map038 (Bethlehem (Belén)) — Angel
+@1d41d52e
+두려워하지 마라. 보라, 나는 온 백성에게 큰 기쁨이 될 소식을 너희에게 전한다. || 오늘 다윗 고을에서 너희를 위하여 구원자가 태어나셨으니, 그분은 주 그리스도이시다! || 너희는 포대기에 싸여 구유에 누워 있는 아기를 보게 될 터인데, 그것이 너희를 위한 표징이다.
+
+# Map038 (Bethlehem (Belén)) — Angels
+@d42fa5a1
+지극히 높은 곳에서는 하느님께 영광, 땅에서는 그분께서 좋아하시는 사람들에게 평화!
+
+# Map038 (Bethlehem (Belén))
+@9aacc30e
+베들레헴으로 가서 주님께서 우리에게 알려 주신 그 일, 그곳에서 일어난 일을 봅시다.
+
+# Map038 (Bethlehem (Belén))
+@d3d84ce5
+\C[6]그들은 서둘러 가서 마리아와 요셉과 구유에 누워 있는 아기를 찾아냈어. || \C[6]목자들은 아기를 보고 나서, 그 아기에 관하여 들은 말을 알려 주었지. || \C[6]그것을 들은 사람들은 모두 목자들이 한 말에 놀라워했어. 그러나 마리아는 이 모든 일을 마음속에 간직하고 곰곰이 되새겼지.
+
+# Map038 (Bethlehem (Belén))
+@178bd208
+\C[6]목자들은 듣고 본 모든 것에 대하여 하느님을 찬양하고 찬미하며 돌아갔어. 모든 것이 천사가 일러 준 그대로였지.
+
+# Map038 (Bethlehem (Belén))
+@2103076a
+\C[6]그때에 동방에서 박사들이 예루살렘에 왔어.
+
+# Map038 (Bethlehem (Belén)) — Roman Soldier
+@0526f27d
+남자는 모두 자기가 태어난 곳에서 가족을 등록해야 한다. || 등록하겠느냐?
+
+# Map038 (Bethlehem (Belén)) — \C[6]Teacher
+@2c4e2719
+\C[6]박사들은 집에 들어가 어머니 마리아와 함께 있는 아기를 보고 땅에 엎드려 경배했어.
+
+# Map038 (Bethlehem (Belén))
+@4ab7d676
+\C[6]그리고 보물 상자를 열고 아기에게 황금과 유향과 몰약을 예물로 드렸지.
+
+# Map038 (Bethlehem (Belén))
+@c030ca84
+\C[6]여드레가 차서 할례를 베풀게 되자 그 아기의 이름을 예수라고 하였어. 그것은 아기가 잉태되기 전에 천사가 일러 준 이름이었지. || \C[6]그리고 모세의 율법에 따라 정결례를 거행할 날이 차자, 부모는 아기를 주님께 바치려고 예루살렘으로 데리고 올라갔어. || \C[6]주님의 율법에 “사내아이로 맨 처음 태어나는 아이는 모두 주님께 봉헌해야 한다.”라고 기록되어 있기 때문이야. || \C[6]그래서 주님의 율법에 따라 “산비둘기 한 쌍이나 어린 집비둘기 두 마리”를 제물로 바치러 갔지.
+
+# Map039 — Mary
+@b1907cf7
+포도주가 없구나.
+
+# Map039 — Jesus
+@617da76d
+여인이시여, 그것이 저와 당신에게 무슨 상관이 있습니까? 아직 저의 때가 오지 않았습니다.
+
+# Map039
+@37fd963a
+무엇이든 그가 시키는 대로 하여라.
+
+# Map039 — \C[6]Teacher
+@481934b8
+\C[6]그곳에는 유다인들의 정결례에 쓰는 돌 물독 여섯 개가 놓여 있었어. 물독은 저마다 두세 동이들이였지.
+
+# Map039 — Jesus
+@23a74f63
+물독에 물을 채워라.
+
+# Map039
+@ee5d85f7
+놀라워!
+
+# Map039 — Jesus
+@a71a5f3b
+이제는 그것을 퍼서 과방장에게 날라다 주어라.
+
+# Map039
+@be423665
+\C[6]그들이 그대로 하자, 과방장은 포도주가 된 물을 맛보았어. || \C[6]그는 그것이 어디에서 났는지 몰랐지만, 물을 퍼 간 일꾼들은 알고 있었지. 그래서 과방장은 신랑을 불러 말했어.
+
+# Map039
+@1c1fa4a2
+누구든지 먼저 좋은 포도주를 내놓고, 손님들이 취하면 그보다 못한 것을 내놓는데, 당신은 좋은 포도주를 지금까지 남겨 두셨군요!
+
+# Map039
+@68387199
+\C[6]예수님은 이 첫 번째 표징을 갈릴래아 카나에서 일으키시어 당신의 영광을 드러내셨어. 그러자 제자들이 그분을 믿게 되었지.
+
+# Map039
+@210365dd
+\C[6]그 뒤에 예수님은 어머니와 형제들과 제자들과 함께 카파르나움으로 내려가셨어. 그리고 그곳에서 며칠 머무르셨지.
+
+# Map039 — \C[6]Teacher
+@4b83aed9
+\C[6]예수님의 어머니도 그곳에 계셨어.
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Herod I, the Great
+@6a983f04
+어서 오시오, 동방의 박사들이여.
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Balthazar
+@e2039957
+대단히 감사합니다, 임금님.
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Melchior
+@aabf28a5
+유다인들의 임금으로 태어나신 분이 어디 계십니까? 우리는 동방에서 그분의 별을 보고 그분께 경배하러 왔습니다.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@b823bed6
+\C[6]이 말을 듣고 헤로데 임금은 당황했어. 온 예루살렘도 그와 함께 당황했지. || \C[6]헤로데는 백성의 수석 사제들과 율법 학자들을 모두 모아 놓고 물었어.
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Herod I, the Great
+@d72b296b
+그리스도가 어디에서 태어나게 되어 있소?
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Priest
+@21103420
+유다 베들레헴입니다. || 예언자가 이렇게 기록해 놓았습니다.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@f1bd4dad
+‘유다 땅 베들레헴아, 너는 유다의 주요 고을 가운데 결코 가장 작은 고을이 아니다. 너에게서 통치자가 나와 내 백성 이스라엘을 보살피리라.’
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@0c555161
+\C[6]그러자 헤로데는 박사들을 몰래 불러 별이 나타난 때를 정확히 알아냈어. || \C[6]그리고 그들을 베들레헴으로 보내며 말했지.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@e60a08e2
+가서 그 아기에 관하여 잘 알아보시오. 그리고 그 아기를 찾거든 나에게 알려 주시오. 나도 가서 경배하겠소.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@e68d9729
+\C[6]박사들은 임금의 말을 듣고 길을 떠났어. 그러자 동방에서 본 별이 그들을 앞서가다가, 아기가 있는 곳 위에 이르러 멈추었지. || \C[6]그들은 그 별을 보고 더없이 기뻐했어.
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — \C[6]Teacher
+@8eec59e4
+\C[6]헤로디아는 요한에게 앙심을 품고 그를 죽이려고 했지만 그럴 수가 없었어. 헤로데가 요한을 두려워하며 보호해 주었거든. || \C[6]요한이 의롭고 거룩한 사람임을 알았기 때문이야. 헤로데는 요한의 말을 들을 때에 몹시 당황하면서도 기꺼이 듣곤 했어.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@0eedfd6d
+\C[6]헤로디아의 딸이 들어가 춤을 추어 헤로데와 손님들을 기쁘게 했어. 그러자 임금이 소녀에게 말했지.
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Herod Antipas
+@799bc5bd
+네가 원하는 것은 무엇이든 청하여라. 내가 주겠다. 맹세하마. 네가 청하는 것이면 무엇이든, 내 왕국의 절반이라도 주겠다!
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@8a4695a2
+\C[6]소녀는 나가서 어머니에게 물었어.
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Herod's daughter
+@637345ea
+무엇을 청할까요?
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Herod's wife
+@83797d27
+세례자 요한의 머리를 달라고 하여라.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@d00d14ff
+\C[6]소녀는 곧 서둘러 임금에게 가서 청했어.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@fdfe0bdd
+당장 세례자 요한의 머리를 쟁반에 담아 저에게 주십시오.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@a760c848
+\C[6]임금은 몹시 괴로웠지만, 맹세까지 했고 손님들도 있었으므로 그의 청을 물리치고 싶지 않았어.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@1c110c09
+\C[6]그래서 임금은 곧바로 요한의 머리를 가져오라고 명령했어.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@0a2b35db
+\C[6]임금은 경비병을 보냈고, 경비병은 감옥으로 가서 요한의 목을 베었어. 그리고 그 머리를 쟁반에 담아 소녀에게 주었고, 소녀는 그것을 어머니에게 주었지. || \C[6]요한의 제자들이 소식을 듣고 와서 그의 주검을 거두어 무덤에 모셨어.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@e999fc00
+\C[6]한편 사도들은 예수님께 모여 와서, 자기들이 한 일과 가르친 것을 모두 보고했어.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@d35db4fb
+\I[314] 10데나리온을 찾았어!
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — \C[6]Teacher
+@63f7d316
+\C[6]헤로데는 예수님을 보고 매우 기뻐했어. 그분에 관한 소문을 듣고 오래전부터 그분을 보고 싶어 했고, 그분이 일으키는 기적을 보고 싶었거든.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@09634643
+\C[6]헤로데는 예수님께 이것저것 오래 물었지만 예수님은 아무 대답도 하지 않으셨어. 그동안 수석 사제들과 율법 학자들은 거기 서서 예수님을 격렬하게 고발했지.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@0cf6e6ea
+\C[6]헤로데도 자기 군사들과 함께 예수님을 업신여기고 조롱했어. 그리고 화려한 옷을 입혀 빌라도에게 돌려보냈지.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@ade0381f
+\C[6]전에는 서로 원수로 지내던 헤로데와 빌라도가 바로 그날 서로 친구가 되었어.
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Roman Soldier
+@d304d4cc
+왜 나한테 말을 거는 거냐? 죽고 싶으냐?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@05e45ade
+즈카르야, 오늘은 당신이 하느님 앞에서 직무를 수행할 차례요. 혼자 성소에 들어가 분향해야 하오. 우리는 밖에서 기도하겠소.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@fab79ce7
+왜 이렇게 오래 걸렸소?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@e9ef659a
+무슨 일이 있었소?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@40567ff2
+주님의 환시를 본 게 틀림없소!
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@51558ce3
+\C[6]즈카르야는 직무를 수행하는 기간이 끝나자 집으로 돌아갔어. || \C[6]그 뒤 그의 아내 엘리사벳이 임신하여 다섯 달 동안 숨어 지냈지.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Zechariah
+@9494ac45
+주님께서 나에게 이 일을 해 주셨구나. 요즈음 나를 굽어보시어 사람들 사이에서 내가 받던 치욕을 없애 주셨다.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@3f15e57c
+\C[6]...여섯째 달에 하느님께서는 가브리엘 천사를 갈릴래아 지방 나자렛이라는 고을로 보내시어, || \C[6]다윗 집안의 요셉이라는 사람과 약혼한 처녀를 찾아가게 하셨어. 그 처녀의 이름은 마리아였지.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@e6f47fdd
+\C[6]유다 임금 헤로데 시대에 아비야 조에 속한 사제가 있었는데, 그의 이름은 즈카르야였어.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@697e7bc8
+\C[6]그의 아내는 아론의 자손으로 이름은 엘리사벳이었지. || \C[6]그들은 둘 다 하느님 앞에서 의로운 이들이었어. 주님의 모든 계명과 규정에 따라 흠 없이 살았지.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@c1612bb9
+\C[6]그런데 그들에게는 자식이 없었어. 엘리사벳이 아이를 낳지 못하는 여자였고, 둘 다 나이가 많았거든.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@dcb62a97
+즈카르야, 제물로 바칠 어린양이 달아났소. 잡아서 곧장 제단으로 오시오.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@1497c63b
+자, 너는 건강하게 되었다. 다시는 죄를 짓지 마라. 그렇지 않으면 더 나쁜 일이 너에게 닥칠지도 모른다.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@3898ae88
+\C[6]그 사람은 물러가서 자기를 건강하게 만들어 준 분이 예수님이시라고 유다인들에게 알렸어. || \C[6]예수님께서 안식일에 그런 일을 하셨다고 해서 유다인들은 그분을 박해하기 시작했지.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@03260b6e
+\C[6]그러자 예수님이 대답하셨어.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@6248894e
+내 아버지께서 여태 일하고 계시니 나도 일하는 것이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@15170293
+\C[6]이 때문에 유다인들은 더욱 예수님을 죽이려고 했어. || \C[6]그분께서 안식일을 어기실 뿐만 아니라, 하느님을 당신 아버지라고 하시면서 당신 자신을 하느님과 대등하게 만드셨기 때문이야.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jew
+@5cf67e8f
+자, 싸워라!
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@e478a050
+\C[18]성전을 벗어나지 말고, 시간이 다 될 때까지 유다인들에게서 도망쳐.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Zechariah (priest)
+@ccd8d64b
+아도나이(주님), 오늘 이 어린양을 가져온 가족을 위하여 그 생명을 당신께 바칩니다. 이 가족에게 복을 내려 주소서.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@78be3684
+잘했소. 이제 성소로 들어가시오. 사제들이 입구에서 기다리고 있소.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@7272edee
+사내아이로 맨 처음 태어나는 아이는 모두 주님께 봉헌해야 하오. 주님의 율법에 따라 산비둘기 한 쌍이나 어린 집비둘기 두 마리를 제물로 바쳐야 하오. || 가서 사 오시오.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@8a1049f6
+\C[6]그런데 예루살렘에 시메온이라는 사람이 있었어. 이 사람은 의롭고 독실하며 이스라엘이 위로받을 때를 기다리는 이였는데, 성령께서 그 위에 머물러 계셨지.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@43fa4f2c
+\C[6]성령께서는 그에게 주님의 그리스도를 뵙기 전에는 죽지 않으리라고 알려 주셨어.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@b5d94286
+\C[6]시메온은 성령에 이끌려 성전에 갔어. 그리고 부모가 율법의 관례를 지키려고 아기 예수님을 데리고 들어오자...
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@d5d3107c
+\C[6]시메온은 아기를 두 팔에 받아 안고 하느님을 찬미하며 말했어.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Simeon
+@87720fa7
+주님, 이제야 말씀하신 대로 당신 종을 평화로이 떠나게 해 주셨습니다. 제 눈이 당신의 구원을 보았기 때문입니다. || 이는 당신께서 모든 민족들 앞에서 마련하신 것으로, 다른 민족들에게는 계시의 빛이며, 당신 백성 이스라엘에게는 영광입니다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Simeon
+@f361b6fb
+보십시오, 이 아기는 이스라엘에서 많은 사람을 쓰러지게도 하고 일어나게도 하며, 반대를 받는 표징이 되도록 정해졌습니다. || 그리하여 많은 이의 마음속 생각이 드러날 것입니다. 그리고 당신의 영혼이 칼에 꿰찔릴 것입니다.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@812cfbe6
+\C[6]또 한나라는 예언자가 있었어. 아셀 지파 프누엘의 딸로 나이가 아주 많았지.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@b8f14f9b
+\C[6]혼인하여 남편과 일곱 해를 살고 나서 여든네 살이 되도록 과부로 지냈어. 그는 성전을 떠나는 일 없이 단식하고 기도하며 밤낮으로 하느님을 섬겼지. || \C[6]바로 그때 그도 다가와 하느님께 감사를 드렸어.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Anna (daughter of Phanuel)
+@4d107606
+이 아기를 주셔서 하느님, 감사합니다!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@60213d89
+벌써 사 왔군요. 이제 내가 제사를 바치겠소. 가도 좋소.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@0196f622
+\C[18]마리아와 요셉과 예수님은 베들레헴으로 돌아갔어. 이번에는 마구간을 빌려준 사람의 집 안에서 지냈지. \C[6]알겠지?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@75025119
+뭐 필요한 거 있니?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@9b1d56bb
+아빠, 엄마, 성전을 한 바퀴 둘러보고 올게요.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Mary
+@859633b5
+그래, 얘야. 하지만 조심하렴.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@bf69365b
+\C[6]축제 기간이 끝나고 집으로 돌아갈 때에 소년 예수님은 예루살렘에 남았어. 그런데 부모는 그것을 모르고 있었지.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@f12d4ffe
+\C[6]그들은 예수님이 일행 가운데 있으려니 생각하며 하룻길을 갔어. 그런 다음에야 친척들과 친지들 사이에서 찾기 시작했지. || \C[6]그러다 찾지 못하자 예수님을 찾아 예루살렘으로 돌아갔어.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@cf60344a
+율법 교사들에게 기쁜 소식을 전하러 갈 거야! \C[11]\N[23]\C[0], 도와줄래? 만나는 사람마다 말을 걸어 봐. 하지만 조심해...
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0f5e72c3
+안녕하세요, 율법 선생님. 성경의 뜻을 설명해 드려도 될까요?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@f085d8e5
+이 녀석이... 혼나고 싶으냐?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@8ad0828b
+본때를 보여 주마!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2bca3692
+안녕하세요, 선생님들. 그거 아세요? 성경은 메시아에 대해 말하는데, 이제 그때가 왔어요. || 호세아서 11장 1절에 “이스라엘이 아이였을 때에 나는 그를 사랑하여 나의 아들을 이집트에서 불러내었다.”라고 쓰여 있어요. 제가 태어났을 때 하느님께서 제 가족을 이집트로 이끄셨어요. 어떻게 생각하세요?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@9a95798d
+계속해 보거라. 더 말해 보렴.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@73ba79b8
+\C[6]사흘 뒤에야 그들은 성전에서 예수님을 찾아냈어. 그분은 율법 교사들 가운데 앉아 그들의 말을 듣기도 하고 그들에게 묻기도 하고 계셨지. || \C[6]그분의 말씀을 듣는 이들은 모두 그분의 슬기로운 답변에 경탄했어.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@fba68739
+\C[6]예수님의 부모는 그분을 보고 무척 놀랐어. 그리고 어머니가 그분께 말했지.

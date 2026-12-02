@@ -1,0 +1,365 @@
+@db:Life (Vida)
+생명
+
+@db:Lf.
+생명
+
+@db:Mark (Nota)
+점수
+
+@db:Mrk.
+점수
+
+@db:Object (Objeto)
+아이템
+
+@db:Formation (Formación)
+대열
+
+@db:Save (Guardar)
+저장
+
+@db:Quit (Salir)
+나가기
+
+@db:Options (Opciones)
+설정
+
+@db:Weapon (Arma)
+무기
+
+@db:Armor (Armadura)
+방어구
+
+@db:Key object (Objeto clave)
+중요 아이템
+
+@db:Equip
+장비
+
+@db:New Game (Partida Nueva)
+새 게임
+
+@db:Continue (Continuar)
+이어하기
+
+@db:Go to Title (Ir al Título)
+타이틀로
+
+@db:Cancel (Cancelar)
+취소
+
+@db:Buy (Comprar)
+사기
+
+@db:Sell (Vender)
+팔기
+
+@db:Max. Life (Vida)
+최대 생명
+
+@db:Max. Mark (Nota)
+최대 점수
+
+@db:Always run (Correr siempre)
+항상 달리기
+
+@db:Recordar comando
+명령 기억
+
+@db:IU táctil
+터치 UI
+
+@db:(Music volume) Volumen de música 
+음악 볼륨
+
+@db:Environment volume (Volumen de ambiente)
+환경음 볼륨
+
+@db:Melody volume (Volumen de melodía)
+멜로디 볼륨
+
+@db:Effects volume (Volumen de efectos)
+효과음 볼륨
+
+@db:Have (Tienes)
+보유
+
+@db:Where do you want to save? (¿Dónde quieres guardar?)
+어디에 저장할까요?
+
+@db:Select which file to upload (Seleccione qué archivo cargar)
+불러올 파일을 고르세요
+
+@db:File (Archivo)
+파일
+
+@db:Autosave (Autoguardado)
+자동 저장
+
+@db:%1 ha perdido.
+%1이(가) 졌다.
+
+@db:¡Recibes %1 %2!
+%1 %2을(를) 받았다!
+
+@db:¡Obtienes %1\G!
+%1\G을(를) 얻었다!
+
+@db:¡Obtienes %1!
+%1을(를) 얻었다!
+
+@db:¡%1 está ahora a %2 %3!
+%1은(는) 이제 %2 %3!
+
+@db:¡Ha aprendido %1!
+%1을(를) 배웠다!
+
+@db:¡%1 usa %2!
+%1의 %2!
+
+@db:¡Un golpe impresionante!
+멋진 한 방!
+
+@db:¡Un golpe doloroso!
+아픈 한 방!
+
+@db:¡%1 ha recibido un daño de %2!
+%1은(는) %2의 피해를 입었다!
+
+@db:¡%1 ha recuperado %3 %2!
+%1의 %2이(가) %3 회복되었다!
+
+@db:¡%1 ha obtenido %3 %2!
+%1의 %2이(가) %3 늘었다!
+
+@db:¡%1 ha perdido %3 %2!
+%1의 %2이(가) %3 줄었다!
+
+@db:¡A %1 le han drenado %3 %2!
+%1은(는) %2을(를) %3 빼앗겼다!
+
+@db:¡%1 no ha recibido ningún daño!
+%1은(는) 피해를 입지 않았다!
+
+@db:¡Fallo! ¡%1 no ha recibido ningún daño!
+빗나갔다! %1은(는) 피해를 입지 않았다!
+
+@db:¡%1 ha esquivado el ataque!
+%1은(는) 공격을 피했다!
+
+@db:¡%1 ha anulado la magia!
+%1은(는) 마법을 막았다!
+
+@db:¡%1 ha reflejado la magia!
+%1은(는) 마법을 튕겨 냈다!
+
+@db:¡%1 ha contraatacado!
+%1의 반격!
+
+@db:¡%1 ha protegido a %2!
+%1이(가) %2을(를) 지켰다!
+
+@db:¡Ha subido %2 de %1!
+%1의 %2이(가) 올랐다!
+
+@db:¡Ha bajado %2 de %1!
+%1의 %2이(가) 내려갔다!
+
+@db:¡%2 de %1 ha vuelto a la normalidad!
+%1의 %2이(가) 원래대로 돌아왔다!
+
+@db:¡No ha tenido efecto en %1!
+%1에게는 효과가 없었다!
+
+@db:Bethany of Transjordan (Betania de Transjordania)
+요르단 건너편 베타니아
+
+@db:Jericho Desert (Desierto de Jericó)
+예리코 광야
+
+@db:Nain
+나인
+
+@db:Synagogue (Sinagoga)
+회당
+
+@db:Inn (Posada)
+여관
+
+@db:ISRAEL
+이스라엘
+
+@db:Town (Pueblo)
+마을
+
+@db:Shop (Tienda)
+가게
+
+@db:Gerash (Gerasa)
+게라사
+
+@db:Home (Hogar)
+집
+
+@db:Bethsaida
+벳사이다
+
+@db:Jericho (Jericó)
+예리코
+
+@db:Heaven (Cielo)
+천국
+
+@db:Cana (Caná)
+카나
+
+@db:Inside the Temple (Interior del Templo)
+성전 안
+
+@db:Nazareth (Nazaret)
+나자렛
+
+@db:Hebron
+헤브론
+
+@db:Bethlehem (Belén)
+베들레헴
+
+@db:Herod's Palace (Palacio de Herodes)
+헤로데 궁전
+
+@db:Outside of the Temple (Exterior del Templo)
+성전 밖
+
+@db:Jerusalem (upper city) / Jerusalén (ciudad alta)
+예루살렘 (윗동네)
+
+@db:Capernaum (Cafarnaún)
+카파르나움
+
+@db:Jerusalem (Lower City) / Jerusalén (Ciudad Baja)
+예루살렘 (아랫동네)
+
+@db:Egypt (Egipto)
+이집트
+
+@db:Jordan river (Río Jordan)
+요르단강
+
+@db:Aenon (Enón)
+애논
+
+@db:Sychar (Samaria)
+시카르 (사마리아)
+
+@db:Gennesaret (Genesaret)
+겐네사렛
+
+@db:Betzata Pool (Piscina de Betzatá)
+벳자타 못
+
+@db:Beatitudes (Bienaventuranzas)
+참행복
+
+@db:Gergesea
+게르게사
+
+@db:Mount Ginosar (Monte Ginosar)
+기노사르 산
+
+@db:Tiberias (Tiberíades)
+티베리아스
+
+@db:School (Escuela)
+학교
+
+@db:Tyre (Tiro)
+티로
+
+@db:Sidon
+시돈
+
+@db:Magdala (Magadán)
+막달라
+
+@db:Caesarea Philippi (Cesarea de Filip)
+카이사리아 필리피
+
+@db:Mount Tabor (Monte Tabor)
+타보르 산
+
+@db:Hospital
+병원
+
+@db:Creepy house (Casa espeluznante)
+으스스한 집
+
+@db:Church (Iglesia)
+성당
+
+@db:Prison (Prisión)
+감옥
+
+@db:Mount of Olives (Monte de los Olivos)
+올리브 산
+
+@db:Bethany (Betania)
+베타니아
+
+@db:House of the pharisee (Casa del fariseo)
+바리사이의 집
+
+@db:House of Caiaphas (Casa de Caifás)
+카야파의 집
+
+@db:Ephraim (Efraín)
+에프라임
+
+@db:Casa Simón el Fariseo
+바리사이 시몬의 집
+
+@db:Bethfague (Betfagué) 
+벳파게
+
+@db:Cenacle (Cenáculo)
+다락방
+
+@db:Jerusalem (New City) / Jerusalén (Ciudad Nueva)
+예루살렘 (새 도시)
+
+@db:Antonia Fortress (Fortaleza Antonia)
+안토니아 요새
+
+@db:Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)
+해골 산 (골고타)
+
+@db:Sheol
+저승
+
+@db:Emmaus (Emmaús)
+엠마오
+
+# Common events — \C[6]Teacher
+@9dde16c8
+\C[6]실패했구나... 하지만 예수님은 절대 실패하지 않으셔.
+
+# Common events — \C[6]Teacher
+@d96ce696
+\C[6]해냈어! 네 기도와 구마로 악령들이 달아났어. 이제 스승님께 돌아가도 돼.
+
+# Common events
+@7115da02
+지진이다! 몸을 피해!
+
+# Common events
+@676d0d34
+곧 끝날 거야.
+
+# Common events
+@e663da25
+끝났어...
+
+# Common events
+@cb5c22e9
+서둘러!

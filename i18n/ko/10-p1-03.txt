@@ -1,0 +1,359 @@
+@choice:\C[18]Yes.
+\C[18]예.
+
+@choice:\C[18]Go to the synagogue.
+\C[18]회당으로 간다.
+
+@choice:It means that you have to water the plants well.
+식물에 물을 잘 줘야 한다는 뜻.
+
+@choice:It means that many hear the message but don't follow it, so they bear no fruit.
+많은 이가 말씀을 듣지만 따르지 않아 열매를 못 맺는다는 뜻.
+
+@choice:It means that you have to give your time and money for the cause of Christ.
+그리스도를 위해 시간과 돈을 바쳐야 한다는 뜻.
+
+@choice:It means that Jesus is the Savior, and that only in Him can we be truly happy.
+예수님이 구원자시고, 그분 안에서만 참으로 행복하다는 뜻.
+
+@choice:Read them again
+다시 읽기
+
+@choice:Go to the next session
+다음 시간으로
+
+@choice:Because he had to be in his Father's house.
+아버지의 집에 있어야 했기 때문에.
+
+@choice:Because he was afraid of being seen with his parents.
+부모님과 함께 있는 걸 들킬까 봐.
+
+@choice:Because he wanted to learn more about the Scriptures from the teachers.
+스승들에게 성경을 더 배우고 싶어서.
+
+@choice:Because the teachers of the Law had kidnapped him.
+율법 학자들이 납치해서.
+
+@choice:Turn stones into bread.
+돌을 빵으로 만들기.
+
+@choice:Jump off a cliff.
+벼랑에서 뛰어내리기.
+
+@choice:Swear an oath in God's name.
+하느님의 이름으로 맹세하기.
+
+@choice:Kneel before Satan.
+사탄 앞에 무릎 꿇기.
+
+@choice:Peter, Philip, John, James.
+베드로, 필립보, 요한, 야고보.
+
+@choice:Simon, Andrew, Bartholomew, John.
+시몬, 안드레아, 바르톨로메오, 요한.
+
+@choice:Peter, Philip, Bartholomew, Andrew.
+베드로, 필립보, 바르톨로메오, 안드레아.
+
+@choice:Simon, John, Andrew, James.
+시몬, 요한, 안드레아, 야고보.
+
+@choice:Because he already had it planned.
+이미 계획해 두셨으니까.
+
+@choice:Because his mother asked him to.
+어머니가 부탁하셨으니까.
+
+@choice:Because he really likes wine.
+포도주를 아주 좋아하셔서.
+
+@choice:Because the servants asked him to.
+일꾼들이 부탁해서.
+
+@choice:The Samaritans.
+사마리아인.
+
+@choice:The Hebrews.
+히브리인.
+
+@choice:The Greeks.
+그리스인.
+
+@choice:The Americans.
+미국인.
+
+@choice:Great!
+좋아!
+
+@choice:What a drag... Can I do something else?
+지루해... 다른 거 하면 안 돼?
+
+@choice:To save us from our sins.
+우리를 죄에서 구하시려고.
+
+@choice:Because he missed us.
+우리가 보고 싶으셔서.
+
+@choice:To become famous.
+유명해지시려고.
+
+@choice:To judge us.
+우리를 심판하시려고.
+
+@choice:Jesus will be born of the Virgin Mary + his cousin will have a son named Zechariah.
+예수님은 동정 마리아에게서 + 친척은 즈카르야라는 아들을.
+
+@choice:Jesus will be conceived by the Holy Spirit + Elizabeth will have a son in her old age.
+예수님은 성령으로 잉태 + 엘리사벳은 늙어서 아들을.
+
+@choice:Jesus will be born in Nazareth + Elizabeth will have a son named Zechariah.
+예수님은 나자렛에서 탄생 + 엘리사벳은 아들 즈카르야를.
+
+@choice:Jesus will be born in Bethlehem + Zechariah will have a son named Zechariah.
+예수님은 베들레헴에서 탄생 + 즈카르야는 아들 즈카르야를.
+
+@choice:Jesus: Nazareth. John: Capernaum.
+예수님: 나자렛. 요한: 카파르나움.
+
+@choice:Jesus: Nazareth. John: Hebron.
+예수님: 나자렛. 요한: 헤브론.
+
+@choice:Jesus: Bethlehem. John: Capernaum.
+예수님: 베들레헴. 요한: 카파르나움.
+
+@choice:Jesus: Bethlehem. John: Hebron.
+예수님: 베들레헴. 요한: 헤브론.
+
+@choice:Herod wanted to meet Jesus, but his family didn't want to mix with royalty.
+헤로데가 만나려 했지만, 가족이 왕족과 어울리기 싫어서.
+
+@choice:The wise men told Herod where Jesus was so he could kill him, in exchange for a reward.
+박사들이 상을 받고 헤로데에게 예수님의 위치를 알려서.
+
+@choice:Herod ordered all the boys under two in and around Bethlehem to be killed.
+헤로데가 베들레헴 일대의 두 살 아래 사내아이를 다 죽이라 해서.
+
+@choice:They didn't flee. They just wanted to see Egypt.
+피신한 게 아니라, 이집트 구경을 하고 싶어서.
+
+@choice:\C[18]Go home
+\C[18]집으로 간다
+
+@choice:Methuselah (son of Noah) / Mattathias (son of Abraham) / Isaac (son of David)
+므투셀라(노아) / 마타티아스(아브라함) / 이사악(다윗)
+
+@choice:Nahor (son of Noah) / Isaac (son of Abraham) / Terah (son of David)
+나호르(노아) / 이사악(아브라함) / 테라(다윗)
+
+@choice:Shem (son of Noah) / Isaac (son of Abraham) / Nathan (son of David)
+셈(노아) / 이사악(아브라함) / 나탄(다윗)
+
+@choice:Do not be afraid. From now on you will catch men.
+두려워하지 마라. 이제부터 너는 사람을 낚을 것이다.
+
+@choice:Don't be afraid. With love, everything is possible.
+두려워하지 마라. 사랑이 있으면 다 할 수 있다.
+
+@choice:Whoever follows me will be happy forever.
+나를 따르는 사람은 영원히 행복할 것이다.
+
+@choice:The boat sinks.
+배가 가라앉는다.
+
+@choice:Be silent! Come out of him!
+조용히 하여라! 그 사람에게서 나가라!
+
+@choice:Let us go on to the neighboring towns so I can preach there as well.
+이웃 고을들로 가자. 그곳에서도 복음을 선포해야 한다.
+
+@choice:See that you don't tell anyone.
+아무에게도 말하지 않도록 조심하여라.
+
+@choice:Your sins are forgiven.
+너의 죄가 용서받았다.
+
+@choice:If one of you has a sheep and it falls into a pit on the Sabbath, will he not lift it out?
+안식일에 양이 구덩이에 빠지면 끌어내지 않겠느냐?
+
+@choice:Here is my servant, whom I have chosen, my beloved, in whom my soul delights.
+보아라, 내가 뽑은 나의 종, 내 마음에 드는 사랑하는 이다.
+
+@choice:It is not the healthy who need a doctor, but the sick.
+건강한 이에게는 의사가 필요 없고 병든 이에게는 필요하다.
+
+@choice:He who is not with me is against me, and he who does not gather with me scatters.
+나와 함께하지 않는 자는 나를 반대하고, 모으지 않는 자는 흩어 버린다.
+
+@choice:To a mustard seed.
+겨자씨.
+
+@choice:To a hidden treasure.
+숨겨진 보물.
+
+@choice:To a pearl of great value.
+값진 진주.
+
+@choice:All the answers are correct.
+모두 정답.
+
+@choice:Legion.
+군대.
+
+@choice:Bastion.
+요새.
+
+@choice:Beelzebul.
+베엘제불.
+
+@choice:Lucifer.
+루치펠.
+
+@choice:The salt of the earth and the light of the world
+세상의 소금과 세상의 빛
+
+@choice:The mustard and the light of the world
+겨자와 세상의 빛
+
+@choice:The salt and the seed of the world
+세상의 소금과 씨앗
+
+@choice:None of the above
+정답 없음
+
+@choice:An eye for an eye and a tooth for a tooth
+눈에는 눈, 이에는 이
+
+@choice:If someone slaps you on your right cheek, turn to him the other also
+누가 오른뺨을 치거든 다른 뺨도 내밀어라
+
+@choice:Everything is yet to come
+모든 것은 아직 오지 않았다
+
+@choice:Take revenge only for sins against the Holy Spirit
+성령을 거스르는 죄에만 복수하라
+
+@choice:He is not welcomed
+환영받지 못한다
+
+@choice:They stone him
+돌을 던진다
+
+@choice:Everyone is amazed and learns from him
+모두 놀라며 그분께 배운다
+
+@choice:None of these is correct
+정답 없음
+
+@choice:I am sending you out like sheep in a pen
+나는 너희를 우리 안의 양처럼 보낸다
+
+@choice:I am sending you out like angels in a world of darkness
+나는 너희를 어둠 속 천사처럼 보낸다
+
+@choice:I am sending you out like a light in a dark place
+나는 너희를 어두운 곳의 빛처럼 보낸다
+
+@choice:I am sending you out like sheep among wolves
+나는 너희를 이리 떼 가운데 양처럼 보낸다
+
+@choice:Herod didn't like John
+헤로데가 요한을 싫어해서
+
+@choice:Herod's wife had fallen in love with John
+헤로데의 아내가 요한을 사랑해서
+
+@choice:To keep a promise he had made to his wife's daughter
+아내의 딸에게 한 약속을 지키려고
+
+@choice:I'll go there
+거기로 갈게
+
+@choice:Zipporah and Rameses
+치포라와 람세스
+
+@choice:Abraham and Jacob
+아브라함과 야곱
+
+@choice:Joseph and Isaac
+요셉과 이사악
+
+@choice:Moses and Elijah
+모세와 엘리야
+
+@choice:He bent down and began to write on the ground with his finger.
+몸을 굽혀 손가락으로 땅에 무엇인가 쓰기 시작하셨다.
+
+@choice:He told them: “Let him who is without sin among you be the first to cast a stone at her.”
+“너희 가운데 죄 없는 자가 먼저 돌을 던져라.”
+
+@choice:He told the woman: “Now go and sin no more.”
+여자에게 “가거라. 이제 다시는 죄짓지 마라.”
+
+@choice:All of these are correct.
+모두 정답.
+
+@choice:Hidden in his room
+방에 숨겨 두었다
+
+@choice:In the mouth of a fish
+물고기 입속에
+
+@choice:In Judas' pocket
+유다의 주머니에
+
+@choice:He didn't pay the tax
+세금을 안 냈다
+
+@choice:He leaves the 99 sheep and goes looking for the lost one.
+아흔아홉 마리를 두고 잃은 양을 찾으러 간다.
+
+@choice:He stays with the rest of the flock and mourns the lost one.
+남은 양들과 머물며 잃은 양을 슬퍼한다.
+
+@choice:He complains about the wolves that are killing his flock.
+양 떼를 죽이는 이리들에 대해 불평한다.
+
+@choice:None of the above.
+정답 없음.
+
+@choice:Take only a purse, a bag and sandals.
+돈주머니, 자루, 신발만 가져가라.
+
+@choice:I am sending you out like lambs among wolves.
+나는 너희를 이리 떼 가운데 어린양처럼 보낸다.
+
+@choice:Whatever house you enter, begin by saying: “God bless you.”
+어느 집에 들어가든 “하느님의 축복을!” 하고 말하라.
+
+@choice:Go and eat in the cafeteria.
+가서 식당에서 먹어라.
+
+@choice:Mary has chosen the worst portion, and it will not be taken away from her.
+마리아는 가장 나쁜 몫을 택했고, 그것을 빼앗기지 않을 것이다.
+
+@choice:Martha, Martha, you are worried and upset about many things. Only one thing is necessary.
+마르타야, 마르타야! 너는 많은 일로 걱정하는구나. 필요한 것은 하나뿐이다.
+
+@choice:Let him who is without sin be the first to cast a stone.
+죄 없는 자가 먼저 돌을 던져라.
+
+@choice:Jesus heals them all, but only one comes back to thank him.
+모두 고쳐 주셨지만, 한 사람만 감사하러 돌아온다.
+
+@choice:Jesus doesn't heal them because their hearts are hard.
+마음이 완고해서 고쳐 주지 않으신다.
+
+@choice:Jesus looks at them sadly and takes pity on some of them.
+슬프게 바라보시며 몇 명만 불쌍히 여기신다.
+
+@choice:Jesus heals them, and they throw a party for him.
+고쳐 주시자, 그들이 잔치를 열어 드린다.
+
+@choice:Because he was a tax collector, and Jesus knew it.
+세리였고, 예수님이 그걸 아셨기 때문에.
+
+@choice:Because the Pharisee had been harsh with him.
+바리사이가 그를 모질게 대해서.
+
+@choice:Because he beat his breast and said: “God, have mercy on me, a sinner!”
+가슴을 치며 “하느님, 이 죄인을 불쌍히 여겨 주십시오!” 해서.

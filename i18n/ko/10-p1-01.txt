@@ -1,0 +1,360 @@
+# Speaker names, choices and database texts
+@speaker:\C[6]Teacher
+\C[6]선생님
+
+@speaker:John the Baptist
+세례자 요한
+
+@speaker:Jesus
+예수님
+
+@speaker:God the Father
+성부 하느님
+
+@speaker:Priest of Jerusalem
+예루살렘의 사제
+
+@speaker:Devil
+악마
+
+@speaker:Simon
+시몬
+
+@speaker:Andrew
+안드레아
+
+@speaker:John
+요한
+
+@speaker:Evil
+악
+
+@speaker:Simon's mother-in-law
+시몬의 장모
+
+@speaker:Teacher of the Law
+율법 학자
+
+@speaker:Nathanael
+나타나엘
+
+@speaker:Peter
+베드로
+
+@speaker:Joan Sabé
+조안 사베
+
+@speaker:Mary
+마리아
+
+@speaker:James
+야고보
+
+@speaker:Thaddeus
+타대오
+
+@speaker:\C[6]Mother
+\C[6]어머니
+
+@speaker:\C[6]Older Sister
+\C[6]{누나|언니}
+
+@speaker:\C[6]Father
+\C[6]아버지
+
+@speaker:\C[6]Police
+\C[6]경찰
+
+@speaker:\C[6]Alex
+\C[6]알렉스
+
+@speaker:Oriol Sabé
+오리올 사베
+
+@speaker:\C[6]\N[23]
+\C[6]\N[23]
+
+@speaker:Man with Evil Spirits
+악령 들린 사람
+
+@speaker:Mob
+군중
+
+@speaker:Alex
+알렉스
+
+@speaker:\C[6]Kate
+\C[6]케이트
+
+@speaker:\C[6]Mom
+\C[6]엄마
+
+@speaker:\C[6]Dad
+\C[6]아빠
+
+@speaker:Thaddeus, apostle
+사도 타대오
+
+@speaker:Bartimaeus
+바르티매오
+
+@speaker:Philip
+필립보
+
+@speaker:Holy Spirit
+성령
+
+@speaker:Angel Gabriel
+가브리엘 천사
+
+@speaker:Groom
+신랑
+
+@speaker:Bride
+신부
+
+@speaker:Priest
+사제
+
+@speaker:Government official
+왕실 관리
+
+@speaker:Zechariah
+즈카르야
+
+@speaker:Archangel Gabriel
+가브리엘 대천사
+
+@speaker:Joseph
+요셉
+
+@speaker:Anne
+안나
+
+@speaker:Joachim
+요아킴
+
+@speaker:Squatter
+떠돌이
+
+@speaker:Elizabeth
+엘리사벳
+
+@speaker:Neighbor
+이웃
+
+@speaker:Angel
+천사
+
+@speaker:Angels
+천사들
+
+@speaker:Roman Soldier
+로마 군인
+
+@speaker:Herod I, the Great
+헤로데 대왕
+
+@speaker:Balthazar
+발타사르
+
+@speaker:Melchior
+멜키오르
+
+@speaker:Herod Antipas
+헤로데 안티파스
+
+@speaker:Herod's daughter
+헤로데의 딸
+
+@speaker:Herod's wife
+헤로데의 아내
+
+@speaker:Jew
+유다인
+
+@speaker:Zechariah (priest)
+즈카르야 (사제)
+
+@speaker:Simeon
+시메온
+
+@speaker:Anna (daughter of Phanuel)
+한나 (프누엘의 딸)
+
+@speaker:Pharisee
+바리사이
+
+@speaker:Mary of Magdala
+마리아 막달레나
+
+@speaker:Roman Centurion
+로마 백인대장
+
+@speaker:Matthew
+마태오
+
+@speaker:Thomas
+토마스
+
+@speaker:Levi
+레위
+
+@speaker:Disciple
+제자
+
+@speaker:Tax collector
+세리
+
+@speaker:Slave
+종
+
+@speaker:Samaritan
+사마리아인
+
+@speaker:Leper
+나병 환자
+
+@speaker:Possessed
+마귀 들린 사람
+
+@speaker:\C[6]Adam
+\C[6]애덤
+
+@speaker:\C[6]Nancy
+\C[6]낸시
+
+@speaker:\C[6]Oscar
+\C[6]오스카
+
+@speaker:\C[29]GOD
+\C[29]하느님
+
+@speaker:\C[6]Rodrigo
+\C[6]로드리고
+
+@speaker:\C[6]God
+\C[6]하느님
+
+@speaker:Judas Iscariot
+유다 이스카리옷
+
+@speaker:Young Jesus
+소년 예수님
+
+@speaker:Rich man
+부자
+
+@speaker:Jairus
+야이로
+
+@speaker:\C[6]Sister
+\C[6]{누나|언니}
+
+@speaker:God
+하느님
+
+@speaker:\C[6]Receptionist
+\C[6]접수원
+
+@speaker:Diamond
+다이아몬드
+
+@speaker:\C[6]Anne
+\C[6]앤
+
+@speaker:Evil Spirit
+악령
+
+@speaker:Police
+경찰
+
+@speaker:Nurse
+간호사
+
+@speaker:Zacchaeus
+자캐오
+
+@speaker:King
+임금
+
+@speaker:Martha
+마르타
+
+@speaker:Nicodemus
+니코데모
+
+@speaker:Servant
+하인
+
+@speaker:Caiaphas
+카야파
+
+@speaker:Judge
+재판관
+
+@speaker:Simon (Pharisee)
+시몬 (바리사이)
+
+@speaker:Prodigal son
+작은아들
+
+@speaker:Father
+아버지
+
+@speaker:Older brother
+큰아들
+
+@speaker:Pilate
+빌라도
+
+@speaker:Joan
+조안
+
+@speaker:Criminal
+죄수
+
+@speaker:Dimas
+디스마스
+
+@speaker:Roman centurion
+로마 백인대장
+
+@speaker:...
+...
+
+@speaker:Pontius Pilate
+본시오 빌라도
+
+@speaker:Cleopas
+클레오파스
+
+@speaker:\C[6]Faith educator
+\C[6]신앙 교사
+
+@choice:Yes
+예
+
+@choice:No
+아니요
+
+@choice:\C[18]Go to the desert of Jericho
+\C[18]예리코 광야로 간다
+
+@choice:Turn them into bread
+빵으로 만든다
+
+@choice:Don't turn them into bread
+빵으로 만들지 않는다
+
+@choice:Jump
+뛰어내린다
+
+@choice:Don't jump
+뛰어내리지 않는다
+
+@choice:Kneel
+무릎을 꿇는다
+
+@choice:Stay standing
+그대로 서 있는다

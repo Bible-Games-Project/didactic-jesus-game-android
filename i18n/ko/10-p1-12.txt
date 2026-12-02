@@ -1,0 +1,479 @@
+# Map041 (Outside of the Temple (Exterior del Templo)) — Mary
+@57c0a99d
+얘야, 우리에게 왜 이렇게 하였느냐? 네 아버지와 내가 너를 애타게 찾았단다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@a616526b
+왜 저를 찾으셨습니까? 제가 제 아버지의 집에 있어야 하는 줄을 모르셨습니까?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@5a1d3b2d
+\C[6]그러나 부모는 예수님이 한 말을 알아듣지 못했어. 예수님은 부모와 함께 나자렛으로 내려가 그들에게 순종하며 지내셨지. || \C[6]그분의 어머니는 이 모든 일을 마음속에 간직했어. 예수님은 지혜와 키가 자랐고, 하느님과 사람들의 총애도 더하여 갔지.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@b41ba80b
+\C[6]열여덟 해 뒤, 요르단강에서...
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@5efddd5f
+안녕하세요, 율법 선생님. 성경을 설명해 드려도 될까요? || 이사야서 7장 14절에 “보아라, 동정녀가 잉태하여 아들을 낳고 그 이름을 임마누엘이라 하리라.”(이는 ‘하느님께서 우리와 함께 계신다.’는 뜻이에요)라고 쓰여 있어요. || 제 어머니는 성령의 힘으로 저를 잉태하셨어요.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@33ebe815
+하느님 모독이다!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@972d715f
+안녕하세요, 율법 선생님. 예레미야서 31장 15절을 아세요? “라마에서 소리가 들린다. 애끊는 통곡 소리가. || 라헬이 자식들을 잃고 운다. 자식들이 없으니 위로도 마다한다.” 헤로데가 베들레헴의 두 살 이하 사내아이를 모두 죽였을 때를 말하는 거예요.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@09396fde
+관심 없다.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@3b5149e7
+이 아이는 어디서 저런 지혜를 얻었을까?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@6f52a665
+안녕하세요, 율법 선생님. 미카서를 어떻게 풀이하는지 아세요? || 미카서 5장 1절에 “그러나 너 베들레헴 에프라타야, 너는 유다 부족들 가운데에서 보잘것없지만 || 나를 위하여 이스라엘을 다스릴 이가 너에게서 나오리라. 그의 뿌리는 옛날로, 아득한 날로 거슬러 올라간다.”라고 쓰여 있어요. || 저는 베들레헴에서 태어났어요...
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@431471dc
+이 녀석이... 혼나고 싶으냐? || 더는 말하지 마라. 하느님 모독죄로 단죄받을 수도 있다는 걸 모르느냐?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@056c6c60
+\C[6]그 뒤 예수님은 갈릴래아로 돌아가셨어. \C[18]양 문 북쪽 길로 가.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@3e5f1ee4
+안녕, 뭐 필요한 거 있니?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@801981f2
+안녕, 필요한 거 있니?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@a9e5aa3c
+도와줄까?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@0cd60d0b
+너한테는 아무것도 안 팔아. 나자렛 사람한테는 물 한 모금도 안 줘.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@6a54024b
+안녕, 도와줄까?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@467631a4
+안녕, 나한테 뭐 좀 사 줄래?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@d2d425e7
+이 근방에서 제일 좋은 지도가 있어! 관심 있니?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@6b8999d8
+\C[6]축제가 중반에 접어들었을 때, 예수님은 성전에 올라가 가르치기 시작하셨어.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@1cba2492
+저 사람은 배우지도 않았는데 어떻게 저런 학식을 갖추었을까?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@53937690
+나의 가르침은 나의 것이 아니라 나를 보내신 분의 것이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@8acbb7e2
+저 사람은 그들이 죽이려고 하는 사람이 아닌가? 그런데 저렇게 드러내 놓고 말하는데도 아무 말도 하지 않는군.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@6b22692b
+지도자들이 정말 저 사람을 그리스도로 알아본 것일까? 그러나 우리는 저 사람이 어디에서 왔는지 알고 있다. 그리스도께서 오실 때에는 그분이 어디에서 오시는지 아무도 모를 것이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@99f16f61
+너희는 나를 알고 내가 어디에서 왔는지도 안다. 나는 나 스스로 온 것이 아니다. 나를 보내신 분은 참되시다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@fe653704
+너희는 그분을 알지 못하지만 나는 그분을 안다. 내가 그분에게서 왔고 그분께서 나를 보내셨기 때문이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@c5047aae
+\C[6]바리사이들은 군중이 예수님을 두고 이렇게 수군거리는 것을 들었어. 그래서 수석 사제들과 함께 그분을 잡아 오라고 성전 경비병들을 보냈지.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@1048c9d7
+나는 잠시 더 너희와 함께 있다가 나를 보내신 분께 간다. 그러면 너희가 나를 찾겠지만 찾아내지 못할 것이다. 내가 있는 곳에 너희는 올 수 없다.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@df9cd226
+\C[6]축제의 가장 중요한 마지막 날에 예수님은 일어서서 큰 소리로 말씀하셨어.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@143ef78e
+목마른 사람은 다 나에게 와서 마셔라. 나를 믿는 사람은 성경 말씀대로 ‘그 속에서부터 생수의 강들이 흘러나올 것이다.’
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@c1879071
+\C[6]이는 예수님을 믿는 이들이 받게 될 성령을 두고 하신 말씀이야. || \C[6]예수님께서 아직 영광스럽게 되지 않으셨기 때문에, 성령께서 아직 와 계시지 않았던 거지. \C[11]\N[23], \C[6]올리브 산(예루살렘 동쪽)으로 가.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@c65f3122
+\C[6]온 백성이 예수님께 모여들자, 그분은 앉으셔서 그들을 가르치셨어.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@cef67d3d
+\C[6]그때에 율법 학자들과 바리사이들이 간음하다 붙잡힌 여자를 끌고 와서 가운데에 세워 놓고 말했어.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@6a903191
+스승님, 이 여자가 간음하다 현장에서 붙잡혔습니다. 모세는 율법에서 이런 여자에게 돌을 던져 죽이라고 우리에게 명령했습니다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@7ccae52c
+그런데 스승님 생각은 어떻습니까?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@bedd6f0f
+\C[6]그들은 예수님을 고소할 구실을 만들려고 그분을 시험하여 이렇게 말한 거야. 그러나 예수님은 몸을 굽히시어 손가락으로 땅에 무엇인가 쓰기 시작하셨지.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@21e7440c
+\C[6]그들이 줄곧 물어 대자 예수님은 몸을 일으키시어 그들에게 말씀하셨어.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@9dfabcca
+너희 가운데 죄 없는 사람이 먼저 저 여자에게 돌을 던져라.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@a92742ee
+\C[6]그리고 다시 몸을 굽히시어 땅에 무엇인가 쓰셨어. 그 말씀을 듣자 그들은 나이 많은 자들부터 시작하여 하나씩 하나씩 떠나갔지.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@5ed3558b
+\C[6]마침내 예수님만 남으시고 여자는 가운데에 그대로 서 있었어. 예수님이 몸을 일으키시고 그 여자에게 물으셨지.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0d01c68b
+여인아, 그자들은 어디 있느냐? 너를 단죄한 자가 아무도 없느냐?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Mary of Magdala
+@477a972a
+아무도 없습니다, 주님.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@d1e5a2b2
+나도 너를 단죄하지 않는다. 가거라. 이제부터 다시는 죄짓지 마라.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@f3d764a6
+\C[6]금발의 유다인 여자에게 말을 걸어야 해. 성전 시장 위쪽에 있어.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@a03ea9b3
+\C[6]곧장 앞으로 가. 사제를 만나게 될 거야.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@e37de57c
+너희 조상 아브라함은 나의 날을 보리라고 즐거워하였다. 그리고 그것을 보고 기뻐하였다.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@fbb63b62
+당신은 아직 쉰 살도 되지 않았는데 아브라함을 보았다는 말이오?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@9bdbedb7
+내가 진실로 진실로 너희에게 말한다. 아브라함이 태어나기 전부터 나는 있다!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@d6c9aef1
+\C[6]그러자 그들은 돌을 집어 예수님께 던지려고 했어. 그러나 예수님은 몸을 숨겨 성전에서 나가셨지. \C[18]30초 동안 버텨.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@2ac6bcae
+\C[6]잘했어! \C[18]이제 실로암 못으로 가. \C[6]실로암 못은 \C[18]예루살렘 아랫동네 남쪽에 있어.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@31d6e606
+\C[6]예수님께서 성전 안에 있는 솔로몬 주랑을 거닐고 계셨는데, 유다인들이 그분을 둘러싸고 말했어.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jew
+@bf5accdf
+당신은 언제까지 우리 마음을 졸이게 할 작정이오? 당신이 그리스도라면 분명히 말해 주시오.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@e4ed2da9
+내가 이미 말하였는데도 너희는 믿지 않는다. 내가 내 아버지의 이름으로 하는 일들이 나를 증언한다. 그러나 너희는 내 양이 아니기 때문에 믿지 않는다.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@ed817b6d
+\C[6]그러자 유다인들이 다시 돌을 집어 예수님께 던지려고 했어.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@0e1795e8
+\C[6]예수님은 다시 요르단강 건너편, 요한이 전에 세례를 주던 곳으로 가시어 그곳에 머무르셨어. || \C[6]네가 세례를 받은 요르단강 남쪽의 다리를 고쳐. 그다음 동굴을 지나 페레아 지방의 회당으로 가.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@3c3686e2
+\C[6]예수님은 예루살렘에 들어가 성전으로 가셨어. 그리고 모든 것을 둘러보신 다음, 날이 이미 저물었으므로 열두 제자와 함께 베타니아로 나가셨지.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@311ef0cc
+\C[6]그들은 예루살렘에 이르렀어. 예수님은 성전에 들어가 그곳에서 사고파는 자들을 쫓아내기 시작하셨지.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0691e263
+‘나의 집은 모든 민족들을 위한 기도의 집이라 불리리라.’고 성경에 기록되어 있지 않느냐? || 그런데 너희는 이곳을 ‘강도들의 소굴’로 만들어 버렸다.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@db035496
+\C[6]저녁때가 되자 예수님과 제자들은 성 밖으로 나갔어.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@28ede91c
+\C[6]세리들과 죄인들이 모두 예수님의 말씀을 들으려고 가까이 모여들고 있었어. 그러자 바리사이들과 율법 학자들이 투덜거렸지.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@2e373955
+저 사람은 죄인들을 받아들이고 그들과 함께 음식을 먹는군.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@7d14e594
+\C[6]그래서 예수님은 그들에게 이 비유를 말씀하셨어.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@eff1df4c
+가까워.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Roman Soldier
+@ea23fce3
+너희 유다인들한테는 질렸다...
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Roman Centurion
+@a043c567
+여기도, 세상의 절반도 우리가 다스린다.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@baa41939
+예수님이세요? 당신에 대해 놀라운 이야기를 많이 들었어요!
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@85ec933e
+난 예루살렘이 좋아. 사람도 많고 음식도 맛있거든.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — James
+@6863c35d
+스승님께서 ‘내가 제자들과 함께 파스카 음식을 먹을 내 방이 어디 있느냐?’ 하고 물으십니다.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@396fc748
+이 집 위층이오. 자리가 깔린 큰 이층 방이 준비되어 있소.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@10d222ea
+메시아가 오셨대. 그분을 보면 나한테 알려 줘.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@21fd4a9f
+내가 그다. 나를 따라오너라.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@15b1fd3d
+예루살렘에서 노는 게 정말 좋아!
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@87e90d49
+심심해... 우리 엄마 아빠는 서로 너무 사랑해.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@dc72e5b2
+\C[6]어느 안식일에 예수님께서 바리사이들의 한 지도자 집에 음식을 잡수러 가셨는데, 그들이 그분을 지켜보고 있었어.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@095e610e
+\C[18]예루살렘 윗동네 북쪽으로 가. 거기에 바리사이의 집이 있어. 들어가서 함께 식탁에 앉아. 알겠지?
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@307948f1
+\C[6]그 무렵 라자로라는 사람이 병을 앓고 있었어. 그는 마리아와 그 언니 마르타가 사는 마을 베타니아 사람이었지.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@16eec38d
+\C[6](병을 앓는 라자로의 누이 마리아는, 나중에 주님께 향유를 붓고 자기 머리털로 그분의 발을 닦아 드릴 여자야.) || \C[6]그 자매가 예수님께 사람을 보내어 이렇게 전했어.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@dca23558
+주님, 주님께서 사랑하시는 이가 앓고 있습니다.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@6bb6728c
+그 병은 죽을 병이 아니라 오히려 하느님의 영광을 위한 것이다. 그 병으로 하느님의 아들이 영광을 받게 될 것이다.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@92218dad
+\C[6]예수님은 마르타와 그 동생과 라자로를 사랑하셨어. 그런데도 라자로가 앓는다는 말을 들으시고는 계시던 곳에 이틀을 더 머무르셨지.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@fef63baa
+\C[6]그런 다음 제자들에게 말씀하셨어.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@b4d944a1
+다시 유다로 가자.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Matthew
+@7fc0fb3c
+라삐, 방금 유다인들이 스승님께 돌을 던지려고 하였는데, 다시 그리로 가려고 하십니까?
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@7ad165fc
+낮은 열두 시간이 아니냐? 낮에 걸어 다니는 사람은 이 세상의 빛을 보기 때문에 걸려 넘어지지 않는다.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@908c48b7
+그러나 밤에 걸어 다니는 사람은 그 사람 안에 빛이 없기 때문에 걸려 넘어진다.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@b6a6af94
+우리의 친구 라자로가 잠들었다. 내가 가서 그를 깨우겠다.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Thomas
+@d05d859c
+주님, 그가 잠들었다면 낫게 될 것입니다.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@2f133f5a
+\C[6]제자들은 예수님께서 정말 잠을 말씀하신다고 생각했어. 그러나 예수님은 라자로의 죽음을 두고 하신 말씀이었지. 그래서 예수님이 분명히 말씀하셨어.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@040df36e
+라자로는 죽었다. 내가 그곳에 있지 않았던 것이 너희를 위하여 기쁘다. 너희가 믿게 하려는 것이다. 이제 그에게 가자.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Thomas
+@2fe45a68
+우리도 스승님과 함께 죽으러 갑시다.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@b43bc672
+안타까운 일이구나...
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@fb8147d3
+\C[18]예루살렘 윗동네 서쪽으로 가. 어느 집 앞 물독 옆에 있는 남자를 찾아.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@d15a2acd
+내가 너희를 보냈다!
+
+# Map043 (Capernaum (Cafarnaún)) — Levi
+@730cc1ed
+세금을 내야 합니다.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@3d1a396d
+레위야, 나를 따라라.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@28f13696
+\C[6]레위가 일행에 합류했어. 그들은 레위의 집에 가서 음식을 먹었지. \C[18](카파르나움 북서쪽.)
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@f77bbc24
+\C[6]그곳에 어떤 백인대장이 아끼는 종이 병들어 죽게 되었어.
+
+# Map043 (Capernaum (Cafarnaún)) — Roman Centurion
+@b5944b82
+그는 선생님께서 이 일을 해 주실 만한 사람입니다. 우리 민족을 사랑하고 우리에게 회당도 지어 주었습니다.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@bdfa8f2e
+내가 가겠다.
+
+# Map043 (Capernaum (Cafarnaún))
+@cd11b842
+주님, 수고하실 것 없습니다. 저는 주님을 제 지붕 아래로 모실 자격이 없습니다. 그래서 제가 주님께 나아갈 자격도 없다고 여겼습니다. || 그저 말씀만 하시어 제 종이 낫게 해 주십시오. 저도 상관 밑에 있는 사람이고 제 밑으로도 군사들이 있습니다. || 그래서 이 사람에게 ‘가라!’ 하면 가고, 저 사람에게 ‘오너라!’ 하면 옵니다.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@827fdb35
+내가 너희에게 말한다. 이스라엘에서도 이런 믿음은 찾아보지 못하였다.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@d03d46f4
+가거라. 네가 믿은 대로 될 것이다.
+
+# Map043 (Capernaum (Cafarnaún))
+@6f986e07
+\C[6]바로 그 시간에 그 종이 나았어.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@991d76a9
+\C[6]그 뒤에 예수님은 티베리아스로 가셨어. 배를 타고 가야 해.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@32cdea24
+\C[6]예수님은 배에서 내리시어 많은 군중을 보시고 가엾은 마음이 드셨어. 그들이 목자 없는 양들 같았기 때문이야.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@d34f9404
+\C[6]그래서 그들에게 여러 가지를 가르치기 시작하셨지.
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@90f9900b
+여기는 외딴곳이고 시간도 이미 늦었습니다. || 군중을 돌려보내시어, 그들이 주변 촌락과 마을로 가서 스스로 먹을 것을 사게 하십시오.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@e53fc1e7
+너희가 그들에게 먹을 것을 주어라.
+
+# Map043 (Capernaum (Cafarnaún)) — James
+@adcb8111
+저희가 가서 빵을 이백 데나리온어치나 사다가 그들에게 먹이라는 말씀입니까?
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@b999ab5c
+너희에게 빵이 몇 개나 있느냐? 가서 보아라.
+
+# Map043 (Capernaum (Cafarnaún)) — Matthew
+@a005ce40
+다섯 개, 그리고 물고기 두 마리가 있습니다.
+
+# Map043 (Capernaum (Cafarnaún))
+@2e31684a
+\C[6]그러자 예수님은 제자들에게 지시하시어, 모두 푸른 풀밭에 무리 지어 앉게 하셨어. || \C[6]그래서 사람들은 백 명씩 또는 쉰 명씩 떼를 지어 앉았지.
+
+# Map043 (Capernaum (Cafarnaún))
+@fdb1af99
+\C[6]예수님은 빵 다섯 개와 물고기 두 마리를 손에 들고 하늘을 우러러 찬미를 드리신 다음, 빵을 떼어 제자들에게 주시며 사람들에게 나누어 주게 하셨어.
+
+# Map043 (Capernaum (Cafarnaún))
+@bdcb0316
+\C[6]물고기 두 마리도 모든 사람에게 나누어 주셨지. 그들은 모두 배불리 먹었어.
+
+# Map043 (Capernaum (Cafarnaún))
+@e7b56df7
+\C[6]제자들이 빵 조각과 물고기를 모으니 열두 광주리에 가득 찼어. 빵을 먹은 사람은 남자만도 오천 명이었지.
+
+# Map043 (Capernaum (Cafarnaún))
+@90f60696
+\C[6]예수님은 곧 제자들을 재촉하여 배를 타고 건너편 벳사이다로 먼저 가게 하시고, 그동안 군중을 돌려보내셨어. || \C[6]그들과 작별하신 뒤, 기도하시려고 산에 가셨지.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@d8539e37
+\C[6]사람들은 호수 건너편에서 예수님을 찾아내고 그분께 물었어.
+
+# Map043 (Capernaum (Cafarnaún)) — Disciple
+@e142f5d7
+라삐, 언제 이리 오셨습니까?
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@3d4c34de
+내가 진실로 진실로 너희에게 말한다. 너희가 나를 찾는 것은 표징을 보았기 때문이 아니라 빵을 배불리 먹었기 때문이다.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@ece77c04
+썩어 없어질 양식을 얻으려고 힘쓰지 말고, 길이 남아 영원한 생명을 주는 양식을 얻으려고 힘써라.

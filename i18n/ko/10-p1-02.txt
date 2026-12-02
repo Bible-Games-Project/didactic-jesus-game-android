@@ -1,0 +1,359 @@
+@choice:\C[18]Ok!
+\C[18]좋아!
+
+@choice:\C[18]Go to Cana.
+\C[18]카나로 간다.
+
+@choice:\C[18]Go to rest at the inn in Nain.
+\C[18]나인의 여관에서 쉰다.
+
+@choice:\C[18]Talk with her.
+\C[18]그녀와 이야기한다.
+
+@choice:\C[6]Heal as many sick people as you can, here in Nain.
+\C[6]여기 나인에서 병자를 최대한 많이 고쳐 준다.
+
+@choice:\C[18]Go to the synagogue in Nazareth.
+\C[18]나자렛 회당으로 간다.
+
+@choice:\C[18]Talk to Levi on the lakeshore
+\C[18]호숫가에서 레위와 이야기한다
+
+@choice:It means that God does not sow evil. It is the evil one who does it.
+하느님은 악을 뿌리지 않으셔. 악을 뿌리는 건 악한 자야.
+
+@choice:It means that Jesus comes to earth to sow seed, and the devil picks it up.
+예수님이 씨를 뿌리러 오시고, 악마가 그걸 주워 간다는 뜻.
+
+@choice:It means that the righteous and sinners live together, but we will all go to Heaven.
+의인과 죄인이 함께 살지만, 모두 천국에 간다는 뜻.
+
+@choice:\C[18]Board the boat in Capernaum
+\C[18]카파르나움에서 배에 탄다
+
+@choice:\C[18]Catch the red fish!
+\C[18]빨간 물고기를 잡자!
+
+@choice:\C[18]Pay the tax.
+\C[18]세금을 낸다.
+
+@choice:Why did you make the game?
+이 게임은 왜 만들었어요?
+
+@choice:How can I help?
+어떻게 도울 수 있어요?
+
+@choice:Who helped you?
+누가 도와주었어요?
+
+@choice:No, thank you.
+괜찮아요, 고마워요.
+
+@choice:Pray for me and the project:
+저와 이 프로젝트를 위해 기도해 주세요:
+
+@choice:Follow me on social media:
+SNS에서 팔로우해 주세요:
+
+@choice:Sign up with your email:
+이메일로 가입하기:
+
+@choice:Send me suggestions, questions, requests...
+제안, 질문, 요청을 보내 주세요...
+
+@choice:Donate to help improve the games:
+게임 개선을 위해 후원하기:
+
+@choice:Twitter
+Twitter
+
+@choice:Instagram
+Instagram
+
+@choice:Patreon
+Patreon
+
+@choice:Tumblr
+Tumblr
+
+@choice:--Maybe another time--
+--다음에 할게요--
+
+@choice:PayPal
+PayPal
+
+@choice:\C[18]Board the boat in Magadan (Magdala) and head to Capernaum
+\C[18]마가단(막달라)에서 배를 타고 카파르나움으로
+
+@choice:\C[18]Let's go!
+\C[18]가자!
+
+@choice:\C[18]Go to Bethesda (north of Jerusalem)
+\C[18]벳자타로 간다 (예루살렘 북쪽)
+
+@choice:\C[18]Go to Jerusalem, in the lower city.
+\C[18]예루살렘 아랫동네로 간다.
+
+@choice:\C[18]Go to Jerusalem, to the upper city.
+\C[18]예루살렘 윗동네로 간다.
+
+@choice:\C[18]Go to Bethphage (near Bethany)
+\C[18]벳파게로 간다 (베타니아 근처)
+
+@choice:\C[18]Repair the Capernaum bridge
+\C[18]카파르나움 다리를 고친다
+
+@choice:Accept the money
+돈을 받는다
+
+@choice:Don't accept the money
+돈을 받지 않는다
+
+@choice:Go to church whenever I can
+될 수 있는 대로 성당에 간다
+
+@choice:Go from time to time
+가끔 간다
+
+@choice:Only on special occasions
+특별한 날에만 간다
+
+@choice:Never go
+전혀 안 간다
+
+@choice:Give him the proof
+증거를 넘겨준다
+
+@choice:Keep the proof
+증거를 갖고 있는다
+
+@choice:\C[6]Go to the church
+\C[6]성당에 간다
+
+@choice:I'm going to ask
+물어볼래
+
+@choice:I'd better not say anything
+아무 말 안 하는 게 낫겠어
+
+@choice:Follow the footprints
+발자국을 따라간다
+
+@choice:Forgive
+용서한다
+
+@choice:Condemn
+단죄한다
+
+@choice:\C[18]Go south.
+\C[18]남쪽으로 간다.
+
+@choice:Girl
+여자아이
+
+@choice:Boy
+남자아이
+
+@choice:OK
+알겠어
+
+@choice:Yes. I love you, Mom.
+네. 사랑해요, 엄마.
+
+@choice:Where?
+어디요?
+
+@choice:OK. I love you, Dad.
+알겠어요. 사랑해요, 아빠.
+
+@choice:I'm not sleepy...
+안 졸린데...
+
+@choice:Watch TV
+TV를 본다
+
+@choice:Talk to my family
+가족과 이야기한다
+
+@choice:\C[18]Go and talk to Mom
+\C[18]엄마에게 가서 이야기한다
+
+@choice:\C[18]Go to Thaddeus' house, here in Bethsaida
+\C[18]여기 벳사이다에 있는 타대오의 집으로 간다
+
+@choice:\C[18]Go to Tyre.
+\C[18]티로로 간다.
+
+@choice:\C[18]Go to Caesarea Philippi.
+\C[18]카이사리아 필리피로 간다.
+
+@choice:\C[18]Talk to Bartimaeus
+\C[18]바르티매오와 이야기한다
+
+@choice:I will!
+그럴게!
+
+@choice:\C[18]Perfect!
+\C[18]완벽해!
+
+@choice:\C[18]Flee to the cliff (west) and heal the sick
+\C[18]벼랑(서쪽)으로 피해서 병자를 고친다
+
+@choice:\C[18]Go to the mountain between Nazareth and Cana
+\C[18]나자렛과 카나 사이의 산으로 간다
+
+@choice:\C[18]Capture the donkey
+\C[18]나귀를 잡는다
+
+@choice:\C[18]Go to Hebron.
+\C[18]헤브론으로 간다.
+
+@choice:\C[18]Go to the Temple in Jerusalem
+\C[18]예루살렘 성전으로 간다
+
+@choice:\C[18]Go to where Joseph used to live
+\C[18]요셉이 살던 곳으로 간다
+
+@choice:\C[18]Yes
+\C[18]예
+
+@choice:\C[18]Go to the neighbor's house.
+\C[18]이웃집으로 간다.
+
+@choice:\C[18]Go to see Joseph.
+\C[18]요셉을 만나러 간다.
+
+@choice:\C[18]Go to Mary's house.
+\C[18]마리아의 집으로 간다.
+
+@choice:\C[18]Make the offering in the Temple.
+\C[18]성전에서 제물을 바친다.
+
+@choice:\C[18]Go to sleep at the Capernaum inn.
+\C[18]카파르나움 여관에서 잔다.
+
+@choice:\C[18]Talk to Mary.
+\C[18]마리아와 이야기한다.
+
+@choice:\C[18]Go and see Jesus in the stable in Bethlehem
+\C[18]베들레헴 마구간에 계신 예수님을 뵈러 간다
+
+@choice:\C[18]Meet Jesus near Nazareth
+\C[18]나자렛 근처에서 예수님을 만난다
+
+@choice:\C[18]Take him to Pilate
+\C[18]그를 빌라도에게 끌고 간다
+
+@choice:\C[18]Run away!
+\C[18]도망쳐!
+
+@choice:\C[18]Buy 2 doves or pigeons (in the Temple market)
+\C[18]산비둘기나 집비둘기 2마리 사기 (성전 시장)
+
+@choice:\C[18]Preach to the teachers of the Law
+\C[18]율법 학자들에게 가르친다
+
+@choice:\C[18]Go to the road between Jerusalem and Samaria. You will find a Pharisee spying on you.
+\C[18]예루살렘과 사마리아 사이 길로. 바리사이가 엿보고 있다.
+
+@choice:\C[18]Go to the Mount of Olives (Gethsemane)
+\C[18]올리브 산(겟세마니)으로 간다
+
+@choice:\C[18]Talk to a blonde woman in the Temple market
+\C[18]성전 시장의 금발 여인과 이야기한다
+
+@choice:\C[18]Go to the pool in the lower city of Jerusalem.
+\C[18]예루살렘 아랫동네의 못으로 간다.
+
+@choice:\C[18]Run! Save yourself!
+\C[18]뛰어! 어서 피해!
+
+@choice:\C[18]Repair the bridge south of the Jordan
+\C[18]요르단강 남쪽 다리를 고친다
+
+@choice:\C[18]Go to Bethany (to the house of Martha and Mary)
+\C[18]베타니아로 간다 (마르타와 마리아의 집)
+
+@choice:\C[18]Go north
+\C[18]북쪽으로 간다
+
+@choice:\C[18]Go to Bethany.
+\C[18]베타니아로 간다.
+
+@choice:\C[18]OK.
+\C[18]알겠어.
+
+@choice:Thank you!
+고마워!
+
+@choice:\C[18]Take the boat to Tiberias
+\C[18]배를 타고 티베리아스로 간다
+
+@choice:\C[18]Take the boat to Bethsaida
+\C[18]배를 타고 벳사이다로 간다
+
+@choice:\C[18]Go to the synagogue
+\C[18]회당으로 간다
+
+@choice:\C[18]Talk to people to get them out!
+\C[18]사람들에게 말해서 내보내자!
+
+@choice:\C[18]Go up the narrow path
+\C[18]좁은 길로 올라간다
+
+@choice:\C[18]Return to Jesus
+\C[18]예수님께 돌아간다
+
+@choice:\C[18]Head to the Temple
+\C[18]성전으로 향한다
+
+@choice:\C[18]Talk to the people near the hippodrome
+\C[18]경기장 근처 사람들과 이야기한다
+
+@choice:\C[18]Go to Egypt!
+\C[18]이집트로 가자!
+
+@choice:\C[18]Go to Nazareth
+\C[18]나자렛으로 간다
+
+@choice:\C[18]Go and baptize
+\C[18]세례를 주러 간다
+
+@choice:\C[18]Go through Sychar (Samaria), but be careful.
+\C[18]시카르(사마리아)를 지나간다. 조심해.
+
+@choice:\C[18]Go to the well.
+\C[18]우물로 간다.
+
+@choice:\C[6]OK!
+\C[6]알겠어!
+
+@choice:\C[18]Go to Cana, south.
+\C[18]남쪽의 카나로 간다.
+
+@choice:\C[18]Get on the boat.
+\C[18]배에 탄다.
+
+@choice:\C[18]Now head to Gennesaret Beach.
+\C[18]이제 겐네사렛 호숫가로 간다.
+
+@choice:\C[18]Convert 5 people.
+\C[18]5명을 회개시킨다.
+
+@choice:Try it!
+해 보자!
+
+@choice:\C[18]Got it.
+\C[18]알았어.
+
+@choice:\C[18]Great!
+\C[18]좋아!
+
+@choice:\C[18]Get on the boat at Capernaum.
+\C[18]카파르나움에서 배에 탄다.
+
+@choice:\C[18]Go to Bethsaida.
+\C[18]벳사이다로 간다.
+
+@choice:\C[18]Go to Peter's mother-in-law's house.
+\C[18]베드로 장모의 집으로 간다.

@@ -1,0 +1,359 @@
+@choice:Because God would rather forgive a tax collector than a Pharisee.
+하느님은 바리사이보다 세리를 용서하길 좋아하셔서.
+
+@choice:Give your body and soul to God. That way, no one can blame you for anything.
+몸과 영혼을 하느님께 바쳐라. 그러면 아무도 너를 탓하지 못한다.
+
+@choice:Give money to your neighbors and bury your dead, and you will have treasure in heaven.
+이웃에게 돈을 주고 죽은 이를 묻어라. 하늘에 보물을 얻으리라.
+
+@choice:Sell everything you own and give to the poor... Then come, follow me.
+가진 것을 다 팔아 가난한 이들에게 주어라... 그리고 와서 나를 따라라.
+
+@choice:Zacchaeus, hurry down, for I must stay at your house today.
+자캐오야, 얼른 내려오너라. 오늘은 내가 네 집에 머물러야겠다.
+
+@choice:Today salvation has come to this house... The Son of Man came to seek and to save the lost.
+오늘 이 집에 구원이 내렸다... 사람의 아들은 잃은 이를 찾아 구하러 왔다.
+
+@choice:He told him and the crowd the parable of the gold coins.
+그와 군중에게 금화의 비유를 들려주셨다.
+
+@choice:\C[6]Go home
+\C[6]집으로 간다
+
+@choice:Sit here while I go over there and pray.
+내가 저기 가서 기도하는 동안 여기 앉아 있어라.
+
+@choice:My soul is consumed with sorrow to the point of death.
+내 마음이 너무 괴로워 죽을 지경이다.
+
+@choice:My Father, if it is possible, let this cup pass from me.
+아버지, 하실 수만 있으시면 이 잔이 저를 비켜 가게 해 주십시오.
+
+@choice:I came to testify to the truth. Everyone who belongs to the truth listens to my voice.
+나는 진리를 증언하러 왔다. 진리에 속한 이는 내 목소리를 듣는다.
+
+@choice:My kingdom is in this world, and I will send an army of angels to defend me.
+내 나라는 이 세상에 있고, 천사 군대를 보내 나를 지키겠다.
+
+@choice:You Romans have no authority to crucify me.
+너희 로마인들은 나를 십자가에 못 박을 권한이 없다.
+
+@choice:None of these is correct.
+정답 없음.
+
+@choice:My God, my God, why have you forsaken me?
+저의 하느님, 저의 하느님, 어찌하여 저를 버리셨습니까?
+
+@choice:I am thirsty.
+목마르다.
+
+@choice:Father, forgive them, for they do not know what they are doing.
+아버지, 저들을 용서해 주십시오. 저들은 자기들이 무엇을 하는지 모릅니다.
+
+@choice:What are you discussing so intently as you walk along?
+길을 걸으며 무슨 이야기를 그렇게 열심히 하느냐?
+
+@choice:Peace be with you.
+너희에게 평화가 있기를!
+
+@choice:O foolish ones, and slow of heart to believe all that the prophets have spoken!
+어리석은 자들아! 예언자들의 말을 믿는 데 마음이 어찌 이리 굼뜨냐!
+
+@choice:All authority in heaven and on earth has been given to me.
+나는 하늘과 땅의 모든 권한을 받았다.
+
+@choice:Therefore go and make disciples of all nations.
+그러니 너희는 가서 모든 민족들을 제자로 삼아라.
+
+@choice:And surely I am with you always, even to the end of the age.
+보라, 나는 세상 끝날까지 언제나 너희와 함께 있다.
+
+@choice:\C[18]Take a screenshot
+\C[18]스크린숏을 찍는다
+
+@choice:\C[18]Go to the Temple and talk to the man who was healed
+\C[18]성전에 가서 병이 나은 사람과 이야기한다
+
+@choice:Session 2: (1st year) Baptism, temptations, first miracle, disciples
+2차시: (1년째) 세례, 유혹, 첫 기적, 제자들
+
+@choice:Session 3: Stay in Capernaum, miracles, parables, exorcisms
+3차시: 카파르나움, 기적, 비유, 구마
+
+@choice:Session 4: (2nd year) Jerusalem, the Twelve, Beatitudes, miracles, John the Baptist dies
+4차시: (2년째) 예루살렘, 열두 제자, 참행복, 기적, 요한의 죽음
+
+@choice:Session 5: (3rd year) Healings, Transfiguration, Feast of Tabernacles, parables, prayer
+5차시: (3년째) 치유, 거룩한 변모, 초막절, 비유, 기도
+
+@choice:Session 6: Bethany, Feast of Dedication, healings, parables, Lazarus, Zacchaeus, Bartimaeus
+6차시: 베타니아, 봉헌절, 치유, 비유, 라자로, 자캐오, 바르티매오
+
+@choice:Session 7: Holy Thursday, Passion, Resurrection, Ascension
+7차시: 성목요일, 수난, 부활, 승천
+
+@choice:\C[18]Light all the lamps. You have 25 seconds.
+\C[18]등불을 모두 켜자. 25초 안에!
+
+@choice:\C[18]Put the 10 commandments in order
+\C[18]십계명을 순서대로 놓는다
+
+@choice:\C[18]Don't look at any woman in the pool. Run!
+\C[18]못에 있는 여자들을 보지 마. 뛰어!
+
+@choice:\C[18]Buy some bread for someone in need.
+\C[18]어려운 사람에게 빵을 사 준다.
+
+@choice:\C[18]Pick up the sword.
+\C[18]칼을 줍는다.
+
+@choice:\C[18]I'll try!
+\C[18]해 볼게!
+
+@choice:\C[18]Head to Capernaum
+\C[18]카파르나움으로 향한다
+
+@choice:\C[18]Pick some heads of wheat.
+\C[18]밀 이삭을 뜯는다.
+
+@choice:\C[18]Talk to the people between Gennesaret and Magdala
+\C[18]겐네사렛과 막달라 사이 사람들과 이야기한다
+
+@choice:\C[18]Head to Gergesea.
+\C[18]게르게사로 향한다.
+
+@choice:\C[18]The mountain is north of Gergesea.
+\C[18]산은 게르게사 북쪽에 있다.
+
+@choice:\C[18]Go to the house east of Gergesea.
+\C[18]게르게사 동쪽 집으로 간다.
+
+@choice:\C[18]Go to eat.
+\C[18]밥 먹으러 간다.
+
+@choice:\C[18]Go to Mount Ginosar
+\C[18]기노사르 산으로 간다
+
+@choice:\C[18]Find him.
+\C[18]그를 찾는다.
+
+@choice:\C[18]Go back up Mount Ginosar.
+\C[18]기노사르 산에 다시 오른다.
+
+@choice:\C[18]Go to the house of the synagogue official.
+\C[18]회당장의 집으로 간다.
+
+@choice:\C[18]Head to Capernaum.
+\C[18]카파르나움으로 향한다.
+
+@choice:\C[18]Go to Nain.
+\C[18]나인으로 간다.
+
+@choice:Go to school
+학교에 간다
+
+@choice:Back to bed
+다시 침대로
+
+@choice:Back to sleep
+다시 잔다
+
+@choice:\C[6]Where's my classroom?
+\C[6]제 교실이 어디예요?
+
+@choice:\C[6]Can I go home?
+\C[6]집에 가도 돼요?
+
+@choice:\C[6]Are you happy?
+\C[6]행복하세요?
+
+@choice:\C[6]Where's the playground?
+\C[6]운동장은 어디예요?
+
+@choice:\C[6]Where's the cafeteria?
+\C[6]급식실은 어디예요?
+
+@choice:\C[18]I think I'll sit next to Anne!
+\C[18]앤 옆에 앉아야지!
+
+@choice:\C[18]Go talk to Alex.
+\C[18]알렉스와 이야기하러 간다.
+
+@choice:Go to class.
+수업에 간다.
+
+@choice:\C[18]Go to sleep.
+\C[18]잔다.
+
+@choice:\C[18]Go through Sidon, and follow the road.
+\C[18]시돈을 지나 길을 따라간다.
+
+@choice:\C[18]Go to Magadan and talk to the Pharisees.
+\C[18]마가단에 가서 바리사이들과 이야기한다.
+
+@choice:\C[18]Go to Bethsaida and look for a blind man.
+\C[18]벳사이다에 가서 눈먼 사람을 찾는다.
+
+@choice:\C[18]It's late. Sleep in the guest bed.
+\C[18]늦었어. 손님 침대에서 잔다.
+
+@choice:\C[18]Go to Mount Tabor.
+\C[18]타보르 산으로 간다.
+
+@choice:\C[18]Enter the cave.
+\C[18]동굴에 들어간다.
+
+@choice:Can I visit my sick grandmother?
+아픈 할머니께 가 봐도 돼요?
+
+@choice:Is Jesus alive?
+예수님은 살아 계세요?
+
+@choice:Can I steal something?
+뭐 좀 훔쳐도 돼요?
+
+@choice:\C[18]Go to the casino
+\C[18]카지노에 간다
+
+@choice:\C[18]OK
+\C[18]알겠어
+
+@choice:Can you give me some money?
+돈 좀 주실 수 있어요?
+
+@choice:Where are we?
+여기가 어디예요?
+
+@choice:\C[18]Go to see her
+\C[18]그녀를 보러 간다
+
+@choice:\C[18]Visit as many patients as you can
+\C[18]환자를 최대한 많이 찾아간다
+
+@choice:\C[18]Go to my room and sleep
+\C[18]내 방에 가서 잔다
+
+@choice:\C[18]Go out partying
+\C[18]놀러 나간다
+
+@choice:\C[6]Follow Anne.
+\C[6]앤을 따라간다.
+
+@choice:\C[18]I'm going to talk to the police!
+\C[18]경찰에게 말할 거야!
+
+@choice:Me too
+나도
+
+@choice:I don't like it
+마음에 안 들어
+
+@choice:Read something
+책을 읽는다
+
+@choice:Play Didactic Jesus Game
+Didactic Jesus Game을 한다
+
+@choice:\C[18]Find a comfortable place and pray a little.
+\C[18]편한 곳을 찾아 잠시 기도한다.
+
+@choice:\C[6]And in the morning \C[18]he returned to the Temple.
+\C[6]이른 아침에 \C[18]다시 성전으로 가셨다.
+
+@choice:\C[18]Talk to Peter.
+\C[18]베드로와 이야기한다.
+
+@choice:\C[18]Go to Peter's house.
+\C[18]베드로의 집으로 간다.
+
+@choice:\C[18]Go to the Temple.
+\C[18]성전으로 간다.
+
+@choice:\C[18]Let's go.
+\C[18]가자.
+
+@choice:\C[6]Okay.
+\C[6]알겠어.
+
+@choice:\C[18]Get out of the house.
+\C[18]집에서 나간다.
+
+@choice:\C[18]Head to Jericho.
+\C[18]예리코로 향한다.
+
+@choice:\C[18]Look for the tomb of Lazarus.
+\C[18]라자로의 무덤을 찾는다.
+
+@choice:\C[18]Go to Ephraim's inn, north of Jerusalem
+\C[18]예루살렘 북쪽, 에프라임의 여관으로 간다
+
+@choice:\C[18]Go to the Antonia Fortress (new city of Jerusalem)
+\C[18]안토니아 요새로 간다 (예루살렘 새 도시)
+
+@choice:\C[6]Understood.
+\C[6]알았어.
+
+@choice:\C[18]Go to Perea.
+\C[18]페레아로 간다.
+
+@choice:\C[18]Go to Jericho.
+\C[18]예리코로 간다.
+
+@choice:\C[18]Leave Jericho by the north road.
+\C[18]북쪽 길로 예리코를 떠난다.
+
+@choice:\C[18]Go to Bethany
+\C[18]베타니아로 간다
+
+@choice:\C[18]Go to the Mount of Olives
+\C[18]올리브 산으로 간다
+
+@choice:\C[18]Go to Herod's palace (Upper City of Jerusalem).
+\C[18]헤로데 궁전으로 간다 (예루살렘 윗동네).
+
+@choice:\C[18]Take Jesus and have him whipped.
+\C[18]예수를 끌고 가 채찍질하게 한다.
+
+@choice:Yeeeeeeees
+네에에에에에
+
+@db:Jesus (Jesús)
+예수님
+
+@db:Young Jesus (Jesús Joven)
+소년 예수님
+
+@db:Simon (Simón)
+시몬
+
+@db:Peter (Pedro)
+베드로
+
+@db:Andrew (Andrés)
+안드레아
+
+@db:James (Santiago)
+야고보
+
+@db:John (Juan)
+요한
+
+@db:Matthew (Mateo)
+마태오
+
+@db:Levi
+레위
+
+@db:Zacharias (Zacarías)
+즈카르야
+
+@db:Mary (María)
+마리아
+
+@db:Joseph (José)
+요셉
+
+@db:Baby Jesus (Jesús Bebé)
+아기 예수님

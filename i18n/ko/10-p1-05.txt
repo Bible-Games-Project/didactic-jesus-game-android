@@ -1,0 +1,359 @@
+@db:Melchior (Melchor)
+멜키오르
+
+@db:Gaspar
+가스파르
+
+@db:Balthazar (Baltasar)
+발타사르
+
+@db:Philip (Felipe)
+필립보
+
+@db:Nathanael (Natanael)
+나타나엘
+
+@db:Bartholomew (Bartolomé)
+바르톨로메오
+
+@db:Bird (Ave)
+새
+
+@db:Thief (Ladrón)
+도둑
+
+@db:Sheep (Oveja)
+양
+
+@db:Farmer (Granjero)
+농부
+
+@db:Teacher (Maestra)
+선생님
+
+@db:Student
+학생
+
+@db:Salt (Sal)
+소금
+
+@db:Thomas (Tomás)
+토마스
+
+@db:James son of Alphaeus (Santiago hijo de Alfeo)
+알패오의 아들 야고보
+
+@db:Thaddeus (Tadeo)
+타대오
+
+@db:Simon the Canaanite (Simón el Cananeo)
+열혈당원 시몬
+
+@db:Judas Iscariot (Judas Iscariote)
+유다 이스카리옷
+
+@db:Light (Luz)
+빛
+
+@db:Car (Coche)
+자동차
+
+@db:Sister (Hermana)
+누나/언니
+
+@db:Glorious Jesus (Jesús Glorioso)
+영광스러운 예수님
+
+@db:Herod Antipas (Herodes Antipas)
+헤로데 안티파스
+
+@db:The tetrarch (El Tetrarca)
+영주
+
+@db:Donkey (Burro)
+나귀
+
+@db:Ball (Pelota)
+공
+
+@db:Alex
+알렉스
+
+@db:Kate
+케이트
+
+@db:Adam
+애덤
+
+@db:Mary Magdalene (María Magdalena)
+마리아 막달레나
+
+@db:King (Rey)
+임금
+
+@db:Joan (Juana)
+요안나
+
+@db:Cuza's wife
+쿠자의 아내
+
+@db:Cuza, her husband, is Herod's steward\n(Cuza, su marido, es el administrador de Herodes)
+남편 쿠자는 헤로데의 집사이다
+
+@db:Suzanne (Susana)
+수산나
+
+@db:Soldier (Soldado)
+군인
+
+@db:Horse soldier (Soldado a cavallo)
+기마병
+
+@db:Simon of Cyrene (Simón de Cirene)
+키레네 사람 시몬
+
+@db:Cross (Cruz)
+십자가
+
+@db:Anne
+앤
+
+@db:Wise Man (Reyes Magos)
+동방 박사
+
+@db:Player (Jugador)
+플레이어
+
+@db:Son of God (Hijo de Dios)
+하느님의 아들
+
+@db:Family of Jesus (Família de Jesús)
+예수님의 가족
+
+@db:Apostle (Apóstol)
+사도
+
+@db:Heavenly (Celestial)
+천상
+
+@db:Storyteller (Narrador)
+이야기꾼
+
+@db:Random
+무작위
+
+@db:Students (Alumnos)
+학생들
+
+@db:Coke (Coca-cola)
+콜라
+
+@db:This has no effect\n(No tiene ningún efecto)
+아무 효과가 없다
+
+@db:Chicken (Pollo)
+닭고기
+
+@db:Bread (Pan)
+빵
+
+@db:Treasure / Tesoro
+보물
+
+@db:Wood (Madera)
+나무
+
+@db:This is used to repair bridges\n(Se utiliza para reparar puentes)
+다리를 고치는 데 쓴다
+
+@db:Cat food (Comida para gato)
+고양이 사료
+
+@db:Seafood / Marisco
+해산물
+
+@db:Heaven Shards (Fragmento del Cielo)
+천국 조각
+
+@db:If you collect 10 Heaven Shards, you'll get a hefty prize.\n(Si consigues 10 fragmentos del Cielo, tendrás un suculento premio)
+천국 조각 10개를 모으면 푸짐한 상을 받는다.
+
+@db:Death Note
+데스노트
+
+@db:There is written evidence of the crime\n(Hay escritas pruebas del delito)
+범죄의 증거가 적혀 있다
+
+@db:Chandelier (Candelabro)
+촛대
+
+@db:This is necessary to see in the dark\n(Esto es necesario para ver en la oscuridad)
+어둠 속에서 보려면 필요하다
+
+@db:Map of Israel (Mapa de Israel)
+이스라엘 지도
+
+@db:Map of Israel at the time of Jesus\n(Mapa de Israel en tiempos de Jesús)
+예수님 시대의 이스라엘 지도
+
+@db:Boat Driving License (Carné de conducir bote)
+보트 면허증
+
+@db:This is necessary for boat fishing\n(Necesario para pescar con bote)
+배를 타고 고기를 잡으려면 필요하다
+
+@db:Fish (Pescado)
+생선
+
+@db:It can be exchanged for money\n(Se puede cambiar por dinero)
+돈으로 바꿀 수 있다
+
+@db:Fruit (Fruta)
+과일
+
+@db:Vegetables (Hortalizas)
+채소
+
+@db:Milk (Leche)
+우유
+
+@db:Botella de agua
+물병
+
+@db:Wine bottle (Botella de vino)
+포도주병
+
+@db:Dove (Pichón)
+비둘기
+
+@db:(Animal used for sacrifice and offerings to God)\nAnimal utilizado para el sacrificio y las ofrendas a Dios
+하느님께 바치는 제사와 제물에 쓰던 동물
+
+@db:Pigeon (Tórtola)
+산비둘기
+
+@db:Cerdo
+돼지
+
+@db:Oveja
+양
+
+@db:Egypt Prison Key (Llave Prisión Egipto)
+이집트 감옥 열쇠
+
+@db:This is used to open the prison cells\n(Esto sirve para abrir las celdas de la prisión)
+감옥 문을 여는 데 쓴다
+
+@db:Drachm (Dracma)
+드라크마
+
+@db:Currency. Every year, each person had to pay a didrachma (= 2 drachmas) for the Temple.\n(Moneda. Cada año, cada persona tenía que pagar un didracma (= 2 dracmas) para el Templo.)
+화폐. 해마다 누구나 성전에 디드라크마\n(= 2드라크마)를 내야 했다.
+
+@db:Sickle (Hoz)
+낫
+
+@db:This is necessary to collect vegetables\n(Esto es necesario para recoger las hortalizas)
+채소를 거두려면 필요하다
+
+@db:Breast pump (Saca leches)
+착유기
+
+@db:This is used to get milk from animals\n(Esto se utiliza para sacar la leche de los animales)
+동물의 젖을 짜는 데 쓴다
+
+@db:Net (Red)
+그물
+
+@db:This is for catching fish\n(Sirve para pescar peces)
+물고기를 잡는 데 쓴다
+
+@db:Ax (Hacha)
+도끼
+
+@db:It is used to cut wood\n(Sirve para cortar madera)
+나무를 베는 데 쓴다
+
+@db:Hammer (Martillo)
+망치
+
+@db:It is used to repair things: bridges, houses...\n(Sirve para reparar cosas: puentes, casas...
+다리, 집 같은 것을 고치는 데 쓴다
+
+@db:Belt (Cinturón)
+허리띠
+
+@db:Good for preventing robberies from thieves\n(Bueno para evitar robos de ladrones)
+도둑을 막는 데 좋다
+
+@db:Holy water (Agua bendita)
+성수
+
+@db:Repellent against spirits\n(Repelente contra espíritus)
+악령을 쫓아낸다
+
+@db:Shoes (Zapatos)
+신발
+
+@db:Perfect for not pricking your feet\n(Perfecto para no pinchar tus pies)
+발이 찔리지 않게 해 준다
+
+@db:Wolf Breastplate (Coraza de lobos)
+늑대 방어 갑옷
+
+@db:Good for repelling wolf attacks\n(Bueno para repelar ataques de lobos)
+늑대의 공격을 막는 데 좋다
+
+@db:Shield (Escudo)
+방패
+
+@db:Good against snakes\n(Bueno contra serpientes)
+뱀을 막는 데 좋다
+
+@db:Face mask (Mascarilla)
+마스크
+
+@db:Repellent against leprosy: the Covid of the time\n(Repelente contra la lepra: el Covid de la época)
+나병을 막아 준다: 그 시대의 코로나
+
+@db:Lobo
+늑대
+
+@db:Posesión
+마귀 들림
+
+@db:Leví
+레위
+
+@db:Fariseo
+바리사이
+
+@db:Fiera desierto
+광야의 맹수
+
+@db:Niña ocupa casa María
+마리아의 집에 사는 소녀
+
+@db:Maestro de la ley
+율법 학자
+
+@db:Demonio
+마귀
+
+@db:Judío 1
+유다인 1
+
+@db:Judío 2
+유다인 2
+
+@db:Judía 1
+유다인 여자 1
+
+@db:Judía 2
+유다인 여자 2
+
+@db:Level (Nivel)
+레벨
+
+@db:Lv.
+Lv.
