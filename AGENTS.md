@@ -30,3 +30,6 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   the 1280x720 UI and pictures stay centred. Phones: first touch asks for full screen +
   landscape lock, and a "rotate" notice in portrait. Do not edit android/ or ios/ files: the
   console manages them and refuses commits that change them.
+- Guide arrow (Dec 2026, pilot): `js/plugins/BGP_Guide.js` + `data/Guide.json` from
+  `scripts/guide/build.mjs`; objectives by hand in `scripts/guide/steps.mjs` (see its README).
+  Covered so far: session 1 up to the Annunciation; continue chapter by chapter.

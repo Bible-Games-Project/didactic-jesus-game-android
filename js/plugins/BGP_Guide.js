@@ -1,0 +1,379 @@
+//=============================================================================
+// BGP_Guide.js
+//=============================================================================
+/*:
+ * @target MZ
+ * @plugindesc Guide arrow: shows where to go next (doors, stairs, the next person).
+ * @author Bible Games Project
+ *
+ * @help
+ * Reads data/Guide.json, made by scripts/guide/build.mjs:
+ * - "exits": every door, stair and road between maps, with the conditions of each
+ *   event page, so the way is found with the doors as they are right now.
+ * - "steps": the objectives, in story order (scripts/guide/steps.mjs). The first one
+ *   whose switches match is the current one.
+ *
+ * It only reads the game state: it never changes switches, variables or events.
+ *
+ * On the map, an arrow on the edge of the screen shows the way (following corridors,
+ * not through walls). When the next door or the objective is on screen, the arrow
+ * floats above it. Hidden during scenes, messages and menus, and when it is turned
+ * off in Settings.
+ */
+
+(() => {
+  "use strict";
+
+  //---------------------------------------------------------------------------
+  // Data and setting
+  //---------------------------------------------------------------------------
+  DataManager._databaseFiles.push({ name: "$bgpGuide", src: "Guide.json" });
+
+  ConfigManager.bgpGuide = true;
+  const _ConfigManager_makeData = ConfigManager.makeData;
+  ConfigManager.makeData = function() {
+    const config = _ConfigManager_makeData.call(this);
+    config.bgpGuide = this.bgpGuide;
+    return config;
+  };
+  const _ConfigManager_applyData = ConfigManager.applyData;
+  ConfigManager.applyData = function(config) {
+    _ConfigManager_applyData.call(this, config);
+    this.bgpGuide = config.bgpGuide !== false;
+  };
+
+  //---------------------------------------------------------------------------
+  // The current objective
+  //---------------------------------------------------------------------------
+  const sw = id => $gameSwitches.value(id);
+  function currentStep() {
+    const steps = ($bgpGuide && $bgpGuide.steps) || [];
+    return steps.find(s => (s.on || []).every(sw) && !(s.off || []).some(sw)) || null;
+  }
+
+  //---------------------------------------------------------------------------
+  // Which exits can be used right now (the event page that would be active)
+  //---------------------------------------------------------------------------
+  function conditionsMet(c, mapId, eventId) {
+    if (c.s1 && !sw(c.s1)) return false;
+    if (c.s2 && !sw(c.s2)) return false;
+    if (c.v && $gameVariables.value(c.v[0]) < c.v[1]) return false;
+    if (c.self && !$gameSelfSwitches.value([mapId, eventId, c.self])) return false;
+    if (c.item && !$gameParty.hasItem($dataItems[c.item])) return false;
+    if (c.actor && !$gameParty.members().includes($gameActors.actor(c.actor))) return false;
+    return true;
+  }
+  function activePage(mapId, exit) {
+    if (mapId === $gameMap.mapId()) {
+      const ev = $gameMap.event(exit.e);
+      if (!ev || ev._erased || ev._pageIndex < 0) return null;
+      return exit.p[ev._pageIndex] || null;
+    }
+    for (let i = exit.p.length - 1; i >= 0; i--) {
+      if (conditionsMet(exit.p[i].c, mapId, exit.e)) return exit.p[i];
+    }
+    return null;
+  }
+  // [{x, y, to: [[map, x, y], ...]}] usable now in a map (not the ones that stay in it)
+  function usableExits(mapId) {
+    const out = [];
+    for (const exit of ($bgpGuide.exits[mapId] || [])) {
+      const page = activePage(mapId, exit);
+      if (!page || !page.k) continue;
+      const to = page.to.filter(t => t[0] !== mapId);
+      if (to.length) out.push({ x: exit.x, y: exit.y, e: exit.e, to });
+    }
+    return out;
+  }
+
+  //---------------------------------------------------------------------------
+  // Walking on the current map: which tiles can be crossed in which direction
+  //---------------------------------------------------------------------------
+  const DIRS = [[2, 0, 1], [4, -1, 0], [6, 1, 0], [8, 0, -1]];
+  const BIT = { 2: 1, 4: 2, 6: 4, 8: 8 };
+  let passMap = null;
+  function passTable() {
+    const id = $gameMap.mapId();
+    if (passMap && passMap.id === id) return passMap;
+    const w = $dataMap.width, h = $dataMap.height;
+    const mask = new Uint8Array(w * h);
+    for (let y = 0; y < h; y++) {
+      for (let x = 0; x < w; x++) {
+        let m = 0;
+        for (const [d] of DIRS) if ($gameMap.isPassable(x, y, d)) m |= BIT[d];
+        mask[y * w + x] = m;
+      }
+    }
+    passMap = { id, w, h, mask };
+    return passMap;
+  }
+  const REVERSE = { 2: 8, 4: 6, 6: 4, 8: 2 };
+
+  // Breadth-first walk from the player. Goals (doors, people) can stand on tiles that
+  // cannot be walked: they count as reached from the tile next to them.
+  function walkFrom(px, py, goals) {
+    const t = passTable();
+    const { w, h, mask } = t;
+    const blocked = new Uint8Array(w * h);
+    // things that stand in the way: people and objects that do nothing (gates and doors that
+    // open when touched are not obstacles)
+    for (const ev of $gameMap.events()) {
+      const page = ev.page();
+      if (!page || !ev.isNormalPriority() || ev.isThrough() || ev._moveType !== 0) continue;
+      const name = ev.characterName();
+      const person = name && !name.startsWith("!");
+      const idle = !page.list.some(c => c.code !== 0);
+      if (person || idle) {
+        if (ev.x >= 0 && ev.y >= 0 && ev.x < w && ev.y < h) blocked[ev.y * w + ev.x] = 1;
+      }
+    }
+    const goalAt = new Map();
+    goals.forEach((g, i) => {
+      if (g.x < 0 || g.y < 0 || g.x >= w || g.y >= h) return;
+      const k = g.y * w + g.x;
+      if (!goalAt.has(k)) goalAt.set(k, []);
+      goalAt.get(k).push(i);
+      blocked[k] = 0;
+    });
+    const dist = new Int32Array(w * h).fill(-1);
+    const from = new Int32Array(w * h).fill(-1);
+    const goalDist = goals.map(() => -1);
+    const goalFrom = goals.map(() => -1);
+    const reach = (k, d, f) => (goalAt.get(k) || []).forEach(i => {
+      if (goalDist[i] < 0) { goalDist[i] = d; goalFrom[i] = f; }
+    });
+    if (px < 0 || py < 0 || px >= w || py >= h) return { dist, from, goalDist, goalFrom, w };
+    const start = py * w + px;
+    dist[start] = 0;
+    reach(start, 0, -1);
+    const queue = [start];
+    for (let qi = 0; qi < queue.length; qi++) {
+      const a = queue[qi];
+      const ax = a % w, ay = (a - ax) / w;
+      for (const [d, dx, dy] of DIRS) {
+        if (!(mask[a] & BIT[d])) continue;
+        const bx = $gameMap.roundX(ax + dx), by = $gameMap.roundY(ay + dy);
+        if (bx < 0 || by < 0 || bx >= w || by >= h) continue;
+        const b = by * w + bx;
+        if (dist[b] >= 0) continue;
+        if (goalAt.has(b)) reach(b, dist[a] + 1, a);
+        if (!(mask[b] & BIT[REVERSE[d]]) || blocked[b]) continue;
+        dist[b] = dist[a] + 1;
+        from[b] = a;
+        queue.push(b);
+      }
+    }
+    return { dist, from, goalDist, goalFrom, w };
+  }
+
+  //---------------------------------------------------------------------------
+  // The way: fewest steps through the maps (doors as they are now)
+  //---------------------------------------------------------------------------
+  const HOP = 6; // a door costs a little more than a step, so the arrow prefers fewer maps
+  const FAR = 400; // a goal the walk could not reach (passability quirks): still possible
+  const manhattan = (ax, ay, bx, by) => Math.abs(ax - bx) + Math.abs(ay - by);
+
+  function findWay(step) {
+    const here = $gameMap.mapId();
+    const px = $gamePlayer.x, py = $gamePlayer.y;
+    const target = { map: step.map, x: step.x, y: step.y, e: step.ev };
+    if (target.e && here === target.map) {
+      const ev = $gameMap.event(target.e);
+      if (ev) { target.x = ev.x; target.y = ev.y; }
+    }
+    if (here === target.map && target.x == null) return null; // already there
+
+    // goals on this map: its usable exits, and the objective if it is here
+    const exitsHere = usableExits(here);
+    const goals = exitsHere.map(x => ({ x: x.x, y: x.y }));
+    if (here === target.map) goals.push({ x: target.x, y: target.y });
+    const walk = walkFrom(px, py, goals);
+    const costHere = i => (walk.goalDist[i] >= 0 ? walk.goalDist[i] : FAR + manhattan(px, py, goals[i].x, goals[i].y));
+
+    // Dijkstra over (map, x, y) arrival points; "first" remembers the goal on this map
+    const best = new Map();
+    const open = [];
+    const push = (cost, map, x, y, first) => {
+      const key = `${map},${x},${y}`;
+      if (best.has(key) && best.get(key) <= cost) return;
+      best.set(key, cost);
+      open.push({ cost, map, x, y, first });
+    };
+    let done = null;
+    if (here === target.map) {
+      const i = goals.length - 1;
+      done = { cost: costHere(i), first: i };
+    }
+    exitsHere.forEach((ex, i) => ex.to.forEach(t => push(costHere(i) + HOP, t[0], t[1], t[2], i)));
+    let guard = 0;
+    while (open.length && guard++ < 5000) {
+      let bi = 0;
+      for (let i = 1; i < open.length; i++) if (open[i].cost < open[bi].cost) bi = i;
+      const n = open.splice(bi, 1)[0];
+      if (done && n.cost >= done.cost) break;
+      if (best.get(`${n.map},${n.x},${n.y}`) < n.cost) continue;
+      if (n.map === target.map) {
+        const c = n.cost + (target.x == null ? 0 : manhattan(n.x, n.y, target.x, target.y));
+        if (!done || c < done.cost) done = { cost: c, first: n.first };
+        continue;
+      }
+      if (n.map === here) continue; // back on this map: the walk above already covers it
+      for (const ex of usableExits(n.map)) {
+        for (const t of ex.to) push(n.cost + manhattan(n.x, n.y, ex.x, ex.y) + HOP, t[0], t[1], t[2], n.first);
+      }
+    }
+    if (!done) return null;
+    const g = done.first;
+    // the tiles from the player to that goal
+    const path = [];
+    if (walk.goalDist[g] >= 0) {
+      let k = walk.goalFrom[g];
+      while (k >= 0) { path.push(k); k = walk.from[k]; }
+      path.reverse();
+    }
+    const tiles = path.map(k => ({ x: k % walk.w, y: Math.floor(k / walk.w) }));
+    tiles.push({ x: goals[g].x, y: goals[g].y });
+    const isTarget = here === target.map && g === goals.length - 1;
+    const event = isTarget ? target.e : exitsHere[g] && exitsHere[g].e;
+    return { goal: goals[g], tiles, event, isTarget };
+  }
+
+  //---------------------------------------------------------------------------
+  // The arrow
+  //---------------------------------------------------------------------------
+  function arrowBitmap() {
+    const s = 56;
+    const b = new Bitmap(s, s);
+    const ctx = b.context;
+    ctx.save();
+    ctx.translate(s / 2, s / 2);
+    // pointing right; rotated by the sprite
+    ctx.beginPath();
+    ctx.moveTo(22, 0);
+    ctx.lineTo(-2, -18);
+    ctx.lineTo(-2, -8);
+    ctx.lineTo(-20, -8);
+    ctx.lineTo(-20, 8);
+    ctx.lineTo(-2, 8);
+    ctx.lineTo(-2, 18);
+    ctx.closePath();
+    ctx.lineJoin = "round";
+    ctx.lineWidth = 6;
+    ctx.strokeStyle = "rgba(40, 24, 0, 0.9)";
+    ctx.stroke();
+    const grad = ctx.createLinearGradient(0, -18, 0, 18);
+    grad.addColorStop(0, "#fff3a8");
+    grad.addColorStop(1, "#ffb300");
+    ctx.fillStyle = grad;
+    ctx.fill();
+    ctx.lineWidth = 2;
+    ctx.strokeStyle = "#ffffff";
+    ctx.stroke();
+    ctx.restore();
+    b._baseTexture.update();
+    return b;
+  }
+
+  function Sprite_BgpGuide() { this.initialize(...arguments); }
+  Sprite_BgpGuide.prototype = Object.create(Sprite.prototype);
+  Sprite_BgpGuide.prototype.constructor = Sprite_BgpGuide;
+
+  Sprite_BgpGuide.prototype.initialize = function() {
+    Sprite.prototype.initialize.call(this, arrowBitmap());
+    this.anchor.set(0.5, 0.5);
+    this.opacity = 0;
+    this._way = null;
+    this._tick = 0;
+    this._lastKey = "";
+    this._shown = false;
+  };
+
+  Sprite_BgpGuide.prototype.update = function() {
+    Sprite.prototype.update.call(this);
+    this._tick++;
+    const show = ConfigManager.bgpGuide !== false && !!$bgpGuide && !$gameMap.isEventRunning() &&
+      !$gameMessage.isBusy() && !$gamePlayer.isTransferring();
+    if (show) this.refreshWay();
+    const placed = show && this._way && this.place();
+    const goal = placed ? 255 : 0;
+    this.opacity += Math.sign(goal - this.opacity) * Math.min(Math.abs(goal - this.opacity), placed ? 24 : 48);
+    this.visible = this.opacity > 0;
+  };
+
+  // The way is found again when the player moves to another tile, and every half second.
+  Sprite_BgpGuide.prototype.refreshWay = function() {
+    const key = `${$gameMap.mapId()},${$gamePlayer.x},${$gamePlayer.y}`;
+    if (key === this._lastKey && this._tick % 30 !== 0) return;
+    this._lastKey = key;
+    const step = currentStep();
+    try {
+      this._way = step ? findWay(step) : null;
+    } catch (e) {
+      console.warn("BGP_Guide", e);
+      this._way = null;
+    }
+  };
+
+  const tileScreen = (x, y) => {
+    const tw = $gameMap.tileWidth(), th = $gameMap.tileHeight();
+    return { x: ($gameMap.adjustX(x) + 0.5) * tw, y: ($gameMap.adjustY(y) + 0.5) * th };
+  };
+
+  // Moves the arrow toward where it should be (smoothly, so it does not jump).
+  Sprite_BgpGuide.prototype.moveTo = function(x, y, rotation, scale) {
+    if (this.opacity === 0) {
+      this.x = x; this.y = y; this.rotation = rotation;
+    } else {
+      this.x += (x - this.x) * 0.3;
+      this.y += (y - this.y) * 0.3;
+      let d = rotation - this.rotation;
+      while (d > Math.PI) d -= 2 * Math.PI;
+      while (d < -Math.PI) d += 2 * Math.PI;
+      this.rotation += d * 0.3;
+    }
+    this.scale.set(scale, scale);
+    return true;
+  };
+
+  const LOOK_AHEAD = 8; // tiles of the way the edge arrow points to
+
+  Sprite_BgpGuide.prototype.place = function() {
+    const way = this._way;
+    const W = Graphics.width, H = Graphics.height;
+    const th = $gameMap.tileHeight();
+    const m = 44; // distance from the edge of the screen
+    const inside = p => p.x >= m && p.x <= W - m && p.y >= m && p.y <= H - m;
+    const bob = Math.sin(this._tick / 9) * 6;
+    // near: the door or the person is on screen -> float above it, pointing down
+    let goal = tileScreen(way.goal.x, way.goal.y);
+    const ev = way.event && $gameMap.event(way.event);
+    if (ev) goal = { x: ev.screenX(), y: ev.screenY() - th / 2 };
+    if (inside(goal)) return this.moveTo(goal.x, Math.max(30, goal.y - th / 2 - 30 - bob), Math.PI / 2, 1);
+    // far: on the edge of the screen, pointing along the way (around walls, not through them)
+    const from = { x: $gamePlayer.screenX(), y: $gamePlayer.screenY() - th / 2 };
+    let aim = goal;
+    for (let i = 0; i < way.tiles.length; i++) {
+      const t = way.tiles[i];
+      const p = tileScreen(t.x, t.y);
+      if (i >= LOOK_AHEAD || !inside(p)) { aim = p; break; }
+    }
+    const dx = aim.x - from.x, dy = aim.y - from.y;
+    if (!dx && !dy) return false;
+    // where the line from the player toward "aim" meets the border
+    const tx = dx > 0 ? (W - m - from.x) / dx : dx < 0 ? (m - from.x) / dx : Infinity;
+    const ty = dy > 0 ? (H - m - from.y) / dy : dy < 0 ? (m - from.y) / dy : Infinity;
+    const t = Math.max(0, Math.min(tx, ty));
+    const x = Math.max(m, Math.min(W - m, from.x + dx * t));
+    const y = Math.max(m, Math.min(H - m, from.y + dy * t));
+    return this.moveTo(x, y, Math.atan2(dy, dx), 1 + Math.sin(this._tick / 8) * 0.08);
+  };
+
+  const _Spriteset_Map_createUpperLayer = Spriteset_Map.prototype.createUpperLayer;
+  Spriteset_Map.prototype.createUpperLayer = function() {
+    _Spriteset_Map_createUpperLayer.call(this);
+    this._bgpGuide = new Sprite_BgpGuide();
+    this.addChild(this._bgpGuide);
+  };
+
+  window.BGP_Guide = { currentStep, findWay, usableExits };
+})();
