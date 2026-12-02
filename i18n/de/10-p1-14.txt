@@ -1,0 +1,479 @@
+# Map052 (Sychar (Samaria))
+@0589024e
+\C[6]Viele Samariter aus jenem Ort kamen zum Glauben an Jesus auf das Wort der Frau hin, die bezeugt hatte: „Er hat mir alles gesagt, was ich getan habe.“
+
+# Map052 (Sychar (Samaria))
+@ba671b62
+Jesus, bleib bitte bei uns!
+
+# Map052 (Sychar (Samaria))
+@82bf27b1
+\C[6]Und Jesus blieb zwei Tage dort.
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@7d60f537
+\C[6]Vorsicht mit den Leuten aus Samarien... sie verstehen sich nicht mit den Juden. Halte dich von ihnen fern.
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@c6303a04
+\C[6]Nach zwei Tagen zog Jesus weiter nach Galiläa. Er selbst hatte nämlich bezeugt, dass ein Prophet in seiner eigenen Heimat nichts gilt.
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@d8caaaa1
+\C[18]Jesus kehrte nach Kana in Galiläa zurück (im Süden), wo er Wasser in Wein verwandelt hatte.
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@cab49baa
+\C[6]Als er in ein Dorf kam, begegneten ihm zehn Aussätzige. Sie blieben in der Ferne stehen und riefen laut:
+
+# Map052 (Sychar (Samaria)) — Leper
+@73a42b6d
+Jesus, Meister, hab Erbarmen mit uns!
+
+# Map052 (Sychar (Samaria)) — Jesus
+@afa4b30a
+Geht, zeigt euch den Priestern!
+
+# Map052 (Sychar (Samaria))
+@feb547fa
+\C[6]Und während sie hingingen, wurden sie rein.
+
+# Map052 (Sychar (Samaria))
+@a2212309
+\C[6]Einer von ihnen aber kehrte um, als er sah, dass er geheilt war, und lobte Gott mit lauter Stimme. Er fiel vor den Füßen Jesu auf das Gesicht und dankte ihm – und das war ein Samariter.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@d3d5cef1
+Sind nicht alle zehn rein geworden? Wo sind die neun anderen? Ist denn keiner zurückgekehrt, um Gott die Ehre zu geben, außer diesem Fremden?
+
+# Map052 (Sychar (Samaria)) — Jesus
+@8ded48b7
+Steh auf und geh! Dein Glaube hat dich gerettet!
+
+# Map052 (Sychar (Samaria))
+@c5117bea
+\C[18]Geh nach Kafarnaum. Geh dort ans Seeufer und sprich mit einer Gruppe von Kindern, die noch ein Gleichnis von dir hören wollen.
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@b0d567ca
+\C[6]So kam Jesus wieder nach Kana in Galiläa, wo er das Wasser in Wein verwandelt hatte.
+
+# Map053 (Gennesaret (Genesaret)) — \C[6]Teacher
+@a0ccead3
+\C[6]Einmal stand Jesus am Ufer des Sees Gennesaret, und die Menge drängte sich um ihn, um das Wort Gottes zu hören.
+
+# Map053 (Gennesaret (Genesaret))
+@95c95b95
+\C[6]Da sah er zwei Boote am Ufer liegen. Die Fischer waren ausgestiegen und wuschen ihre Netze. || \C[6]Jesus stieg in das Boot, das dem Simon gehörte, und bat ihn, ein Stück weit vom Land wegzufahren.
+
+# Map053 (Gennesaret (Genesaret)) — Jesus
+@ffc03e61
+Kehrt um von euren Sünden, und ihr werdet gerettet.
+
+# Map053 (Gennesaret (Genesaret)) — \C[6]Teacher
+@f5b59dac
+\C[6]Gut gemacht, \C[11]\N[23]\C[6]! Du kannst die Frohe Botschaft wirklich gut verbreiten.
+
+# Map053 (Gennesaret (Genesaret))
+@7e0ebc01
+\C[18]Auftrag: Predige den Leuten von Gennesaret und bekehre so viele, wie du kannst.
+
+# Map053 (Gennesaret (Genesaret)) — Priest
+@c96a6dd6
+Wir beten. Bitte nicht stören.
+
+# Map053 (Gennesaret (Genesaret))
+@e059cb8d
+Wenn du fischen willst, brauchst du einen Bootsschein. Willst du die Prüfung machen? \C[18]Geh nach rechts.
+
+# Map053 (Gennesaret (Genesaret))
+@7d78d8d6
+Wenn du fischen willst, brauchst du einen Bootsschein. Willst du die Prüfung machen? Jeder Versuch kostet 30 Denare.
+
+# Map054 — Philip
+@d7562b50
+Wir haben dem Meister doch schon gesagt, dass wir die ganze Nacht gefischt haben...
+
+# Map054 — Andrew
+@17da5aca
+Vertraut er uns nicht...?
+
+# Map054 — Jesus
+@6eae3a5b
+...
+
+# Map054 — \C[6]Teacher
+@7621aebe
+\C[6]Das taten sie, und sie fingen eine so große Menge Fische, dass ihre Netze zu reißen drohten. Deshalb winkten sie ihren Gefährten im anderen Boot, sie sollten kommen und ihnen helfen.
+
+# Map054
+@c0163ca1
+\C[6]Sie kamen, und gemeinsam füllten sie beide Boote, sodass sie fast versanken. Als Simon Petrus das sah, fiel er Jesus zu Füßen und sagte:
+
+# Map054 — Simon
+@6b244bdd
+Geh weg von mir, Herr, denn ich bin ein sündiger Mensch.
+
+# Map054
+@864f3461
+\C[6]Denn er und alle seine Begleiter waren erschrocken über den Fang, den sie gemacht hatten; ebenso Jakobus und Johannes, die Söhne des Zebedäus, die mit Simon zusammenarbeiteten. || \C[6]Da sagte Jesus zu Simon:
+
+# Map054 — Jesus
+@7f4bd735
+Fürchte dich nicht! Von jetzt an wirst du Menschen fischen.
+
+# Map054
+@8a42fd43
+\C[6]Und sie zogen die Boote an Land, ließen alles zurück und folgten ihm nach.
+
+# Map055
+@5417dd94
+Meister, dein Verwandter Johannes der Täufer ist im Gefängnis.
+
+# Map055 — \C[6]Teacher
+@143a2aa0
+\C[6]Als Jesus hörte, dass man Johannes gefangen genommen hatte, zog er sich nach Galiläa zurück. || \C[6]Er verließ Nazaret und ließ sich in Kafarnaum nieder, das am See liegt, im Gebiet von Sebulon und Naftali.
+
+# Map055
+@05d205b2
+\C[6]So sollte sich erfüllen, was durch den Propheten Jesaja gesagt worden ist: „Das Land Sebulon und das Land Naftali, die Straße am Meer, das Gebiet jenseits des Jordan, das Galiläa der Heiden: || \C[6]Das Volk, das im Dunkel saß, hat ein großes Licht gesehen; denen, die im Schattenreich des Todes wohnten, ist ein Licht erschienen.“
+
+# Map055
+@95392323
+\C[6]Von da an begann Jesus zu verkünden: „Kehrt um! Denn das Himmelreich ist nahe.“
+
+# Map055
+@b7b3c806
+\C[18]Jesus ging in die Synagoge von Kafarnaum.
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@2219dfe1
+\C[6]Dann gingen Jesus und seine Begleiter nach Kafarnaum. Gleich am Sabbat ging Jesus in die Synagoge und lehrte. \C[18](Von der Bima aus.)
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@aee07f00
+Heute möchte ich euch den Sinn der Schrift erklären.
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@ede1a9f6
+\C[6]Die Leute waren voller Staunen über seine Lehre; denn er lehrte sie wie einer, der Vollmacht hat, und nicht wie die Schriftgelehrten.
+
+# Map057 (Synagogue (Sinagoga))
+@8ffb15ee
+\C[6]Plötzlich schrie in der Synagoge ein Mann auf, der von einem unreinen Geist besessen war:
+
+# Map057 (Synagogue (Sinagoga)) — Possessed
+@d11e6e3b
+Was haben wir mit dir zu tun, Jesus von Nazaret? Bist du gekommen, um uns zu vernichten? Ich weiß, wer du bist: der Heilige Gottes!
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@84dd4e06
+Schweig und verlass ihn!
+
+# Map057 (Synagogue (Sinagoga)) — Evil
+@7509a217
+Fang mich doch, wenn du kannst!
+
+# Map057 (Synagogue (Sinagoga))
+@32f563b3
+Ist er vielleicht der Sohn Davids?
+
+# Map057 (Synagogue (Sinagoga)) — Pharisee
+@89a0cd76
+Nur durch Beelzebul, den Anführer der Dämonen, treibt dieser Mann die Dämonen aus.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@dc8e8417
+Jedes Reich, das in sich gespalten ist, wird verwüstet, und keine Stadt und keine Familie, die in sich gespalten ist, wird Bestand haben. || Wenn also der Satan den Satan austreibt, dann ist er mit sich selbst uneins. Wie kann sein Reich da Bestand haben? || Und wenn ich die Dämonen durch Beelzebul austreibe, durch wen treiben dann eure Anhänger sie aus? Sie selbst werden darum eure Richter sein. || Wenn ich aber die Dämonen durch den Geist Gottes austreibe, dann ist das Reich Gottes schon zu euch gekommen.
+
+# Map057 (Synagogue (Sinagoga)) — Teacher of the Law
+@bf2608af
+Freilich, niemand kann in das Haus eines starken Mannes eindringen und ihm seinen Besitz rauben, wenn er den Starken nicht vorher fesselt. Erst dann kann er sein Haus plündern.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@ed0bbe97
+Wer nicht für mich ist, der ist gegen mich; und wer nicht mit mir sammelt, der zerstreut.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@50e01c9d
+Darum sage ich euch: Jede Sünde und Lästerung wird den Menschen vergeben werden, aber die Lästerung gegen den Geist wird nicht vergeben werden. || Wer ein Wort gegen den Menschensohn sagt, dem wird vergeben werden; wer aber gegen den Heiligen Geist redet, dem wird nicht vergeben, weder in dieser noch in der kommenden Welt.
+
+# Map057 (Synagogue (Sinagoga)) — Teacher of the Law
+@6a753f43
+So selbstsicher... Komm mit, wir zeigen dir etwas.
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@7f3fa45f
+\C[6]Wieder lehrte Jesus am Ufer des Sees.
+
+# Map057 (Synagogue (Sinagoga))
+@ace46825
+\C[6]Es versammelte sich eine so große Menschenmenge um ihn, dass er in ein Boot stieg und sich darin setzte, während alle Leute am Ufer standen. || \C[6]Und er lehrte sie vieles in Gleichnissen.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@bf0f5ed9
+Was ist am Sabbat erlaubt: Gutes zu tun oder Böses, ein Leben zu retten oder es zu vernichten?
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@2a692a90
+\C[6]Sie aber schwiegen. Da sah er sie der Reihe nach an, voll Zorn und Trauer über ihr verstocktes Herz. || \C[6]Dann sagte er zu dem Mann:
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@51196045
+Streck deine Hand aus!
+
+# Map057 (Synagogue (Sinagoga))
+@89c08d7a
+\C[6]Er streckte sie aus, und seine Hand war wieder gesund.
+
+# Map057 (Synagogue (Sinagoga))
+@632c093a
+Danke, Jesus!
+
+# Map057 (Synagogue (Sinagoga))
+@f9b3a6b1
+\C[6]Da gingen die Pharisäer hinaus und berieten mit den Anhängern des Herodes, wie sie Jesus umbringen könnten.
+
+# Map057 (Synagogue (Sinagoga))
+@b7fd8ae7
+\C[6]Als Jesus das erfuhr, ging er von dort weg. Viele Menschen folgten ihm, und er heilte sie alle. Aber er verbot ihnen, in der Öffentlichkeit von ihm zu reden.
+
+# Map057 (Synagogue (Sinagoga))
+@1c25e1f4
+\C[6]Dann brachte man einen Besessenen zu Jesus, der blind und stumm war. Jesus heilte ihn, sodass er reden und sehen konnte.
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@dba5b4b7
+\C[6]Dort war ein Mann mit einer verdorrten Hand. || \C[6]Sie gaben acht, ob Jesus ihn am Sabbat heilen würde, um ihn anklagen zu können.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@022a5acd
+Steh auf und stell dich in die Mitte.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@8d27acfa
+Du, erhalte dein Augenlicht und deine Sprache zurück.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@12fb7d38
+Geht es dir gut?
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@a44122e9
+\C[6]Geh und sprich vom Lesepult aus.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@b929fc05
+Ich bin das lebendige Brot, das vom Himmel herabgekommen ist. Wer von diesem Brot isst, wird in Ewigkeit leben. || Und das Brot, das ich geben werde, ist mein Fleisch, für das Leben der Welt.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@ca283858
+Alle, die der Vater mir gibt, werden zu mir kommen, und wer zu mir kommt, den werde ich nicht abweisen. || Denn ich bin vom Himmel herabgekommen, nicht um meinen Willen zu tun, sondern den Willen dessen, der mich gesandt hat.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@d21036e3
+Und das ist der Wille dessen, der mich gesandt hat: dass ich keinen von denen verliere, die er mir gegeben hat, sondern dass ich sie auferwecke am Letzten Tag.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@bf4b020f
+Denn es ist der Wille meines Vaters, dass alle, die den Sohn sehen und an ihn glauben, das ewige Leben haben; und ich werde sie auferwecken am Letzten Tag.
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@7c8f576c
+\C[6]Da murrten die Juden über Jesus.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@2180e6f0
+Ich preise dich, Vater, Herr des Himmels und der Erde, weil du das vor den Weisen und Klugen verborgen und es den Kleinen offenbart hast.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@58a5c5b6
+Ja, Vater, so hat es dir gefallen. Mir ist von meinem Vater alles übergeben worden. || Niemand kennt den Sohn, nur der Vater, und niemand kennt den Vater, nur der Sohn und der, dem es der Sohn offenbaren will.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@a169d90c
+Kommt alle zu mir, die ihr müde seid und schwere Lasten zu tragen habt, ich will euch Ruhe verschaffen. || Nehmt mein Joch auf euch und lernt von mir; denn ich bin gütig und von Herzen demütig, und ihr werdet Ruhe finden für eure Seele. || Denn mein Joch drückt nicht, und meine Last ist leicht.
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@16e3960e
+\C[6]Die Zweiundsiebzig kehrten voller Freude zurück.
+
+# Map057 (Synagogue (Sinagoga))
+@8be70a26
+Herr, sogar die Dämonen gehorchen uns in deinem Namen.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@498f240e
+Ich sah den Satan wie einen Blitz vom Himmel fallen. || Seht, ich habe euch Vollmacht gegeben, auf Schlangen und Skorpione zu treten und über die ganze Macht des Feindes. Nichts wird euch schaden können. || Doch freut euch nicht darüber, dass euch die Geister gehorchen, sondern freut euch darüber, dass eure Namen im Himmel verzeichnet sind.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@ed1342a1
+Ja, Vater, so hat es dir gefallen.
+
+# Map057 (Synagogue (Sinagoga)) — Priest
+@452c8294
+Meister, was muss ich tun, um das ewige Leben zu erben?
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@e5551eed
+Was steht im Gesetz geschrieben? Was liest du dort?
+
+# Map057 (Synagogue (Sinagoga))
+@8556fb12
+‚Du sollst den Herrn, deinen Gott, lieben mit deinem ganzen Herzen und deiner ganzen Seele, mit deiner ganzen Kraft und deinem ganzen Denken‘, und: ‚Deinen Nächsten wie dich selbst.‘
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@22a44356
+Du hast richtig geantwortet. Handle danach, und du wirst leben.
+
+# Map057 (Synagogue (Sinagoga))
+@d12bb434
+Und wer ist mein Nächster?
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@6d8d6427
+\C[6]Jesus antwortete:
+
+# Map057 (Synagogue (Sinagoga))
+@c6fbec74
+Was ist das? Eine neue Lehre mit Vollmacht! Sogar den unreinen Geistern befiehlt er, und sie gehorchen ihm!
+
+# Map057 (Synagogue (Sinagoga))
+@90d16f13
+\C[6]Und die Kunde von Jesus verbreitete sich rasch in der ganzen Gegend von Galiläa.
+
+# Map057 (Synagogue (Sinagoga))
+@10e532bf
+\C[6]Sobald Jesus und seine Begleiter die Synagoge verlassen hatten, gingen sie mit Jakobus und Johannes in das Haus des Simon und Andreas. \C[18](In Kafarnaum.)
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@ccb9c21b
+\C[6]Jetzt \C[18]geh nach Betanien, in den Ort, wo die Freunde Jesu wohnen: Maria, Marta und Lazarus. Such sie und sprich mit Marta. \C[6]Okay?
+
+# Map058 — \C[6]Teacher
+@35f2bda2
+\C[6]Da kam ein Aussätziger zu Jesus, fiel vor ihm auf die Knie und bat ihn:
+
+# Map058 — Leper
+@36864c68
+Wenn du willst, kannst du mich rein machen.
+
+# Map058
+@fa6b4d79
+\C[6]Jesus hatte Mitleid mit ihm, streckte die Hand aus und berührte ihn.
+
+# Map058 — Jesus
+@678f7e1e
+Ich will – werde rein!
+
+# Map058 — Leper
+@93bae66a
+Du hast mich geheilt!
+
+# Map058
+@8bd7c971
+\C[6]Sofort verschwand der Aussatz, und der Mann war rein. Jesus schickte ihn gleich weg und schärfte ihm ein:
+
+# Map058 — Jesus
+@8c59df7a
+Sieh zu, dass du niemandem etwas davon sagst. Geh aber, zeig dich dem Priester und bring für deine Reinigung das Opfer dar, das Mose angeordnet hat. Das soll für sie ein Beweis sein.
+
+# Map058
+@3afbc265
+\C[6]Der Mann aber ging weg und erzählte überall, was geschehen war, und machte die Sache bekannt. || \C[6]Darum konnte Jesus sich in keiner Stadt mehr öffentlich zeigen, sondern blieb draußen an einsamen Orten. Doch die Leute kamen von überallher zu ihm.
+
+# Map058
+@991ff75e
+\C[18]Geh zurück nach Kafarnaum, zum Haus der Schwiegermutter des Simon.
+
+# Map058 — \C[6]Teacher
+@e47a3f90
+\C[6]Vorsicht vor dem Aussatz! Er verbreitet sich über die Luft. Du kannst eine Maske kaufen. Das ist das COVID von vor 2000 Jahren. Okay?
+
+# Map058 — \C[6]Teacher
+@ad4aeb28
+\C[6]Berühre die Aussätzigen nicht. Vor ihnen kannst du dich nicht schützen, nicht einmal mit einer Maske!
+
+# Map059 — \C[6]Teacher
+@48b1a109
+\C[6]Als Jesus später im Haus des Matthäus beim Essen war, kamen viele Zöllner und Sünder und aßen mit ihm und seinen Jüngern.
+
+# Map059
+@7963038d
+Wie kann euer Meister zusammen mit Zöllnern und Sündern essen?
+
+# Map059 — Jesus
+@ab6453dc
+Nicht die Gesunden brauchen den Arzt, sondern die Kranken. || Geht aber und lernt, was es heißt: ‚Barmherzigkeit will ich, nicht Opfer.‘
+
+# Map059 — \C[6]Teacher
+@c32ce626
+\C[6]Wieder ging Jesus in die Synagoge.
+
+# Map060 — Jesus
+@e60efd86
+Hört zu! Ich erzähle euch einige Gleichnisse.
+
+# Map060 — Jesus
+@3a08004f
+Ich bin müde.
+
+# Map060 — Jesus
+@4b651451
+Zzz...
+
+# Map060 — \C[6]Teacher
+@453347a3
+\C[6]Plötzlich erhob sich ein heftiger Wirbelsturm, und die Wellen schlugen in das Boot, sodass es sich mit Wasser zu füllen begann.
+
+# Map060
+@94e52eb1
+\C[6]Jesus aber lag hinten im Boot auf einem Kissen und schlief.
+
+# Map060 — Peter
+@fbed07d4
+Meister, kümmert es dich nicht, dass wir zugrunde gehen?
+
+# Map060 — Jesus
+@5edf871a
+Schweig, sei still!
+
+# Map060 — Jesus
+@b0f12523
+Warum habt ihr solche Angst? Habt ihr noch keinen Glauben?
+
+# Map060 — Andrew
+@e8b7dda0
+Wer ist denn dieser, dass ihm sogar der Wind und der See gehorchen?
+
+# Map060
+@e0c21c15
+\C[6]Sie kamen an das andere Ufer des Sees, in das Gebiet von Gerasa.
+
+# Map060 — \C[6]Teacher
+@73584589
+\C[6]Er erzählte ihnen noch ein weiteres Gleichnis:
+
+# Map060 — Jesus
+@ca613da9
+Mit dem Himmelreich ist es wie mit dem Sauerteig, den eine Frau unter drei Maß Mehl mischte, bis das Ganze durchsäuert war.
+
+# Map060
+@40289929
+\C[6]Das alles sagte Jesus der Menge in Gleichnissen; ohne Gleichnisse sagte er ihnen nichts. So sollte sich erfüllen, was durch den Propheten gesagt worden ist:
+
+# Map060
+@f330caed
+\C[6]„Ich öffne meinen Mund in Gleichnissen; ich verkünde, was seit der Erschaffung der Welt verborgen war.“
+
+# Map060
+@5b8682a3
+\C[6]Jesus schickte die Menge weg und \C[18]ging zum Haus der Schwiegermutter des Simon (in Kafarnaum).
+
+# Map060 — \C[6]Teacher
+@0419f738
+\C[6]Dann fragte Jesus:
+
+# Map060 — Jesus
+@b5b7f219
+Womit sollen wir das Reich Gottes vergleichen? Mit welchem Gleichnis sollen wir es beschreiben? Es gleicht einem Senfkorn, das kleiner ist als alle anderen Samen, die man in die Erde sät.

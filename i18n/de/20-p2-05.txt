@@ -1,0 +1,359 @@
+@b45f12cc
+Ich glaube; hilf meinem Unglauben!
+
+@a57cbdc5
+\C[6]Als Jesus sah, dass die Leute zusammenliefen, drohte er dem unreinen Geist.
+
+@b8f86e1a
+Du tauber und stummer Geist, ich befehle dir: Fahr aus ihm aus und kehr nie wieder in ihn zurück!
+
+@a1e48d11
+\C[6]Da schrie der Geist auf, schüttelte den Jungen heftig und fuhr aus. Der Junge lag da wie tot, sodass viele sagten: „Er ist gestorben.“
+
+@f8c97f0b
+\C[6]Jesus aber nahm ihn an der Hand und richtete ihn auf, und er stand auf.
+
+@70434352
+\C[6]Oh nein! Der Geist, den du ausgetrieben hast, kommt auf dich zu!
+
+@1fffb6db
+\C[6]Gut gemacht! Jetzt kannst du den Berg verlassen.
+
+@dbf3b34e
+\C[6]Danach zog Jesus in Galiläa umher. Er wollte nicht in Judäa umherziehen, weil die Juden dort ihn töten wollten.
+
+@b268e325
+\C[6]Das jüdische Laubhüttenfest war nahe. Da sagten seine Brüder zu Jesus:
+
+@c3da5e59
+Hier darfst du nur mit Erlaubnis durch. Frag am Empfang des Krankenhauses.
+
+@9d8dd35f
+\C[6]Brauchst du einen Arzt?
+
+@ec5e34c4
+Guten Morgen. Wie kann ich dir helfen?
+
+@072f756c
+Ja. Aber pass auf, dass du keinen Lärm machst.
+
+@690ca371
+Ich glaube schon. Und du? Glaubst du, dass es wahr ist?
+
+@2b3d2fe6
+Bitte red keinen Unsinn.
+
+@5ed6bd54
+\C[6]Wird mein Vater wieder gesund?
+
+@303f951e
+\C[6]Betest du für mich? Ich möchte in den Himmel kommen.
+
+@bf0a79d7
+\C[6]Hier komme ich nicht lebend raus ...
+
+@eade64ea
+\C[6]In diesem Krankenhaus gibt es ein Kasino, was ziemlich seltsam ist. Dort steht ein Tresor, und Adam kennt die Kombination. Sein Vater ist Polizist.
+
+@0ed3ab8f
+\C[6]Ja, mein Papa ist der Beste. Hoffentlich wird er nicht sauer ...
+
+@47940d2a
+\C[6]Los, gehen wir ins Kasino!
+
+@a8242ece
+In dieses Gebäude darfst du nicht. Es ist für die Kleinen.
+
+@053e6c85
+\C[6]Pst! Mach keinen Lärm. Ich will nicht in den Unterricht. Lass nicht zu, dass sie mich sehen!
+
+@b6455f66
+\C[6]Niemand spielt mir den Ball zu ...
+
+@8f6f90b0
+\C[6]Wir gewinnen dieses Spiel!
+
+@facce2bb
+\C[6]Unsere Klasse ist so schlecht ... zum Glück für euch bin ich im Team.
+
+@ec28265f
+\C[6]Wir sind die beste Klasse.
+
+@8e2ce62f
+\C[6]Tooooooor!!!
+
+@589a267c
+\C[6]Wir sind die beste Klasse. Ihr seid so schlecht ...
+
+@df0645b7
+\C[6](Wie seltsam ... Ich habe gewonnen, aber ich fühle mich nicht besser. Liegt das an der Geschichte von Jesus und der Samariterin? Ist es besser, keine Feinde zu haben?)
+
+@75433e90
+\C[6]Alle in die Klasse!
+
+@bbd0906b
+\C[6]Was machst du hier? Du solltest im Unterricht sein.
+
+@80342574
+\C[11]\N[23],\C[6] wir spielen Klasse A gegen Klasse B. Es ist der letzte Spielzug und wir brauchen dich! Schieß den Ball ins linke Tor, dann gewinnen wir.
+
+@3514b3be
+\C[6]Hast du dich verlaufen?
+
+@2ca8b9ad
+Offensichtlich ... nicht.
+
+@0d7e68f7
+Auf dem Planeten Erde.
+
+@6fb3222e
+\C[6]Willst du mit mir spielen?
+
+@4ca4fffe
+\C[6]Heute ist mein Glückstag.
+
+@0488fc28
+\C[6]Ich hatte so einen Hunger!
+
+@47bdc2c5
+\C[6]Hallo, können wir Ihnen irgendwie helfen?
+
+@89769b52
+\C[6]Mir geht es nicht sehr gut ... aber danke, dass ihr mich besucht.
+
+@a77e3a3c
+\C[6]Nein. Aber schon wenn ich diese Worte höre, geht es mir besser. Danke.
+
+@92bcc8b2
+\C[6]Meinem Sohn wird es gut gehen, du wirst sehen! Ich vertraue auf Gott, der mir Kraft gibt.
+
+@2d255552
+\C[6]Was machst du hier? Dieser Bereich ist für Patienten. Geh bitte.
+
+@93e1c978
+\C[6]Hallo, wie geht es Ihnen?
+
+@7c740556
+\C[6]Mir ging es schon besser. Aber danke der Nachfrage. Das ist sehr lieb von dir!
+
+@ef1de734
+Du hast viel Geld gefunden!
+
+@0d0b1149
+\C[6]War das nicht Anne?
+
+@d8b3bb76
+\C[6]Leute, bis morgen. Ich muss noch etwas erledigen.
+
+@6746f1df
+\C[6]Kein Wunder, dass du keine Freunde hast. Du benimmst dich echt komisch ...
+
+@0218568c
+\C[6]Bis morgen.
+
+@c33e48d9
+\C[6]Was macht Anne hier?
+
+@21b82552
+\C[6]Hallo, Anne! Was machst du hier?
+
+@bc22ccb1
+\C[6]Hast du mich erschreckt! Hallo, \N[23]. Ich besuche die Kranken, so wie Jesus. Er hat sich immer um die Nöte der Menschen gekümmert, besonders um die Kranken. Und du?
+
+@8b69b308
+\C[6](Ich bin hergekommen, um zu stehlen ... und glücklich bin ich nicht. Aber Anne wirkt so glücklich ...)
+
+@a5298766
+\C[6]Ich bin hier, weil ich mich verlaufen habe. Darf ich dir helfen, die Kranken zu besuchen?
+
+@1ef89c16
+\C[6]Klar!
+
+@9f2ef7c2
+\C[6]\N[23], es war schön mit dir. Menschen zu helfen ist der Weg. Ich muss jetzt gehen. Bis morgen.
+
+@b9ca2553
+\C[6]Was für ein seltsames Gefühl ... Ich bin so glücklich. Woran das wohl liegt?
+
+@547cf3a7
+\C[6]Es ist schon so spät! \C[18]Ich muss nach Hause und schlafen. \C[6]Morgen ist Schule.
+
+@dab86c68
+\C[6]Ich glaube nicht, dass jemand aus deiner Familie in diesem Krankenhaus liegt ...
+
+@028aa7f7
+\C[6]Stör die Leute nicht. Geh zur Schule.
+
+@219e3806
+Ich schreibe gerade einen Bericht. Stör mich nicht.
+
+@77c881b4
+\C[6]Wir werden alle sterben ...
+
+@6346737a
+\C[6]Mein Ellbogen tut sehr weh ...
+
+@e123322d
+\C[6]Raus hier! Das ist ein privater Bereich.
+
+@b89ce524
+\C[6]Ich komme zu spät! Was sie diesem armen Hund angetan haben, ist schrecklich!
+
+@5b28d64a
+\C[6]Sie haben alles kaputt gemacht ...
+
+@40ba35eb
+\C[6]Hallo. Willst du dich setzen? Meine Frau ist noch nicht da.
+
+@560522bd
+Vorsicht! Du könntest dich verbrennen ...
+
+@1c44e277
+Was machst du in meinem Haus?!
+
+@ecd957b1
+Du hast Katzenfutter bekommen!
+
+@06c7bb83
+\C[6]Hallo, Kätzchen ... hast du Hunger? Friss das.
+
+@f8a51fbc
+Wegen dieser Katze kann ich mich nicht auf meine Predigt konzentrieren. Wenn du sie beruhigst, bekommst du eine Belohnung, \C[11]\N[23]\C[0]. Ich glaube, sie hat Hunger.
+
+@6d5016ef
+\C[6]Vielen Dank, \N[23]! Deine Belohnung ist ein Applaus von unserer Gemeinde!
+
+@ebbb9570
+\C[6]Diese Fußspuren ... sie sehen aus wie die im unheimlichen Haus. Ob die verdächtige Person, die ich in dem Haus gesehen habe, hier in der Nähe ist ...?
+
+@e840736a
+\C[6]Ich glaube, sie verfolgen mich nicht mehr ... Jesus nachzufolgen ist echt schwer.
+
+@0cc5fc75
+\C[6]Schon wieder Anne? Ich frage sie, was sie hier macht.
+
+@9c800140
+\C[6]Hallo, \N[23]! Wie schön, dich in der Kirche zu sehen. Bist du zum Beten gekommen?
+
+@cd9a14d6
+\C[6]Ich gehe jetzt zur Jugendgruppe der Gemeinde. Wenn du mitkommen willst, wir sind im Raum oben.
+
+@9c7b5e64
+\C[6]Zu einer christlichen Jugendgruppe gehen?
+
+@6be0c12f
+\I[189]Du hast ein Death Note bekommen!
+
+@a2991cfc
+\C[6]Es ist ein Death Note! Darin steht der Name von dem, der das unheimliche Haus verwüstet hat. Es ist ein Beweis für das Verbrechen.
+
+@64b8fc5c
+\C[6]Hallo, \C[11]\N[23]\C[6], das ist nicht dein Klassenzimmer.
+
+@891ecdae
+\C[6]Ich lese so gern. Und du?
+
+@7e40dbcd
+\C[6]Wir könnten uns mal zum Lesen treffen.
+
+@c594e149
+\C[6]Warum werde immer ich bestraft?
+
+@19e5a35d
+\C[6]Hallo, \N[23]. Was machst du hier?
+
+@962388ae
+Da ist nichts drin ...
+
+@930d53ae
+Was machst du in meinem Haus? Willst du mich ausrauben?
+
+@36f30b02
+Meine Güte ...
+
+@1cad7a31
+Bitte stör uns nicht. Meine Frau schläft.
+
+@a94b910a
+„Auf Befehl von König Herodes werden die Besitzer dieses Hauses zum Tod verurteilt, weil sie wiederholt ihre Steuern nicht bezahlt haben. Alle sollen es wissen. König Herodes“
+
+@b570bb15
+Was machst du in meinem Haus? Soll ich die Wache des Herodes rufen, damit sie dich töten?
+
+@2d1368c6
+Pst, sprich nicht mit mir. Mein Mann erlaubt mir nicht, mit Fremden zu reden ... Ich fühle mich wie seine Dienerin. Ob Männer und Frauen jemals gleichberechtigt sein werden?
+
+@8bbfaac5
+Es ist abgeschlossen.
+
+@f372f105
+Die Decke bröckelt. Lauf!
+
+@c7568a54
+\C[6]Alle, die das sahen, murrten und sagten: „Er ist bei einem Sünder eingekehrt!“ Zachäus aber stand auf und sagte zum Herrn:
+
+@cbd245f1
+Sieh, Herr, die Hälfte meines Besitzes gebe ich den Armen, und wenn ich jemanden betrogen habe, gebe ich es vierfach zurück.
+
+@78918380
+Heute ist diesem Haus Heil geschenkt worden, denn auch dieser Mann ist ein Sohn Abrahams. Denn der Menschensohn ist gekommen, um zu suchen und zu retten, was verloren ist.
+
+@3535abb8
+\C[6]Weil die Leute ihm zuhörten, erzählte Jesus ihnen noch ein Gleichnis, || \C[6]denn er war nahe bei Jerusalem, und sie meinten, das Reich Gottes werde sofort erscheinen.
+
+@1a3e8fe5
+\C[6]Er sagte also:
+
+@d450974f
+Ein Dieb ist entkommen!
+
+@38fa120e
+\I[314] Du findest 17 Denare!
+
+@2eb413d5
+Tut mir leid, wir haben nichts mehr. Die Leute trinken zu viel, findest du nicht?
+
+@772d8484
+Das ist das Gewinnerlicht! Herzlichen Glückwunsch, du hast die Prüfung bestanden.
+
+@104e32f6
+Es gibt 15 Leuchtfeuer. Du hast eine Minute, um das Gewinnerlicht zu finden.
+
+@5b186b7c
+\C[6]Jesus ging zum Ölberg.
+
+@9508d419
+Danke, Vater ...
+
+@038b2cab
+Setzt euch hier hin, während ich dorthin gehe und bete.
+
+@eb1714f5
+Meine Seele ist zu Tode betrübt. Bleibt hier und wacht mit mir.
+
+@6dc2c8d9
+Konntet ihr nicht einmal eine Stunde mit mir wachen? Wacht und betet, damit ihr nicht in Versuchung geratet. || Der Geist ist willig, aber das Fleisch ist schwach. Schlaft ihr immer noch und ruht euch aus? || Seht, die Stunde ist nahe, und der Menschensohn wird in die Hände der Sünder ausgeliefert. Steht auf, wir wollen gehen! Seht, der mich verrät, ist da!
+
+@84d8ee14
+\C[6]Während Jesus noch redete, kam Judas, einer der Zwölf, mit einer großen Schar, die mit Schwertern und Knüppeln bewaffnet war; || \C[6]die Hohepriester und die Ältesten des Volkes hatten sie geschickt. Der Verräter hatte mit ihnen ein Zeichen ausgemacht:
+
+@a25c1be7
+Der, den ich küsse, der ist es; den nehmt fest.
+
+@0a845dec
+Sei gegrüßt, Rabbi!
+
+@40298b94
+Freund, tu, wozu du gekommen bist.
+
+@20b0bb80
+\C[6]Da traten die Männer heran, packten Jesus und nahmen ihn fest. || \C[6]Daraufhin zog einer von den Begleitern Jesu sein Schwert, schlug auf den Diener des Hohepriesters ein und hieb ihm ein Ohr ab.
+
+@acb645c8
+Weißt du nicht, dass ich meinen Vater bitten kann und er mir sofort mehr als zwölf Legionen Engel schicken würde?
+
+@d3b47076
+Wie sollten dann aber die Schriften erfüllt werden, die sagen, dass es so geschehen muss?
+
+@8a876467
+Seid ihr wie gegen einen Räuber mit Schwertern und Knüppeln ausgezogen, um mich festzunehmen? Täglich saß ich im Tempel und lehrte, und ihr habt mich nicht festgenommen. || Doch das alles ist geschehen, damit die Schriften der Propheten erfüllt werden.

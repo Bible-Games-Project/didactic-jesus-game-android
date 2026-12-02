@@ -1,0 +1,479 @@
+# Map036 — Elizabeth
+@4cc18433
+Nein! Er soll Johannes heißen.
+
+# Map036
+@da67ae51
+Aber in deiner Verwandtschaft heißt doch niemand so! Zacharias, was meinst du?
+
+# Map036
+@8a8af04c
+Ach ja, du kannst ja nicht reden... Schreib es auf.
+
+# Map036 — Elizabeth
+@c91ea164
+Er hat geschrieben: „Sein Name ist Johannes.“
+
+# Map036
+@ccdfbdaa
+\C[6]Sofort öffnete sich der Mund des Zacharias, seine Zunge löste sich, und er begann zu reden und Gott zu loben.
+
+# Map036 — Zechariah
+@099d359a
+Ich kann sprechen!
+
+# Map036
+@2c57ab62
+\C[6]Da wurde Zacharias, der Vater des Johannes, vom Heiligen Geist erfüllt und begann prophetisch zu reden:
+
+# Map036
+@00687258
+Gepriesen sei der Herr, der Gott Israels, denn er hat sein Volk besucht und ihm Erlösung geschaffen. || Er hat uns einen starken Retter erweckt im Haus seines Knechtes David, wie er es durch den Mund seiner heiligen Propheten von alters her verheißen hat: || Rettung vor unseren Feinden und aus der Hand aller, die uns hassen; er hat unseren Vätern Erbarmen erwiesen und an seinen heiligen Bund gedacht, || an den Eid, den er unserem Vater Abraham geschworen hat: uns aus der Hand der Feinde zu befreien, damit wir ihm ohne Furcht dienen || in Heiligkeit und Gerechtigkeit vor seinem Angesicht all unsere Tage. Und du, Kind, wirst Prophet des Höchsten heißen; || denn du wirst dem Herrn vorangehen und ihm den Weg bereiten. Du wirst sein Volk mit der Erkenntnis des Heils beschenken durch die Vergebung seiner Sünden, || dank der herzlichen Barmherzigkeit unseres Gottes, durch die uns das aufstrahlende Licht aus der Höhe besuchen wird, || um denen zu leuchten, die in Finsternis und im Schatten des Todes sitzen, und unsere Schritte auf den Weg des Friedens zu lenken.
+
+# Map036 — \C[6]Teacher
+@e1eefc1c
+\C[6]Maria blieb etwa drei Monate bei Elisabet und kehrte dann nach Hause, nach Nazaret, zurück.
+
+# Map037 — \C[6]Teacher
+@f1024474
+\C[6]Während er noch darüber nachdachte, erschien ihm ein Engel des Herrn im Traum und sagte:
+
+# Map037 — Angel Gabriel
+@04d92544
+Josef, Sohn Davids, fürchte dich nicht, Maria als deine Frau zu dir zu nehmen; denn das Kind, das sie erwartet, ist vom Heiligen Geist.
+
+# Map037
+@642e647a
+Sie wird einen Sohn gebären, und du sollst ihm den Namen Jesus geben; denn er wird sein Volk von seinen Sünden retten.
+
+# Map037
+@d6ac5e94
+\C[6]Dies alles ist geschehen, damit sich erfüllte, was der Herr durch den Propheten gesagt hat: || \C[6]„Siehe, die Jungfrau wird schwanger werden und einen Sohn gebären, und man wird ihm den Namen Immanuel geben“
+
+# Map037
+@6b74daad
+\C[6](das heißt übersetzt: „Gott mit uns“).
+
+# Map037
+@34c30156
+\C[6]Als Josef erwachte, tat er, was der Engel des Herrn ihm befohlen hatte, und nahm Maria als seine Frau zu sich. Er erkannte sie aber nicht, bis sie einen Sohn geboren hatte. || \C[6]Und er gab ihm den Namen Jesus.
+
+# Map037 — \C[6]Teacher
+@40f3bd92
+\C[6]In jenen Tagen erließ Kaiser Augustus den Befehl, im ganzen Reich eine Volkszählung durchzuführen. || \C[6]Dies war die erste Volkszählung, als Quirinius Statthalter von Syrien war.
+
+# Map037
+@ff07cd9d
+\C[6]Und alle gingen, um sich eintragen zu lassen, jeder in seine eigene Stadt. || \C[6]So zog auch Josef von Nazaret in Galiläa hinauf nach Judäa, in die Stadt Davids, die Betlehem heißt, denn er war aus dem Haus und Geschlecht Davids. || \C[6]Er wollte sich dort mit Maria eintragen lassen, seiner Verlobten, die ein Kind erwartete.
+
+# Map037 — Joseph
+@2158a4a4
+\C[6]Ich muss Maria bei ihr zu Hause abholen. Dann gehen wir nach Betlehem. Verstanden, \C[11]\N[23]\C[6]?
+
+# Map038 (Bethlehem (Belén)) — Joseph
+@d240e5a1
+Entschuldigen Sie, mein Herr. Wären Sie so freundlich, uns einen Schlafplatz zu geben?
+
+# Map038 (Bethlehem (Belén))
+@965e2a19
+Mein Haus ist voll. Ich kann euch nur den Stall oben anbieten.
+
+# Map038 (Bethlehem (Belén)) — Mary
+@f2ec2337
+Danke, mein Herr.
+
+# Map038 (Bethlehem (Belén)) — \C[6]Teacher
+@bc04968f
+\C[18]Such einen Platz für die Nacht.
+
+# Map038 (Bethlehem (Belén)) — \C[6]Teacher
+@241aa946
+\C[6]Als sie dort in Betlehem waren, kam für Maria die Zeit der Geburt.
+
+# Map038 (Bethlehem (Belén))
+@2dd05b5d
+\C[6]Und sie gebar ihren erstgeborenen Sohn. Sie wickelte ihn in Windeln und legte ihn in eine Krippe, weil in der Herberge kein Platz für sie war.
+
+# Map038 (Bethlehem (Belén))
+@5d12da88
+\C[6]Da trat ein Engel des Herrn zu ihnen, und die Herrlichkeit des Herrn umstrahlte sie, und sie fürchteten sich sehr. Der Engel aber sagte zu ihnen:
+
+# Map038 (Bethlehem (Belén)) — Angel
+@1d41d52e
+Fürchtet euch nicht! Denn seht, ich bringe euch eine gute Nachricht, eine große Freude, die dem ganzen Volk zuteilwerden soll: || Heute ist euch in der Stadt Davids der Retter geboren. Er ist Christus, der Herr! || Und das soll euch als Zeichen dienen: Ihr werdet ein Kind finden, das in Windeln gewickelt in einer Krippe liegt.
+
+# Map038 (Bethlehem (Belén)) — Angels
+@d42fa5a1
+Ehre sei Gott in der Höhe und Friede auf Erden den Menschen, an denen er Gefallen hat!
+
+# Map038 (Bethlehem (Belén))
+@9aacc30e
+Kommt, wir gehen nach Betlehem und sehen uns an, was dort geschehen ist und was der Herr uns verkündet hat.
+
+# Map038 (Bethlehem (Belén))
+@d3d84ce5
+\C[6]Sie eilten hin und fanden Maria und Josef und das Kind, das in der Krippe lag. || \C[6]Als sie es gesehen hatten, erzählten sie, was ihnen über dieses Kind gesagt worden war. || \C[6]Und alle, die es hörten, staunten über das, was die Hirten ihnen erzählten. Maria aber bewahrte all diese Worte und dachte in ihrem Herzen darüber nach.
+
+# Map038 (Bethlehem (Belén))
+@178bd208
+\C[6]Die Hirten kehrten zurück, rühmten Gott und lobten ihn für alles, was sie gehört und gesehen hatten, so wie es ihnen gesagt worden war.
+
+# Map038 (Bethlehem (Belén))
+@2103076a
+\C[6]Damals kamen Sterndeuter aus dem Osten nach Jerusalem.
+
+# Map038 (Bethlehem (Belén)) — Roman Soldier
+@0526f27d
+Jeder Mann muss seine Familie in seinem Geburtsort eintragen lassen. || Willst du dich eintragen lassen?
+
+# Map038 (Bethlehem (Belén)) — \C[6]Teacher
+@2c4e2719
+\C[6]Sie gingen in das Haus, sahen das Kind mit Maria, seiner Mutter, fielen nieder und beteten es an.
+
+# Map038 (Bethlehem (Belén))
+@4ab7d676
+\C[6]Dann öffneten sie ihre Schätze und brachten ihm Gold, Weihrauch und Myrrhe als Gaben dar.
+
+# Map038 (Bethlehem (Belén))
+@c030ca84
+\C[6]Als acht Tage vorüber waren und das Kind beschnitten werden sollte, gab man ihm den Namen Jesus, den der Engel genannt hatte, noch bevor es empfangen wurde. || \C[6]Als die Tage der Reinigung nach dem Gesetz des Mose vorüber waren, brachten ihn seine Eltern nach Jerusalem, um ihn dem Herrn darzustellen. || \C[6]Wie im Gesetz des Herrn geschrieben steht: „Jede männliche Erstgeburt soll dem Herrn geweiht sein.“ || \C[6]Sie wollten das Opfer darbringen, das im Gesetz des Herrn vorgeschrieben ist: „Ein Paar Turteltauben oder zwei junge Tauben.“
+
+# Map039 — Mary
+@b1907cf7
+Sie haben keinen Wein mehr.
+
+# Map039 — Jesus
+@617da76d
+Frau, was willst du von mir? Meine Stunde ist noch nicht gekommen.
+
+# Map039
+@37fd963a
+Was er euch sagt, das tut.
+
+# Map039 — \C[6]Teacher
+@481934b8
+\C[6]Dort standen sechs steinerne Wasserkrüge, wie es die Juden für ihre Reinigung brauchten. Jeder fasste etwa achtzig bis hundertzwanzig Liter.
+
+# Map039 — Jesus
+@23a74f63
+Füllt die Krüge mit Wasser.
+
+# Map039
+@ee5d85f7
+Unglaublich!
+
+# Map039 — Jesus
+@a71a5f3b
+Schöpft jetzt etwas heraus und bringt es dem Festmeister.
+
+# Map039
+@be423665
+\C[6]Sie taten es, und der Festmeister kostete das Wasser, das zu Wein geworden war. || \C[6]Er wusste nicht, woher er kam, die Diener aber, die das Wasser geschöpft hatten, wussten es. Da rief er den Bräutigam beiseite und sagte:
+
+# Map039
+@1c1fa4a2
+Jeder setzt zuerst den guten Wein vor und erst, wenn die Gäste betrunken sind, den schlechteren. Du aber hast den guten Wein bis jetzt aufbewahrt!
+
+# Map039
+@68387199
+\C[6]So tat Jesus sein erstes Zeichen, in Kana in Galiläa. Er offenbarte seine Herrlichkeit, und seine Jünger glaubten an ihn.
+
+# Map039
+@210365dd
+\C[6]Danach zog Jesus mit seiner Mutter, seinen Brüdern und seinen Jüngern hinab nach Kafarnaum, und sie blieben einige Tage dort.
+
+# Map039 — \C[6]Teacher
+@4b83aed9
+\C[6]Die Mutter Jesu war dabei.
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Herod I, the Great
+@6a983f04
+Willkommen, Weise aus dem Osten.
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Balthazar
+@e2039957
+Vielen Dank, Majestät.
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Melchior
+@aabf28a5
+Wo ist der neugeborene König der Juden? Wir haben seinen Stern im Osten gesehen und sind gekommen, um ihn anzubeten.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@b823bed6
+\C[6]Als König Herodes das hörte, erschrak er und mit ihm ganz Jerusalem. || \C[6]Er ließ alle Hohepriester und Schriftgelehrten des Volkes zusammenkommen und fragte sie:
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Herod I, the Great
+@d72b296b
+Wo soll der Christus geboren werden?
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Priest
+@21103420
+In Betlehem in Judäa. || Denn so steht es beim Propheten geschrieben:
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@f1bd4dad
+‚Du aber, Betlehem im Land Juda, bist keineswegs die geringste unter den führenden Städten Judas; denn aus dir wird ein Fürst hervorgehen, der mein Volk Israel weiden wird.‘
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@0c555161
+\C[6]Da rief Herodes die Sterndeuter heimlich zu sich und ließ sich von ihnen genau sagen, wann der Stern erschienen war. || \C[6]Dann schickte er sie nach Betlehem und sagte:
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@e60a08e2
+Geht und sucht sorgfältig nach dem Kind. Wenn ihr es gefunden habt, gebt mir Bescheid, damit auch ich hingehe und es anbete.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@e68d9729
+\C[6]Nachdem sie den König gehört hatten, machten sie sich auf den Weg. Und der Stern, den sie im Osten gesehen hatten, zog vor ihnen her, bis er über dem Ort stehen blieb, wo das Kind war. || \C[6]Als sie den Stern sahen, wurden sie von sehr großer Freude erfüllt.
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — \C[6]Teacher
+@8eec59e4
+\C[6]Herodias war Johannes feindlich gesinnt und wollte ihn töten. Doch sie konnte es nicht, denn Herodes fürchtete Johannes und schützte ihn, || \C[6]weil er wusste, dass er ein gerechter und heiliger Mann war. Wenn er Johannes hörte, war er sehr ratlos; und doch hörte er ihm gern zu.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@0eedfd6d
+\C[6]Als die Tochter der Herodias hereinkam und tanzte, gefiel sie Herodes und seinen Gästen so sehr, dass der König zu dem Mädchen sagte:
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Herod Antipas
+@799bc5bd
+Wünsch dir, was du willst, ich werde es dir geben. Ich schwöre: Was du auch von mir verlangst, ich gebe es dir, und wäre es die Hälfte meines Reiches!
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@8a4695a2
+\C[6]Da ging sie hinaus und fragte ihre Mutter:
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Herod's daughter
+@637345ea
+Was soll ich mir wünschen?
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Herod's wife
+@83797d27
+Den Kopf Johannes des Täufers.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@d00d14ff
+\C[6]Sofort eilte das Mädchen zum König zurück und sagte:
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@fdfe0bdd
+Ich will, dass du mir sofort auf einer Schale den Kopf Johannes des Täufers gibst.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@a760c848
+\C[6]Da wurde der König sehr traurig; aber wegen seiner Schwüre und wegen der Gäste wollte er sie nicht abweisen.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@1c110c09
+\C[6]Und sofort befahl der König, den Kopf des Johannes zu bringen.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@0a2b35db
+\C[6]Er schickte einen Henker, der ging und enthauptete ihn im Gefängnis. Er brachte den Kopf des Johannes auf einer Schale und gab ihn dem Mädchen, und das Mädchen gab ihn seiner Mutter. || \C[6]Als die Jünger des Johannes davon hörten, kamen sie, holten seinen Leichnam und legten ihn in ein Grab.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@e999fc00
+\C[6]Inzwischen versammelten sich die Apostel bei Jesus und berichteten ihm alles, was sie getan und gelehrt hatten.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@d35db4fb
+\I[314] Du hast 10 Denare gefunden!
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — \C[6]Teacher
+@63f7d316
+\C[6]Als Herodes Jesus sah, freute er sich sehr. Er wollte ihn schon lange sehen, denn er hatte von ihm gehört und hoffte, ein Wunder von ihm zu sehen.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@09634643
+\C[6]Herodes stellte ihm viele Fragen, aber Jesus gab ihm keine Antwort. Die Hohepriester und Schriftgelehrten standen dabei und erhoben heftige Anklagen gegen ihn.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@0cf6e6ea
+\C[6]Auch Herodes und seine Soldaten verhöhnten und verspotteten ihn. Sie zogen ihm ein prächtiges Gewand an und schickten ihn zu Pilatus zurück.
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@ade0381f
+\C[6]An jenem Tag wurden Herodes und Pilatus Freunde; vorher waren sie Feinde gewesen.
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Roman Soldier
+@d304d4cc
+Warum sprichst du mich an? Willst du sterben?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@05e45ade
+Zacharias, heute bist du an der Reihe, vor Gott Dienst zu tun. Du musst allein ins Heiligtum gehen, um das Rauchopfer darzubringen. Wir beten draußen.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@fab79ce7
+Warum hast du so lange gebraucht?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@e9ef659a
+Was ist passiert?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@40567ff2
+Er muss eine Erscheinung des Herrn gehabt haben!
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@51558ce3
+\C[6]Als die Tage seines Dienstes zu Ende waren, kehrte Zacharias nach Hause zurück. || \C[6]Nach diesen Tagen wurde seine Frau Elisabet schwanger und zog sich fünf Monate lang zurück.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Zechariah
+@9494ac45
+Das hat der Herr für mich getan. In diesen Tagen hat er gnädig auf mich geschaut und meine Schande unter den Menschen weggenommen.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@3f15e57c
+\C[6]...Im sechsten Monat sandte Gott den Engel Gabriel in eine Stadt in Galiläa namens Nazaret || \C[6]zu einer Jungfrau, die mit einem Mann namens Josef aus dem Haus David verlobt war. Der Name der Jungfrau war Maria.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@e6f47fdd
+\C[6]Zur Zeit des Herodes, des Königs von Judäa, lebte ein Priester namens Zacharias, der zur Priesterabteilung Abija gehörte.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@697e7bc8
+\C[6]Seine Frau Elisabet stammte von Aaron ab. || \C[6]Beide waren gerecht vor Gott und lebten untadelig nach allen Geboten und Vorschriften des Herrn.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@c1612bb9
+\C[6]Sie hatten aber keine Kinder, denn Elisabet war unfruchtbar, und beide waren schon in hohem Alter.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@dcb62a97
+Zacharias, das Opferlamm ist entlaufen. Fang es ein und komm sofort zum Altar.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@1497c63b
+Sieh, du bist gesund geworden. Sündige nicht mehr, damit dir nicht noch Schlimmeres zustößt.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@3898ae88
+\C[6]Der Mann ging fort und erzählte den Juden, dass Jesus es war, der ihn gesund gemacht hatte. || \C[6]Weil Jesus das am Sabbat tat, begannen die Juden, ihn zu verfolgen.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@03260b6e
+\C[6]Er aber antwortete ihnen:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@6248894e
+Mein Vater wirkt bis heute, und auch ich wirke.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@15170293
+\C[6]Darum versuchten die Juden noch mehr, ihn zu töten. || \C[6]Denn er brach nicht nur den Sabbat, sondern nannte auch Gott seinen eigenen Vater und machte sich damit Gott gleich.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jew
+@5cf67e8f
+Jetzt kämpf!
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@e478a050
+\C[18]Lauf vor den Juden davon, bis die Zeit abgelaufen ist, ohne den Tempel zu verlassen.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Zechariah (priest)
+@ccd8d64b
+Adonai (Herr), heute bringen wir dir das Leben dieses Lammes für die Familie dar, die es uns gebracht hat. Segne diese Familie.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@78be3684
+Gut gemacht. Geh jetzt ins Heiligtum. Die Priester warten am Eingang auf dich.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@7272edee
+Jede männliche Erstgeburt soll dem Herrn geweiht sein. Ihr müsst das Opfer darbringen, das im Gesetz des Herrn vorgeschrieben ist: ein Paar Turteltauben oder zwei junge Tauben. || Geht und kauft sie.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@8a1049f6
+\C[6]In Jerusalem lebte ein Mann namens Simeon. Er war gerecht und fromm und wartete auf den Trost Israels, und der Heilige Geist ruhte auf ihm.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@43fa4f2c
+\C[6]Der Heilige Geist hatte ihm offenbart, dass er den Tod nicht schauen werde, ehe er den Christus des Herrn gesehen habe.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@b5d94286
+\C[6]Vom Geist geführt, ging Simeon in den Tempel. Als die Eltern das Kind Jesus hereinbrachten, um zu tun, was nach dem Gesetz üblich war...
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@d5d3107c
+\C[6]...nahm Simeon das Kind in seine Arme und pries Gott mit den Worten:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Simeon
+@87720fa7
+Herr, nun entlässt du deinen Diener in Frieden, wie du es versprochen hast. Denn meine Augen haben dein Heil gesehen, || das du vor allen Völkern bereitet hast: ein Licht, das die Heiden erleuchtet, und Herrlichkeit für dein Volk Israel.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Simeon
+@f361b6fb
+Siehe, dieses Kind ist dazu bestimmt, dass viele in Israel durch ihn zu Fall kommen und aufgerichtet werden, und es wird ein Zeichen sein, dem widersprochen wird, || damit die Gedanken vieler Herzen offenbar werden – und auch deine Seele wird ein Schwert durchdringen.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@812cfbe6
+\C[6]Da war auch eine Prophetin namens Hanna, eine Tochter Penuëls, aus dem Stamm Ascher. Sie war schon hochbetagt.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@b8f14f9b
+\C[6]Sie war sieben Jahre verheiratet gewesen und danach Witwe bis zum Alter von vierundachtzig Jahren. Sie verließ den Tempel nie und diente Gott Tag und Nacht mit Fasten und Beten. || \C[6]In diesem Augenblick trat sie hinzu und dankte Gott:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Anna (daughter of Phanuel)
+@4d107606
+Gott sei Dank für dieses Kind!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@60213d89
+Ich sehe, ihr habt sie schon gekauft. Jetzt bringe ich das Opfer dar. Ihr könnt gehen.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@0196f622
+\C[18]Maria, Josef und Jesus kehrten nach Betlehem zurück. Diesmal wohnten sie im Haus des Mannes, der ihnen den Stall geliehen hatte. \C[6]Okay?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@75025119
+Möchtest du etwas?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@9b1d56bb
+Papa, Mama, ich mache einen Spaziergang um den Tempel.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Mary
+@859633b5
+Gut, mein Sohn. Aber sei vorsichtig.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@bf69365b
+\C[6]Als die Festtage vorbei waren und sie sich auf den Heimweg machten, blieb der junge Jesus in Jerusalem, ohne dass seine Eltern es merkten.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@f12d4ffe
+\C[6]Sie meinten, er sei irgendwo in der Reisegruppe, und reisten eine Tagesstrecke weit; dann suchten sie ihn bei den Verwandten und Bekannten. || \C[6]Als sie ihn nicht fanden, kehrten sie nach Jerusalem zurück, um ihn zu suchen.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@cf60344a
+Ich will den Gesetzeslehrern die gute Nachricht verkünden! \C[11]\N[23]\C[0], hilfst du mir? Sprich mit allen, die du triffst, aber sei vorsichtig...
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0f5e72c3
+Hallo, Gesetzeslehrer. Darf ich dir den Sinn der Schrift erklären?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@f085d8e5
+Du Rotzbengel... willst du Ärger?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@8ad0828b
+Das wird dir eine Lehre sein!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2bca3692
+Hallo, ihr Lehrer. Wisst ihr was? Die Heilige Schrift spricht von einem Messias, und diese Zeit ist gekommen. || In Hosea 11,1 steht geschrieben: „Als Israel jung war, gewann ich ihn lieb, und aus Ägypten rief ich meinen Sohn.“ Als ich geboren wurde, führte Gott meine Familie nach Ägypten. Was meint ihr?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@9a95798d
+Nur weiter, erzähl mir mehr.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@73ba79b8
+\C[6]Nach drei Tagen fanden sie ihn schließlich im Tempel; er saß mitten unter den Lehrern, hörte ihnen zu und stellte Fragen. || \C[6]Alle, die ihn hörten, staunten über sein Verständnis und seine Antworten.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@fba68739
+\C[6]Als seine Eltern ihn sahen, waren sie sehr überrascht, und seine Mutter sagte zu ihm:

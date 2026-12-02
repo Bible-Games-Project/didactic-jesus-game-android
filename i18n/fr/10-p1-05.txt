@@ -239,7 +239,7 @@ Faucille
 Indispensable pour récolter les légumes
 
 @db:Breast pump (Saca leches)
-Tire-lait
+Seau à traire
 
 @db:This is used to get milk from animals\n(Esto se utiliza para sacar la leche de los animales)
 Sert à traire les animaux

@@ -1,0 +1,359 @@
+@697d4d68
+\C[6]Mehr oder weniger ... aber ich fühle mich innerlich leer.
+
+@7e64bf52
+\C[6]Rechts. Es ist die erste Tür, an die du kommst.
+
+@00a1818b
+\C[6]Im zweiten Stock.
+
+@0fa2324f
+\C[6]Wie spannend! Ich hoffe, dein Unterricht läuft gut.
+
+@23d39348
+\C[6]Ja, total spannend ...
+
+@4f139528
+\C[6]Darf ich fragen, warum du nicht im Unterricht bist? In deinem Alter hat Jesus keine Zeit verschwendet ...
+
+@9b8dc8f7
+\C[6]Entschuldigung ... ich bin zu spät.
+
+@060a6f70
+Ich lerne so gern. Es ist großartig. Findest du nicht?
+
+@45770aaa
+\C[6]Das Essen ist nicht besonders gut ...
+
+@610d755b
+\C[6]Ich hab so einen Hunger!
+
+@8c14f9bb
+\C[6]Willst du dich zu mir setzen?
+
+@55ff4cce
+\C[6]Ich suche mir einen Platz.
+
+@a05c37f7
+\C[6]Hallo, Anne! Darf ich mich zu dir setzen?
+
+@dc3e1718
+\C[6]Klar!
+
+@cbea3446
+\C[6]Was Alex da macht, ist nicht richtig. Es erinnert mich an die Ehebrecherin im Tempel. Was würde Jesus tun?
+
+@78984853
+\C[6]Ich glaube, ich weiß es ...
+
+@af24955a
+\C[6]Was willst du, \N[23]?
+
+@fb3fafee
+\C[6]Du hast dich vorgedrängelt. Das ist nicht okay. Irgendjemand muss es dir ja sagen.
+
+@6b2798a5
+\C[6]Das hat wehgetan ... und gebracht hat es mir nichts.
+
+@617d9c10
+\C[6]Aber gleichzeitig bin ich glücklich. Ich glaube, ich lerne, so zu leben wie Jesus!
+
+@383acdcf
+\C[6]Die Mittagspause ist vorbei.
+
+@8a174cb3
+\C[29]HERZLICHEN GLÜCKWUNSCH! DU HAST DAS ENDE VON KAPITEL 5 DES SPIELS ERREICHT.
+
+@ee1d0b9a
+\N[23], ich lade dich jetzt ein, über das nachzudenken, was wir in dieser Sitzung gesehen haben. Schreib dir die folgenden Fragen in dein Heft:
+
+@ffec1b58
+1. Stell dir vor, du siehst die Verklärung. Wie würdest du dich fühlen? 2. Jesus lässt 99 Schafe zurück, um dich zu suchen. Was denkst du darüber? 3. Was hat dir an dieser Sitzung am besten gefallen? 4. Betest du zu Jesus? || Meinst du, du solltest mehr beten?
+
+@1b496b2d
+\C[6]Jetzt schmücke ich das Haus.
+
+@00612b7a
+Wenn sie euch aber ausliefern, dann sorgt euch nicht, wie und was ihr reden sollt. In jener Stunde wird euch gegeben, was ihr sagen sollt. || Denn nicht ihr werdet reden, sondern der Geist eures Vaters wird durch euch reden.
+
+@c2fae4e0
+Nehmt euch in Acht vor den Menschen, denn sie werden euch an die Gerichte ausliefern und in ihren Synagogen auspeitschen.
+
+@0fc2c8c7
+Um meinetwillen werdet ihr vor Statthalter und Könige geführt werden, als Zeugnis für sie und für die Heiden.
+
+@c7222dd2
+Der Bruder wird den Bruder dem Tod ausliefern und der Vater sein Kind; die Kinder werden sich gegen die Eltern erheben und sie in den Tod schicken.
+
+@e9ca90ec
+Ihr werdet um meines Namens willen von allen gehasst werden; wer aber bis zum Ende standhaft bleibt, der wird gerettet werden. || Wenn sie euch in der einen Stadt verfolgen, dann flieht in die nächste.
+
+@64f1d846
+Amen, ich sage euch: Ihr werdet nicht fertig werden mit den Städten Israels, bis der Menschensohn kommt.
+
+@238488ec
+\C[6]Schnell, flieh in eine andere Stadt!
+
+@d7c63fb1
+Hier kommst du nicht durch.
+
+@b0b60855
+Der Jünger steht nicht über seinem Meister und der Knecht nicht über seinem Herrn. Es genügt dem Jünger, wenn es ihm geht wie seinem Meister, und dem Knecht, wie seinem Herrn.
+
+@30267d7a
+Wenn man schon den Herrn des Hauses Beelzebul genannt hat, wie viel mehr dann seine Hausgenossen!
+
+@3322e1bd
+\C[6]Herzlichen Glückwunsch, du hast den zweiten Teil der Unterweisung Jesu abgeschlossen.
+
+@e39e6868
+Wir brauchen Hilfe! Hier tauchen nachts böse Geister auf. Könnt ihr uns helfen?
+
+@57e3ccc4
+Natürlich. Wir segnen das Wasser aus dem Brunnen, und mit dem Gebet werden wir sie besiegen. Du musst fasten.
+
+@63644cbd
+Verkauft man nicht zwei Spatzen für einen Pfennig? Und doch fällt keiner von ihnen zur Erde ohne den Willen eures Vaters.
+
+@e1a1ada7
+Sogar die Haare auf eurem Kopf sind alle gezählt. Fürchtet euch also nicht; ihr seid mehr wert als viele Spatzen.
+
+@ff835315
+Herr, segne dieses Wasser, das wir zur Heilung der Kranken und zur Austreibung böser Geister verwenden werden.
+
+@2874641f
+Der Teufel kommt ... Machen wir uns bereit, zu beten wie noch nie.
+
+@fa8f9a4d
+Tochter, wo gehst du hin? Du läufst doch nicht etwa diesen Anhängern von Jesus hinterher? Ich werde sehr wütend sein ...
+
+@d005d654
+Denkt nicht, ich sei gekommen, um Frieden auf die Erde zu bringen. Ich bin nicht gekommen, um Frieden zu bringen, sondern das Schwert.
+
+@ca68c9ca
+Denn ich bin gekommen, um ‚den Sohn mit seinem Vater zu entzweien, die Tochter mit ihrer Mutter und die Schwiegertochter mit ihrer Schwiegermutter. || Die Feinde des Menschen werden seine eigenen Hausgenossen sein.‘
+
+@9a728bcc
+Ihr seid Jünger Christi, oder?
+
+@a8e75745
+Ich will ihm auch folgen, aber mein Vater wird wütend auf mich sein. Was soll ich tun?
+
+@7db78388
+Jesus hat gesagt: „Wer Vater oder Mutter mehr liebt als mich, ist meiner nicht würdig; || und wer Sohn oder Tochter mehr liebt als mich, ist meiner nicht würdig.“
+
+@3b5fb289
+Er hat auch gesagt: „Wer nicht sein Kreuz auf sich nimmt und mir nachfolgt, ist meiner nicht würdig. || Wer sein Leben findet, wird es verlieren; wer aber sein Leben um meinetwillen verliert, wird es finden.“
+
+@d742f8f4
+Ich folge euch!
+
+@2af54b1d
+Seid auch ihr noch so unverständig? Begreift ihr nicht? Nichts, was von außen in den Menschen hineinkommt, kann ihn unrein machen ...
+
+@590abcd2
+... denn es kommt nicht in sein Herz, sondern in den Magen und wird dann wieder ausgeschieden.
+
+@0de3448c
+Thaddäus, ich muss schlafen. Darf ich dein Bett benutzen?
+
+@cd251bc9
+Natürlich, Meister!
+
+@1d4731b2
+\C[18]Betritt ein verstecktes Haus im Westen von Tyrus.
+
+@1b231826
+\C[6]Er wollte nicht, dass jemand erfuhr, dass er da war, und ging in ein Haus; aber er konnte nicht verborgen bleiben.
+
+@bc3c99eb
+\C[6]Dann verließ Jesus das Gebiet von Tyrus und zog über Sidon an den See von Galiläa, mitten in das Gebiet der Dekapolis.
+
+@0f57dc52
+\C[6]Eine Frau, deren kleine Tochter einen unreinen Geist hatte, hörte bald von Jesus; sie kam und fiel ihm zu Füßen. || \C[6]Die Frau war Griechin, von Geburt Syrophönizierin.
+
+@62120387
+\C[6]Sie bat Jesus immer wieder, den Dämon aus ihrer Tochter auszutreiben. Aber Jesus sagte:
+
+@107f1910
+Lass zuerst die Kinder satt werden. Denn es ist nicht recht, den Kindern das Brot wegzunehmen und es den Hunden hinzuwerfen.
+
+@7b8a6e9c
+Ja, Herr, aber auch die Hunde unter dem Tisch essen von den Brotkrumen der Kinder.
+
+@ab2ca011
+Wegen dieser Antwort kannst du gehen. Der Dämon hat deine Tochter verlassen.
+
+@184eb63a
+Danke!
+
+@c996ed6a
+Warum hast du mich aus dem Körper des Mädchens vertrieben? Jetzt kämpf gegen mich!
+
+@a86807e7
+\C[6]Pass auf die Wölfe auf! Hier gibt es viele davon. Kauf dir lieber einen Brustpanzer, sonst zerreißen sie dich ...
+
+@09fc9a66
+\C[6]Dann blickte er zum Himmel auf, seufzte tief und sagte zu ihm:
+
+@f6e6dc63
+Effata! (das heißt: „Öffne dich!“)
+
+@36ad027b
+\C[6]Sofort öffneten sich die Ohren des Mannes, seine Zunge wurde gelöst, und er konnte richtig reden. || \C[6]Jesus verbot ihnen, es jemandem zu erzählen. Doch je mehr er es ihnen verbot, desto mehr machten sie es bekannt. || \C[6]Die Leute staunten über alle Maßen und sagten: „Er hat alles gut gemacht!“
+
+@46f18fa2
+\C[6]Jesus stieg auf einen Berg und setzte sich.
+
+@5cb221a3
+\C[6]Da nahm Jesus ihn beiseite, weg von der Menge, und legte ihm die Finger in die Ohren. Dann spuckte er und berührte die Zunge des Mannes.
+
+@1ef1e29c
+\C[6]Viele Menschen kamen zu ihm und brachten Lahme, Blinde, Verkrüppelte, Stumme und viele andere; sie legten sie ihm zu Füßen, und er heilte sie.
+
+@9e0afdf8
+\C[6]Die Menge staunte, als sie sah, dass Stumme redeten, Verkrüppelte gesund wurden, Lahme gingen und Blinde sahen. Und sie priesen den Gott Israels.
+
+@d99b60dd
+Ich habe Mitleid mit diesen Menschen; sie sind schon drei Tage bei mir und haben nichts zu essen. || Ich will sie nicht hungrig wegschicken, sonst brechen sie unterwegs zusammen.
+
+@b0822eea
+Woher sollen wir in dieser einsamen Gegend so viel Brot bekommen, um so viele Menschen satt zu machen?
+
+@18f918da
+Wie viele Brote habt ihr?
+
+@a95f6a08
+Sieben, und ein paar kleine Fische.
+
+@d3552d41
+\C[6]Da forderte Jesus die Leute auf, sich auf den Boden zu setzen. Dann nahm er die sieben Brote und die Fische.
+
+@1aadcc27
+\C[6]Er sprach das Dankgebet und brach sie. Dann gab er sie den Jüngern, und die Jünger gaben sie den Leuten.
+
+@cefff7de
+\C[6]Alle aßen und wurden satt, und die Jünger sammelten die übrig gebliebenen Stücke ein, sieben Körbe voll. || \C[6]Es waren viertausend Männer, die gegessen hatten, dazu noch Frauen und Kinder.
+
+@1e7cd91f
+\C[6]Nachdem Jesus die Leute weggeschickt hatte, stieg er ins Boot und fuhr in die Gegend von \C[18]Magadan. Dort findest du Pharisäer und Schriftgelehrte.
+
+@ff64f5fe
+\C[6]Da sagten einige Schriftgelehrte und Pharisäer zu ihm:
+
+@bff9fc90
+Meister, wir wollen ein Zeichen von dir sehen.
+
+@2877ed39
+Eine böse und treulose Generation fordert ein Zeichen, aber es wird ihr kein Zeichen gegeben werden außer dem Zeichen des Propheten Jona.
+
+@203a17cd
+Denn wie Jona drei Tage und drei Nächte im Bauch des großen Fisches war, so wird der Menschensohn drei Tage und drei Nächte im Innern der Erde sein.
+
+@8d79b21f
+\C[6]Jetzt kannst du nach Betsaida gehen. Such dort auf der Straße nach einem Blinden.
+
+@b19b6943
+\C[6]Der See ist unruhig. Fahr lieber nicht mit dem Boot.
+
+@8b87a434
+Ich verstehe nicht, warum uns die Soldaten des Herodes so genau beobachten müssen ... Wenigstens sind die römischen Soldaten heute nicht da.
+
+@fdc39d70
+\C[6]Geh zum Haus von Natanaël.
+
+@7224a39a
+\C[6]Dann begann Jesus, seine Jünger zu lehren, der Menschensohn müsse vieles erleiden || \C[6]und von den Ältesten, den Hohepriestern und den Schriftgelehrten verworfen und getötet werden ...
+
+@d95c3757
+\C[6]... und nach drei Tagen auferstehen. Und er redete ganz offen darüber.
+
+@50215945
+\C[6]Da nahm ihn Petrus beiseite und machte ihm Vorwürfe.
+
+@65ef0991
+Tritt hinter mich, Satan! Denn du hast nicht im Sinn, was Gott will, sondern was die Menschen wollen.
+
+@60bea9e7
+Wenn einer mir nachfolgen will, muss er sich selbst verleugnen, sein Kreuz auf sich nehmen und mir nachfolgen.
+
+@b5507b7c
+Denn wer sein Leben retten will, wird es verlieren; wer aber sein Leben um meinetwillen und um des Evangeliums willen verliert, wird es retten.
+
+@f731788d
+\C[6]Sechs Tage später ging Jesus auf einen hohen Berg.
+
+@3ad48d62
+\C[6]Pass beim Klettern auf die Vögel auf.
+
+@0e7fa2e8
+\C[6]Nach sechs Tagen nahm Jesus Petrus, Jakobus und Johannes mit und führte sie auf einen hohen Berg, sie allein.
+
+@4aae2015
+\C[6]Dort wurde er vor ihren Augen verwandelt.
+
+@766d0149
+\C[6]Seine Kleider wurden strahlend weiß, so weiß, wie sie kein Bleicher auf Erden machen kann.
+
+@1269f4b4
+\C[6]Und es erschienen ihnen Elija und Mose, die mit Jesus redeten.
+
+@59c9f912
+Rabbi, es ist gut, dass wir hier sind. Wir wollen drei Hütten bauen, eine für dich, eine für Mose und eine für Elija.
+
+@b63c9a0c
+\C[6]Sie waren nämlich alle so erschrocken, dass Petrus nicht wusste, was er sonst sagen sollte. Da kam eine Wolke und überschattete sie, und aus der Wolke rief eine Stimme:
+
+@161d5813
+Das ist mein geliebter Sohn. Auf ihn sollt ihr hören!
+
+@a00cff69
+\C[6]Als sie sich plötzlich umschauten, sahen sie niemanden mehr bei sich außer Jesus.
+
+@59c3ff90
+\C[6]Während sie den Berg hinabstiegen, gebot Jesus ihnen, niemandem zu erzählen, was sie gesehen hatten, bis der Menschensohn von den Toten auferstanden sei.
+
+@d4987100
+Warum sagen die Schriftgelehrten, dass zuerst Elija kommen muss?
+
+@fd90d82e
+Ja, Elija kommt zuerst und stellt alles wieder her. Doch warum steht dann geschrieben, dass der Menschensohn vieles erleiden und verachtet werden muss?
+
+@877c3854
+Ich sage euch aber: Elija ist schon gekommen, und sie haben mit ihm gemacht, was sie wollten, wie es über ihn geschrieben steht.
+
+@b4c3b7b6
+\C[6]Als sie zu den anderen Jüngern zurückkamen, sahen sie eine große Menge um sie herum und Schriftgelehrte, die mit ihnen stritten.
+
+@78a52983
+\C[6]Sobald die Leute Jesus sahen, waren sie voll Ehrfurcht und liefen zu ihm, um ihn zu begrüßen.
+
+@466a6297
+Worüber streitet ihr mit ihnen?
+
+@bc087a81
+\C[6]Einer aus der Menge antwortete:
+
+@57579258
+Meister, ich habe meinen Sohn zu dir gebracht. Er hat einen Geist, der ihn stumm macht. || Immer wenn er ihn packt, wirft er ihn zu Boden. Er hat Schaum vor dem Mund ...
+
+@65fbb313
+... knirscht mit den Zähnen und wird starr. Ich habe deine Jünger gebeten, ihn auszutreiben, aber sie konnten es nicht.
+
+@b6135228
+O du ungläubige Generation! Wie lange muss ich noch bei euch sein? Wie lange muss ich euch noch ertragen? Bringt den Jungen zu mir.
+
+@d506fbc2
+\C[6]Sie brachten ihn zu ihm. Sobald der Geist Jesus sah, zerrte er den Jungen hin und her. Er fiel zu Boden und wälzte sich mit Schaum vor dem Mund.
+
+@4862b2be
+\C[6]Jesus fragte den Vater des Jungen:
+
+@dfc0e04f
+Wie lange hat er das schon?
+
+@0184fd8c
+Von Kindheit an. Oft hat er ihn ins Feuer oder ins Wasser geworfen, um ihn umzubringen. || Doch wenn du etwas kannst, hab Mitleid mit uns und hilf uns.
+
+@82d215d2
+Wenn du kannst? Alles ist möglich dem, der glaubt!

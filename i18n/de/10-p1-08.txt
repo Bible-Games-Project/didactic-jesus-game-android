@@ -1,0 +1,479 @@
+# Map007 — Jesus
+@80eaa079
+Lasst uns ans andere Ufer des Sees fahren.
+
+# Map007
+@d47812fe
+\C[6]Es ist Brauch, sich zu reinigen, bevor man hineingeht.
+
+# Map007
+@5786022e
+x0:\I[7]Es hat keine Wirkung, aber es ist lecker.
+
+# Map007 — Jesus
+@f7d09d6d
+Was meinst du, Simon? Von wem erheben die Könige der Erde Zölle und Steuern: von ihren eigenen Söhnen oder von den anderen?
+
+# Map007 — Peter
+@745794d2
+Von den anderen.
+
+# Map007 — Jesus
+@b7e7e917
+Also sind die Söhne frei. Damit wir ihnen aber keinen Anstoß geben, geh an den See und wirf eine Angel aus.
+
+# Map007 — Jesus
+@0a116b90
+Nimm den ersten Fisch, den du \C[18]in diesem Dorf \C[0]fängst. Wenn du sein Maul öffnest, findest du eine Vierdrachmenmünze. Verstanden? \C[18]Es ist ein roter Fisch.
+
+# Map007 — Jesus
+@7e61006a
+Nimm sie und gib sie ihnen als Steuer für mich und für dich. Dann komm hierher zurück.
+
+# Map007 — Peter
+@79710624
+Erledigt, Meister.
+
+# Map007 — Jesus
+@54138b72
+Danke, Petrus.
+
+# Map007
+@ecf06483
+\I[260] Du hast ein Netz gefunden!
+
+# Map008 (Inn (Posada))
+@5e829df4
+Eine Nacht kostet 35 Denare. Möchtest du bleiben?
+
+# Map008 (Inn (Posada))
+@031ed66a
+Du hast nicht genug Geld.
+
+# Map008 (Inn (Posada))
+@79341ef4
+\C[6]Die Jünger des Johannes berichteten ihm (Johannes dem Täufer) von all diesen Dingen. Da rief Johannes zwei seiner Jünger und schickte sie zum Herrn.
+
+# Map009 (Synagogue (Sinagoga)) — \C[6]Teacher
+@5e8b2066
+\C[6]Als er aufstand, um vorzulesen, reichte man ihm die Schriftrolle des Propheten Jesaja.
+
+# Map009 (Synagogue (Sinagoga))
+@39fb74d2
+\C[6]...Er rollte sie auf und fand die Stelle, wo geschrieben steht:
+
+# Map009 (Synagogue (Sinagoga)) — Jesus
+@e41242b6
+Der Geist des Herrn ruht auf mir, denn er hat mich gesalbt, damit ich den Armen die gute Nachricht bringe. || Er hat mich gesandt, damit ich den Gefangenen die Freiheit verkünde und den Blinden das Augenlicht,
+
+# Map009 (Synagogue (Sinagoga))
+@23606584
+damit ich die Unterdrückten befreie und ein Gnadenjahr des Herrn ausrufe.
+
+# Map009 (Synagogue (Sinagoga))
+@53008199
+\C[6]Dann rollte er die Schriftrolle zusammen, gab sie dem Diener zurück und setzte sich.
+
+# Map009 (Synagogue (Sinagoga))
+@2b1d645d
+\C[6]Die Augen aller in der Synagoge waren auf ihn gerichtet, und er begann zu sprechen:
+
+# Map009 (Synagogue (Sinagoga))
+@546b0ba8
+Heute hat sich dieses Schriftwort erfüllt, das ihr eben gehört habt.
+
+# Map009 (Synagogue (Sinagoga))
+@e009ecac
+\C[6]Alle redeten gut von ihm und staunten über die Worte der Gnade, die aus seinem Mund kamen.
+
+# Map009 (Synagogue (Sinagoga))
+@a4243a1f
+Ist das nicht der Sohn Josefs?
+
+# Map009 (Synagogue (Sinagoga))
+@e68ecfd2
+Sicher werdet ihr mir das Sprichwort vorhalten: ‚Arzt, heile dich selbst! || Tu auch hier in deiner Heimatstadt, was wir von Kafarnaum gehört haben.‘
+
+# Map009 (Synagogue (Sinagoga))
+@714fbd81
+Amen, ich sage euch: Kein Prophet wird in seiner Heimat anerkannt.
+
+# Map009 (Synagogue (Sinagoga))
+@dd978f04
+\C[6]Als die Leute in der Synagoge das hörten, wurden sie alle wütend. || \C[6]Sie sprangen auf, trieben ihn aus der Stadt hinaus und brachten ihn an den Rand des Berges, auf dem ihre Stadt erbaut war, um ihn hinabzustürzen.
+
+# Map009 (Synagogue (Sinagoga))
+@1a8001ee
+\C[6]Er aber schritt mitten durch die Menge hindurch und ging weg.
+
+# Map009 (Synagogue (Sinagoga)) — \C[6]Teacher
+@f98d3567
+\C[6]Wie gewohnt ging er am Sabbat in die Synagoge. Er stand auf, um vorzulesen.
+
+# Map010 — \C[6]Teacher
+@a06effd7
+\C[6]Dann zog Jesus von Dorf zu Dorf und lehrte die Menschen.
+
+# Map010
+@83923baa
+\C[6]Er rief die Zwölf zu sich und sandte sie zu zweit aus und gab ihnen Vollmacht über die unreinen Geister. || \C[6]Er sandte sie mit diesen Anweisungen aus:
+
+# Map010 — Jesus
+@0c57b508
+Geht nicht den Weg zu den Heiden und betretet keine Stadt der Samariter. Geht vielmehr zu den verlorenen Schafen des Hauses Israel. || Geht und verkündet: ‚Das Himmelreich ist nahe.‘ Heilt Kranke, weckt Tote auf, macht Aussätzige rein, treibt Dämonen aus.
+
+# Map010 — Jesus
+@68d275f7
+Umsonst habt ihr empfangen, umsonst sollt ihr geben.
+
+# Map010 — \C[6]Teacher
+@6b88b79f
+\C[6]Geh mit Thaddäus und Judas und setz den ersten Teil der Anweisungen Jesu in die Tat um. \C[18]Wähle einen der 6 Wege nach Süden.
+
+# Map010 — Jesus
+@e735b434
+Seht, ich sende euch wie Schafe mitten unter die Wölfe; seid darum klug wie die Schlangen und arglos wie die Tauben.
+
+# Map010 — \C[6]Teacher
+@2d6ef44a
+\C[6]Geh mit Jakobus, dem Sohn des Alphäus, und Matthäus und setz den zweiten Teil der Anweisungen Jesu in die Tat um. \C[18]Wähle einen anderen der 6 Wege nach Süden.
+
+# Map010 — Jesus
+@cf07cb95
+Ach!
+
+# Map010 — Jesus
+@3d8b0095
+Nehmt nichts mit auf den Weg außer einem Wanderstab – kein Brot, keine Tasche, kein Geld im Gürtel. Tragt Sandalen, aber kein zweites Hemd.
+
+# Map010 — Jesus
+@d1e7bed9
+Wenn ihr in ein Haus kommt, bleibt dort, bis ihr die Gegend verlasst.
+
+# Map010 — Jesus
+@17a2e156
+Wenn man euch irgendwo nicht aufnimmt und euch nicht zuhört, dann geht weiter und schüttelt den Staub von euren Füßen, als Zeugnis gegen sie.
+
+# Map010 — Jesus
+@ef079709
+Fürchtet euch nicht vor denen, die den Leib töten, die Seele aber nicht töten können. Fürchtet vielmehr den, der Seele und Leib in der Hölle verderben kann.
+
+# Map010 — Jesus
+@1e0b9e1f
+Darum fürchtet euch nicht vor ihnen. Denn nichts ist verhüllt, was nicht enthüllt wird, und nichts ist verborgen, was nicht bekannt wird. || Was ich euch im Dunkeln sage, das sagt im Licht; und was man euch ins Ohr flüstert, das verkündet von den Dächern.
+
+# Map010
+@1aad3ab4
+\C[6]Geh mit den Brüdern Johannes und Jakobus und setz den dritten Teil der Anweisungen Jesu in die Tat um. \C[18]Wähle einen anderen der 6 Wege nach Süden.
+
+# Map010 — Jesus
+@c37c1cea
+Wer sich nun vor den Menschen zu mir bekennt, zu dem werde auch ich mich vor meinem Vater im Himmel bekennen. || Wer mich aber vor den Menschen verleugnet, den werde auch ich vor meinem Vater im Himmel verleugnen.
+
+# Map010
+@a22961d0
+\C[6]Geh mit Philippus und Natanaël und setz den vierten Teil der Anweisungen Jesu in die Tat um. \C[18]Wähle einen anderen der 6 Wege nach Süden.
+
+# Map010 — Jesus
+@42d6ffe2
+Wer euch aufnimmt, nimmt mich auf, und wer mich aufnimmt, nimmt den auf, der mich gesandt hat. || Wer einen Propheten aufnimmt, weil er ein Prophet ist, wird den Lohn eines Propheten erhalten.
+
+# Map010 — Jesus
+@13b1c227
+Und wer einen Gerechten aufnimmt, weil er ein Gerechter ist, wird den Lohn eines Gerechten erhalten.
+
+# Map010 — Jesus
+@f5dc178f
+Und wer einem dieser Kleinen auch nur einen Becher kaltes Wasser gibt, weil er mein Jünger ist – amen, ich sage euch: Er wird seinen Lohn nicht verlieren.
+
+# Map010
+@51cca216
+\C[6]Als Jesus seinen zwölf Jüngern die Anweisungen gegeben hatte, zog er weiter, um in ihren Städten zu lehren und zu predigen.
+
+# Map010 — \C[6]Teacher
+@2627c73c
+\C[6]König Herodes hörte davon, denn der Name Jesu war bekannt geworden.
+
+# Map010
+@8e61710f
+\C[6]Die Leute sagten: „Johannes der Täufer ist von den Toten auferstanden! Darum wirken solche Wunderkräfte in ihm.“ || \C[6]Andere sagten: „Er ist Elija“, und wieder andere: „Er ist ein Prophet wie einer der alten Propheten.“ || \C[6]Als aber Herodes das hörte, sagte er: „Johannes, den ich enthaupten ließ, ist auferstanden!“
+
+# Map010
+@8a791150
+\C[6]Herodes hatte nämlich Johannes festnehmen und gefesselt ins Gefängnis werfen lassen, wegen Herodias, der Frau seines Bruders Philippus, die Herodes geheiratet hatte. || \C[6]Denn Johannes hatte zu Herodes gesagt: „Du darfst die Frau deines Bruders nicht haben!“
+
+# Map010
+@aba881ba
+\I[110] Du hast einen Hammer gefunden!
+
+# Map011 (Inn (Posada))
+@76e55d20
+\I[314] Du hast 43 Denare gefunden!
+
+# Map012 (ISRAEL)
+@d0c1ff70
+Herr, werden nur wenige gerettet?
+
+# Map012 (ISRAEL) — Jesus
+@489fbc8d
+Bemüht euch mit allen Kräften, durch die enge Tür hineinzukommen. Denn viele, sage ich euch, werden versuchen hineinzukommen, und es wird ihnen nicht gelingen.
+
+# Map012 (ISRAEL) — Joan Sabé
+@41377752
+Hallo! Ich heiße Joan Sabé und habe das Bible Games Project gegründet. Schön, dich kennenzulernen, und vielen Dank, dass du mein erstes christliches Spiel spielst.
+
+# Map012 (ISRAEL) — Joan Sabé
+@7087ba6a
+Hast du Fragen?
+
+# Map012 (ISRAEL) — Joan Sabé
+@d4502e6d
+Ich möchte den Menschen zeigen, wie sehr Gott uns liebt. Gott lebt und liebt uns! Darum mache ich christliche Videospiele: damit man Jesus kennenlernt. || Ich hoffe, dieses Spiel hilft, das Evangelium zu lesen. Ich weiß, es ist viel Text, aber... meinst du nicht, dass es sich lohnt, das Evangelium wenigstens einmal im Leben zu lesen?
+
+# Map012 (ISRAEL) — Joan Sabé
+@9220e8aa
+Du kannst mir auf verschiedene Arten helfen. Hier sind einige davon:
+
+# Map012 (ISRAEL) — Joan Sabé
+@ea63134e
+Sprich mit mir: „Jesus, wir bitten dich, dass dies nicht irgendein Spiel ist, sondern dass es uns näher zu dir bringt. Hilf uns, dich zu kennen, dich zu lieben und dir zu folgen. Darum bitten wir in deinem Namen. Amen.“
+
+# Map012 (ISRAEL) — Joan Sabé
+@9ba8988c
+Möchtest du mir jetzt folgen?
+
+# Map012 (ISRAEL) — Joan Sabé
+@91bb2666
+Super!
+
+# Map012 (ISRAEL) — Joan Sabé
+@ed250db5
+Gib mir deine E-Mail-Adresse, dann sage ich dir Bescheid, wenn ich neue Spiele mache. Ich verspreche dir, keinen Spam zu schicken. Du kannst dich auf www.biblegamesproject.com anmelden. || Möchtest du das jetzt machen?
+
+# Map012 (ISRAEL) — Joan Sabé
+@ab23a776
+Dafür musst du dein E-Mail-Programm öffnen. Meine Adresse ist biblegamesproject@gmail.com.
+
+# Map012 (ISRAEL) — Joan Sabé
+@318fe50e
+Ich habe über 800 Dollar und mehr als 600 Stunden in dieses Spiel gesteckt. Mit Geld kann ich bessere Ressourcen kaufen (Musik, Figuren, Software, Mitarbeiter...). || Ich arbeite schon an meinem nächsten Spiel. Verpass es nicht! || Jede Hilfe ist willkommen, und ich danke dir schon im Voraus. Du kannst über zwei Plattformen spenden (auf beiden einmalig oder monatlich):
+
+# Map012 (ISRAEL) — Joan Sabé
+@b4888f21
+Willst du wissen, wer dieses Spiel möglich gemacht hat? || Vor allem danke ich Gott, dass er mich so sehr liebt. Ohne ihn hätte ich nichts tun können, und nichts von dem, was ich getan habe, hätte einen Sinn. || Dann danke ich meiner Frau und meinen Kindern für ihre Unterstützung und für all die Zeit, die sie mir für das Spiel geschenkt haben (ich schätze, es waren über 600 Stunden). || Danke an meinen Schüler M.O., der mich im Religionsunterricht auf die Idee gebracht hat, ein christliches Videospiel zu machen. Vielen herzlichen Dank. || Danke an meine Verwandten, meine Freunde und meine Schüler. Sie alle haben mich zu dem gemacht, der ich heute bin, und ohne sie wäre nichts dasselbe. || Danke an alle, die mich finanziell unterstützt haben: Yorse, Diamond Kelley und Harknessgal. Danke, dass ihr an mich und an dieses Projekt geglaubt habt. Ihr habt mir geholfen zu träumen. || Zum Schluss möchte ich denen danken, die diese Bibelübersetzung möglich gemacht haben:
+
+# Map012 (ISRAEL)
+@623c22ee
+Die Bibelzitate sind frei nach der Berean Standard Bible (BSB) übersetzt, die ihre Übersetzer der Allgemeinheit (Public Domain) geschenkt haben. Mehr auf BereanBible.com.
+
+# Map012 (ISRAEL)
+@aac730b9
+Du brauchst 50 Einheiten Holz, um die Brücke zu reparieren.
+
+# Map012 (ISRAEL)
+@2690ffa8
+Du brauchst 50 Einheiten Holz und einen Hammer, um sie zu reparieren. Die besten Hämmer gibt es in Betanien.
+
+# Map012 (ISRAEL) — Jesus
+@d80a2a16
+Für wen halten mich die Leute?
+
+# Map012 (ISRAEL) — Nathanael
+@029ce2a1
+Einige sagen, für Johannes den Täufer; andere für Elija; wieder andere für einen der Propheten.
+
+# Map012 (ISRAEL) — Jesus
+@0a71ca09
+Ihr aber, für wen haltet ihr mich?
+
+# Map012 (ISRAEL) — Peter
+@32380511
+Du bist der Christus.
+
+# Map012 (ISRAEL)
+@8a99cd52
+\C[6]Und Jesus schärfte ihnen ein, niemandem etwas über ihn zu sagen.
+
+# Map012 (ISRAEL)
+@3b6e14e1
+\I[314] Du hast 11 Denare gefunden!
+
+# Map012 (ISRAEL)
+@22914813
+\C[6]Kauf dir lieber einen Leuchter. Im Dunkeln ist es gefährlich.
+
+# Map012 (ISRAEL) — Mary
+@5b16bde6
+Josef, hilf mir, dann können wir den Stein zusammen wegrollen.
+
+# Map012 (ISRAEL)
+@b8ced8e5
+Ich möchte getauft werden... wo ist Jesus?
+
+# Map012 (ISRAEL) — Jesus
+@47608e07
+Fahr hinaus ins tiefe Wasser und werft eure Netze zum Fang aus.
+
+# Map012 (ISRAEL) — Simon
+@296f164d
+Meister, wir haben die ganze Nacht hart gearbeitet und nichts gefangen. Doch weil du es sagst, werde ich die Netze auswerfen.
+
+# Map012 (ISRAEL)
+@6dbea993
+Wenn du im Roten Meer fischen willst, leihe ich dir mein Fischerboot. Aber zuerst brauchst du einen Bootsführerschein aus dem Ort Gennesaret.
+
+# Map012 (ISRAEL)
+@a8ff2bc8
+Wenn du willst, vermiete ich dir mein Fischerboot. Es kostet nur 3 Denare.
+
+# Map012 (ISRAEL)
+@5ae63469
+Der Hafen ist voll. Mit dem Boot kommen wir nicht hinein.
+
+# Map012 (ISRAEL) — Jesus
+@ab0e12ea
+Kommt mit an einen einsamen Ort, wo wir allein sind, und ruht ein wenig aus.
+
+# Map012 (ISRAEL)
+@995ead42
+\C[6]Denn es kamen und gingen so viele Leute, dass sie nicht einmal Zeit zum Essen hatten. Da fuhren sie mit dem Boot allein an einen einsamen Ort.
+
+# Map012 (ISRAEL) — \C[6]Teacher
+@13102905
+\C[6]Gut gemacht. Geh jetzt nach Kafarnaum, in den Osten der Stadt.
+
+# Map012 (ISRAEL) — \C[6]Teacher
+@68d0715b
+\C[6]Man brachte einen Mann zu ihm, der taub war und kaum sprechen konnte, und bat Jesus, ihm die Hand aufzulegen.
+
+# Map012 (ISRAEL)
+@a6e42e67
+\C[6]Einige Zeit später war ein Fest der Juden, und Jesus ging hinauf nach Jerusalem. || \C[6]In Jerusalem gibt es beim Schaftor einen Teich mit fünf Säulenhallen, der auf Hebräisch Betesda heißt.
+
+# Map012 (ISRAEL) — Peter
+@ff00ba73
+Geh von hier fort nach Judäa, damit auch deine Jünger dort die Werke sehen, die du tust.
+
+# Map012 (ISRAEL) — John
+@afcb9ad7
+Denn niemand handelt im Verborgenen, wenn er öffentlich bekannt sein will. Wenn du das tust, dann zeig dich der Welt.
+
+# Map012 (ISRAEL) — \C[6]Teacher
+@5394fb71
+\C[6]Denn nicht einmal seine Brüder glaubten an ihn.
+
+# Map012 (ISRAEL) — Jesus
+@b1a11578
+Für euch ist die Zeit immer da, meine Zeit aber ist noch nicht gekommen. Euch kann die Welt nicht hassen, mich aber hasst sie, weil ich bezeuge, dass ihre Werke böse sind.
+
+# Map012 (ISRAEL) — Jesus
+@2d9edcf8
+Geht ihr allein hinauf zum Fest. Ich gehe nicht zu diesem Fest hinauf, weil meine Zeit noch nicht gekommen ist.
+
+# Map012 (ISRAEL)
+@98118c25
+\C[6]Nachdem er das gesagt hatte, blieb Jesus in Galiläa. Als aber seine Brüder zum Fest hinaufgegangen waren, ging auch er hinauf – nicht öffentlich, sondern heimlich.
+
+# Map012 (ISRAEL) — \C[6]Teacher
+@3aa3156a
+\C[6]Als sie am nächsten Tag Betanien verließen, hatte Jesus Hunger.
+
+# Map012 (ISRAEL)
+@7ed92f98
+\C[6]Von Weitem sah er einen Feigenbaum mit Blättern und ging hin, um zu sehen, ob er Früchte trug. || \C[6]Als er hinkam, fand er nur Blätter, denn es war nicht die Zeit der Feigen. Da sagte er zu dem Baum:
+
+# Map012 (ISRAEL) — Jesus
+@b2dbd943
+Nie mehr soll jemand von deiner Frucht essen.
+
+# Map012 (ISRAEL)
+@d8f69483
+\C[6]Als sie in die Nähe von Jerusalem kamen, nach Betfage und Betanien am Ölberg, schickte Jesus zwei seiner Jünger voraus und sagte zu ihnen:
+
+# Map012 (ISRAEL) — Jesus
+@fe83809f
+Geht in das Dorf, das vor euch liegt (\C[18]Betfage\C[0]). Gleich wenn ihr hineinkommt, || werdet ihr ein junges Eselchen angebunden finden, auf dem noch nie jemand gesessen hat. Bindet es los und bringt es her.
+
+# Map012 (ISRAEL) — Jesus
+@9d5f34c6
+Wenn euch jemand fragt: ‚Warum tut ihr das?‘, dann sagt: ‚Der Herr braucht es und schickt es bald zurück.‘
+
+# Map012 (ISRAEL) — \C[6]Teacher
+@c39a2c2f
+\C[6]Sie brachten das Eselchen zu Jesus, legten ihre Mäntel darauf, und er setzte sich darauf.
+
+# Map012 (ISRAEL)
+@a1677cef
+\C[6]Viele aus der Menge breiteten ihre Mäntel auf dem Weg aus, andere Zweige, die sie auf den Feldern abgeschnitten hatten.
+
+# Map012 (ISRAEL)
+@aecabb57
+Hosanna! Gesegnet sei, der kommt im Namen des Herrn! Gesegnet sei das kommende Reich unseres Vaters David! Hosanna in der Höhe!
+
+# Map012 (ISRAEL) — \C[6]Teacher
+@11a5cb8c
+\C[6]Als sie am Morgen zurückgingen, sahen sie, dass der Feigenbaum bis zu den Wurzeln verdorrt war. Petrus erinnerte sich und sagte:
+
+# Map012 (ISRAEL) — Peter
+@401da110
+Rabbi, sieh doch! Der Feigenbaum, den du verflucht hast, ist verdorrt.
+
+# Map012 (ISRAEL) — Jesus
+@c7b7178c
+Habt Glauben an Gott. Amen, ich sage euch: Wenn jemand zu diesem Berg sagt: ‚Heb dich empor und stürz dich ins Meer!‘, || und in seinem Herzen nicht zweifelt, sondern glaubt, dass es geschieht, dann wird es geschehen.
+
+# Map012 (ISRAEL) — Jesus
+@7c1c81f9
+Darum sage ich euch: Alles, worum ihr im Gebet bittet – glaubt, dass ihr es schon empfangen habt, dann wird es euch zuteil.
+
+# Map012 (ISRAEL) — Jesus
+@e4c8eba0
+Und wenn ihr dasteht und betet, dann vergebt, wenn ihr etwas gegen einen anderen habt, damit auch euer Vater im Himmel euch eure Verfehlungen vergibt.
+
+# Map012 (ISRAEL)
+@d6d5bf88
+\C[6]Durchquere die Höhle, geh dann in die Synagoge und heile die kranke Frau.
+
+# Map013 — \C[6]Teacher
+@b095a615
+\C[6]Zwischen drei und sechs Uhr morgens kam Jesus zu ihnen; er ging auf dem See.
+
+# Map013
+@f5e3a0f1
+\C[6]Als die Jünger ihn auf dem See gehen sahen, erschraken sie:
+
+# Map013 — James
+@02296b7f
+Ein Gespenst!
+
+# Map013 — Jesus
+@0748d055
+Habt Mut! Ich bin es. Fürchtet euch nicht.
+
+# Map013 — \C[6]Teacher
+@6b07c068
+\C[6]Als sie ins Boot gestiegen waren, legte sich der Wind. Und die im Boot waren, warfen sich vor ihm nieder.
+
+# Map013
+@13004ee7
+\C[18]Hol Holz, um die kaputte Steinbrücke zwischen Kafarnaum und Betsaida zu reparieren.
+
+# Map014 — \C[6]Teacher
+@8de3da53
+\C[6]Glückwunsch, du hast den ersten Teil der Anweisungen Jesu erfüllt.
+
+# Map014 — Thaddeus
+@d595dde1
+Das Himmelreich ist nahe!
+
+# Map014 — \C[6]Teacher
+@96019b64
+\C[6]\N[23], folge den Anweisungen des Meisters: Geh, heile und predige.
+
+# Map015
+@d14571b3
+Danke! Bitte nimm dieses Geld als Belohnung an.
+
+# Map015 — \C[6]Teacher
+@7aaba23d
+\C[6]\N[23], hast du nicht gehört, was Jesus gesagt hat? „Umsonst habt ihr empfangen, umsonst sollt ihr geben.“ Du musst noch einmal von vorn anfangen.

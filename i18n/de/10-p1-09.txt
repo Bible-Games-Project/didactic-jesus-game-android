@@ -1,0 +1,479 @@
+# Map015 — \C[6]Teacher
+@ccce25cb
+\C[6]Gut gemacht, \N[23]. Jesus hat gesagt: „Umsonst habt ihr empfangen, umsonst sollt ihr geben.“ \C[18]Auftrag erfüllt!
+
+# Map015
+@e95d7f1c
+Du hast den Auftrag noch nicht ganz erfüllt. Du kannst nicht durch.
+
+# Map016 (Town (Pueblo))
+@6abae7cb
+Raus aus meinem Haus!
+
+# Map016 (Town (Pueblo)) — God the Father
+@107a9ab6
+Dieses Spiel erzählt die Geschichte unserer Hauptfigur, die gerade in ein neues Zuhause gezogen ist, auf eine neue Schule kommt und anfangen wird, sich all diese Fragen zu stellen.
+
+# Map016 (Town (Pueblo)) — God the Father
+@9af7ca2f
+Begleite mich also auf diesem Abenteuer und entdecke, welchen Weg unsere Hauptfigur wählt und welche Herausforderungen und Abenteuer auf sie warten.
+
+# Map016 (Town (Pueblo)) — \C[6]Mother
+@9215b5f1
+\C[6]Kinder, viel Spaß an eurem ersten Schultag.
+
+# Map016 (Town (Pueblo)) — \C[6]Older Sister
+@c4355adb
+\C[6]Ja, Mama!
+
+# Map016 (Town (Pueblo)) — \C[6]Father
+@eacc5684
+\C[6]Wir richten uns im neuen Haus ein. Bis heute Nachmittag.
+
+# Map016 (Town (Pueblo)) — \C[6]Older Sister
+@ffc27118
+\C[6]Ja, Papa!
+
+# Map016 (Town (Pueblo))
+@0f91af52
+\C[6]Tschüss, Mama! Tschüss, Papa!
+
+# Map016 (Town (Pueblo))
+@5b10a9ec
+\C[6]Ich will nicht in die Schule...
+
+# Map016 (Town (Pueblo))
+@e249d3c5
+\C[6]Komm, lass uns reingehen, wir sind spät dran.
+
+# Map016 (Town (Pueblo))
+@a3ca9576
+\C[6]Ich brauche eine Pause.
+
+# Map016 (Town (Pueblo))
+@9085469e
+\C[6]Bald muss ich die Tomaten pflanzen. Willst du mir helfen?
+
+# Map016 (Town (Pueblo))
+@c4a40036
+\C[6]Das ist sehr nett von dir, aber ich brauche keine Hilfe.
+
+# Map016 (Town (Pueblo))
+@87408fc8
+\C[6]Ich hab keine Lust mehr, meine Oma in die Kirche zu bringen... Wenn ich älter bin, gehe ich nicht mehr hin. Und du?
+
+# Map016 (Town (Pueblo))
+@91a0a54d
+\C[6]Warum müssen wir in die Schule gehen?
+
+# Map016 (Town (Pueblo)) — \C[6]Police
+@3e1bef6f
+\C[6]Jemand hat dieses Haus verwüstet. Du warst es doch nicht, oder? Wenn du etwas findest, das helfen könnte, sag mir Bescheid.
+
+# Map016 (Town (Pueblo)) — \C[6]Police
+@1e492ccb
+\C[6]Hast du einen Beweis? Mal sehen, wie er heißt...
+
+# Map016 (Town (Pueblo)) — \C[6]Police
+@27a4ba1c
+\C[6]Er ist Schüler an der Schule! Das hätte ich nie gedacht... Ich werde ihn festnehmen.
+
+# Map016 (Town (Pueblo))
+@339a4d7c
+\C[6]Was machst du hier?
+
+# Map016 (Town (Pueblo))
+@5e1fd884
+\C[6]Und die Messer da...?
+
+# Map016 (Town (Pueblo)) — \C[6]Alex
+@c6604e31
+\C[6]Wir haben gemerkt, dass du voll auf dieses Jesus-Zeug stehst, und das gefällt uns nicht. Darum verprügeln wir dich jetzt!
+
+# Map016 (Town (Pueblo))
+@c04c8053
+\C[6]O nein! Wenn sie mich erwischen, bin ich erledigt. Ich muss mich verstecken... aber wo? Ich hab eine Idee!
+
+# Map016 (Town (Pueblo)) — Oriol Sabé
+@7e4b6dd3
+Ich spiele gern Flöte. Und du?
+
+# Map016 (Town (Pueblo)) — \C[6]\N[23]
+@5efd2f86
+\C[6]Da ist ein Polizist... Was wohl passiert ist?
+
+# Map016 (Town (Pueblo)) — \C[6]\N[23]
+@1a333755
+\C[6]Hier sind Fußspuren. Ich glaube, sie stammen von dem, der drinnen war.
+
+# Map016 (Town (Pueblo)) — \C[6]Alex
+@e17ba75d
+\C[6]Herr Polizist, es tut mir leid, das war keine Absicht. Ich habe den Hund getötet, weil ich dachte, es wäre ein Einbrecher.
+
+# Map016 (Town (Pueblo))
+@16c2bf3b
+x1:\I[163] Himmelssplitter
+
+# Map016 (Town (Pueblo)) — \C[6]Police
+@1ac19416
+\C[6]Ich habe Beweise, dass Ihr Sohn das verlassene Haus verwüstet hat.
+
+# Map016 (Town (Pueblo)) — \C[6]Police
+@32756626
+\C[6]\N[23], meinst du, ich sollte barmherzig sein und ihm vergeben?
+
+# Map016 (Town (Pueblo)) — \C[6]\N[23]
+@b26e1901
+\C[6]Im Religionsunterricht lerne ich, dass wir siebenundsiebzigmal vergeben sollen, also immer! Also... vergeben wir ihm!
+
+# Map016 (Town (Pueblo)) — \C[6]Police
+@daf25648
+\C[6]Diesmal gibt es keine Strafe. Aber das darf nicht noch einmal passieren.
+
+# Map016 (Town (Pueblo)) — \C[6]Police
+@21f769e7
+\C[6]Lernt ihr denn nichts im Religionsunterricht? Weißt du nicht, dass Jesus uns bittet, siebenundsiebzigmal zu vergeben, also immer? Also... vergeben wir ihm!
+
+# Map016 (Town (Pueblo)) — \C[6]\N[23]
+@c5dc194c
+\C[6]Sie haben wohl recht! Ich lerne so viel.
+
+# Map016 (Town (Pueblo)) — \C[6]\N[23]
+@e14cc315
+\C[6]Zeit, nach Hause zu gehen und zu schlafen.
+
+# Map016 (Town (Pueblo))
+@9a83f73f
+\C[6]Bis bald.
+
+# Map016 (Town (Pueblo))
+@41bf1a1e
+\C[6]Tschüss!
+
+# Map016 (Town (Pueblo)) — Joan Sabé
+@8fd5f9f7
+Willst du wissen, wer dieses Spiel möglich gemacht hat? || Vor allem danke ich Gott, dass er mich so sehr liebt. Ohne ihn hätte ich nichts tun können, und nichts von dem, was ich getan habe, hätte einen Sinn. || Dann danke ich meiner Frau und meinen Kindern für ihre Unterstützung und für all die Zeit, die sie mir für das Spiel geschenkt haben (ich schätze, es waren über 600 Stunden). || Danke an meinen Schüler M.O., der mich im Religionsunterricht auf die Idee gebracht hat, ein christliches Videospiel zu machen. Vielen herzlichen Dank. || Danke an meine Verwandten, meine Freunde und meine Schüler. Sie alle haben mich zu dem gemacht, der ich heute bin, und ohne sie wäre nichts dasselbe. || Danke an alle, die mich finanziell unterstützt haben: Yorse und Diamond Kelley. Vor allem danke, dass ihr an mich und an dieses Projekt geglaubt habt. Ihr habt mir geholfen zu träumen. || Zum Schluss möchte ich denen danken, die diese Bibelübersetzung möglich gemacht haben:
+
+# Map017 (Shop (Tienda))
+@cc2cb4f4
+Hallo, möchtest du etwas kaufen?
+
+# Map018 (Gerash (Gerasa)) — Man with Evil Spirits
+@4d6941ef
+Was willst du von mir, Jesus, Sohn des höchsten Gottes? Ich beschwöre dich bei Gott, quäle mich nicht!
+
+# Map018 (Gerash (Gerasa)) — Jesus
+@44b9d1da
+Verlass diesen Mann, du unreiner Geist!
+
+# Map018 (Gerash (Gerasa)) — Evil
+@e814d029
+Dann zwing mich doch!
+
+# Map018 (Gerash (Gerasa)) — \C[6]Teacher
+@55c24ac2
+\C[6]Die Schweinehirten liefen davon und erzählten es in der Stadt und auf den Höfen, und die Leute kamen heraus, um zu sehen, was geschehen war.
+
+# Map018 (Gerash (Gerasa))
+@3c5db5d4
+\C[6]Als sie zu Jesus kamen, sahen sie den Mann, der von der Legion Dämonen besessen gewesen war, bekleidet und bei klarem Verstand dasitzen; und sie fürchteten sich. || \C[6]Die es gesehen hatten, erzählten, was mit dem Besessenen und mit den Schweinen geschehen war. \C[18]Vorsicht, sie wollen dir etwas antun! Verlass Gerasa.
+
+# Map018 (Gerash (Gerasa)) — \C[6]Teacher
+@e44ae7ac
+\C[6]Kaum war Jesus aus dem Boot gestiegen, kam ihm ein Mann mit einem unreinen Geist aus den Grabhöhlen entgegen.
+
+# Map018 (Gerash (Gerasa))
+@af9e264e
+\C[6]Er hauste in den Grabhöhlen, und niemand konnte ihn mehr bändigen, nicht einmal mit Ketten. || \C[6]Oft hatte man ihn mit Fußfesseln und Ketten gebunden, aber er hatte die Ketten zerrissen und die Fesseln zerrieben. Niemand war stark genug, ihn zu bändigen. || \C[6]Tag und Nacht schrie er in den Grabhöhlen und auf den Bergen und schlug sich mit Steinen.
+
+# Map018 (Gerash (Gerasa))
+@8f7b23fb
+Verflucht...
+
+# Map018 (Gerash (Gerasa)) — Jesus
+@21eb497b
+Wie heißt du?
+
+# Map018 (Gerash (Gerasa)) — Mob
+@7e1f4991
+Mein Name ist Legion, denn wir sind viele.
+
+# Map018 (Gerash (Gerasa))
+@04bcf7c2
+Schick uns in die Schweine, damit wir in sie hineinfahren.
+
+# Map018 (Gerash (Gerasa)) — Jesus
+@0e2e83a3
+Geht.
+
+# Map018 (Gerash (Gerasa))
+@0449f219
+\I[81]Er konnte dich nicht ausrauben: Du trägst einen Schutzgürtel!
+
+# Map018 (Gerash (Gerasa))
+@8966518a
+\I[74] Dir wurden 25 Denare gestohlen!
+
+# Map018 (Gerash (Gerasa))
+@62c6dd0a
+\I[314] Du hast 80 Denare gefunden!
+
+# Map019 — God the Father
+@20fa1e5a
+Viele Menschen fragen sich, ob das, was im Leben meines Sohnes Jesus vor über zweitausend Jahren geschah, wirklich passiert ist... oder ob es nur ein einmaliges Ereignis war, das heute keine Rolle mehr spielt.
+
+# Map019 — God the Father
+@f1e103f9
+Das Leben vergeht schnell, und die Fragen bleiben: Wer ist Jesus? Ist er wirklich von den Toten auferstanden? Gibt es ein ewiges Leben?
+
+# Map019 — God the Father
+@0f3309b3
+Und wenn das alles wahr ist... lohnt es sich, Jesus zu folgen? Diese Fragen musst du selbst beantworten.
+
+# Map019
+@8f274098
+Wähle deine Figur:
+
+# Map021 — Alex
+@afb92772
+\C[6]Hey! Hier drüben!
+
+# Map021 — \C[6]Alex
+@3527dfb7
+\C[6]\N[23], ich hab eine Idee. Wenn du {unser|unsere} {Freund|Freundin} sein willst... können wir im Krankenhaus Sachen klauen gehen. Die Leute dort sind sehr krank, die merken das nicht. || \C[6]Bist du dabei?
+
+# Map021 — \C[6]Kate
+@e2606730
+\C[6]Das Krankenhaus ist im Süden der Stadt. Wir kommen hinter dir her, \N[23].
+
+# Map021 — \C[6]\N[23]
+@545f1aa4
+\C[6](Ich will nicht hin... aber nur so finde ich Freunde.)
+
+# Map021
+@39145f3f
+\C[6]Ich kenne dich nicht... können wir Freunde sein?
+
+# Map022 (Home (Hogar)) — \C[6]\N[23]
+@1e191587
+\C[6]Mama, die Schule hat mir gefallen, vor allem der Religionsunterricht.
+
+# Map022 (Home (Hogar)) — \C[6]Mom
+@85b661c3
+\C[6]Du weißt gar nicht, wie sehr mich das freut.
+
+# Map022 (Home (Hogar)) — \C[6]\N[23]
+@ef02dbcb
+\C[6]Wir sollen unser Zuhause schmücken, damit wir daran denken, dass wir an Weihnachten den Geburtstag von Jesus feiern.
+
+# Map022 (Home (Hogar)) — \C[6]Mom
+@15f7a13d
+\C[6]Das klingt toll. \C[18]Die Deko ist oben in der Abstellkammer. Okay?
+
+# Map022 (Home (Hogar)) — \C[6]Mom
+@3788e51e
+\C[18]Die Deko ist oben in der Abstellkammer.
+
+# Map022 (Home (Hogar)) — \C[6]Dad
+@2a38a500
+\C[6]Hallo, Schatz.
+
+# Map022 (Home (Hogar))
+@6df57c95
+Dieser Kranz hat 4 Kerzen, um uns vier Wochen lang auf die Geburt Jesu vorzubereiten.
+
+# Map022 (Home (Hogar)) — \C[6]Dad
+@42974039
+\C[6]Danke, Schatz. So denken wir leichter an den wahren Sinn von Weihnachten: Jesus. \C[18]Geh jetzt in dein Zimmer und schlaf.
+
+# Map022 (Home (Hogar)) — \C[6]Dad
+@9f78a454
+\C[11]\N[23], \C[18]es ist Zeit fürs Bett. Geh in dein Zimmer und ruh dich aus.
+
+# Map022 (Home (Hogar)) — \C[6]\N[23]
+@20770835
+\C[6]Wer klatscht denn da...?
+
+# Map022 (Home (Hogar)) — \C[6]\N[23]
+@aea9fb8d
+\C[6]Das hat so viel Spaß gemacht!
+
+# Map023 (Bethsaida)
+@3e031444
+\I[314] Du hast 17 Denare gefunden!
+
+# Map023 (Bethsaida) — \C[6]Teacher
+@0f6f9bf3
+\C[6]Da versammelten sich die Pharisäer und einige Schriftgelehrte, die aus Jerusalem gekommen waren, bei Jesus.
+
+# Map023 (Bethsaida)
+@d1cd4e60
+\C[6]Sie sahen, dass einige seiner Jünger mit unreinen, das heißt ungewaschenen Händen aßen.
+
+# Map023 (Bethsaida) — Thaddeus, apostle
+@6eef3fa4
+Hallo, Meister, das ist mein Haus. Kommt alle herein.
+
+# Map023 (Bethsaida) — Jesus
+@a9b51653
+Hört mir alle zu und versteht: Nichts, was von außen in den Menschen hineinkommt, kann ihn unrein machen; || sondern was aus dem Menschen herauskommt, das macht ihn unrein.
+
+# Map023 (Bethsaida) — \C[6]Teacher
+@761a25c2
+\C[6]Jesus brach von dort auf und ging in das Gebiet von Tyrus.
+
+# Map023 (Bethsaida) — \C[6]Teacher
+@13823548
+\C[6]Als sie nach Betsaida kamen, brachte man einen Blinden zu Jesus und bat ihn, ihn zu berühren.
+
+# Map023 (Bethsaida)
+@4b79e74e
+\C[6]Jesus nahm den Blinden bei der Hand und führte ihn aus dem Dorf hinaus.
+
+# Map023 (Bethsaida)
+@85caf634
+\C[6]Dann spuckte er ihm auf die Augen und legte ihm die Hände auf. „Siehst du etwas?“, fragte er.
+
+# Map023 (Bethsaida)
+@7d7c2c7e
+Ich sehe die Menschen, aber sie sehen aus wie Bäume, die umhergehen.
+
+# Map023 (Bethsaida)
+@15eba7d9
+\C[6]Noch einmal legte Jesus ihm die Hände auf die Augen; da öffnete der Mann sie, sein Augenlicht war wiederhergestellt, und er konnte alles deutlich sehen. || \C[6]Jesus schickte ihn nach Hause und sagte:
+
+# Map023 (Bethsaida) — Jesus
+@1cb3ca81
+Geh nicht ins Dorf zurück.
+
+# Map023 (Bethsaida)
+@1242469f
+\C[6]Dann zogen Jesus und seine Jünger weiter in die Dörfer bei \C[18]Cäsarea Philippi.
+
+# Map024 (Jericho (Jericó))
+@5138e5f3
+Sieht aus, als wäre geschlossen...
+
+# Map024 (Jericho (Jericó))
+@00788e80
+Die Wüste liegt östlich von Jericho. Sei vorsichtig, es ist gefährlich.
+
+# Map024 (Jericho (Jericó))
+@5c366113
+Ein Sarg... eines Tages werden wir alle sterben. \C[11]\N[23]\C[0], hast du Angst vor dem Tod?
+
+# Map024 (Jericho (Jericó))
+@5298f026
+Das ist normal... aber keine Sorge. Der irdische Tod ist der Anfang des ewigen Lebens.
+
+# Map024 (Jericho (Jericó))
+@6f7bac7c
+\C[11]\N[23]\C[0], wenn du jemanden in deinem Leben verloren hast, lade ich dich ein, jetzt für seine Seele zu beten.
+
+# Map024 (Jericho (Jericó))
+@ecca398e
+Toll! Du hast wohl keine Angst, weil du an das ewige Leben glaubst.
+
+# Map024 (Jericho (Jericó))
+@e53bfafd
+Dieser Weg führt in die Wüste von Jericho. Sei vorsichtig, dort gibt es böse Geister.
+
+# Map024 (Jericho (Jericó)) — \C[6]Teacher
+@731e9f6a
+\C[6]Dort lebte ein Mann namens Zachäus; er war der oberste Zöllner und sehr reich. || \C[6]Er wollte sehen, wer Jesus war, aber wegen der Menschenmenge konnte er es nicht, denn er war klein.
+
+# Map024 (Jericho (Jericó))
+@ab60d1a6
+\C[6]Darum lief er voraus und stieg auf einen Maulbeerfeigenbaum, um ihn zu sehen, denn Jesus sollte dort vorbeikommen.
+
+# Map024 (Jericho (Jericó)) — Jesus
+@81b5b4bb
+Was soll ich für dich tun?
+
+# Map024 (Jericho (Jericó)) — Bartimaeus
+@86cdd3ad
+Rabbuni, ich möchte wieder sehen können.
+
+# Map024 (Jericho (Jericó))
+@5b5317c3
+\C[6]Sofort konnte er sehen, und er folgte Jesus auf seinem Weg.
+
+# Map024 (Jericho (Jericó))
+@2372ffad
+\C[6]Er sagte:
+
+# Map024 (Jericho (Jericó)) — Jesus
+@86b92613
+Zachäus, komm schnell herunter! Denn heute muss ich in deinem Haus bleiben.
+
+# Map024 (Jericho (Jericó))
+@0ed31e55
+\C[6]Da stieg Zachäus schnell herunter und nahm Jesus voll Freude auf.
+
+# Map024 (Jericho (Jericó))
+@4d1c236c
+\C[18]Geh zum Haus des Zachäus. \C[6]Es ist hier in Jericho.
+
+# Map024 (Jericho (Jericó)) — \C[6]Teacher
+@90d1209a
+\C[6]Dann kamen sie nach Jericho. || \C[6]Als Jesus mit seinen Jüngern und einer großen Menschenmenge Jericho wieder verließ, saß ein blinder Bettler am Weg, Bartimäus, der Sohn des Timäus.
+
+# Map024 (Jericho (Jericó))
+@21c42326
+\C[6]Als er hörte, dass es Jesus von Nazaret war, fing er an zu rufen:
+
+# Map024 (Jericho (Jericó)) — Bartimaeus
+@6c1927d9
+Jesus, Sohn Davids, hab Erbarmen mit mir!
+
+# Map024 (Jericho (Jericó))
+@f8c2f13d
+\C[6]Viele fuhren ihn an, er solle still sein. Er aber schrie noch viel lauter:
+
+# Map024 (Jericho (Jericó)) — Bartimaeus
+@708eb362
+Sohn Davids, hab Erbarmen mit mir!
+
+# Map024 (Jericho (Jericó)) — Jesus
+@74508a17
+Ruft ihn her.
+
+# Map024 (Jericho (Jericó))
+@a1322f9b
+Hab Mut! Steh auf! Er ruft dich.
+
+# Map024 (Jericho (Jericó))
+@437fe78a
+\C[6]Da warf Bartimäus seinen Mantel weg, sprang auf und kam zu Jesus.
+
+# Map026 — Jesus
+@a2b77761
+Philippus, folge mir nach.
+
+# Map026 — \C[6]Teacher
+@9588f632
+\C[6]Philippus war aus Betsaida, dem Heimatort von Andreas und Petrus. Philippus traf Natanaël (Bartholomäus).
+
+# Map026 — Philip
+@5dbfaa7d
+Natanaël, komm! Wir haben den gefunden, über den Mose im Gesetz geschrieben hat und den die Propheten angekündigt haben: Jesus aus Nazaret, den Sohn Josefs.
+
+# Map026 — Nathanael
+@bb8c951c
+Kann aus Nazaret etwas Gutes kommen?
+
+# Map026 — Philip
+@806e0636
+Komm und sieh.
+
+# Map026 — Jesus
+@db912fb4
+Seht, ein echter Israelit, in dem keine Falschheit ist.
+
+# Map026 — Nathanael
+@d6efcbd0
+Woher kennst du mich?
+
+# Map026 — Jesus
+@0a185458
+Bevor Philippus dich rief, sah ich dich unter dem Feigenbaum.

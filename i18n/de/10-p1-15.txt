@@ -1,0 +1,223 @@
+# Map060 — Jesus
+@741cca67
+Ist es aber gesät, dann geht es auf und wird größer als alle anderen Gartenpflanzen und treibt große Zweige, sodass die Vögel des Himmels in seinem Schatten nisten können.
+
+# Map060 — \C[6]Teacher
+@b3d1ac4b
+\C[6]Durch viele solche Gleichnisse verkündete Jesus ihnen das Wort, so wie sie es verstehen konnten.
+
+# Map060
+@ada6ee35
+\C[6]Ohne Gleichnisse sagte er ihnen nichts. Seinen Jüngern aber erklärte er alles, wenn er mit ihnen allein war.
+
+# Map061 — Jesus
+@5f18270d
+Ein anderer Teil fiel in die Dornen.
+
+# Map061 — Jesus
+@19495f81
+Die Dornen wuchsen und erstickten die jungen Pflanzen.
+
+# Map061 — Jesus
+@59c66973
+Wieder ein anderer Teil fiel auf guten Boden und brachte Frucht: hundertfach, sechzigfach oder dreißigfach.
+
+# Map061 — Jesus
+@2922c9db
+Wer Ohren hat, der höre!
+
+# Map061 — \C[6]Teacher
+@f6f600c8
+\C[6]Da kamen die Jünger zu Jesus und fragten: „Warum redest du zu den Leuten in Gleichnissen?“
+
+# Map061 — Jesus
+@32a4ff60
+Euch ist es gegeben, die Geheimnisse des Himmelreichs zu erkennen, ihnen aber nicht. || Denn wer hat, dem wird gegeben, und er wird im Überfluss haben; wer aber nicht hat, dem wird auch noch weggenommen, was er hat. || Deshalb rede ich zu ihnen in Gleichnissen: ‚Obwohl sie sehen, sehen sie nicht; obwohl sie hören, hören und verstehen sie nicht.‘
+
+# Map061 — \C[6]Teacher
+@032910da
+Hast du es verstanden, \C[11]\N[23]\C[0]?
+
+# Map061 — \C[6]Teacher
+@88949599
+\C[6]Wenn du die Bedeutung des Gleichnisses richtig errätst, gewinnst du 20 Denare.
+
+# Map061 — \C[6]Teacher
+@5be63a90
+\C[6]Das stimmt leider nicht. Keine Sorge: Wir alle müssen lernen, und Jesus liebt dich auch dann, wenn du Fehler machst.
+
+# Map061
+@165991c5
+\C[6]Super!
+
+# Map061 — Jesus
+@ddc87c1f
+Ein Sämann ging hinaus, um zu säen.
+
+# Map061 — Jesus
+@143d3ac3
+Als er säte, fiel ein Teil auf den Weg, und die Vögel kamen und fraßen es auf.
+
+# Map061 — Jesus
+@deac0842
+Ein anderer Teil fiel auf felsigen Boden, wo es nur wenig Erde gab. Es ging sofort auf, weil die Erde nicht tief war.
+
+# Map061 — Jesus
+@5dfdfb31
+Als aber die Sonne hochstieg, wurden die jungen Pflanzen versengt und verdorrten, weil sie keine Wurzeln hatten.
+
+# Map062 — Jesus
+@61e3a934
+Mit dem Himmelreich ist es wie mit einem Mann, der guten Samen auf seinen Acker säte.
+
+# Map062 — Jesus
+@901991e3
+Während aber alle schliefen, kam sein Feind, säte Unkraut unter den Weizen und ging wieder weg.
+
+# Map062 — Jesus
+@afd1e916
+Als die Saat aufging und sich die Ähren bildeten, kam auch das Unkraut zum Vorschein.
+
+# Map062 — Jesus
+@53953bf4
+Da gingen die Knechte zu dem Gutsherrn und sagten:
+
+# Map062
+@60232d7a
+Herr, hast du nicht guten Samen auf deinen Acker gesät? Woher kommt dann das Unkraut?
+
+# Map062
+@6e4de3fc
+Das hat ein Feind getan.
+
+# Map062
+@42be3f3d
+Sollen wir gehen und es ausreißen?
+
+# Map062
+@33337e3c
+Nein, sonst reißt ihr zusammen mit dem Unkraut auch den Weizen aus. Lasst beides wachsen bis zur Ernte. || Zur Zeit der Ernte werde ich den Arbeitern sagen: Sammelt zuerst das Unkraut und bindet es in Bündel, um es zu verbrennen; den Weizen aber bringt in meine Scheune.
+
+# Map063
+@0efe48c0
+Fass meine Schafe nicht an.
+
+# Map065
+@41e47078
+Was willst du? Dieser Acker gehört mir. So viel Geld, um ihn zu kaufen, wirst du nie haben.
+
+# Map065
+@7a2fd30b
+Woher hast du so viel Geld?
+
+# Map065
+@52d3da60
+Ich kaufe dir den Acker ab.
+
+# Map065
+@15d14044
+Da kann ich nicht Nein sagen... er gehört dir.
+
+# Map065
+@524e8952
+Ein Schatz! Ich verkaufe alles, was ich habe, und kaufe diesen Acker, dann gehört der Schatz mir.
+
+# Map065
+@e179a102
+Du hast 20 Denare gefunden!
+
+# Map065
+@0e90519b
+Hallo, kann ich dir helfen?
+
+# Map065
+@335be99b
+Ich möchte meinen ganzen Besitz verkaufen.
+
+# Map065
+@95394551
+(Der ist verrückt geworden...)
+
+# Map065
+@030ad06e
+In Ordnung, hier ist dein Geld.
+
+# Map065 — Jesus
+@1bd1f5a1
+Mit dem Himmelreich ist es wie mit einem Schatz, der in einem Acker vergraben war. || Ein Mann entdeckte ihn und grub ihn wieder ein. Und in seiner Freude ging er hin, verkaufte alles, was er besaß, und kaufte den Acker.
+
+# Map066 — Jesus
+@fdb58230
+Mit dem Reich Gottes ist es so, wie wenn ein Mann Samen auf seinen Acker sät.
+
+# Map066 — Jesus
+@6da02cee
+Er schläft und steht wieder auf, es wird Nacht und wird Tag, und der Samen keimt und wächst, und er weiß nicht, wie.
+
+# Map066 — Jesus
+@e52957be
+Die Erde bringt von selbst ihre Frucht: zuerst den Halm, dann die Ähre, dann das volle Korn in der Ähre.
+
+# Map066 — Jesus
+@22996d43
+Sobald aber die Frucht reif ist, legt er die Sichel an; denn die Zeit der Ernte ist da.
+
+# Map067 — \C[6]Adam
+@9dbe69b0
+\C[6]Am liebsten spiele ich. Der Unterricht fällt mir echt schwer...
+
+# Map067 — \C[6]Teacher
+@b35aca37
+\C[6]Hallo, \C[11]\N[23]\C[6], du musst dich nicht bei mir einschmeicheln.
+
+# Map067 — \C[6]Teacher
+@36c2ab43
+\C[6]Liebe Klasse, heute haben wir {einen|eine} {neuen|neue} {Mitschüler|Mitschülerin}.
+
+# Map067 — \C[6]Teacher
+@f2c9e7f5
+\C[6]Nur zu, keine Angst.
+
+# Map067
+@bc94b747
+\C[6]Hallo, wie heißt du?
+
+# Map067
+@ea20fcab
+\C[6]Freut mich, dich kennenzulernen, \C[11]\N[23].
+
+# Map067
+@ee588e89
+\C[6]Setz dich.
+
+# Map067 — \C[6]Nancy
+@ebaeec24
+\C[6]Eines Tages möchte ich Lehrerin werden.
+
+# Map067 — \C[6]Oscar
+@56a21ba4
+\C[6]Ich will glücklich sein, aber das gelingt mir nicht immer.
+
+# Map067 — \C[6]Alex
+@5e9c574d
+\C[6]Wenn du Freunde haben willst, musst du ein paar Prüfungen bestehen.
+
+# Map067 — \C[6]Teacher
+@f83e829d
+\C[6]Heute erzähle ich euch die Geschichte des wichtigsten Menschen aller Zeiten.
+
+# Map067 — \C[6]Teacher
+@fbc86022
+\C[6]Wo ist die Bibel?
+
+# Map067 — \C[6]Teacher
+@2f4355ff
+\C[6]Hier!
+
+# Map067 — \C[6]Teacher
+@5502622b
+\C[6]Schließt die Augen und passt gut auf...
+
+# Map067 — \C[6]Teacher
+@492130bd
+\C[6]Wir sind alle da. Willkommen zurück! Ich hoffe, ihr hattet schöne Weihnachtsferien, aber vor allem hoffe ich, ihr habt verstanden, dass Weihnachten ohne Christus... || \C[6]... wie eine Geburtstagsfeier ohne Geburtstagskind ist.

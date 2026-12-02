@@ -1,0 +1,479 @@
+# Map026 — Nathanael
+@d0c678b2
+Rabbi, du bist der Sohn Gottes! Du bist der König von Israel!
+
+# Map026 — Jesus
+@42d48b4d
+Du glaubst, nur weil ich dir gesagt habe, dass ich dich unter dem Feigenbaum gesehen habe? Du wirst noch Größeres sehen.
+
+# Map026 — Jesus
+@fef17055
+Amen, amen, ich sage euch: Ihr alle werdet den Himmel offen sehen und die Engel Gottes auf- und niedersteigen über dem Menschensohn.
+
+# Map026 — Jesus
+@f3c136f2
+Folge mir nach.
+
+# Map026
+@215bc4d6
+\C[6]Am dritten Tag fand in Kana in Galiläa eine Hochzeit statt. Die Mutter Jesu war dabei, und auch Jesus und seine Jünger waren zur Hochzeit eingeladen.
+
+# Map027
+@9a06df9a
+\C[6]Im Anfang war das Wort, und das Wort war bei Gott, und das Wort war Gott. Es war im Anfang bei Gott.
+
+# Map027
+@5b369b90
+\C[6]Durch ihn ist alles entstanden, und ohne ihn ist nichts entstanden, was entstanden ist. || \C[6]In ihm war das Leben, und das Leben war das Licht der Menschen. Das Licht leuchtet in der Finsternis, und die Finsternis hat es nicht überwältigt.
+
+# Map027
+@a1ae2e9f
+\C[6]Da trat ein Mensch auf, von Gott gesandt; sein Name war Johannes. Er kam als Zeuge, um Zeugnis abzulegen für das Licht, damit alle durch ihn zum Glauben kommen.
+
+# Map027
+@cca7dc40
+\C[6]Er selbst war nicht das Licht, aber er kam, um Zeugnis für das Licht abzulegen. || \C[6]Das wahre Licht, das jeden Menschen erleuchtet, kam in die Welt.
+
+# Map027
+@3a136511
+\C[6]Er war in der Welt, und die Welt ist durch ihn entstanden, aber die Welt erkannte ihn nicht. || \C[6]Er kam in sein Eigentum, aber die Seinen nahmen ihn nicht auf.
+
+# Map027
+@885d0f1f
+\C[6]Allen aber, die ihn aufnahmen, die an seinen Namen glauben, gab er das Recht, Kinder Gottes zu werden –
+
+# Map027
+@5f9b1ee7
+\C[6]Kinder, die nicht aus dem Blut, nicht aus dem Wollen des Fleisches und nicht aus dem Willen des Mannes, sondern aus Gott geboren sind.
+
+# Map027
+@498dbcbe
+\C[6]Das Wort ist Fleisch geworden und hat unter uns gewohnt. Wir haben seine Herrlichkeit gesehen, die Herrlichkeit des einzigen Sohnes vom Vater, voll Gnade und Wahrheit. || \C[6]Johannes legte Zeugnis für ihn ab.
+
+# Map027
+@6bc4086d
+\C[6]Er rief: „Dieser war es, von dem ich gesagt habe: ‚Der nach mir kommt, ist mir voraus, weil er vor mir war.‘“
+
+# Map027
+@fd0c07ba
+\C[6]Aus seiner Fülle haben wir alle empfangen, Gnade über Gnade. Denn das Gesetz wurde durch Mose gegeben, die Gnade und die Wahrheit kamen durch Jesus Christus.
+
+# Map027
+@0237e19d
+\C[6]Niemand hat Gott je gesehen. Der einzige Sohn, der selbst Gott ist und an der Seite des Vaters ist, er hat ihn bekannt gemacht.
+
+# Map028 (Heaven (Cielo)) — God the Father
+@cf4698fb
+Sohn, ich muss dich um etwas bitten.
+
+# Map028 (Heaven (Cielo)) — Jesus
+@9cb58938
+Ist das wirklich der einzige Weg, die Welt zu retten?
+
+# Map028 (Heaven (Cielo)) — God the Father
+@b1729126
+Was? Ich habe dich doch noch um gar nichts gebeten...
+
+# Map028 (Heaven (Cielo)) — Holy Spirit
+@b606b923
+Vater, wir drei sind derselbe Gott. Wir wissen alles, wir wissen, was der andere denkt.
+
+# Map028 (Heaven (Cielo)) — God the Father
+@09a4dc1c
+Du hast recht. Aber \C[11]\N[23] \C[0]weiß vielleicht nicht, worum es geht. || Die Welt ist im Chaos... Darum bitte ich dich, Jesus, in die Welt hinabzusteigen, um sie von ihren Sünden zu retten. Aber ich möchte, dass du es als Mensch tust.
+
+# Map028 (Heaven (Cielo)) — Jesus
+@5c06a17a
+Gut, Vater.
+
+# Map028 (Heaven (Cielo)) — God the Father
+@e3ce86c7
+Das ist dein Zuhause! Hier ist Platz für alle.
+
+# Map028 (Heaven (Cielo)) — God the Father
+@9c5a5109
+Jesus wartet auf dich.
+
+# Map028 (Heaven (Cielo)) — Holy Spirit
+@6ecbf1df
+Hallo, Jesus. Du und ich sind zusammen mit dem Vater ein Gott in drei Personen.
+
+# Map028 (Heaven (Cielo))
+@7a3a08cc
+Heiliger Geist, warum bin ich so glücklich? Ich glaube, ich bin gerade gestorben...
+
+# Map028 (Heaven (Cielo)) — Holy Spirit
+@43ee937a
+Hallo, \N[23]. Das liegt daran, dass es hier nur Liebe gibt. Es gibt keinen schöneren Ort als den Himmel!
+
+# Map028 (Heaven (Cielo)) — \C[6]Teacher
+@10c0f51b
+\C[6]Vor etwas mehr als 2000 Jahren, im Himmel...
+
+# Map028 (Heaven (Cielo)) — God the Father
+@fecac9d2
+Jesus, mein Sohn, komm her.
+
+# Map028 (Heaven (Cielo)) — Jesus
+@e5df1b6a
+Ich komme. Lass uns fliegen!
+
+# Map028 (Heaven (Cielo)) — God the Father
+@3622f0a6
+Gabriel.
+
+# Map028 (Heaven (Cielo)) — Angel Gabriel
+@e8311ab9
+Zu deinen Diensten.
+
+# Map028 (Heaven (Cielo))
+@3e7c8cfe
+Geh auf die Erde und verkünde die Geburt von Johannes dem Täufer und von Jesus, meinem geliebten Sohn.
+
+# Map028 (Heaven (Cielo)) — God the Father
+@809eb45e
+Geist, leg ihn in den Schoß Marias, der besten Frau auf Erden. Von ihr wird der Retter geboren werden.
+
+# Map028 (Heaven (Cielo))
+@b43da4a8
+Los geht's, Jesus!
+
+# Map028 (Heaven (Cielo))
+@b76c0083
+Hallo, \N[23].
+
+# Map028 (Heaven (Cielo))
+@87431e3b
+Endlich sehe ich dich persönlich!
+
+# Map028 (Heaven (Cielo))
+@529e699d
+Alles, was du gesehen und erlebt hast, war nur ein kleiner Vorgeschmack auf das Glück, das dich jetzt im Himmel erwartet. Und... weißt du, was das Beste ist?
+
+# Map028 (Heaven (Cielo))
+@5c207a9e
+Es dauert in alle Ewigkeit.
+
+# Map028 (Heaven (Cielo))
+@331345f7
+So endet die Geschichte von \N[23]: ein verwandeltes Leben, das den Sinn des Lebens gefunden hat.
+
+# Map028 (Heaven (Cielo))
+@8f2bde55
+Und ich hoffe, dass auch du, der du spielst, den Sinn der Schrift und das Leben Jesu kennengelernt hast.
+
+# Map028 (Heaven (Cielo))
+@868e2659
+Das ist das Ende. Wenn es dir gefallen hat, teile es mit deinen Freunden in den sozialen Medien.
+
+# Map028 (Heaven (Cielo))
+@e735232d
+Und vergiss mich nicht. Ich höre nie auf, an dich zu denken. Ich bin dein Vater, und ich liebe dich.
+
+# Map028 (Heaven (Cielo))
+@7b1373c5
+Wo bin ich? Was ist das für ein Ort? Warum bin ich so glücklich?
+
+# Map029 (Cana (Caná)) — Groom
+@7919ddb5
+Ich verspreche dir die Treue in guten und in schlechten Tagen, in Gesundheit und Krankheit.
+
+# Map029 (Cana (Caná)) — Bride
+@6a878fbe
+Und dich zu lieben und zu achten an jedem Tag meines Lebens.
+
+# Map029 (Cana (Caná)) — Priest
+@2cf67e69
+Hiermit erkläre ich euch zu Mann und Frau. Ihr dürft euch küssen.
+
+# Map029 (Cana (Caná))
+@11c691c4
+Geht in Frieden. Das Brautpaar lädt uns zum Feiern in den Festsaal des Dorfes ein.
+
+# Map029 (Cana (Caná)) — Jesus
+@8e5f5142
+Ich glaube, wir sind spät dran... \C[18]Gehen wir zum Hochzeitshaus und feiern.
+
+# Map029 (Cana (Caná)) — Jesus
+@94d5cd21
+Wer hat denn einen Stein in den Weg gelegt...?
+
+# Map029 (Cana (Caná)) — \C[6]Teacher
+@d460d7d0
+\C[6]In Kafarnaum lebte ein königlicher Beamter, dessen Sohn krank war. Als er hörte, dass Jesus von Judäa nach Galiläa gekommen war, ging er zu ihm.
+
+# Map029 (Cana (Caná)) — Government official
+@889ca485
+Mein Sohn ist krank. Bitte komm hinab in mein Haus in Kafarnaum und heile ihn; er liegt im Sterben.
+
+# Map029 (Cana (Caná)) — Jesus
+@5d95074c
+Wenn ihr keine Zeichen und Wunder seht, glaubt ihr nicht.
+
+# Map029 (Cana (Caná))
+@e63dc422
+Herr, komm herab, bevor mein Kind stirbt.
+
+# Map029 (Cana (Caná)) — Jesus
+@5d914ef5
+Geh. Dein Sohn lebt.
+
+# Map029 (Cana (Caná))
+@2a12eda0
+\C[6]Der Mann glaubte dem Wort Jesu und ging. Noch während er unterwegs war, kamen ihm seine Diener mit der Nachricht entgegen.
+
+# Map029 (Cana (Caná))
+@6e4634d3
+Dein Junge lebt!
+
+# Map029 (Cana (Caná))
+@10785d1c
+Um welche Stunde ging es meinem Sohn besser?
+
+# Map029 (Cana (Caná))
+@207152e2
+Gestern um ein Uhr mittags hat ihn das Fieber verlassen.
+
+# Map029 (Cana (Caná))
+@0076dcb0
+\C[6]Da erkannte der Vater, dass es genau die Stunde war, in der Jesus zu ihm gesagt hatte: „Dein Sohn lebt.“ Und er und sein ganzes Haus kamen zum Glauben.
+
+# Map029 (Cana (Caná))
+@56eb8439
+\C[6]Das war das zweite Zeichen, das Jesus tat, nachdem er von Judäa nach Galiläa gekommen war.
+
+# Map029 (Cana (Caná)) — \C[6]Teacher
+@2c3dc1d0
+\C[6]Danach \C[18]ging er nach Gennesaret. \C[6]Weißt du, wo das liegt? Wenn du keine Karte hast, kannst du im Laden eine kaufen. Okay?
+
+# Map030 (Inside the Temple (Interior del Templo)) — \C[6]Teacher
+@bfbe5133
+\C[6]Das ist die Bundeslade, in der die 10 Gebote aufbewahrt wurden! Ein heiliger Ort, du solltest nicht hier drin sein...
+
+# Map030 (Inside the Temple (Interior del Templo))
+@f86f07aa
+Willst du das Räucherwerk verbrennen, damit die Gebete des Volkes zu Gott aufsteigen?
+
+# Map030 (Inside the Temple (Interior del Templo)) — Zechariah
+@ed0c2883
+Hier ist eine seltsame Gegenwart...
+
+# Map030 (Inside the Temple (Interior del Templo))
+@950ec0af
+Aber was... was... wer bist du? Bitte tu mir nichts...
+
+# Map030 (Inside the Temple (Interior del Templo)) — Archangel Gabriel
+@f1694793
+Fürchte dich nicht, Zacharias, denn dein Gebet ist erhört worden. Deine Frau Elisabet wird dir einen Sohn gebären, und du sollst ihm den Namen Johannes geben.
+
+# Map030 (Inside the Temple (Interior del Templo))
+@4fa896f4
+Er wird dir Freude und Jubel bringen, und viele werden sich über seine Geburt freuen, denn er wird groß sein vor dem Herrn. || Wein und starke Getränke wird er nie trinken, und schon im Mutterleib wird er vom Heiligen Geist erfüllt sein. || Viele Israeliten wird er zum Herrn, ihrem Gott, zurückführen. Er wird vor dem Herrn hergehen im Geist und in der Kraft des Elija, || um die Herzen der Väter den Kindern zuzuwenden und die Ungehorsamen zur Weisheit der Gerechten zu führen – um dem Herrn ein bereites Volk zu schaffen.
+
+# Map030 (Inside the Temple (Interior del Templo))
+@0fefb506
+Woran soll ich das erkennen? Ich bin ein alter Mann, und auch meine Frau ist schon in hohem Alter.
+
+# Map030 (Inside the Temple (Interior del Templo))
+@92bcae4a
+Ich bin Gabriel. Ich stehe vor Gott, und ich bin gesandt, um mit dir zu reden und dir diese gute Nachricht zu bringen.
+
+# Map030 (Inside the Temple (Interior del Templo))
+@ef6dd1f9
+Und nun wirst du stumm sein und nicht mehr reden können bis zu dem Tag, an dem das geschieht, weil du meinen Worten nicht geglaubt hast, die sich zu ihrer Zeit erfüllen werden.
+
+# Map031 (Nazareth (Nazaret))
+@847cceab
+\C[18]Geh zur Klippe (westlich von Nazaret). Pass auf die Leute von Nazaret auf: Sie mögen dich nicht besonders.
+
+# Map031 (Nazareth (Nazaret)) — \C[6]Teacher
+@2035f684
+\C[6]Sie sprangen auf, trieben ihn aus der Stadt hinaus und brachten ihn an den Rand des Berges, auf dem ihre Stadt erbaut war, um ihn hinabzustürzen.
+
+# Map031 (Nazareth (Nazaret))
+@2c190b37
+\C[6]Geh nach Kana, auf den Hügel zwischen Kana und Nazaret.
+
+# Map031 (Nazareth (Nazaret)) — Joseph
+@e246f987
+O nein! Mein Esel ist weggelaufen. Bevor wir nach Betlehem gehen, \C[18]müssen wir hier in Nazaret den Esel einfangen.
+
+# Map031 (Nazareth (Nazaret))
+@e2e3f6d2
+Pssst! Ich verstecke mich!
+
+# Map031 (Nazareth (Nazaret)) — Mary
+@9f9ce36a
+Sieht aus, als wäre es schon voll.
+
+# Map031 (Nazareth (Nazaret)) — Angel Gabriel
+@4054a1fe
+Sei gegrüßt, du Begnadete! Der Herr ist mit dir.
+
+# Map031 (Nazareth (Nazaret))
+@5273ccc0
+Fürchte dich nicht, Maria, denn du hast bei Gott Gnade gefunden. Siehe, du wirst schwanger werden und einen Sohn gebären, und du sollst ihm den Namen Jesus geben. || Er wird groß sein und Sohn des Höchsten genannt werden. Gott, der Herr, wird ihm den Thron seines Vaters David geben, || und er wird in Ewigkeit über das Haus Jakob herrschen. Seine Herrschaft wird kein Ende haben!
+
+# Map031 (Nazareth (Nazaret)) — Mary
+@098d8098
+Wie soll das geschehen, da ich doch Jungfrau bin?
+
+# Map031 (Nazareth (Nazaret))
+@98aa6b8c
+Der Heilige Geist wird über dich kommen, und die Kraft des Höchsten wird dich überschatten. Darum wird das Heilige, das geboren wird, Sohn Gottes genannt werden. || Sieh, auch Elisabet, deine Verwandte, hat in ihrem Alter einen Sohn empfangen; sie, die als unfruchtbar galt, ist jetzt im sechsten Monat. Denn für Gott ist kein Wort unmöglich.
+
+# Map031 (Nazareth (Nazaret)) — Mary
+@46628b1f
+Ich bin die Magd des Herrn. Mir geschehe nach deinem Wort.
+
+# Map031 (Nazareth (Nazaret))
+@37d7491e
+Es ist der Geist des Herrn...
+
+# Map031 (Nazareth (Nazaret)) — Holy Spirit
+@2c90e3f6
+Maria, empfange das Geschenk Gottes.
+
+# Map031 (Nazareth (Nazaret)) — \C[6]Teacher
+@656fedda
+\C[6]In jenen Tagen machte sich Maria auf und eilte in eine Stadt im Bergland von Juda. Sie ging in das Haus des Zacharias und begrüßte Elisabet. || \C[6]Geh nach Hebron (eine Stadt im Süden).
+
+# Map031 (Nazareth (Nazaret))
+@1dea5532
+\C[18]Bevor du gehst, kauf dir am besten einen Leuchter und eine Karte in einem Laden. \C[6]Um Geld zu verdienen, sammle im Dorf Gemüse oder Brennholz und verkaufe es im Laden. Okay?
+
+# Map031 (Nazareth (Nazaret)) — Joseph
+@1fed4051
+Maria, meine Liebe, wenn das Jahr vorbei ist, heiraten wir. Was für eine Freude!
+
+# Map031 (Nazareth (Nazaret)) — Joseph
+@071e5cc7
+Maria, was hast du getan? Du bist schwanger...
+
+# Map031 (Nazareth (Nazaret))
+@d1ddc1c4
+Ich werde dich nicht öffentlich bloßstellen. Man könnte dich steinigen, und das will ich nicht. Wir lösen unsere Verlobung in aller Stille.
+
+# Map031 (Nazareth (Nazaret))
+@8751f56e
+Du bist mein bester Freund!
+
+# Map031 (Nazareth (Nazaret))
+@0542eae9
+Ich liebe meine Kinder.
+
+# Map031 (Nazareth (Nazaret))
+@f1d74ba9
+\I[314] Du hast 7 Denare gefunden!
+
+# Map032 — Anne
+@1d65f604
+Maria, komm bitte herunter.
+
+# Map032 — \C[6]Teacher
+@0cc6e016
+\C[6]Das Kind wuchs heran und wurde kräftig. Es war erfüllt von Weisheit, und Gottes Gnade ruhte auf ihm.
+
+# Map032
+@0212ed49
+\C[6]Jedes Jahr gingen die Eltern Jesu zum Paschafest nach Jerusalem. Als er zwölf Jahre alt war, zogen sie wieder hinauf, wie es beim Fest Brauch war.
+
+# Map033 — Joachim
+@ebf5601f
+Maria, meine liebe Tochter, könntest du in den Südwesten der Stadt (Nazaret) gehen und Wasser vom Brunnen holen?
+
+# Map033
+@37196959
+Danke. Nimm diese 50 römischen Denare; man weiß nie, wann man sie braucht. || Denk daran: Wenn du dich unterwegs verletzt, kannst du dich erholen, indem du in einer Herberge schläfst.
+
+# Map033 — Anne
+@cfc6395c
+Dein Vater möchte dir etwas sagen.
+
+# Map033 — \C[6]Teacher
+@90edb60f
+\C[6]Das ist eine Tora... das wichtigste Buch ihrer Zeit. \C[11]\N[23]\C[6], was ist dein Lieblingsbuch?
+
+# Map033 — Joseph
+@18368249
+Maria, wir müssen nach Betlehem. Das Gesetz sagt, dass wir uns dort eintragen lassen müssen.
+
+# Map033 — Mary
+@2086169e
+Gehen wir!
+
+# Map033 — \C[6]Teacher
+@ca9eafa2
+\C[6]Kauf dir am besten im Dorfladen eine Karte von Israel. Dann weißt du, wo jedes Dorf und jede Stadt liegt.
+
+# Map033 — Squatter
+@9fdfcad5
+Was macht ihr in meinem Haus? Kämpft gegen mich!
+
+# Map033 — Joseph
+@f6b07423
+Was machst du da? Warum tust du uns weh?
+
+# Map033
+@35a9e609
+Ich hab's doch gesagt, ich wohne hier. Raus aus meinem Haus.
+
+# Map033 — Mary
+@07bdff05
+Josef, mach dir keine Sorgen. Gehen wir zu deinem alten Zuhause.
+
+# Map033
+@c1da408a
+\I[314] Du hast 25 Denare gefunden!
+
+# Map034 (Hebron)
+@b11cfc0e
+Die sind zu groß zum Fällen...
+
+# Map035 — Mary
+@68e7e3b6
+Hallo, Familie!
+
+# Map035 — \C[6]Teacher
+@22ebb57f
+\C[6]Als Elisabet den Gruß Marias hörte, hüpfte das Kind in ihrem Leib, und Elisabet wurde vom Heiligen Geist erfüllt. Mit lauter Stimme rief sie:
+
+# Map035 — Elizabeth
+@49754113
+Gesegnet bist du unter den Frauen, und gesegnet ist die Frucht deines Leibes! Wie komme ich zu der Ehre, dass die Mutter meines Herrn zu mir kommt? || Denn als dein Gruß an mein Ohr drang, hüpfte das Kind vor Freude in meinem Leib. || Selig ist die, die geglaubt hat, dass sich erfüllt, was der Herr ihr sagen ließ.
+
+# Map035 — Mary
+@e49a103c
+Meine Seele preist den Herrn, und mein Geist jubelt über Gott, meinen Retter! Denn er hat auf die Niedrigkeit seiner Magd geschaut. || Von nun an werden mich selig preisen alle Geschlechter. Denn der Mächtige hat Großes an mir getan, und heilig ist sein Name. || Sein Erbarmen gilt von Geschlecht zu Geschlecht denen, die ihn fürchten.
+
+# Map035 — Mary
+@0b18c92a
+Er hat mit seinem Arm machtvolle Taten vollbracht; er zerstreut, die im Herzen voll Hochmut sind. || Er stürzt die Mächtigen vom Thron und erhöht die Niedrigen. Die Hungernden beschenkt er mit Gutem, die Reichen aber lässt er leer ausgehen.
+
+# Map035 — Mary
+@1ed62573
+Er nimmt sich seines Knechtes Israel an und denkt an sein Erbarmen, wie er es unseren Vätern verheißen hat, Abraham und seinen Nachkommen auf ewig.
+
+# Map035 — Zechariah
+@7cfe719a
+Maria, geh ins Gästezimmer und ruh dich aus; es ist schon sehr spät. In Ordnung?
+
+# Map035 — \C[6]Teacher
+@6a6dc88d
+\C[6]Maria blieb etwa drei Monate bei Elisabet und kehrte dann nach Hause zurück. || \C[6]Als für Elisabet die Zeit der Geburt kam, brachte sie einen Sohn zur Welt.
+
+# Map035
+@d1cb98c9
+\C[6]Ihre Nachbarn und Verwandten hörten, welch großes Erbarmen der Herr ihr erwiesen hatte, und freuten sich mit ihr. || \C[6]Am achten Tag kamen sie zur Beschneidung des Kindes und wollten ihm den Namen seines Vaters Zacharias geben.
+
+# Map035 — Mary
+@0eee8b1f
+Ich gehe zur Beschneidung. Sie sind bestimmt im Haus eines Freundes hier in Hebron.
+
+# Map035
+@da3ef00b
+Diese Puppe ist ein bisschen unheimlich...
+
+# Map036 — Neighbor
+@e3e8d6b5
+Er soll nach seinem Vater Zacharias heißen.

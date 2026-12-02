@@ -1,0 +1,479 @@
+# Common events
+@f6ea273a
+Du hast es nicht geschafft... aber Jesus scheitert nie. Du musst noch üben.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@22192ad5
+Kehrt um zu Gott, bekennt eure Sünden und lasst euch taufen...
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@10740f36
+Seht, das Lamm Gottes, das die Sünde der Welt wegnimmt! || Er ist es, von dem ich gesagt habe: ‚Nach mir kommt ein Mann, der mir voraus ist, weil er vor mir war.‘ || Auch ich kannte ihn nicht; aber ich bin gekommen und taufe mit Wasser, damit er Israel offenbart wird.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@0240c5ec
+Ich müsste von dir getauft werden, und du kommst zu mir?
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — Jesus
+@adf6a5ca
+Lass es jetzt so geschehen. Denn so gehört es sich für uns, alle Gerechtigkeit zu erfüllen.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@ccf6ef3f
+Willst du wirklich, dass ich dich taufe?
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — God the Father
+@0cd91d53
+Das ist mein geliebter Sohn, an dem ich Freude habe!
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@0baafaf1
+Ich sah den Geist wie eine Taube vom Himmel herabkommen und auf ihm bleiben. || Auch ich kannte ihn nicht, aber der mich gesandt hat, mit Wasser zu taufen, hat zu mir gesagt: || ‚Auf wen du den Geist herabkommen und bleiben siehst, der ist es, der mit dem Heiligen Geist tauft.‘ || Ich habe es gesehen und bezeuge: Er ist der Sohn Gottes.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — \C[6]Teacher
+@f98a588f
+\C[6]Sofort trieb der Geist Jesus \C[18]in die Wüste (von Jericho). \C[6]Dort blieb er vierzig Tage und wurde vom Satan versucht. || \C[6]Er lebte bei den wilden Tieren, und die Engel sorgten für ihn.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — Priest of Jerusalem
+@c71f447d
+Wer bist du?
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@83fde78a
+Ich bin nicht der Christus.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@da0f93f8
+Wer bist du dann? Bist du Elija?
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@b6fd3c76
+Ich bin es nicht.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@1844d0ac
+Bist du der Prophet?
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@b8b9f136
+Nein.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@8b21b200
+Wer bist du? Wir brauchen eine Antwort für die, die uns geschickt haben. Was sagst du über dich selbst?
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@e8ae07b5
+Wie im Buch der Worte des Propheten Jesaja geschrieben steht: ‚Eine Stimme ruft in der Wüste: „Bereitet den Weg des Herrn, macht seine Pfade gerade! || Jedes Tal soll aufgefüllt und jeder Berg und Hügel eingeebnet werden. Was krumm ist, soll gerade werden, und was uneben ist, soll ein ebener Weg werden. || Und alle Menschen werden das Heil Gottes sehen.“‘
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@f36e9a7b
+Warum taufst du dann, wenn du weder der Christus bist noch Elija noch der Prophet?
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@77ec2feb
+Ich taufe euch mit Wasser. Aber es kommt einer, der stärker ist als ich; ich bin es nicht wert, ihm die Riemen der Sandalen zu lösen. || Er wird euch mit dem Heiligen Geist und mit Feuer taufen.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — \C[6]Teacher
+@f66a5ce9
+\C[6]Johannes trug ein Gewand aus Kamelhaaren und einen Ledergürtel um die Hüften. Er aß Heuschrecken und wilden Honig.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@3a7f7766
+\C[6]Die Leute zogen aus Jerusalem, aus ganz Judäa und aus der ganzen Gegend am Jordan zu ihm hinaus. Sie bekannten ihre Sünden und ließen sich von ihm im Jordan taufen.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@d074f05b
+\C[6]Als Johannes sah, dass viele Pharisäer und Sadduzäer zu seiner Taufe kamen, sagte er zu ihnen:
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@38147b89
+Ihr Schlangenbrut, wer hat euch gewarnt, dass ihr dem kommenden Zorn entrinnen könnt? Bringt Frucht, die eurer Umkehr entspricht! || Und meint nicht, ihr könntet zu euch sagen: ‚Wir haben Abraham zum Vater.‘ Denn ich sage euch: Gott kann aus diesen Steinen dem Abraham Kinder erwecken.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@9c715a8f
+\C[6]Jesus war etwa dreißig Jahre alt, als er sein Wirken begann. || \C[6]Er galt als Sohn Josefs, des Sohnes Elis, des Sohnes Mattats, des Sohnes Levis, des Sohnes Melchis, des Sohnes Jannais, des Sohnes Josefs, || \C[6]des Sohnes des Mattatias, des Sohnes des Amos, des Sohnes Nahums, des Sohnes Heslis, des Sohnes Naggais...
+
+# Map002 (Jericho Desert (Desierto de Jericó))
+@95297ded
+Wenn du Gottes Sohn bist, dann befiehl, dass diese Steine zu Brot werden.
+
+# Map002 (Jericho Desert (Desierto de Jericó))
+@f73b2a5e
+Du bist der Versuchung erlegen! (Jesus ist nie einer Versuchung erlegen.) Jetzt kämpf gegen meine Dämonen! Dann such mich wieder in diesen Bergen.
+
+# Map002 (Jericho Desert (Desierto de Jericó))
+@505ffb2c
+\C[6]Pass auf. Dämonen bekämpft man mit Gebet und Glauben!
+
+# Map002 (Jericho Desert (Desierto de Jericó)) — Jesus
+@e7273f9c
+Es steht geschrieben: ‚Der Mensch lebt nicht nur von Brot, sondern von jedem Wort, das aus dem Mund Gottes kommt.‘
+
+# Map002 (Jericho Desert (Desierto de Jericó))
+@240f18c6
+Verflixt! Er ist schlau... Stell dich meinen Dämonen! Dann such mich wieder in diesen Bergen.
+
+# Map002 (Jericho Desert (Desierto de Jericó))
+@8a4050b7
+\C[6]Pass auf. Dämonen bekämpft man mit Gebet und Glauben! \C[18]Vertreib alle Dämonen. Ziel: Erliege keiner Versuchung.
+
+# Map002 (Jericho Desert (Desierto de Jericó))
+@83c12aa9
+\C[6]Dann wurde Jesus vom Geist in die Wüste geführt, um vom Teufel versucht zu werden. Nachdem er vierzig Tage und vierzig Nächte gefastet hatte, hatte er Hunger.
+
+# Map002 (Jericho Desert (Desierto de Jericó))
+@66b9027e
+\C[6]Da kam der Versucher zu ihm.
+
+# Map002 (Jericho Desert (Desierto de Jericó))
+@746c3aba
+\I[128]Es hat dir nicht geschadet: Du bist geschützt!
+
+# Map002 (Jericho Desert (Desierto de Jericó))
+@4a7b1e0d
+\C[6]Kauf dir lieber einen Leuchter! Hier drin ist es unheimlich...
+
+# Map002 (Jericho Desert (Desierto de Jericó)) — Devil
+@5d72917c
+Wenn du Gottes Sohn bist, dann stürz dich hinab. Denn es steht geschrieben: || ‚Er befiehlt seinen Engeln deinetwegen, und sie werden dich auf ihren Händen tragen, damit dein Fuß nicht an einen Stein stößt.‘
+
+# Map002 (Jericho Desert (Desierto de Jericó))
+@a37021c6
+Du bist der Versuchung erlegen! Jetzt stell dich ihr! Dann komm zur Höhle für die letzte Versuchung.
+
+# Map002 (Jericho Desert (Desierto de Jericó)) — Jesus
+@a1dbd17b
+Es steht auch geschrieben: ‚Du sollst den Herrn, deinen Gott, nicht auf die Probe stellen.‘
+
+# Map002 (Jericho Desert (Desierto de Jericó))
+@dd991d4f
+Verflixt! Er ist schlau... Stell dich meinen Dämonen. Dann komm zur Höhle für die letzte Versuchung.
+
+# Map002 (Jericho Desert (Desierto de Jericó))
+@79024c1f
+\C[18]Die zweite Versuchung ist aktiviert. Finde sie, aber sei vorsichtig...
+
+# Map002 (Jericho Desert (Desierto de Jericó))
+@a2e95625
+\C[18]Die dritte Versuchung ist aktiviert. Finde sie, aber sei vorsichtig...
+
+# Map002 (Jericho Desert (Desierto de Jericó))
+@8a04773c
+Lauf nicht weg: Vertreib die Dämonen. Du bist stärker!
+
+# Map002 (Jericho Desert (Desierto de Jericó))
+@f791302b
+\I[314] Du hast 35 Denare gefunden!
+
+# Map003
+@e7206885
+Das alles will ich dir geben, wenn du dich niederwirfst und mich anbetest.
+
+# Map003
+@724eca67
+Du bist der Versuchung erlegen! Jetzt kämpf gegen mein Heer!
+
+# Map003 — Jesus
+@e145c291
+Weg mit dir, Satan! Denn es steht geschrieben: ‚Den Herrn, deinen Gott, sollst du anbeten und ihm allein dienen.‘
+
+# Map003
+@0909ef29
+Du Nervensäge... Jetzt kämpf gegen mein Heer!
+
+# Map003 — \C[6]Teacher
+@fc7281f6
+\C[18]Danach machte sich Jesus wieder auf den Weg, nördlich von Jericho.
+
+# Map004 — Jesus
+@947b53af
+Simon, komm, folge mir nach! Ich werde dich zum Menschenfischer machen.
+
+# Map004 — Simon
+@ffd97702
+Sofort!
+
+# Map004 — Jesus
+@5498ad38
+Andreas, komm du auch.
+
+# Map004 — Andrew
+@8210a480
+Wie du willst, Meister.
+
+# Map004 — \C[6]Teacher
+@461af06e
+\C[6]Sofort ließen sie ihre Netze liegen und folgten ihm. Als er weiterging, sah er zwei andere Brüder, Jakobus, den Sohn des Zebedäus, und seinen Bruder Johannes.
+
+# Map004
+@85ac69a9
+\C[6]Sie waren mit ihrem Vater Zebedäus im Boot und flickten ihre Netze. || \C[6]Jesus rief sie, und sofort verließen sie das Boot und ihren Vater und folgten ihm.
+
+# Map004 — Jesus
+@e2be7645
+Johannes, komm, folge mir nach! Ich werde dich zum Menschenfischer machen.
+
+# Map004 — John
+@f58abdfe
+Ja, Meister!
+
+# Map004 — Jesus
+@decdd7b1
+Du auch, Jakobus.
+
+# Map004 — \C[6]Teacher
+@e8f61240
+\C[6]Am nächsten Tag beschloss Jesus, nach Galiläa aufzubrechen.
+
+# Map004 — \C[6]Teacher
+@b73d7c33
+\C[6]Als Jesus am See von Galiläa entlangging, sah er zwei Brüder, Simon, genannt Petrus, und seinen Bruder Andreas. || \C[6]Sie warfen gerade ihr Netz in den See, denn sie waren Fischer.
+
+# Map004
+@ca370dbb
+x5:\I[295] Holz
+
+# Map004
+@62876a3f
+x0:\I[5]Du brauchst eine Axt, um Holz zu hacken
+
+# Map004
+@9c32474a
+x10:\I[260] Fisch
+
+# Map004
+@ab73ad7f
+x0:\I[5]Du brauchst ein Netz zum Fischen
+
+# Map005 (Nain) — Jesus
+@cbf14b40
+Weine nicht.
+
+# Map005 (Nain)
+@88e104aa
+Wie kannst du es wagen, ihr zu sagen, dass sie nicht weinen soll...?
+
+# Map005 (Nain) — Jesus
+@98107105
+Junger Mann, ich sage dir: Steh auf!
+
+# Map005 (Nain)
+@3174ab78
+\C[6]Alle wurden von Ehrfurcht ergriffen, und sie priesen Gott.
+
+# Map005 (Nain)
+@303bf638
+Ein großer Prophet ist unter uns aufgetreten!
+
+# Map005 (Nain)
+@2e5ea878
+Gott hat sein Volk besucht!
+
+# Map005 (Nain)
+@5548d8e5
+\C[6]Und die Nachricht über Jesus verbreitete sich in ganz Judäa und in der ganzen Umgebung.
+
+# Map005 (Nain)
+@764c437c
+\C[6]Als er sich dem Stadttor näherte, trug man gerade einen Toten heraus. Er war der einzige Sohn seiner Mutter, und sie war Witwe. || \C[6]Viele Leute aus der Stadt begleiteten sie. Als der Herr sie sah, hatte er Mitleid mit ihr und sagte zu ihr:
+
+# Map005 (Nain)
+@2b76ba50
+\C[6]Als die Männer zu Jesus kamen, sagten sie:
+
+# Map005 (Nain)
+@d0dbfac6
+Johannes der Täufer hat uns geschickt, um dich zu fragen: ‚Bist du der, der kommen soll, oder sollen wir auf einen anderen warten?‘
+
+# Map005 (Nain)
+@81fa7855
+\C[6]In dieser Stunde heilte Jesus viele Menschen von Krankheiten, Leiden und bösen Geistern, und vielen Blinden schenkte er das Augenlicht.
+
+# Map005 (Nain)
+@37a40d4d
+\C[6]Heile so viele Kranke wie möglich. So überzeugst du die Jünger des Johannes, dass Jesus der Messias ist. || \C[6]Aber beeil dich: Wenn du sie nicht schnell überzeugst, gehen sie wieder.
+
+# Map005 (Nain) — Evil
+@23414c65
+Jesus, du kannst nichts gegen mich ausrichten. \C[18]Hol mich, wenn du dich traust.
+
+# Map005 (Nain)
+@35c6371d
+x3:\I[278] Gemüse
+
+# Map005 (Nain)
+@84a9d1be
+x0:\I[5]Du brauchst eine Sichel, um Gemüse zu ernten.
+
+# Map005 (Nain)
+@56d93124
+x5:\I[275] Milch
+
+# Map005 (Nain)
+@1cbc2dc7
+x0:\I[5]Du brauchst einen Melkeimer, um Milch zu bekommen
+
+# Map006 (Synagogue (Sinagoga)) — \C[6]Teacher
+@58ad2b97
+\C[6]Er antwortete den Boten des Johannes:
+
+# Map006 (Synagogue (Sinagoga)) — Jesus
+@f7282e07
+Geht und berichtet Johannes, was ihr gesehen und gehört habt: || Blinde sehen, Lahme gehen, Aussätzige werden rein, Taube hören, Tote stehen auf, und den Armen wird die gute Nachricht verkündet.
+
+# Map006 (Synagogue (Sinagoga)) — \C[6]Teacher
+@bdde9202
+\C[6]Als die Boten des Johannes gegangen waren, begann Jesus, zu den Leuten über Johannes zu sprechen:
+
+# Map006 (Synagogue (Sinagoga)) — Jesus
+@e5013e8d
+Was wolltet ihr sehen, als ihr in die Wüste hinausgegangen seid? Ein Schilfrohr, das im Wind schwankt? Oder was wolltet ihr sehen? Einen Mann in feiner Kleidung?
+
+# Map006 (Synagogue (Sinagoga)) — Jesus
+@671ceec4
+Seht, wer prächtige Kleider trägt und im Luxus lebt, wohnt in Palästen. Was wolltet ihr also sehen? Einen Propheten? || Ja, ich sage euch: sogar mehr als einen Propheten.
+
+# Map006 (Synagogue (Sinagoga)) — Jesus
+@66c47b79
+Er ist es, von dem geschrieben steht: ‚Siehe, ich sende meinen Boten vor dir her, der deinen Weg vor dir bereiten wird.‘ || Ich sage euch: Unter allen, die von einer Frau geboren sind, gibt es keinen Größeren als Johannes; doch der Kleinste im Reich Gottes ist größer als er.
+
+# Map006 (Synagogue (Sinagoga)) — Jesus
+@49ffb166
+Das ganze Volk, das ihn hörte, sogar die Zöllner, gab Gott recht. Denn sie hatten sich mit der Taufe des Johannes taufen lassen.
+
+# Map006 (Synagogue (Sinagoga)) — Jesus
+@64f8b3d8
+Die Pharisäer und Gesetzeslehrer aber haben den Willen Gottes für sich abgelehnt, weil sie sich nicht von Johannes hatten taufen lassen.
+
+# Map006 (Synagogue (Sinagoga))
+@e729404d
+\C[6]Danach \C[18]kam Jesus nach Nazaret, wo er aufgewachsen war.
+
+# Map007 — Jesus
+@8b6d9a07
+Nimm meine Hand und steh auf.
+
+# Map007 — Simon's mother-in-law
+@f1472188
+Ein Wunder! Ich bin geheilt!
+
+# Map007 — \C[6]Teacher
+@2a0e0d81
+\C[6]Am Abend, als die Sonne untergegangen war, brachte man alle Kranken und Besessenen zu Jesus, || \C[6]und die ganze Stadt versammelte sich vor der Tür.
+
+# Map007
+@a133b091
+\C[6]Und Jesus heilte viele, die an allerlei Krankheiten litten, und trieb viele Dämonen aus. \C[18]Geh aus dem Haus und heile so viele Kranke und Besessene wie möglich.
+
+# Map007 — \C[6]Teacher
+@8b7199d6
+\C[6]Die Schwiegermutter des Simon lag mit Fieber im Bett, und man erzählte Jesus sofort von ihr.
+
+# Map007 — \C[6]Teacher
+@95ac90da
+\C[6]Da brachten Männer einen Gelähmten auf einer Matte zu ihm. Als Jesus ihren Glauben sah, sagte er zu dem Gelähmten:
+
+# Map007 — Jesus
+@c6e24b36
+Hab Mut, mein Sohn; deine Sünden sind dir vergeben.
+
+# Map007
+@adc797b5
+\C[6]Als einige Schriftgelehrte das sahen, dachten sie bei sich:
+
+# Map007 — Teacher of the Law
+@8cb1fbd2
+(Dieser Mensch lästert Gott!)
+
+# Map007
+@4f7bc109
+\C[6]Doch Jesus wusste, was sie dachten, und sagte:
+
+# Map007 — Jesus
+@875faaed
+Warum habt ihr Böses im Herzen? Was ist leichter: zu sagen ‚Deine Sünden sind dir vergeben‘ oder zu sagen ‚Steh auf und geh umher‘?
+
+# Map007 — Jesus
+@d216a3e7
+Ihr sollt aber erkennen, dass der Menschensohn die Vollmacht hat, auf der Erde Sünden zu vergeben...
+
+# Map007 — Jesus
+@323e0195
+Steh auf, nimm deine Matte und geh nach Hause.
+
+# Map007
+@5d9549d1
+\C[6]Da stand der Mann auf und ging nach Hause. Als die Leute das sahen, erschraken sie und priesen Gott, der den Menschen solche Vollmacht gegeben hat.
+
+# Map007 — \C[6]Teacher
+@f9d056ff
+\C[6]Als Jesus weiterging, sah er einen Mann namens Matthäus am Zoll sitzen. \C[18](Am Seeufer, in Kafarnaum.)
+
+# Map007 — John
+@6f6ccdb8
+Erklär uns das Gleichnis vom Unkraut auf dem Acker.
+
+# Map007 — Jesus
+@5abe8cff
+Der den guten Samen sät, ist der Menschensohn. Der Acker ist die Welt, und der gute Samen sind die Kinder des Reiches. || Das Unkraut sind die Kinder des Bösen, und der Feind, der es sät, ist der Teufel. || Die Ernte ist das Ende der Welt, und die Erntearbeiter sind die Engel.
+
+# Map007 — Jesus
+@104e856a
+Wie man das Unkraut sammelt und im Feuer verbrennt, so wird es auch am Ende der Welt sein. || Der Menschensohn wird seine Engel aussenden, und sie werden aus seinem Reich alles sammeln, was zur Sünde verführt, und alle, die Unrecht tun.
+
+# Map007 — Jesus
+@45181435
+Und sie werden sie in den Feuerofen werfen; dort wird Heulen und Zähneknirschen sein. || Dann werden die Gerechten im Reich ihres Vaters leuchten wie die Sonne. Wer Ohren hat, der höre!
+
+# Map007 — Simon
+@c81b4130
+(Ich verstehe immer noch nicht viel...)
+
+# Map007
+@79aca20c
+Und du, hast du es jetzt verstanden? Wer richtig antwortet, gewinnt einen Preis.
+
+# Map007 — \C[6]Teacher
+@1388072b
+\C[6]Hier ist dein Preis: ein großer Applaus.
+
+# Map007
+@8d6ea1d2
+\C[6]Das ist nicht richtig. Keine Sorge... nach und nach wirst du es verstehen.
+
+# Map007 — Nathanael
+@33a5844c
+Wir wollen noch ein Gleichnis, ich liebe sie!
+
+# Map007 — Jesus
+@b68a63a5
+Hier ist das Gleichnis vom verborgenen Schatz:
+
+# Map007 — Jesus
+@b2c82f82
+Weiter ist es mit dem Himmelreich wie mit einem Kaufmann, der schöne Perlen suchte. || Als er eine besonders wertvolle Perle fand, ging er hin, verkaufte alles, was er besaß, und kaufte sie.
+
+# Map007 — Jesus
+@79997683
+Wieder ist es mit dem Himmelreich wie mit einem Netz, das man ins Meer warf und das Fische aller Art fing. || Als es voll war, zogen es die Männer an Land. Dann setzten sie sich, sammelten die guten Fische in Körbe und warfen die schlechten weg. || So wird es auch am Ende der Welt sein: Die Engel werden kommen und die Bösen von den Gerechten trennen...
+
+# Map007 — Jesus
+@3cbe0605
+...und sie in den Feuerofen werfen; dort wird Heulen und Zähneknirschen sein.
+
+# Map007 — Jesus
+@cea40c2a
+Habt ihr das alles verstanden?
+
+# Map007 — Simon
+@c53c562d
+Ja.
+
+# Map007 — Jesus
+@ff0d328b
+Darum gleicht jeder Schriftgelehrte, der ein Jünger des Himmelreichs geworden ist, einem Hausherrn, der aus seinem Vorrat Neues und Altes hervorholt.
+
+# Map007 — \C[6]Teacher
+@f915d7b9
+\C[6]Als Jesus diese Gleichnisse beendet hatte, zog er von dort weg und sagte:

@@ -1,0 +1,359 @@
+@6bdd7043
+\C[3]MIT SITZUNG 3 BEGINNEN:
+
+@79bb198d
+\C[6]Wenn du das Spiel mit Sitzung 3 beginnst, startest du mit 10 Punkten. Wenn du lieber deinen bisherigen Punktestand behalten willst, geh zurück und setz deinen gespeicherten Spielstand fort.
+
+@6daa5e70
+\C[3]MIT SITZUNG 1 BEGINNEN:
+
+@574755b7
+\C[6]Hallo, ich bin Gott. Willst du ganz von vorne anfangen?
+
+@d5b717e4
+\C[6]Mit welcher Sitzung willst du dann beginnen?
+
+@0af1cf63
+\C[3]MIT SITZUNG 4 BEGINNEN:
+
+@86dba066
+\C[6]Wenn du das Spiel mit Sitzung 4 beginnst, startest du mit 10 Punkten. Wenn du lieber deinen bisherigen Punktestand behalten willst, geh zurück und setz deinen gespeicherten Spielstand fort.
+
+@e42fef40
+\C[3]MIT SITZUNG 5 BEGINNEN:
+
+@bc868231
+\C[6]Wenn du das Spiel mit Sitzung 5 beginnst, startest du mit 10 Punkten. Wenn du lieber deinen bisherigen Punktestand behalten willst, geh zurück und setz deinen gespeicherten Spielstand fort.
+
+@449bb480
+\C[3]MIT SITZUNG 6 BEGINNEN:
+
+@003c9589
+\C[6]Wenn du das Spiel mit Sitzung 6 beginnst, startest du mit 10 Punkten. Wenn du lieber deinen bisherigen Punktestand behalten willst, geh zurück und setz deinen gespeicherten Spielstand fort.
+
+@64b40ccc
+\C[3]MIT SITZUNG 7 BEGINNEN:
+
+@7dba0bc0
+\C[6]Wenn du das Spiel mit Sitzung 7 beginnst, startest du mit 10 Punkten. Wenn du lieber deinen bisherigen Punktestand behalten willst, geh zurück und setz deinen gespeicherten Spielstand fort.
+
+@cf236ca3
+Ihr seid das Licht der Welt. Eine Stadt auf einem Berg kann nicht verborgen bleiben. || Man zündet auch keine Lampe an und stellt sie unter einen Korb, sondern auf einen Leuchter; dann leuchtet sie allen im Haus.
+
+@50691920
+So soll euer Licht vor den Menschen leuchten, damit sie eure guten Taten sehen und euren Vater im Himmel preisen.
+
+@3920e5b0
+Ihr seid das Salz der Erde.
+
+@689678f0
+Wenn aber das Salz seinen Geschmack verliert, womit kann man es wieder salzig machen? Es taugt zu nichts mehr, außer weggeworfen und von den Leuten zertreten zu werden.
+
+@866624cf
+\C[18]Lass dich nicht zertreten, sonst verlierst du deinen Geschmack. Diese Welt braucht gute Christen.
+
+@6eb17a75
+\C[6]Du wurdest zertreten. Anscheinend hast du das mit dem Salz nicht verstanden. Jesus meinte, dass wir uns nicht von schlechten Menschen auf Abwege bringen lassen sollen.
+
+@46c2d7c5
+Denn ich sage euch: Wenn eure Gerechtigkeit nicht größer ist als die der Schriftgelehrten und Pharisäer, werdet ihr niemals in das Himmelreich kommen.
+
+@bfbc3b54
+Ihr habt gehört, dass zu den Alten gesagt worden ist: ‚Du sollst nicht töten‘ und ‚Wer tötet, soll dem Gericht verfallen sein.‘ || Ich aber sage euch: Jeder, der seinem Bruder zürnt, soll dem Gericht verfallen sein. || Und wer zu seinem Bruder sagt: ‚Du Taugenichts!‘, soll dem Hohen Rat verfallen sein. Wer aber sagt: ‚Du Narr!‘, soll dem Feuer der Hölle verfallen sein.
+
+@884f0afb
+Wenn du also deine Gabe zum Altar bringst und dir dort einfällt, dass dein Bruder etwas gegen dich hat, dann lass deine Gabe dort vor dem Altar liegen. || Geh zuerst hin und versöhne dich mit deinem Bruder; dann komm und bring deine Gabe dar.
+
+@3d28e20d
+Gedenke, dass du den Tag des Herrn heiligst.
+
+@f2060ad2
+\C[11]\N[23]\C[6], glaubst du, das ist das nächste Gebot?
+
+@193400e0
+\C[6]Das ist die falsche Antwort ... Du verlierst 10 Denare.
+
+@b5e67fed
+\C[6]Sehr gut! Such weiter nach dem richtigen.
+
+@bd5470de
+\C[6]Sehr gut! Jetzt sammle die Schriftrollen ein.
+
+@8e88595b
+\C[6]Das ist die falsche Antwort. Du verlierst 10 Denare. Aber weil ich dir die Antwort schon gesagt habe, sammle die Schriftrollen trotzdem ein.
+
+@4b487497
+Du sollst den Namen des Herrn, deines Gottes, nicht missbrauchen.
+
+@3373d510
+Du sollst keine anderen Götter neben mir haben.
+
+@b3d1779c
+\C[11]\N[23]\C[6], glaubst du, das ist das erste Gebot?
+
+@4e258add
+\C[6]Sehr gut! Jetzt sammle die Schriftrollen ein und bring sie zur Truhe.
+
+@d8a2893b
+Du sollst Vater und Mutter ehren.
+
+@aa46c81b
+Du sollst nicht töten.
+
+@f2767861
+Du sollst nicht die Ehe brechen.
+
+@2ba4ac1e
+Du sollst nicht stehlen.
+
+@8369ccdb
+Du sollst nicht falsch gegen deinen Nächsten aussagen.
+
+@5880fec0
+Du sollst nicht die Frau deines Nächsten begehren.
+
+@284aa42c
+Du sollst nicht das Gut deines Nächsten begehren.
+
+@e9a772a2
+\C[6]Nicht aktiviert, beeil dich.
+
+@9d953f9c
+Denkt nicht, ich sei gekommen, um das Gesetz oder die Propheten aufzuheben. Ich bin nicht gekommen, um aufzuheben, sondern um zu erfüllen. || Denn amen, ich sage euch: Bis Himmel und Erde vergehen, wird nicht der kleinste Buchstabe und kein Strichlein vom Gesetz vergehen, bis alles geschehen ist.
+
+@b35da496
+Wer also eines von diesen kleinsten Geboten aufhebt und die Menschen entsprechend lehrt, der wird im Himmelreich der Kleinste genannt werden.
+
+@968096ff
+Wer sie aber hält und lehrt, der wird groß genannt werden im Himmelreich.
+
+@4b4752de
+\C[6]Ich möchte im Himmelreich groß genannt werden. Darum bringe ich euch die 10 Gebote bei.
+
+@50f368e8
+\C[6]Fang mit dem ersten an. \C[18]Für jeden Fehler verlierst du 10 Denare.
+
+@e60309cd
+Mein Bruder ... verzeih mir.
+
+@aa69b9e7
+Keine Sorge ... du weißt ja, wir alle machen Fehler. Ich vergebe dir.
+
+@49c699c8
+Wirklich?!
+
+@d9db0fa6
+Versöhne dich schnell mit deinem Gegner, solange du noch mit ihm auf dem Weg zum Gericht bist. || Sonst übergibt er dich dem Richter, und der Richter übergibt dich dem Gerichtsdiener, und du wirst ins Gefängnis geworfen. || Amen, ich sage dir: Du kommst dort nicht heraus, bevor du den letzten Cent bezahlt hast.
+
+@34cc2a69
+Ihr habt gehört, dass gesagt worden ist: ‚Du sollst nicht die Ehe brechen.‘ || Ich aber sage euch: Jeder, der eine Frau ansieht, um sie zu begehren, hat in seinem Herzen schon Ehebruch mit ihr begangen.
+
+@0072951b
+Wenn dich dein rechtes Auge zur Sünde verführt, dann reiß es aus und wirf es weg. Es ist besser für dich, ein Glied deines Körpers zu verlieren, als dass dein ganzer Körper in die Hölle geworfen wird.
+
+@9fec2502
+Und wenn dich deine rechte Hand zur Sünde verführt, dann hau sie ab und wirf sie weg. Es ist besser für dich, ein Glied deines Körpers zu verlieren, als dass dein ganzer Körper in die Hölle kommt.
+
+@2499384f
+\C[6]Menschen mit Begierde anzusehen ist eine Sünde, ob im Internet oder auf der Straße. Hier ist eine Herausforderung:
+
+@a131ad64
+Es ist auch gesagt worden: ‚Wer seine Frau entlässt, muss ihr eine Scheidungsurkunde geben.‘ || Ich aber sage euch: Wer seine Frau entlässt, außer wegen Unzucht, der liefert sie dem Ehebruch aus.
+
+@4d55bd92
+Du ekelst mich an. Ich will mich trennen.
+
+@2b65e7b1
+Will mich jemand heiraten?
+
+@b7281773
+Und wer eine Geschiedene heiratet, begeht Ehebruch.
+
+@6d2c9388
+\C[6]Du hast eine Frau mit Begierde angesehen. Du hast gesündigt ... das ist nicht der Weg des Herrn.
+
+@3cf5d9a0
+Willst du mich heiraten?
+
+@8522a957
+Du hast Ehebruch begangen. Jesus sagt, wer eine Geschiedene heiratet, begeht Ehebruch. Zahl 20 Denare, weil du das Wort Gottes nicht verstanden hast.
+
+@36a39f30
+\C[6]Herzlichen Glückwunsch! Du hast verstanden, wie viel Mühe die Liebe verlangt.
+
+@fd525558
+Hütet euch, eure Gerechtigkeit vor den Menschen zu tun, um von ihnen gesehen zu werden. Sonst habt ihr keinen Lohn von eurem Vater im Himmel.
+
+@fc272e08
+Wenn du also einem Bedürftigen etwas gibst, dann posaune es nicht vor dir her, wie es die Heuchler in den Synagogen und auf den Straßen tun ...
+
+@756b3c70
+... um von den Menschen gelobt zu werden.
+
+@eba6bd9f
+Seht nur, wie gut ich bin! Ich gebe dieser bedürftigen Frau Geld.
+
+@36586797
+Wenn du aber einem Bedürftigen etwas gibst, soll deine linke Hand nicht wissen, was deine rechte tut, damit deine Gabe im Verborgenen bleibt. || Und dein Vater, der ins Verborgene sieht, wird es dir vergelten.
+
+@9340e1d8
+Ihr habt gehört, dass gesagt worden ist: ‚Liebe deinen Nächsten‘ und ‚Hasse deinen Feind.‘ || Ich aber sage euch: Liebt eure Feinde und betet für die, die euch verfolgen, damit ihr Kinder eures Vaters im Himmel werdet. || Denn er lässt seine Sonne aufgehen über Bösen und Guten und lässt regnen über Gerechte und Ungerechte. || Wenn ihr nur die liebt, die euch lieben, welchen Lohn bekommt ihr dafür? Tun das nicht auch die Zöllner? || Und wenn ihr nur eure Brüder grüßt, was tut ihr dann Besonderes? Tun das nicht auch die Heiden?
+
+@3c49c541
+Seid also vollkommen, wie euer himmlischer Vater vollkommen ist.
+
+@5783ed97
+Verzeiht mir, Brüder ... Jesus hat mir begreiflich gemacht, dass Gewalt keine Lösung ist.
+
+@fd70899d
+\C[18]Feinde kommen, um dir wehzutun ... Wie solltest du deiner Meinung nach reagieren?
+
+@c655cb56
+Wenn dich jemand vor Gericht bringen und dir dein Hemd nehmen will, dann lass ihm auch den Mantel; || und wenn dich jemand zwingt, eine Meile mitzugehen, dann geh zwei mit ihm.
+
+@30a24ca5
+Gib dem, der dich bittet, und weise den nicht ab, der etwas von dir leihen will.
+
+@7e92f852
+Jesus will, dass wir vollkommen sind und denen Gutes tun, die uns wehtun ... Ich weiß nicht, ob ich das schaffe.
+
+@95d1988c
+Ihr habt gehört, dass gesagt worden ist: ‚Auge für Auge und Zahn für Zahn.‘
+
+@45e4a119
+Ich aber sage euch: Leistet dem Bösen keinen Widerstand. Wenn dich jemand auf die rechte Wange schlägt, dann halte ihm auch die andere hin.
+
+@8fab2737
+Ich glaube, ich tue nicht, was Jesus will. Ehrlich gesagt verliere ich jedes Mal, wenn ich jemandem wehtue, den Frieden in meinem Herzen ...
+
+@f7597d98
+Kannst du mir ein Stück Brot geben?
+
+@59884277
+Hmm ... na gut.
+
+@13e773d2
+Wie kann ich dir helfen?
+
+@6007496c
+\C[6]Du hast das Ziel nicht erreicht.
+
+@878d697f
+Und wenn ihr betet, macht es nicht wie die Heuchler. Sie stellen sich beim Beten gern in die Synagogen und an die Straßenecken, damit die Leute sie sehen.
+
+@39856f6f
+Amen, ich sage euch: Sie haben ihren Lohn bereits erhalten.
+
+@b9c8fd3b
+Du aber, wenn du betest, geh in deine Kammer, schließ die Tür und bete zu deinem Vater, der im Verborgenen ist. Und dein Vater, der ins Verborgene sieht, wird es dir vergelten.
+
+@10bdf56c
+Und wenn ihr betet, sollt ihr nicht plappern wie die Heiden, denn sie meinen, sie werden erhört, wenn sie viele Worte machen.
+
+@85f3d389
+Macht es nicht wie sie, denn euer Vater weiß, was ihr braucht, noch bevor ihr ihn bittet.
+
+@87a690b1
+Sammelt euch vielmehr Schätze im Himmel, wo weder Motte noch Rost sie zerstören und wo keine Diebe einbrechen und stehlen. || Denn wo dein Schatz ist, da ist auch dein Herz.
+
+@49605b1f
+\C[18]Sammle die Reichtümer der Erde und bring sie in den Himmel.
+
+@af2f57ef
+\C[18]Öffne die Truhe einmal für jede Truhe, die du gesammelt hast.
+
+@3bb2a6bb
+Das Auge ist die Lampe des Körpers. Wenn dein Auge gesund ist, wird dein ganzer Körper voller Licht sein. || Wenn aber dein Auge schlecht ist, wird dein ganzer Körper voller Finsternis sein. Wenn nun das Licht in dir Finsternis ist, wie groß muss dann die Finsternis sein!
+
+@c7838c92
+Niemand kann zwei Herren dienen: Entweder wird er den einen hassen und den anderen lieben, oder er wird zu dem einen halten und den anderen verachten. || Ihr könnt nicht Gott dienen und dem Geld.
+
+@5e5ee22b
+\C[6]Gib der Versuchung des Geldes nicht nach. Wenn der Teufel dich berührt, hast du verloren.
+
+@46428a4f
+Ich bin der Weg des Glücks und der Liebe. Du hast gut gewählt. Geh jetzt weiter zur nächsten Lektion meines Sohnes.
+
+@75c2f399
+Hüte dich vor der Versuchung des Geldes.
+
+@a6ff6b32
+Du bist der Versuchung des Geldes erlegen. Du hast verloren.
+
+@b6869026
+Darum sage ich euch: Sorgt euch nicht um euer Leben, was ihr essen oder trinken sollt, noch um euren Körper, was ihr anziehen sollt. || Ist nicht das Leben mehr als die Nahrung und der Körper mehr als die Kleidung?
+
+@dd5b54cd
+Seht euch die Vögel des Himmels an: Sie säen nicht, sie ernten nicht und sammeln keine Vorräte in Scheunen, und doch ernährt sie euer himmlischer Vater.
+
+@4a80e583
+\C[18]Pflücke die Früchte, die Gott Vater den Vögeln als Nahrung gibt. Aber pass auf, dass dich die Eulen nicht fressen.
+
+@c624369c
+Richtet nicht, damit ihr nicht gerichtet werdet. Denn nach dem Urteil, mit dem ihr urteilt, werdet ihr gerichtet werden, und mit dem Maß, mit dem ihr messt, wird euch zugemessen werden. || Warum siehst du den Splitter im Auge deines Bruders, aber den Balken in deinem eigenen Auge bemerkst du nicht?
+
+@ae5f2a53
+Wie kannst du zu deinem Bruder sagen: ‚Lass mich den Splitter aus deinem Auge ziehen!‘, während in deinem eigenen Auge noch ein Balken ist? Du Heuchler!
+
+@468afe98
+Zieh zuerst den Balken aus deinem eigenen Auge; dann wirst du klar sehen, um den Splitter aus dem Auge deines Bruders zu ziehen.
+
+@34f4a38a
+Schwester, hast du den Splitter in deinem Auge gesehen? Lass mich ihn dir herausziehen.
+
+@fb647d94
+Warum nervst du mich, wenn du den Balken in deinem eigenen Auge nicht bemerkst?
+
+@7b6edceb
+Du Heuchler! Zieh zuerst den Balken aus deinem eigenen Auge; dann wirst du klar sehen, um den Splitter aus dem Auge deines Bruders zu ziehen.
+
+@b30b4386
+Gebt das Heilige nicht den Hunden und werft eure Perlen nicht den Schweinen vor. Sonst zertreten sie sie mit ihren Füßen, drehen sich um und zerreißen euch.
+
+@cbb51e0b
+Mama, kann ich bitte ein Stück Brot haben?
+
+@7319647c
+Klar, mein Sohn.
+
+@badf71fb
+Bittet, dann wird euch gegeben; sucht, dann werdet ihr finden; klopft an, dann wird euch geöffnet. Denn jeder, der bittet, empfängt.
+
+@4dc7a33d
+Hallo, Mama!
+
+@3758537e
+Mama, könnte ich Meeresfrüchte zu essen bekommen?
+
+@6881b259
+x1:\I[260]Du hast eine Meeresfrüchteplatte bekommen.
+
+@6099787d
+Alles, was ihr also von anderen erwartet, das tut auch ihnen. Denn darin besteht das Gesetz und die Propheten.
+
+@816d788f
+Hütet euch vor den falschen Propheten. Sie kommen zu euch in Schafskleidern, innen aber sind sie reißende Wölfe.
+
+@df3e2486
+An ihren Früchten werdet ihr sie erkennen. Erntet man etwa Trauben von Dornen oder Feigen von Disteln? || So bringt jeder gute Baum gute Früchte, ein schlechter Baum aber bringt schlechte Früchte.
+
+@b7a4e771
+Ein guter Baum kann keine schlechten Früchte bringen, und ein schlechter Baum kann keine guten Früchte bringen.
+
+@ac741e46
+\C[18]Sammle gute Früchte von guten Bäumen. Aber hüte dich vor den falschen Propheten. In Wirklichkeit sind sie Wölfe.
+
+@62361d8d
+\C[18]Stell dich in die Reihe.
+
+@98dfb52a
+Der Nächste.
+
+@4a72b17c
+Herr, Herr, haben wir nicht in deinem Namen prophezeit und in deinem Namen Dämonen ausgetrieben und viele Wunder getan?
+
+@90c81c1f
+Ich habe euch nie gekannt; weg von mir, ihr Übeltäter!
+
+@909f8309
+Darum gleicht jeder, der diese meine Worte hört und danach handelt, einem klugen Mann, der sein Haus auf Felsen baute.

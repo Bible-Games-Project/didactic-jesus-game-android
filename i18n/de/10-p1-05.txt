@@ -1,0 +1,359 @@
+@db:Melchior (Melchor)
+Melchior
+
+@db:Gaspar
+Kaspar
+
+@db:Balthazar (Baltasar)
+Balthasar
+
+@db:Philip (Felipe)
+Philippus
+
+@db:Nathanael (Natanael)
+Natanaël
+
+@db:Bartholomew (Bartolomé)
+Bartholomäus
+
+@db:Bird (Ave)
+Vogel
+
+@db:Thief (Ladrón)
+Dieb
+
+@db:Sheep (Oveja)
+Schaf
+
+@db:Farmer (Granjero)
+Bauer
+
+@db:Teacher (Maestra)
+Lehrerin
+
+@db:Student
+Schüler
+
+@db:Salt (Sal)
+Salz
+
+@db:Thomas (Tomás)
+Thomas
+
+@db:James son of Alphaeus (Santiago hijo de Alfeo)
+Jakobus, Sohn des Alphäus
+
+@db:Thaddeus (Tadeo)
+Thaddäus
+
+@db:Simon the Canaanite (Simón el Cananeo)
+Simon Kananäus
+
+@db:Judas Iscariot (Judas Iscariote)
+Judas Iskariot
+
+@db:Light (Luz)
+Licht
+
+@db:Car (Coche)
+Auto
+
+@db:Sister (Hermana)
+Schwester
+
+@db:Glorious Jesus (Jesús Glorioso)
+Verherrlichter Jesus
+
+@db:Herod Antipas (Herodes Antipas)
+Herodes Antipas
+
+@db:The tetrarch (El Tetrarca)
+Der Tetrarch
+
+@db:Donkey (Burro)
+Esel
+
+@db:Ball (Pelota)
+Ball
+
+@db:Alex
+Alex
+
+@db:Kate
+Kate
+
+@db:Adam
+Adam
+
+@db:Mary Magdalene (María Magdalena)
+Maria Magdalena
+
+@db:King (Rey)
+König
+
+@db:Joan (Juana)
+Johanna
+
+@db:Cuza's wife
+Frau des Chuzas
+
+@db:Cuza, her husband, is Herod's steward\n(Cuza, su marido, es el administrador de Herodes)
+Ihr Mann Chuzas ist\nVerwalter des Herodes
+
+@db:Suzanne (Susana)
+Susanna
+
+@db:Soldier (Soldado)
+Soldat
+
+@db:Horse soldier (Soldado a cavallo)
+Reiter
+
+@db:Simon of Cyrene (Simón de Cirene)
+Simon von Zyrene
+
+@db:Cross (Cruz)
+Kreuz
+
+@db:Anne
+Anne
+
+@db:Wise Man (Reyes Magos)
+Sterndeuter
+
+@db:Player (Jugador)
+Spieler
+
+@db:Son of God (Hijo de Dios)
+Sohn Gottes
+
+@db:Family of Jesus (Família de Jesús)
+Familie Jesu
+
+@db:Apostle (Apóstol)
+Apostel
+
+@db:Heavenly (Celestial)
+Himmlisch
+
+@db:Storyteller (Narrador)
+Erzähler
+
+@db:Random
+Zufällig
+
+@db:Students (Alumnos)
+Schüler
+
+@db:Coke (Coca-cola)
+Cola
+
+@db:This has no effect\n(No tiene ningún efecto)
+Das hat keine Wirkung
+
+@db:Chicken (Pollo)
+Hähnchen
+
+@db:Bread (Pan)
+Brot
+
+@db:Treasure / Tesoro
+Schatz
+
+@db:Wood (Madera)
+Holz
+
+@db:This is used to repair bridges\n(Se utiliza para reparar puentes)
+Damit repariert man Brücken
+
+@db:Cat food (Comida para gato)
+Katzenfutter
+
+@db:Seafood / Marisco
+Meeresfrüchte
+
+@db:Heaven Shards (Fragmento del Cielo)
+Himmelssplitter
+
+@db:If you collect 10 Heaven Shards, you'll get a hefty prize.\n(Si consigues 10 fragmentos del Cielo, tendrás un suculento premio)
+Sammle 10 Himmelssplitter,\ndann bekommst du einen tollen Preis.
+
+@db:Death Note
+Todesliste
+
+@db:There is written evidence of the crime\n(Hay escritas pruebas del delito)
+Hier stehen Beweise für das Verbrechen
+
+@db:Chandelier (Candelabro)
+Leuchter
+
+@db:This is necessary to see in the dark\n(Esto es necesario para ver en la oscuridad)
+Damit siehst du im Dunkeln
+
+@db:Map of Israel (Mapa de Israel)
+Karte von Israel
+
+@db:Map of Israel at the time of Jesus\n(Mapa de Israel en tiempos de Jesús)
+Karte von Israel zur Zeit Jesu
+
+@db:Boat Driving License (Carné de conducir bote)
+Bootsführerschein
+
+@db:This is necessary for boat fishing\n(Necesario para pescar con bote)
+Nötig zum Fischen mit dem Boot
+
+@db:Fish (Pescado)
+Fisch
+
+@db:It can be exchanged for money\n(Se puede cambiar por dinero)
+Kann gegen Geld getauscht werden
+
+@db:Fruit (Fruta)
+Obst
+
+@db:Vegetables (Hortalizas)
+Gemüse
+
+@db:Milk (Leche)
+Milch
+
+@db:Botella de agua
+Wasserflasche
+
+@db:Wine bottle (Botella de vino)
+Weinflasche
+
+@db:Dove (Pichón)
+Taube
+
+@db:(Animal used for sacrifice and offerings to God)\nAnimal utilizado para el sacrificio y las ofrendas a Dios
+Tier für Opfer und Opfergaben an Gott
+
+@db:Pigeon (Tórtola)
+Turteltaube
+
+@db:Cerdo
+Schwein
+
+@db:Oveja
+Schaf
+
+@db:Egypt Prison Key (Llave Prisión Egipto)
+Schlüssel zum Gefängnis in Ägypten
+
+@db:This is used to open the prison cells\n(Esto sirve para abrir las celdas de la prisión)
+Damit öffnet man die Gefängniszellen
+
+@db:Drachm (Dracma)
+Drachme
+
+@db:Currency. Every year, each person had to pay a didrachma (= 2 drachmas) for the Temple.\n(Moneda. Cada año, cada persona tenía que pagar un didracma (= 2 dracmas) para el Templo.)
+Münze. Jedes Jahr zahlte jeder eine Doppeldrachme\n(= 2 Drachmen) für den Tempel.
+
+@db:Sickle (Hoz)
+Sichel
+
+@db:This is necessary to collect vegetables\n(Esto es necesario para recoger las hortalizas)
+Nötig, um Gemüse zu ernten
+
+@db:Breast pump (Saca leches)
+Melkeimer
+
+@db:This is used to get milk from animals\n(Esto se utiliza para sacar la leche de los animales)
+Damit melkt man Tiere
+
+@db:Net (Red)
+Netz
+
+@db:This is for catching fish\n(Sirve para pescar peces)
+Damit fängt man Fische
+
+@db:Ax (Hacha)
+Axt
+
+@db:It is used to cut wood\n(Sirve para cortar madera)
+Damit hackt man Holz
+
+@db:Hammer (Martillo)
+Hammer
+
+@db:It is used to repair things: bridges, houses...\n(Sirve para reparar cosas: puentes, casas...
+Damit repariert man Dinge: Brücken, Häuser...
+
+@db:Belt (Cinturón)
+Gürtel
+
+@db:Good for preventing robberies from thieves\n(Bueno para evitar robos de ladrones)
+Schützt vor Dieben
+
+@db:Holy water (Agua bendita)
+Weihwasser
+
+@db:Repellent against spirits\n(Repelente contra espíritus)
+Schutz gegen Geister
+
+@db:Shoes (Zapatos)
+Schuhe
+
+@db:Perfect for not pricking your feet\n(Perfecto para no pinchar tus pies)
+Damit stichst du dir nicht in die Füße
+
+@db:Wolf Breastplate (Coraza de lobos)
+Wolfspanzer
+
+@db:Good for repelling wolf attacks\n(Bueno para repelar ataques de lobos)
+Schützt vor Wolfsangriffen
+
+@db:Shield (Escudo)
+Schild
+
+@db:Good against snakes\n(Bueno contra serpientes)
+Hilft gegen Schlangen
+
+@db:Face mask (Mascarilla)
+Mundschutz
+
+@db:Repellent against leprosy: the Covid of the time\n(Repelente contra la lepra: el Covid de la época)
+Schutz gegen Aussatz:\ndas Covid von damals
+
+@db:Lobo
+Wolf
+
+@db:Posesión
+Besessenheit
+
+@db:Leví
+Levi
+
+@db:Fariseo
+Pharisäer
+
+@db:Fiera desierto
+Wüstenbestie
+
+@db:Niña ocupa casa María
+Mädchen in Marias Haus
+
+@db:Maestro de la ley
+Schriftgelehrter
+
+@db:Demonio
+Dämon
+
+@db:Judío 1
+Jude 1
+
+@db:Judío 2
+Jude 2
+
+@db:Judía 1
+Jüdin 1
+
+@db:Judía 2
+Jüdin 2
+
+@db:Level (Nivel)
+Level
+
+@db:Lv.
+Lv.

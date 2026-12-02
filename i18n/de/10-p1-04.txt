@@ -1,0 +1,359 @@
+@choice:Because God would rather forgive a tax collector than a Pharisee.
+Weil Gott lieber einem Zöllner vergibt als einem Pharisäer.
+
+@choice:Give your body and soul to God. That way, no one can blame you for anything.
+Gib Gott Leib und Seele. Dann kann dir niemand etwas vorwerfen.
+
+@choice:Give money to your neighbors and bury your dead, and you will have treasure in heaven.
+Gib deinen Nachbarn Geld und begrab deine Toten, dann hast du einen Schatz im Himmel.
+
+@choice:Sell everything you own and give to the poor... Then come, follow me.
+Verkauf alles, was du hast, gib es den Armen... Dann komm und folge mir.
+
+@choice:Zacchaeus, hurry down, for I must stay at your house today.
+Zachäus, komm schnell herunter! Heute muss ich in deinem Haus bleiben.
+
+@choice:Today salvation has come to this house... The Son of Man came to seek and to save the lost.
+Heil kam in dieses Haus... Der Menschensohn kam, das Verlorene zu suchen und zu retten.
+
+@choice:He told him and the crowd the parable of the gold coins.
+Er erzählte ihm und der Menge das Gleichnis von den Goldmünzen.
+
+@choice:\C[6]Go home
+\C[6]Geh nach Hause
+
+@choice:Sit here while I go over there and pray.
+Setzt euch hier, während ich dort bete.
+
+@choice:My soul is consumed with sorrow to the point of death.
+Meine Seele ist zu Tode betrübt.
+
+@choice:My Father, if it is possible, let this cup pass from me.
+Mein Vater, wenn es möglich ist, lass diesen Kelch an mir vorübergehen.
+
+@choice:I came to testify to the truth. Everyone who belongs to the truth listens to my voice.
+Ich kam, um Zeugnis für die Wahrheit abzulegen. Wer aus der Wahrheit ist, hört meine Stimme.
+
+@choice:My kingdom is in this world, and I will send an army of angels to defend me.
+Mein Reich ist von dieser Welt, und ich schicke ein Engelheer, das mich verteidigt.
+
+@choice:You Romans have no authority to crucify me.
+Ihr Römer habt keine Macht, mich zu kreuzigen.
+
+@choice:None of these is correct.
+Nichts davon ist richtig.
+
+@choice:My God, my God, why have you forsaken me?
+Mein Gott, mein Gott, warum hast du mich verlassen?
+
+@choice:I am thirsty.
+Mich dürstet.
+
+@choice:Father, forgive them, for they do not know what they are doing.
+Vater, vergib ihnen, denn sie wissen nicht, was sie tun.
+
+@choice:What are you discussing so intently as you walk along?
+Worüber redet ihr so eifrig unterwegs?
+
+@choice:Peace be with you.
+Friede sei mit euch.
+
+@choice:O foolish ones, and slow of heart to believe all that the prophets have spoken!
+Ihr Unverständigen, wie schwer tut ihr euch, alles zu glauben, was die Propheten sagten!
+
+@choice:All authority in heaven and on earth has been given to me.
+Mir ist alle Macht gegeben im Himmel und auf der Erde.
+
+@choice:Therefore go and make disciples of all nations.
+Darum geht und macht alle Völker zu Jüngern.
+
+@choice:And surely I am with you always, even to the end of the age.
+Und seht, ich bin bei euch alle Tage bis zum Ende der Welt.
+
+@choice:\C[18]Take a screenshot
+\C[18]Mach einen Screenshot
+
+@choice:\C[18]Go to the Temple and talk to the man who was healed
+\C[18]Geh zum Tempel und sprich mit dem Geheilten
+
+@choice:Session 2: (1st year) Baptism, temptations, first miracle, disciples
+Stunde 2: (1. Jahr) Taufe, Versuchungen, erstes Wunder, Jünger
+
+@choice:Session 3: Stay in Capernaum, miracles, parables, exorcisms
+Stunde 3: In Kafarnaum, Wunder, Gleichnisse, Austreibungen
+
+@choice:Session 4: (2nd year) Jerusalem, the Twelve, Beatitudes, miracles, John the Baptist dies
+Stunde 4: (2. Jahr) Jerusalem, die Zwölf, Seligpreisungen, Wunder, Tod des Täufers
+
+@choice:Session 5: (3rd year) Healings, Transfiguration, Feast of Tabernacles, parables, prayer
+Stunde 5: (3. Jahr) Heilungen, Verklärung, Laubhüttenfest, Gleichnisse, Gebet
+
+@choice:Session 6: Bethany, Feast of Dedication, healings, parables, Lazarus, Zacchaeus, Bartimaeus
+Stunde 6: Betanien, Tempelweihfest, Heilungen, Gleichnisse, Lazarus, Zachäus, Bartimäus
+
+@choice:Session 7: Holy Thursday, Passion, Resurrection, Ascension
+Stunde 7: Gründonnerstag, Passion, Auferstehung, Himmelfahrt
+
+@choice:\C[18]Light all the lamps. You have 25 seconds.
+\C[18]Zünde alle Lampen an. Du hast 25 Sekunden.
+
+@choice:\C[18]Put the 10 commandments in order
+\C[18]Bring die 10 Gebote in die richtige Reihenfolge
+
+@choice:\C[18]Don't look at any woman in the pool. Run!
+\C[18]Schau keine Frau im Becken an. Lauf!
+
+@choice:\C[18]Buy some bread for someone in need.
+\C[18]Kauf Brot für einen Bedürftigen.
+
+@choice:\C[18]Pick up the sword.
+\C[18]Heb das Schwert auf.
+
+@choice:\C[18]I'll try!
+\C[18]Ich versuch's!
+
+@choice:\C[18]Head to Capernaum
+\C[18]Geh nach Kafarnaum
+
+@choice:\C[18]Pick some heads of wheat.
+\C[18]Pflück ein paar Ähren.
+
+@choice:\C[18]Talk to the people between Gennesaret and Magdala
+\C[18]Sprich mit den Leuten zwischen Gennesaret und Magdala
+
+@choice:\C[18]Head to Gergesea.
+\C[18]Geh nach Gergesa.
+
+@choice:\C[18]The mountain is north of Gergesea.
+\C[18]Der Berg liegt nördlich von Gergesa.
+
+@choice:\C[18]Go to the house east of Gergesea.
+\C[18]Geh zum Haus östlich von Gergesa.
+
+@choice:\C[18]Go to eat.
+\C[18]Geh essen.
+
+@choice:\C[18]Go to Mount Ginosar
+\C[18]Geh zum Berg Ginosar
+
+@choice:\C[18]Find him.
+\C[18]Finde ihn.
+
+@choice:\C[18]Go back up Mount Ginosar.
+\C[18]Steig wieder auf den Berg Ginosar.
+
+@choice:\C[18]Go to the house of the synagogue official.
+\C[18]Geh zum Haus des Synagogenvorstehers.
+
+@choice:\C[18]Head to Capernaum.
+\C[18]Geh nach Kafarnaum.
+
+@choice:\C[18]Go to Nain.
+\C[18]Geh nach Naïn.
+
+@choice:Go to school
+Zur Schule gehen
+
+@choice:Back to bed
+Zurück ins Bett
+
+@choice:Back to sleep
+Weiterschlafen
+
+@choice:\C[6]Where's my classroom?
+\C[6]Wo ist mein Klassenzimmer?
+
+@choice:\C[6]Can I go home?
+\C[6]Darf ich nach Hause?
+
+@choice:\C[6]Are you happy?
+\C[6]Bist du glücklich?
+
+@choice:\C[6]Where's the playground?
+\C[6]Wo ist der Pausenhof?
+
+@choice:\C[6]Where's the cafeteria?
+\C[6]Wo ist die Kantine?
+
+@choice:\C[18]I think I'll sit next to Anne!
+\C[18]Ich setze mich neben Anne!
+
+@choice:\C[18]Go talk to Alex.
+\C[18]Sprich mit Alex.
+
+@choice:Go to class.
+In den Unterricht gehen.
+
+@choice:\C[18]Go to sleep.
+\C[18]Geh schlafen.
+
+@choice:\C[18]Go through Sidon, and follow the road.
+\C[18]Geh durch Sidon und folge der Straße.
+
+@choice:\C[18]Go to Magadan and talk to the Pharisees.
+\C[18]Geh nach Magadan und sprich mit den Pharisäern.
+
+@choice:\C[18]Go to Bethsaida and look for a blind man.
+\C[18]Geh nach Betsaida und such einen Blinden.
+
+@choice:\C[18]It's late. Sleep in the guest bed.
+\C[18]Es ist spät. Schlaf im Gästebett.
+
+@choice:\C[18]Go to Mount Tabor.
+\C[18]Geh zum Berg Tabor.
+
+@choice:\C[18]Enter the cave.
+\C[18]Geh in die Höhle.
+
+@choice:Can I visit my sick grandmother?
+Darf ich meine kranke Oma besuchen?
+
+@choice:Is Jesus alive?
+Lebt Jesus?
+
+@choice:Can I steal something?
+Darf ich etwas stehlen?
+
+@choice:\C[18]Go to the casino
+\C[18]Geh ins Casino
+
+@choice:\C[18]OK
+\C[18]Okay
+
+@choice:Can you give me some money?
+Kannst du mir etwas Geld geben?
+
+@choice:Where are we?
+Wo sind wir?
+
+@choice:\C[18]Go to see her
+\C[18]Besuche sie
+
+@choice:\C[18]Visit as many patients as you can
+\C[18]Besuche so viele Patienten wie möglich
+
+@choice:\C[18]Go to my room and sleep
+\C[18]In mein Zimmer gehen und schlafen
+
+@choice:\C[18]Go out partying
+\C[18]Feiern gehen
+
+@choice:\C[6]Follow Anne.
+\C[6]Folge Anne.
+
+@choice:\C[18]I'm going to talk to the police!
+\C[18]Ich rede mit der Polizei!
+
+@choice:Me too
+Ich auch
+
+@choice:I don't like it
+Gefällt mir nicht
+
+@choice:Read something
+Etwas lesen
+
+@choice:Play Didactic Jesus Game
+Didactic Jesus Game spielen
+
+@choice:\C[18]Find a comfortable place and pray a little.
+\C[18]Such dir einen bequemen Platz und bete ein wenig.
+
+@choice:\C[6]And in the morning \C[18]he returned to the Temple.
+\C[6]Und am Morgen \C[18]ging er wieder in den Tempel.
+
+@choice:\C[18]Talk to Peter.
+\C[18]Sprich mit Petrus.
+
+@choice:\C[18]Go to Peter's house.
+\C[18]Geh zum Haus von Petrus.
+
+@choice:\C[18]Go to the Temple.
+\C[18]Geh zum Tempel.
+
+@choice:\C[18]Let's go.
+\C[18]Gehen wir.
+
+@choice:\C[6]Okay.
+\C[6]Okay.
+
+@choice:\C[18]Get out of the house.
+\C[18]Geh aus dem Haus.
+
+@choice:\C[18]Head to Jericho.
+\C[18]Geh nach Jericho.
+
+@choice:\C[18]Look for the tomb of Lazarus.
+\C[18]Such das Grab des Lazarus.
+
+@choice:\C[18]Go to Ephraim's inn, north of Jerusalem
+\C[18]Geh zur Herberge in Efraim, nördlich von Jerusalem
+
+@choice:\C[18]Go to the Antonia Fortress (new city of Jerusalem)
+\C[18]Geh zur Burg Antonia (Neustadt von Jerusalem)
+
+@choice:\C[6]Understood.
+\C[6]Verstanden.
+
+@choice:\C[18]Go to Perea.
+\C[18]Geh nach Peräa.
+
+@choice:\C[18]Go to Jericho.
+\C[18]Geh nach Jericho.
+
+@choice:\C[18]Leave Jericho by the north road.
+\C[18]Verlass Jericho über die Nordstraße.
+
+@choice:\C[18]Go to Bethany
+\C[18]Geh nach Betanien
+
+@choice:\C[18]Go to the Mount of Olives
+\C[18]Geh zum Ölberg
+
+@choice:\C[18]Go to Herod's palace (Upper City of Jerusalem).
+\C[18]Geh zum Palast des Herodes (Oberstadt von Jerusalem).
+
+@choice:\C[18]Take Jesus and have him whipped.
+\C[18]Nimm Jesus und lass ihn geißeln.
+
+@choice:Yeeeeeeees
+Jaaaaaaaa
+
+@db:Jesus (Jesús)
+Jesus
+
+@db:Young Jesus (Jesús Joven)
+Der junge Jesus
+
+@db:Simon (Simón)
+Simon
+
+@db:Peter (Pedro)
+Petrus
+
+@db:Andrew (Andrés)
+Andreas
+
+@db:James (Santiago)
+Jakobus
+
+@db:John (Juan)
+Johannes
+
+@db:Matthew (Mateo)
+Matthäus
+
+@db:Levi
+Levi
+
+@db:Zacharias (Zacarías)
+Zacharias
+
+@db:Mary (María)
+Maria
+
+@db:Joseph (José)
+Josef
+
+@db:Baby Jesus (Jesús Bebé)
+Jesuskind

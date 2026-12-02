@@ -1,0 +1,365 @@
+@db:Life (Vida)
+Leben
+
+@db:Lf.
+LP
+
+@db:Mark (Nota)
+Note
+
+@db:Mrk.
+Nt.
+
+@db:Object (Objeto)
+Gegenstand
+
+@db:Formation (Formación)
+Formation
+
+@db:Save (Guardar)
+Speichern
+
+@db:Quit (Salir)
+Beenden
+
+@db:Options (Opciones)
+Optionen
+
+@db:Weapon (Arma)
+Waffe
+
+@db:Armor (Armadura)
+Rüstung
+
+@db:Key object (Objeto clave)
+Wichtiger Gegenstand
+
+@db:Equip
+Ausrüsten
+
+@db:New Game (Partida Nueva)
+Neues Spiel
+
+@db:Continue (Continuar)
+Fortsetzen
+
+@db:Go to Title (Ir al Título)
+Zum Titelbild
+
+@db:Cancel (Cancelar)
+Abbrechen
+
+@db:Buy (Comprar)
+Kaufen
+
+@db:Sell (Vender)
+Verkaufen
+
+@db:Max. Life (Vida)
+Max. Leben
+
+@db:Max. Mark (Nota)
+Max. Note
+
+@db:Always run (Correr siempre)
+Immer rennen
+
+@db:Recordar comando
+Befehl merken
+
+@db:IU táctil
+Touch-Steuerung
+
+@db:(Music volume) Volumen de música 
+Musiklautstärke
+
+@db:Environment volume (Volumen de ambiente)
+Umgebungslautstärke
+
+@db:Melody volume (Volumen de melodía)
+Melodielautstärke
+
+@db:Effects volume (Volumen de efectos)
+Effektlautstärke
+
+@db:Have (Tienes)
+Besitz
+
+@db:Where do you want to save? (¿Dónde quieres guardar?)
+Wo möchtest du speichern?
+
+@db:Select which file to upload (Seleccione qué archivo cargar)
+Welchen Spielstand möchtest du laden?
+
+@db:File (Archivo)
+Spielstand
+
+@db:Autosave (Autoguardado)
+Autospeicherung
+
+@db:%1 ha perdido.
+%1 hat verloren.
+
+@db:¡Recibes %1 %2!
+Du erhältst %1 %2!
+
+@db:¡Obtienes %1\G!
+Du erhältst %1\G!
+
+@db:¡Obtienes %1!
+Du erhältst %1!
+
+@db:¡%1 está ahora a %2 %3!
+%1 ist jetzt auf %2 %3!
+
+@db:¡Ha aprendido %1!
+%1 gelernt!
+
+@db:¡%1 usa %2!
+%1 setzt %2 ein!
+
+@db:¡Un golpe impresionante!
+Ein beeindruckender Treffer!
+
+@db:¡Un golpe doloroso!
+Ein schmerzhafter Treffer!
+
+@db:¡%1 ha recibido un daño de %2!
+%1 erleidet %2 Schaden!
+
+@db:¡%1 ha recuperado %3 %2!
+%1 erhält %3 %2 zurück!
+
+@db:¡%1 ha obtenido %3 %2!
+%1 erhält %3 %2!
+
+@db:¡%1 ha perdido %3 %2!
+%1 verliert %3 %2!
+
+@db:¡A %1 le han drenado %3 %2!
+%1 wurden %3 %2 entzogen!
+
+@db:¡%1 no ha recibido ningún daño!
+%1 erleidet keinen Schaden!
+
+@db:¡Fallo! ¡%1 no ha recibido ningún daño!
+Daneben! %1 erleidet keinen Schaden!
+
+@db:¡%1 ha esquivado el ataque!
+%1 weicht dem Angriff aus!
+
+@db:¡%1 ha anulado la magia!
+%1 hebt die Magie auf!
+
+@db:¡%1 ha reflejado la magia!
+%1 wirft die Magie zurück!
+
+@db:¡%1 ha contraatacado!
+%1 kontert!
+
+@db:¡%1 ha protegido a %2!
+%1 beschützt %2!
+
+@db:¡Ha subido %2 de %1!
+%2 von %1 steigt!
+
+@db:¡Ha bajado %2 de %1!
+%2 von %1 sinkt!
+
+@db:¡%2 de %1 ha vuelto a la normalidad!
+%2 von %1 ist wieder normal!
+
+@db:¡No ha tenido efecto en %1!
+Keine Wirkung auf %1!
+
+@db:Bethany of Transjordan (Betania de Transjordania)
+Betanien jenseits des Jordan
+
+@db:Jericho Desert (Desierto de Jericó)
+Wüste von Jericho
+
+@db:Nain
+Naïn
+
+@db:Synagogue (Sinagoga)
+Synagoge
+
+@db:Inn (Posada)
+Herberge
+
+@db:ISRAEL
+ISRAEL
+
+@db:Town (Pueblo)
+Dorf
+
+@db:Shop (Tienda)
+Laden
+
+@db:Gerash (Gerasa)
+Gerasa
+
+@db:Home (Hogar)
+Zuhause
+
+@db:Bethsaida
+Betsaida
+
+@db:Jericho (Jericó)
+Jericho
+
+@db:Heaven (Cielo)
+Himmel
+
+@db:Cana (Caná)
+Kana
+
+@db:Inside the Temple (Interior del Templo)
+Im Tempel
+
+@db:Nazareth (Nazaret)
+Nazaret
+
+@db:Hebron
+Hebron
+
+@db:Bethlehem (Belén)
+Betlehem
+
+@db:Herod's Palace (Palacio de Herodes)
+Palast des Herodes
+
+@db:Outside of the Temple (Exterior del Templo)
+Vor dem Tempel
+
+@db:Jerusalem (upper city) / Jerusalén (ciudad alta)
+Jerusalem (Oberstadt)
+
+@db:Capernaum (Cafarnaún)
+Kafarnaum
+
+@db:Jerusalem (Lower City) / Jerusalén (Ciudad Baja)
+Jerusalem (Unterstadt)
+
+@db:Egypt (Egipto)
+Ägypten
+
+@db:Jordan river (Río Jordan)
+Jordan
+
+@db:Aenon (Enón)
+Änon
+
+@db:Sychar (Samaria)
+Sychar (Samarien)
+
+@db:Gennesaret (Genesaret)
+Gennesaret
+
+@db:Betzata Pool (Piscina de Betzatá)
+Teich Betesda
+
+@db:Beatitudes (Bienaventuranzas)
+Seligpreisungen
+
+@db:Gergesea
+Gergesa
+
+@db:Mount Ginosar (Monte Ginosar)
+Berg Ginosar
+
+@db:Tiberias (Tiberíades)
+Tiberias
+
+@db:School (Escuela)
+Schule
+
+@db:Tyre (Tiro)
+Tyrus
+
+@db:Sidon
+Sidon
+
+@db:Magdala (Magadán)
+Magdala
+
+@db:Caesarea Philippi (Cesarea de Filip)
+Cäsarea Philippi
+
+@db:Mount Tabor (Monte Tabor)
+Berg Tabor
+
+@db:Hospital
+Krankenhaus
+
+@db:Creepy house (Casa espeluznante)
+Unheimliches Haus
+
+@db:Church (Iglesia)
+Kirche
+
+@db:Prison (Prisión)
+Gefängnis
+
+@db:Mount of Olives (Monte de los Olivos)
+Ölberg
+
+@db:Bethany (Betania)
+Betanien
+
+@db:House of the pharisee (Casa del fariseo)
+Haus des Pharisäers
+
+@db:House of Caiaphas (Casa de Caifás)
+Haus des Kajaphas
+
+@db:Ephraim (Efraín)
+Efraim
+
+@db:Casa Simón el Fariseo
+Haus Simons des Pharisäers
+
+@db:Bethfague (Betfagué) 
+Betfage
+
+@db:Cenacle (Cenáculo)
+Abendmahlssaal
+
+@db:Jerusalem (New City) / Jerusalén (Ciudad Nueva)
+Jerusalem (Neustadt)
+
+@db:Antonia Fortress (Fortaleza Antonia)
+Burg Antonia
+
+@db:Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)
+Schädelhöhe (Golgota)
+
+@db:Sheol
+Scheol
+
+@db:Emmaus (Emmaús)
+Emmaus
+
+# Common events — \C[6]Teacher
+@9dde16c8
+\C[6]Du hast es nicht geschafft... aber Jesus scheitert nie.
+
+# Common events — \C[6]Teacher
+@d96ce696
+\C[6]Geschafft! Mit deinen Gebeten und Austreibungen sind die bösen Geister geflohen. Jetzt kannst du zum Meister zurückgehen.
+
+# Common events
+@7115da02
+Ein Erdbeben! Geh in Deckung!
+
+# Common events
+@676d0d34
+Es ist gleich vorbei.
+
+# Common events
+@e663da25
+Es ist vorbei...
+
+# Common events
+@cb5c22e9
+Beeil dich!

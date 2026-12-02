@@ -1,0 +1,479 @@
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@ac94204a
+Diese Speise wird euch der Menschensohn geben. Denn ihn hat Gott, der Vater, mit seinem Siegel beglaubigt.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@37052393
+\C[6]Daraufhin zogen sich viele seiner Jünger zurück und gingen nicht mehr mit ihm. Da fragte Jesus die Zwölf:
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@de49bfac
+Wollt auch ihr weggehen?
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@9836183e
+Herr, zu wem sollen wir gehen? Du hast Worte des ewigen Lebens. Wir glauben und haben erkannt: Du bist der Heilige Gottes.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@53a8e3f5
+Habe ich nicht euch, die Zwölf, erwählt? Und doch ist einer von euch ein Teufel!
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@1cec31b8
+\C[6]Er sprach von Judas, dem Sohn des Simon Iskariot. Denn obwohl er einer der Zwölf war, sollte er Jesus später verraten.
+
+# Map043 (Capernaum (Cafarnaún))
+@a392baeb
+\C[6]Im Dorf sind noch einige Dämonen übrig.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@7d8b34b7
+\C[6]In aller Frühe, als es noch dunkel war, stand Jesus auf und ging an einen einsamen Ort, um zu beten.
+
+# Map043 (Capernaum (Cafarnaún)) — Simon
+@ded3426b
+Alle suchen dich!
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@c28eb74a
+Lasst uns in die Nachbarorte gehen, damit ich auch dort predige; denn dazu bin ich gekommen.
+
+# Map043 (Capernaum (Cafarnaún))
+@82161f11
+Wenn du fischen willst, brauchst du einen Bootsschein. Den bekommst du nur an der Küste von Gennesaret.
+
+# Map043 (Capernaum (Cafarnaún))
+@77d1aa1b
+\C[6]Als sie nach Kafarnaum kamen, gingen die Männer, die die Tempelsteuer von zwei Drachmen einzogen, zu Petrus und fragten:
+
+# Map043 (Capernaum (Cafarnaún)) — Tax collector
+@34d19753
+Zahlt euer Meister die zwei Drachmen nicht?
+
+# Map043 (Capernaum (Cafarnaún))
+@fc57c277
+\C[6]Als Petrus ins Haus kam, sprach Jesus ihn zuerst an.
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@099fa23b
+Hier ist es, für den Meister und für mich.
+
+# Map043 (Capernaum (Cafarnaún))
+@e3f88602
+In Ordnung.
+
+# Map043 (Capernaum (Cafarnaún))
+@344ad83b
+x1:\I[260] Fisch x4:\I[314] Drachme
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@906fa065
+Ich sende dich!
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@81d0411c
+\C[18]Geh zur Synagoge dieses Ortes. Geh dort zu dem Bereich, der „Lade“ heißt, \C[6]wo die Tora-Rollen aufbewahrt werden. Verstanden?
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@888e4580
+Hütet euch davor, einen von diesen Kleinen zu verachten! Denn ich sage euch: Ihre Engel im Himmel sehen immer das Angesicht meines Vaters im Himmel.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@c68aad0a
+Was meint ihr...?
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@b2d39ff3
+\C[6]Da trat Petrus zu Jesus und fragte:
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@67fed842
+Herr, wie oft muss ich meinem Bruder vergeben, wenn er gegen mich sündigt? Bis zu siebenmal?
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@36e12419
+Ich sage dir: Nicht nur siebenmal, sondern siebenundsiebzigmal!
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@c08040ee
+Darum...
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@e1ff9af0
+\C[6]Danach bestimmte der Herr zweiundsiebzig andere und sandte sie zu zweit voraus in alle Städte und Orte, in die er selbst gehen wollte. || \C[6]Und er sagte zu ihnen:
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@216ffe52
+Bittet den Herrn der Ernte, Arbeiter für seine Ernte auszusenden.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@6b479bed
+Geht! Ich sende euch wie Schafe mitten unter die Wölfe.
+
+# Map043 (Capernaum (Cafarnaún))
+@ccb7a945
+\C[18]Sprich mit den Auserwählten und sende sie aus, um die Frohe Botschaft zu verbreiten.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@f2ab8815
+\C[6]Dann erzählte Jesus ihnen ein Gleichnis darüber, dass sie allezeit beten und darin nicht nachlassen sollten.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@c55b5eb6
+\C[6]Später, am See von Tiberias, zeigte sich Jesus den Jüngern noch einmal. Das geschah so:
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@81454439
+Kinder, habt ihr keinen Fisch zu essen?
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@a2ae957a
+Werft das Netz auf der rechten Seite des Bootes aus, und ihr werdet etwas fangen.
+
+# Map043 (Capernaum (Cafarnaún)) — John
+@551499e9
+Es ist der Herr!
+
+# Map043 (Capernaum (Cafarnaún))
+@7a121089
+\C[6]Als Simon Petrus hörte, dass es der Herr sei, gürtete er sich das Obergewand um, weil er nackt war, und sprang in den See.
+
+# Map043 (Capernaum (Cafarnaún))
+@8583968f
+\C[6]Die anderen Jünger kamen mit dem Boot und zogen das Netz voller Fische hinter sich her; sie waren nämlich nicht weit vom Land entfernt, nur etwa hundert Meter.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@7a6cec6e
+Bringt von den Fischen, die ihr gerade gefangen habt.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@44d951e0
+Simon, Sohn des Johannes, liebst du mich mehr als diese?
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@838884cf
+Ja, Herr, du weißt, dass ich dich liebe.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@d68792d1
+Weide meine Lämmer!
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@5a6b049e
+Simon, Sohn des Johannes, liebst du mich?
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@91733931
+Hüte meine Schafe!
+
+# Map043 (Capernaum (Cafarnaún))
+@bcc90f50
+Herr, du weißt alles. Du weißt, dass ich dich liebe.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@a8cecb96
+Weide meine Schafe! || Amen, amen, ich sage dir: Als du jünger warst, hast du dich selbst gegürtet und bist gegangen, wohin du wolltest. || Wenn du aber alt geworden bist, wirst du deine Hände ausstrecken, und ein anderer wird dich gürten und dich führen, wohin du nicht willst.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@dccf7691
+\C[6]Das sagte Jesus, um anzudeuten, durch welchen Tod Petrus Gott verherrlichen würde.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@fa3af125
+Folge mir nach!
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@569837df
+Herr, was wird denn mit ihm?
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@644709c0
+Wenn ich will, dass er bleibt, bis ich komme, was geht das dich an? Du aber folge mir nach!
+
+# Map043 (Capernaum (Cafarnaún))
+@38785bf8
+\C[6]Die elf Jünger gingen nach Galiläa auf den Berg, den Jesus ihnen genannt hatte. Als sie ihn sahen, fielen sie vor ihm nieder; einige aber hatten Zweifel. || \C[6]Da trat Jesus auf sie zu und sagte:
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@a14e435c
+\C[6]Einige Tage später kehrte Jesus nach Kafarnaum zurück. || \C[6]Als die Leute hörten, dass er zu Hause war, kamen so viele zusammen, dass nicht einmal mehr vor der Tür Platz war, während Jesus ihnen das Wort verkündete.
+
+# Map043 (Capernaum (Cafarnaún))
+@e21f46ab
+\C[6]Geh nach Betsaida.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@6d30ae61
+\C[6]Die Soldaten lassen dich nicht in die Neustadt von Jerusalem.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@3831293b
+\C[6]Die Juden suchten ihn beim Fest. || \C[18]Geh zum Tempel. \C[6]Du erreichst ihn über die Treppe im Nordosten der Unterstadt von Jerusalem.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@34548f11
+Dieser Jesus... er ist ein guter Mensch.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@20ee7c5e
+Dieser Jesus... er taugt nichts. Er führt das Volk in die Irre.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@ff546965
+\C[6]Als Jesus vorüberging, sah er einen Mann, der seit seiner Geburt blind war.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Peter
+@57d7e38f
+Rabbi, wer hat gesündigt, er selbst oder seine Eltern, dass er blind geboren wurde?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@45bb7942
+Weder er noch seine Eltern haben gesündigt, sondern das Wirken Gottes soll an ihm offenbar werden.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@23bce225
+Solange es Tag ist, müssen wir die Werke dessen tun, der mich gesandt hat. Es kommt die Nacht, in der niemand mehr wirken kann. || Solange ich in der Welt bin, bin ich das Licht der Welt.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@82f635de
+\C[6]Nachdem er das gesagt hatte, spuckte er auf die Erde, machte mit dem Speichel einen Teig und strich ihn dem Mann auf die Augen. Dann sagte er zu ihm:
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@feb14f62
+Geh und wasch dich im Teich Schiloach!
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@f2371970
+\C[6]Der Mann ging fort, wusch sich und kam sehend zurück. || \C[6]Die Nachbarn und alle, die ihn früher als Bettler gesehen hatten, fragten: „Ist das nicht der Mann, der dasaß und bettelte?“
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@0daac241
+\C[6]Jetzt kannst du zu \C[18]einer Gruppe von Juden \C[6]gehen, die Zweifel haben. Sie sind \C[18]westlich des Hippodroms in der Unterstadt von Jerusalem.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@c447c04b
+Amen, amen, ich sage euch...
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@7736a90e
+\I[314] Du hast 14 Denare gefunden!
+
+# Map045 — Angel
+@c89788ad
+Steh auf! Nimm das Kind und seine Mutter und flieh nach Ägypten. Bleib dort, bis ich dir etwas anderes sage; denn Herodes wird das Kind suchen, um es zu töten.
+
+# Map045 — Joseph
+@70a57a0d
+Maria, wach auf! Wir gehen nach Ägypten (südwestlich von Israel). Herodes will Jesus töten.
+
+# Map045 — \C[6]Teacher
+@899ddb34
+\C[6]So erfüllte sich, was der Herr durch den Propheten gesagt hatte: „Aus Ägypten habe ich meinen Sohn gerufen.“
+
+# Map045
+@e1d6be95
+\C[6]Als Herodes merkte, dass die Sterndeuter ihn getäuscht hatten, wurde er sehr zornig.
+
+# Map045
+@f725e706
+\C[6]Er schickte Soldaten aus und ließ in Betlehem und der ganzen Umgebung alle Jungen bis zum Alter von zwei Jahren töten, entsprechend der Zeit, die er von den Sterndeutern erfahren hatte.
+
+# Map045
+@cb5fefb2
+\C[6]„Ein Geschrei ist in Rama zu hören, lautes Weinen und Klagen: Rahel weint um ihre Kinder und will sich nicht trösten lassen, denn sie sind nicht mehr.“
+
+# Map045
+@3a0824c8
+\C[6]Schnell! Die Soldaten kommen, um euch zu holen! Flieht nach Ägypten.
+
+# Map046 (Egypt (Egipto)) — \C[6]Teacher
+@06d833d6
+\C[6]Als Herodes gestorben war, erschien dem Josef in Ägypten ein Engel des Herrn im Traum:
+
+# Map046 (Egypt (Egipto))
+@e999ef6c
+\C[6]„Steh auf, nimm das Kind und seine Mutter und zieh in das Land Israel; denn die, die dem Kind nach dem Leben trachteten, sind tot.“ || \C[6]Da stand Josef auf, nahm das Kind und seine Mutter und zog in das Land Israel.
+
+# Map046 (Egypt (Egipto))
+@74fb519c
+\C[6]Als er aber hörte, dass in Judäa Archelaus an Stelle seines Vaters Herodes regierte, fürchtete er sich, dorthin zu gehen. || \C[6]Und weil er im Traum einen Hinweis erhalten hatte, zog er in das Gebiet von Galiläa und ließ sich in einer Stadt namens Nazaret nieder. || \C[6]So sollte sich erfüllen, was durch die Propheten gesagt worden ist: „Er wird Nazoräer genannt werden.“
+
+# Map046 (Egypt (Egipto)) — \C[6]Teacher
+@6870991e
+\C[6]Geh nach Nazaret. Geh dort nach Hause (ist es jetzt das Haus von Josef oder von Maria?).
+
+# Map046 (Egypt (Egipto))
+@cccd184b
+\C[6]Vorsicht vor den Schlangen! Sie sind giftig.
+
+# Map047 (Inn (Posada)) — Joseph
+@0df3b199
+Wir suchen eine Unterkunft. Wir können bezahlen. Wir bleiben lange (bis Herodes stirbt und man uns nicht mehr verfolgt).
+
+# Map047 (Inn (Posada))
+@ba309e7b
+Hm... Wir haben noch ein Zimmer frei. Bezahlt wird im Voraus: 70 Denare. Wenn ihr länger bleibt, zahlt ihr extra. Wollt ihr bleiben?
+
+# Map047 (Inn (Posada))
+@ca07e67e
+\C[6]Euer Zimmer ist im Keller. Es ist das hintere Zimmer links.
+
+# Map047 (Inn (Posada)) — Slave
+@36f5f2c5
+Ich bin ein Sklave, sprich nicht mit mir.
+
+# Map048 — Mary
+@b6d70088
+Danke, Herr, dass du für unsere Familie sorgst.
+
+# Map048 — Angel
+@c8da4594
+Steh auf, nimm das Kind und seine Mutter und zieh in das Land Israel; denn die, die dem Kind nach dem Leben trachteten, sind tot.
+
+# Map049 (Inn (Posada)) — \C[6]Teacher
+@5608a618
+\C[6]Danach ging Jesus mit seinen Jüngern in das Land Judäa. Dort blieb er eine Zeit lang mit ihnen und taufte. \C[18](Am Jordan.) Geh dorthin.
+
+# Map050 (Jordan river (Río Jordan))
+@fad79a26
+Jesus! Ich möchte getauft werden.
+
+# Map050 (Jordan river (Río Jordan)) — Jesus
+@04860ef8
+Willkommen in der Familie der Söhne und Töchter Gottes.
+
+# Map050 (Jordan river (Río Jordan)) — Jesus
+@c31b15a7
+Lass dich von einem meiner Jünger taufen.
+
+# Map050 (Jordan river (Río Jordan)) — Jesus
+@84bf7784
+Herzlichen Glückwunsch, du bist getauft worden.
+
+# Map050 (Jordan river (Río Jordan)) — \C[6]Teacher
+@d7112fe1
+\C[6]Aber auch Johannes taufte damals, und zwar in Änon bei Salim, weil es dort viel Wasser gab; und die Leute kamen und ließen sich taufen.
+
+# Map050 (Jordan river (Río Jordan)) — \C[6]Teacher
+@4e4c4d57
+\C[6]Jesus und seine Jünger tauften eine Zeit lang.
+
+# Map050 (Jordan river (Río Jordan))
+@1329011d
+\I[314] Du hast 13 Denare gefunden!
+
+# Map051 (Aenon (Enón)) — \C[6]Teacher
+@8afe0b4a
+\C[6]Da kam es zwischen den Jüngern des Johannes und einem Juden zu einem Streit über die Reinigung.
+
+# Map051 (Aenon (Enón))
+@9c2769a7
+Rabbi, der Mann, der auf der anderen Seite des Jordan bei dir war und für den du Zeugnis abgelegt hast – der tauft jetzt, und alle laufen zu ihm.
+
+# Map051 (Aenon (Enón)) — John
+@3d8c763c
+Kein Mensch kann sich etwas nehmen, wenn es ihm nicht vom Himmel gegeben ist. Ihr selbst seid meine Zeugen, dass ich gesagt habe: ‚Ich bin nicht der Christus, sondern ich bin vor ihm her gesandt.‘
+
+# Map051 (Aenon (Enón))
+@902eda3b
+Wer die Braut hat, ist der Bräutigam. Der Freund des Bräutigams aber, der dabeisteht und ihn hört, freut sich sehr über die Stimme des Bräutigams. || Diese Freude ist nun für mich vollkommen geworden. Er muss wachsen, ich aber muss kleiner werden.
+
+# Map051 (Aenon (Enón))
+@df5dd88b
+\C[6]Mit diesen und vielen anderen Ermahnungen verkündete Johannes dem Volk die frohe Botschaft. Dann ließ Herodes Johannes ins Gefängnis werfen.
+
+# Map051 (Aenon (Enón)) — \C[6]Teacher
+@4441f59e
+\C[6]Die Pharisäer hatten gehört, dass Jesus mehr Jünger gewann und taufte als Johannes (obwohl nicht Jesus selbst taufte, sondern seine Jünger).
+
+# Map051 (Aenon (Enón))
+@fcae952c
+\C[6]Als Jesus das erfuhr, verließ er Judäa und kehrte nach Galiläa zurück.
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@3fe435b9
+\C[6]Dort war der Jakobsbrunnen. Jesus war müde von der Reise und setzte sich an den Brunnen. Es war um die sechste Stunde, also etwa Mittag.
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@72038f13
+\C[6]Da kam eine Frau aus Samarien, um Wasser zu schöpfen. (Seine Jünger waren in den Ort gegangen, um etwas zu essen zu kaufen.)
+
+# Map052 (Sychar (Samaria)) — Jesus
+@d08a583a
+Gib mir zu trinken!
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@61ee5f5b
+\C[6]Denn die Juden verkehren nicht mit den Samaritern.
+
+# Map052 (Sychar (Samaria)) — Samaritan
+@9fa5520c
+Du bist ein Jude. Wie kannst du mich, eine Samariterin, um etwas zu trinken bitten?
+
+# Map052 (Sychar (Samaria)) — Jesus
+@66cb9582
+Wenn du wüsstest, was die Gabe Gottes ist und wer es ist, der zu dir sagt: Gib mir zu trinken, dann hättest du ihn gebeten, und er hätte dir lebendiges Wasser gegeben.
+
+# Map052 (Sychar (Samaria)) — Samaritan
+@98ce9fd2
+Herr, du hast kein Schöpfgefäß, und der Brunnen ist tief. Woher hast du also das lebendige Wasser? || Bist du etwa größer als unser Vater Jakob, der uns diesen Brunnen gegeben und selbst daraus getrunken hat, wie seine Söhne und seine Herden?
+
+# Map052 (Sychar (Samaria)) — Jesus
+@60bc8da5
+Wer von diesem Wasser trinkt, wird wieder Durst bekommen. Wer aber von dem Wasser trinkt, das ich ihm gebe, wird niemals mehr Durst haben.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@85393f81
+Ja, das Wasser, das ich ihm gebe, wird in ihm zu einer Quelle, deren Wasser ins ewige Leben fließt.
+
+# Map052 (Sychar (Samaria)) — Samaritan
+@a529ebd5
+Herr, gib mir dieses Wasser, damit ich keinen Durst mehr habe und nicht mehr hierherkommen muss, um Wasser zu schöpfen.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@3680356f
+Geh, ruf deinen Mann und komm wieder her!
+
+# Map052 (Sychar (Samaria)) — Samaritan
+@78fae1e9
+Ich habe keinen Mann.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@b051cc30
+Du hast richtig gesagt: Ich habe keinen Mann. Fünf Männer hast du gehabt, und der, den du jetzt hast, ist nicht dein Mann. Damit hast du die Wahrheit gesagt.
+
+# Map052 (Sychar (Samaria)) — Samaritan
+@26c1ede7
+Herr, ich sehe, dass du ein Prophet bist. Unsere Väter haben auf diesem Berg Gott angebetet; ihr Juden aber sagt, in Jerusalem sei der Ort, wo man anbeten muss.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@c2e95b37
+Glaub mir, Frau, die Stunde kommt, in der ihr weder auf diesem Berg noch in Jerusalem den Vater anbeten werdet. || Ihr betet an, was ihr nicht kennt; wir beten an, was wir kennen, denn das Heil kommt von den Juden. || Aber die Stunde kommt, und sie ist schon da, in der die wahren Beter den Vater im Geist und in der Wahrheit anbeten werden; denn so will der Vater angebetet werden. || Gott ist Geist, und alle, die ihn anbeten, müssen im Geist und in der Wahrheit anbeten.
+
+# Map052 (Sychar (Samaria))
+@f3559831
+Ich weiß, dass der Messias kommt. Wenn er kommt, wird er uns alles erklären.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@e0be321f
+Ich bin es, ich, der mit dir spricht.
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@200f7dbe
+\C[6]In diesem Augenblick kamen seine Jünger zurück und wunderten sich, dass er mit einer Frau sprach. || \C[6]Die Frau ließ ihren Wasserkrug stehen, kehrte in den Ort zurück und sagte zu den Leuten:
+
+# Map052 (Sychar (Samaria))
+@e46f8c45
+Kommt her, seht, da ist ein Mann, der mir alles gesagt hat, was ich getan habe. Ist er vielleicht der Christus?
+
+# Map052 (Sychar (Samaria)) — James
+@afcfe598
+Rabbi, iss etwas!
+
+# Map052 (Sychar (Samaria)) — Jesus
+@eada0917
+Ich habe eine Speise zu essen, die ihr nicht kennt.
+
+# Map052 (Sychar (Samaria)) — Nathanael
+@f92b16c9
+Hat ihm vielleicht jemand etwas zu essen gebracht?

@@ -1,0 +1,479 @@
+# Map041 (Outside of the Temple (Exterior del Templo)) — Mary
+@57c0a99d
+Kind, warum hast du uns das angetan? Dein Vater und ich haben dich voller Angst gesucht.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@a616526b
+Warum habt ihr mich gesucht? Wusstet ihr nicht, dass ich in dem sein muss, was meinem Vater gehört?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@5a1d3b2d
+\C[6]Doch sie verstanden nicht, was er damit sagen wollte. Dann ging er mit ihnen hinab nach Nazaret und war ihnen gehorsam. || \C[6]Seine Mutter aber bewahrte all diese Dinge in ihrem Herzen. Und Jesus nahm zu an Weisheit und Alter und Gnade bei Gott und den Menschen.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@b41ba80b
+\C[6]Achtzehn Jahre später, am Jordan...
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@5efddd5f
+Hallo, Gesetzeslehrer. Darf ich dir die Heilige Schrift erklären? || In Jesaja 7,14 steht geschrieben: „Siehe, die Jungfrau wird schwanger werden und einen Sohn gebären, und man wird ihm den Namen Immanuel geben“ (das heißt: „Gott mit uns“). || Meine Mutter hat mich durch das Wirken des Geistes empfangen.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@33ebe815
+Gotteslästerung!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@972d715f
+Hallo, Gesetzeslehrer. Kennst du Jeremia 31,15? Dort heißt es: „Ein Geschrei ist in Rama zu hören, lautes Weinen und Klagen: || Rahel weint um ihre Kinder und will sich nicht trösten lassen, denn sie sind nicht mehr.“ Das bezieht sich darauf, dass Herodes in Betlehem alle Jungen unter zwei Jahren töten ließ.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@09396fde
+Das ist mir egal.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@3b5149e7
+Woher hat er nur diese Klugheit?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@6f52a665
+Hallo, Gesetzeslehrer. Weißt du, wie man das Buch Micha auslegt? || In Micha 5,1 steht geschrieben: „Du aber, Betlehem-Efrata, so klein unter den Sippen Judas, || aus dir wird mir einer hervorgehen, der über Israel herrschen soll. Sein Ursprung liegt in der Vorzeit, in längst vergangenen Tagen.“ || Ich bin in Betlehem geboren...
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@431471dc
+Du Rotzbengel... willst du Ärger? || Geh nicht noch weiter. Weißt du nicht, dass man dich wegen Gotteslästerung verurteilen könnte?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@056c6c60
+\C[6]Dann kehrte Jesus nach Galiläa zurück \C[18]und nahm den Weg nördlich des Schaftors.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@3e5f1ee4
+Hallo, brauchst du etwas?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@801981f2
+Hallo, brauchst du irgendwas?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@a9e5aa3c
+Kann ich dir helfen?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@0cd60d0b
+Dir verkaufe ich nichts. Leuten aus Nazaret gebe ich nicht einmal Wasser.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@6a54024b
+Hallo, kann ich dir helfen?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@467631a4
+Hallo, kaufst du mir etwas?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@d2d425e7
+Ich habe die besten Karten der Gegend! Interessiert?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@6b8999d8
+\C[6]Als das Fest schon zur Hälfte vorüber war, ging Jesus in den Tempel hinauf und lehrte.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@1cba2492
+Wie kommt dieser Mann zu solchem Wissen, ohne studiert zu haben?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@53937690
+Meine Lehre stammt nicht von mir, sondern von dem, der mich gesandt hat.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@8acbb7e2
+Ist das nicht der, den sie töten wollen? Und doch redet er hier öffentlich, und niemand sagt etwas zu ihm.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@6b22692b
+Haben die Oberen etwa wirklich erkannt, dass er der Christus ist? Aber wir wissen doch, woher er stammt. Wenn der Christus kommt, weiß niemand, woher er stammt.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@99f16f61
+Ihr kennt mich und wisst, woher ich bin. Ich bin nicht aus eigenem Antrieb gekommen, sondern der, der mich gesandt hat, ist wahrhaftig.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@fe653704
+Ihr kennt ihn nicht. Ich aber kenne ihn, weil ich von ihm komme und er mich gesandt hat.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@c5047aae
+\C[6]Die Pharisäer hörten, wie die Leute in der Menge solche Dinge über Jesus tuschelten. Da schickten sie und die Hohepriester Gerichtsdiener, um ihn festzunehmen.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@1048c9d7
+Nur noch kurze Zeit bin ich bei euch, dann gehe ich zu dem, der mich gesandt hat. Ihr werdet mich suchen und nicht finden; und wo ich bin, dorthin könnt ihr nicht kommen.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@df9cd226
+\C[6]Am letzten Tag, dem großen Tag des Festes, stand Jesus auf und rief laut:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@143ef78e
+Wer Durst hat, komme zu mir und trinke! Wer an mich glaubt, aus dessen Innerem werden, wie die Schrift sagt, ‚Ströme lebendigen Wassers fließen‘.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@c1879071
+\C[6]Damit meinte er den Geist, den alle empfangen sollten, die an ihn glaubten. || \C[6]Denn der Geist war noch nicht gegeben, weil Jesus noch nicht verherrlicht war. \C[11]\N[23], \C[6]geh zum Ölberg (östlich von Jerusalem).
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@c65f3122
+\C[6]Alles Volk kam zu ihm. Er setzte sich und lehrte sie.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@cef67d3d
+\C[6]Da brachten die Schriftgelehrten und Pharisäer eine Frau zu ihm, die beim Ehebruch ertappt worden war. Sie stellten sie in die Mitte und sagten:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@6a903191
+Meister, diese Frau wurde beim Ehebruch auf frischer Tat ertappt. Mose hat uns im Gesetz geboten, solche Frauen zu steinigen.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@7ccae52c
+Was sagst du dazu?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@bedd6f0f
+\C[6]Das sagten sie, um ihn auf die Probe zu stellen und einen Grund zu haben, ihn anzuklagen. Jesus aber bückte sich und schrieb mit dem Finger auf die Erde.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@21e7440c
+\C[6]Als sie hartnäckig weiterfragten, richtete er sich auf und sagte zu ihnen:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@9dfabcca
+Wer von euch ohne Sünde ist, werfe als Erster einen Stein auf sie.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@a92742ee
+\C[6]Und er bückte sich wieder und schrieb auf die Erde. Als sie das hörten, gingen sie einer nach dem anderen fort, zuerst die Ältesten.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@5ed3558b
+\C[6]Jesus blieb allein zurück mit der Frau, die noch in der Mitte stand. Da richtete er sich auf und fragte sie:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0d01c68b
+Frau, wo sind deine Ankläger? Hat dich keiner verurteilt?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Mary of Magdala
+@477a972a
+Keiner, Herr.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@d1e5a2b2
+Dann verurteile auch ich dich nicht. Geh und sündige von jetzt an nicht mehr.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@f3d764a6
+\C[6]Du musst mit einer blonden Jüdin sprechen. Sie ist oben auf dem Tempelmarkt.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@a03ea9b3
+\C[6]Geh geradeaus. Dort findest du einen Priester.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@e37de57c
+Euer Vater Abraham jubelte, weil er meinen Tag sehen sollte. Er sah ihn und freute sich.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@fbb63b62
+Du bist noch keine fünfzig Jahre alt und willst Abraham gesehen haben?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@9bdbedb7
+Amen, amen, ich sage euch: Noch ehe Abraham wurde, bin ich!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@d6c9aef1
+\C[6]Da hoben sie Steine auf, um sie auf ihn zu werfen. Jesus aber verbarg sich und verließ den Tempel. \C[18]Überlebe 30 Sekunden.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@2ac6bcae
+\C[6]Gut gemacht! \C[18]Geh jetzt zum Teich Schiloach, \C[6]der sich \C[18]südlich der Unterstadt von Jerusalem befindet.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@31d6e606
+\C[6]Jesus ging im Tempel in der Halle Salomos umher. Da umringten ihn die Juden und fragten:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jew
+@bf5accdf
+Wie lange willst du uns noch hinhalten? Wenn du der Christus bist, sag es uns offen.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@e4ed2da9
+Ich habe es euch schon gesagt, aber ihr glaubt nicht. Die Werke, die ich im Namen meines Vaters tue, legen Zeugnis für mich ab. Aber weil ihr nicht zu meinen Schafen gehört, wollt ihr nicht glauben.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@ed817b6d
+\C[6]Da hoben die Juden wieder Steine auf, um ihn zu steinigen.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@0e1795e8
+\C[6]Dann ging Jesus wieder auf die andere Seite des Jordan, an den Ort, wo Johannes zuerst getauft hatte, und blieb dort. || \C[6]Repariere die Brücke südlich des Jordan, wo du getauft wurdest. Dann durchquere die Höhle, um zur Synagoge in der Gegend von Peräa zu gelangen.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@3c3686e2
+\C[6]Dann zog Jesus in Jerusalem ein und ging in den Tempel. Er sah sich alles an, doch weil es schon spät war, ging er mit den Zwölf nach Betanien hinaus.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@311ef0cc
+\C[6]Als sie in Jerusalem ankamen, ging Jesus in den Tempel und begann, die Händler und Käufer hinauszutreiben.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0691e263
+Steht nicht geschrieben: ‚Mein Haus soll ein Haus des Gebetes für alle Völker heißen‘? || Ihr aber habt daraus eine ‚Räuberhöhle‘ gemacht.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@db035496
+\C[6]Als es Abend wurde, verließen Jesus und seine Jünger die Stadt.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@28ede91c
+\C[6]Alle Zöllner und Sünder kamen zu Jesus, um ihn zu hören. Da murrten die Pharisäer und die Schriftgelehrten:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@2e373955
+Dieser Mann nimmt Sünder auf und isst mit ihnen.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@7d14e594
+\C[6]Da erzählte ihnen Jesus dieses Gleichnis:
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@eff1df4c
+Es ist ganz nah.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Roman Soldier
+@ea23fce3
+Ich habe genug von euch Juden...
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Roman Centurion
+@a043c567
+Wir herrschen hier und über die halbe Welt.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@baa41939
+Bist du Jesus? Ich habe Wunderbares über dich gehört!
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@85ec933e
+Ich liebe Jerusalem. Hier gibt es viele Leute und gutes Essen.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — James
+@6863c35d
+Der Meister lässt dir sagen: Wo ist mein Gastraum, in dem ich mit meinen Jüngern das Paschamahl essen kann?
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@396fc748
+In diesem Haus, oben: ein großer Raum im Obergeschoss, schon mit Polstern ausgestattet und hergerichtet.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@10d222ea
+Man sagt, der Messias ist gekommen. Wenn du ihn siehst, sag mir Bescheid.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@21fd4a9f
+Ich bin es. Folge mir.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@15b1fd3d
+Ich spiele so gern in Jerusalem!
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@87e90d49
+Mir ist langweilig... meine Eltern haben sich viel zu lieb.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@dc72e5b2
+\C[6]An einem Sabbat ging Jesus zum Essen in das Haus eines führenden Pharisäers, und die Anwesenden beobachteten ihn genau.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@095e610e
+\C[18]Geh in den Norden der Oberstadt von Jerusalem. Dort findest du das Haus des Pharisäers. Geh hinein und setz dich mit ihnen zu Tisch. Verstanden?
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@307948f1
+\C[6]Damals war ein Mann namens Lazarus krank. Er lebte in Betanien, dem Dorf, in dem Maria und ihre Schwester Marta wohnten.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@16eec38d
+\C[6](Maria, deren Bruder Lazarus krank war, sollte später den Herrn mit Salböl salben und seine Füße mit ihren Haaren abtrocknen.) || \C[6]Die Schwestern ließen Jesus ausrichten:
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@dca23558
+Herr, der, den du liebst, ist krank.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@6bb6728c
+Diese Krankheit führt nicht zum Tod. Sie dient der Herrlichkeit Gottes; durch sie soll der Sohn Gottes verherrlicht werden.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@92218dad
+\C[6]Jesus liebte Marta, ihre Schwester und Lazarus. Als er hörte, dass Lazarus krank war, blieb er dennoch zwei Tage an dem Ort, wo er war.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@fef63baa
+\C[6]Dann sagte er zu den Jüngern:
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@b4d944a1
+Lasst uns wieder nach Judäa gehen.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Matthew
+@7fc0fb3c
+Rabbi, eben noch wollten dich die Juden steinigen, und du gehst wieder dorthin?
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@7ad165fc
+Hat der Tag nicht zwölf Stunden? Wer am Tag umhergeht, stolpert nicht, weil er das Licht dieser Welt sieht.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@908c48b7
+Wer aber in der Nacht umhergeht, stolpert, weil er kein Licht hat.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@b6a6af94
+Unser Freund Lazarus ist eingeschlafen, aber ich gehe hin, um ihn aufzuwecken.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Thomas
+@d05d859c
+Herr, wenn er schläft, wird er gesund werden.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@2f133f5a
+\C[6]Sie meinten, Jesus spreche vom gewöhnlichen Schlaf; er aber hatte vom Tod des Lazarus gesprochen. Da sagte Jesus ihnen offen:
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@040df36e
+Lazarus ist gestorben. Und euretwegen freue ich mich, dass ich nicht dort war, damit ihr glaubt. Doch lasst uns zu ihm gehen.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Thomas
+@2fe45a68
+Lasst uns mitgehen, um mit ihm zu sterben.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@b43bc672
+Wie traurig...
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@fb8147d3
+\C[18]Geh in den Westen der Oberstadt von Jerusalem. Such einen Mann vor einem Haus, neben einem Wasserkrug.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@d15a2acd
+Ich habe dich gesandt!
+
+# Map043 (Capernaum (Cafarnaún)) — Levi
+@730cc1ed
+Du musst deine Steuern bezahlen.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@3d1a396d
+Levi, folge mir.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@28f13696
+\C[6]Levi schloss sich der Gruppe an. Sie gingen zum Essen in das Haus des Levi. \C[18](Nordwestlich von Kafarnaum.)
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@f77bbc24
+\C[6]Dort lag der Diener eines Hauptmanns, den dieser sehr schätzte, krank und war dem Tod nahe.
+
+# Map043 (Capernaum (Cafarnaún)) — Roman Centurion
+@b5944b82
+Dieser Mann verdient es, dass du ihm diese Bitte erfüllst; denn er liebt unser Volk und hat uns die Synagoge gebaut.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@bdfa8f2e
+Ich gehe hin.
+
+# Map043 (Capernaum (Cafarnaún))
+@cd11b842
+Herr, bemüh dich nicht! Ich bin es nicht wert, dass du unter mein Dach kommst. Deshalb habe ich mich auch nicht für würdig gehalten, selbst zu dir zu kommen. || Aber sprich nur ein Wort, dann wird mein Diener gesund. Denn auch ich muss Befehlen gehorchen und habe Soldaten unter mir. || Sage ich zu einem: Geh!, so geht er, und zu einem andern: Komm!, so kommt er.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@827fdb35
+Ich sage euch: Nicht einmal in Israel habe ich einen so großen Glauben gefunden.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@d03d46f4
+Geh! Es soll geschehen, wie du geglaubt hast.
+
+# Map043 (Capernaum (Cafarnaún))
+@6f986e07
+\C[6]Und in derselben Stunde wurde sein Diener gesund.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@991d76a9
+\C[6]Danach ging Jesus nach Tiberias. Du musst mit dem Boot fahren.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@32cdea24
+\C[6]Als Jesus an Land ging und die vielen Menschen sah, hatte er Mitleid mit ihnen; denn sie waren wie Schafe, die keinen Hirten haben.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@d34f9404
+\C[6]Und er lehrte sie lange.
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@90f9900b
+Der Ort ist abgelegen, und es ist schon spät. || Schick die Leute weg, damit sie in die umliegenden Gehöfte und Dörfer gehen und sich etwas zu essen kaufen können.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@e53fc1e7
+Gebt ihr ihnen zu essen!
+
+# Map043 (Capernaum (Cafarnaún)) — James
+@adcb8111
+Sollen wir weggehen und für zweihundert Denare Brot kaufen, um allen zu essen zu geben?
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@b999ab5c
+Geht und seht nach, wie viele Brote ihr habt.
+
+# Map043 (Capernaum (Cafarnaún)) — Matthew
+@a005ce40
+Fünf – und zwei Fische.
+
+# Map043 (Capernaum (Cafarnaún))
+@2e31684a
+\C[6]Dann ließ Jesus die Leute sich in Gruppen ins grüne Gras setzen. || \C[6]Und sie setzten sich in Gruppen zu hundert und zu fünfzig.
+
+# Map043 (Capernaum (Cafarnaún))
+@fdb1af99
+\C[6]Jesus nahm die fünf Brote und die zwei Fische, blickte zum Himmel auf, sprach den Lobpreis und brach die Brote. Dann gab er sie den Jüngern, damit sie sie an die Leute austeilten.
+
+# Map043 (Capernaum (Cafarnaún))
+@bdcb0316
+\C[6]Auch die zwei Fische ließ er unter allen verteilen. Und alle aßen und wurden satt.
+
+# Map043 (Capernaum (Cafarnaún))
+@e7b56df7
+\C[6]Die Jünger sammelten noch zwölf Körbe voll Brotstücke und Fischreste ein. Es waren fünftausend Männer, die von den Broten gegessen hatten.
+
+# Map043 (Capernaum (Cafarnaún))
+@90f60696
+\C[6]Gleich darauf drängte Jesus seine Jünger, ins Boot zu steigen und an das andere Ufer nach Betsaida vorauszufahren, während er die Leute nach Hause schickte. || \C[6]Nachdem er sich von ihnen verabschiedet hatte, ging er auf einen Berg, um zu beten.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@d8539e37
+\C[6]Als die Leute Jesus am anderen Ufer des Sees fanden, fragten sie ihn:
+
+# Map043 (Capernaum (Cafarnaún)) — Disciple
+@e142f5d7
+Rabbi, wann bist du hierhergekommen?
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@3d4c34de
+Amen, amen, ich sage euch: Ihr sucht mich nicht, weil ihr Zeichen gesehen habt, sondern weil ihr von den Broten gegessen habt und satt geworden seid.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@ece77c04
+Müht euch nicht ab für die Speise, die verdirbt, sondern für die Speise, die bis ins ewige Leben bleibt.

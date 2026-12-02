@@ -1,0 +1,360 @@
+# Speaker names, choices and database texts
+@speaker:\C[6]Teacher
+\C[6]Lehrerin
+
+@speaker:John the Baptist
+Johannes der Täufer
+
+@speaker:Jesus
+Jesus
+
+@speaker:God the Father
+Gott Vater
+
+@speaker:Priest of Jerusalem
+Priester aus Jerusalem
+
+@speaker:Devil
+Teufel
+
+@speaker:Simon
+Simon
+
+@speaker:Andrew
+Andreas
+
+@speaker:John
+Johannes
+
+@speaker:Evil
+Das Böse
+
+@speaker:Simon's mother-in-law
+Simons Schwiegermutter
+
+@speaker:Teacher of the Law
+Schriftgelehrter
+
+@speaker:Nathanael
+Natanaël
+
+@speaker:Peter
+Petrus
+
+@speaker:Joan Sabé
+Joan Sabé
+
+@speaker:Mary
+Maria
+
+@speaker:James
+Jakobus
+
+@speaker:Thaddeus
+Thaddäus
+
+@speaker:\C[6]Mother
+\C[6]Mutter
+
+@speaker:\C[6]Older Sister
+\C[6]Ältere Schwester
+
+@speaker:\C[6]Father
+\C[6]Vater
+
+@speaker:\C[6]Police
+\C[6]Polizei
+
+@speaker:\C[6]Alex
+\C[6]Alex
+
+@speaker:Oriol Sabé
+Oriol Sabé
+
+@speaker:\C[6]\N[23]
+\C[6]\N[23]
+
+@speaker:Man with Evil Spirits
+Mann mit bösen Geistern
+
+@speaker:Mob
+Menge
+
+@speaker:Alex
+Alex
+
+@speaker:\C[6]Kate
+\C[6]Kate
+
+@speaker:\C[6]Mom
+\C[6]Mama
+
+@speaker:\C[6]Dad
+\C[6]Papa
+
+@speaker:Thaddeus, apostle
+Thaddäus, Apostel
+
+@speaker:Bartimaeus
+Bartimäus
+
+@speaker:Philip
+Philippus
+
+@speaker:Holy Spirit
+Heiliger Geist
+
+@speaker:Angel Gabriel
+Engel Gabriel
+
+@speaker:Groom
+Bräutigam
+
+@speaker:Bride
+Braut
+
+@speaker:Priest
+Priester
+
+@speaker:Government official
+Königlicher Beamter
+
+@speaker:Zechariah
+Zacharias
+
+@speaker:Archangel Gabriel
+Erzengel Gabriel
+
+@speaker:Joseph
+Josef
+
+@speaker:Anne
+Anna
+
+@speaker:Joachim
+Joachim
+
+@speaker:Squatter
+Eindringling
+
+@speaker:Elizabeth
+Elisabet
+
+@speaker:Neighbor
+Nachbar
+
+@speaker:Angel
+Engel
+
+@speaker:Angels
+Engel
+
+@speaker:Roman Soldier
+Römischer Soldat
+
+@speaker:Herod I, the Great
+Herodes der Große
+
+@speaker:Balthazar
+Balthasar
+
+@speaker:Melchior
+Melchior
+
+@speaker:Herod Antipas
+Herodes Antipas
+
+@speaker:Herod's daughter
+Tochter des Herodes
+
+@speaker:Herod's wife
+Frau des Herodes
+
+@speaker:Jew
+Jude
+
+@speaker:Zechariah (priest)
+Zacharias (Priester)
+
+@speaker:Simeon
+Simeon
+
+@speaker:Anna (daughter of Phanuel)
+Hanna (Tochter Penuëls)
+
+@speaker:Pharisee
+Pharisäer
+
+@speaker:Mary of Magdala
+Maria von Magdala
+
+@speaker:Roman Centurion
+Römischer Hauptmann
+
+@speaker:Matthew
+Matthäus
+
+@speaker:Thomas
+Thomas
+
+@speaker:Levi
+Levi
+
+@speaker:Disciple
+Jünger
+
+@speaker:Tax collector
+Zöllner
+
+@speaker:Slave
+Sklave
+
+@speaker:Samaritan
+Samariter
+
+@speaker:Leper
+Aussätziger
+
+@speaker:Possessed
+Besessener
+
+@speaker:\C[6]Adam
+\C[6]Adam
+
+@speaker:\C[6]Nancy
+\C[6]Nancy
+
+@speaker:\C[6]Oscar
+\C[6]Oscar
+
+@speaker:\C[29]GOD
+\C[29]GOTT
+
+@speaker:\C[6]Rodrigo
+\C[6]Rodrigo
+
+@speaker:\C[6]God
+\C[6]Gott
+
+@speaker:Judas Iscariot
+Judas Iskariot
+
+@speaker:Young Jesus
+Der junge Jesus
+
+@speaker:Rich man
+Reicher Mann
+
+@speaker:Jairus
+Jaïrus
+
+@speaker:\C[6]Sister
+\C[6]Schwester
+
+@speaker:God
+Gott
+
+@speaker:\C[6]Receptionist
+\C[6]Sekretärin
+
+@speaker:Diamond
+Diamant
+
+@speaker:\C[6]Anne
+\C[6]Anne
+
+@speaker:Evil Spirit
+Böser Geist
+
+@speaker:Police
+Polizei
+
+@speaker:Nurse
+Pflegerin
+
+@speaker:Zacchaeus
+Zachäus
+
+@speaker:King
+König
+
+@speaker:Martha
+Marta
+
+@speaker:Nicodemus
+Nikodemus
+
+@speaker:Servant
+Diener
+
+@speaker:Caiaphas
+Kajaphas
+
+@speaker:Judge
+Richter
+
+@speaker:Simon (Pharisee)
+Simon (Pharisäer)
+
+@speaker:Prodigal son
+Verlorener Sohn
+
+@speaker:Father
+Vater
+
+@speaker:Older brother
+Älterer Bruder
+
+@speaker:Pilate
+Pilatus
+
+@speaker:Joan
+Joan
+
+@speaker:Criminal
+Verbrecher
+
+@speaker:Dimas
+Dismas
+
+@speaker:Roman centurion
+Römischer Hauptmann
+
+@speaker:...
+...
+
+@speaker:Pontius Pilate
+Pontius Pilatus
+
+@speaker:Cleopas
+Kleopas
+
+@speaker:\C[6]Faith educator
+\C[6]Katechet
+
+@choice:Yes
+Ja
+
+@choice:No
+Nein
+
+@choice:\C[18]Go to the desert of Jericho
+\C[18]In die Wüste von Jericho gehen
+
+@choice:Turn them into bread
+In Brot verwandeln
+
+@choice:Don't turn them into bread
+Nicht in Brot verwandeln
+
+@choice:Jump
+Springen
+
+@choice:Don't jump
+Nicht springen
+
+@choice:Kneel
+Niederknien
+
+@choice:Stay standing
+Stehen bleiben
