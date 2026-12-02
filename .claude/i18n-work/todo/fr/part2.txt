@@ -1,0 +1,4383 @@
+# Map067 — \C[6]Teacher
+@2f4355ff
+\C[6]Here!
+
+# Map067 — \C[6]Teacher
+@5502622b
+\C[6]Close your eyes and pay attention...
+
+# Map067 — \C[6]Teacher
+@492130bd
+\C[6]We're all here. Welcome back! I hope you enjoyed the Christmas holidays, but above all, I hope you understood that Christmas without Christ... || \C[6]... is like a birthday party without the birthday boy.
+
+# Map067 — \C[6]Teacher
+@c3ac7189
+\C[6]Let's start session 2.
+
+# Map067 — \C[29]GOD
+@0ed3243f
+CONGRATULATIONS, \C[11]\N[23]\C[0]! YOU HAVE REACHED THE END OF CHAPTER 3 OF THE GAME.
+
+# Map067 — God the Father
+@5e333e35
+\N[23], I invite you now to take a few moments to think about what we have seen in this session. Write down the following questions in a notebook:
+
+# Map067
+@0df62a14
+1. How did today's session make you feel? 2. Do you believe that Jesus is the Messiah they were waiting for? ¶ 3. What helps you overcome temptations in your life? 4. || In what situations have you felt like the Samaritan woman?
+
+# Map067 — God the Father
+@c174caeb
+Are you sure you've finished thinking? Do you want to read the questions again?
+
+# Map067 — \C[6]Teacher
+@d1ab1a21
+\C[6]Where did we leave off?
+
+# Map067 — \C[6]Teacher
+@cedd6bab
+\C[6]Ah, yes: after the Samaritan woman.
+
+# Map067 — \C[6]Teacher
+@3cf004ca
+\C[6]Let's start session 3.
+
+# Map067 — \C[6]Teacher
+@b1198965
+\C[6]Impressive, right?
+
+# Map067
+@8d173b9d
+\C[6](I think we should do it another way...)
+
+# Map067
+@416bb1ba
+\C[6]Put the computers on the desks. We're going to play a video game to see what Jesus did for us.
+
+# Map067
+@8fda657d
+\C[6]Press "Play". Let the adventure begin!
+
+# Map067 — \C[6]Alex
+@6c35684d
+\C[6]So you're telling me Mary went into a cave full of wolves?
+
+# Map067 — \C[6]Teacher
+@1663c6ae
+\C[6]Sorry, I got carried away. There was no cave, really. || \C[6]It represents how Mary suffered when she found out she was pregnant, knowing that nobody would understand.
+
+# Map067 — \C[6]Alex
+@c58784a1
+\C[6]Now I get it. Go on, then.
+
+# Map067 — \C[6]Teacher
+@ec886d3c
+\C[6]Class is almost over. Time to see what you've learned. I'll ask you some questions worth 5 points each (you win or lose 5 points).
+
+# Map067 — \C[6]Teacher
+@1b8dd21a
+\C[6]First question: Why did Jesus, at the age of 12, stay behind in the Temple?
+
+# Map067 — \C[6]Teacher
+@f5b29baf
+\C[6]Well done!
+
+# Map067 — \C[6]Teacher
+@522a7155
+\C[6]Oh, no! This is not correct.
+
+# Map067 — \C[6]Teacher
+@7321070b
+\C[6]Second question: After his baptism, filled with the power of the Spirit, Jesus faced three temptations. Which of these was NOT one of them?
+
+# Map067 — \C[6]Teacher
+@9c04742b
+\C[6]Great! That was an easy one.
+
+# Map067 — \C[6]Teacher
+@5e41d982
+\C[6]Third question: What were the names of the first four disciples Jesus called?
+
+# Map067 — \C[6]Teacher
+@214463be
+\C[6]Very good, \N[23]!
+
+# Map067 — \C[6]Teacher
+@09a7c257
+\C[6]Fourth question: Why did Jesus perform his first miracle at Cana in Galilee?
+
+# Map067 — \C[6]Teacher
+@eb988aaf
+\C[6]Last question: The Jews didn't get along with...?
+
+# Map067 — \C[6]Teacher
+@056c7d2a
+\C[6]It's break time. See you later. \C[11]\N[23]\C[6], play ball with the others. That way you'll fit in a little more. OK?
+
+# Map067 — \C[6]Teacher
+@5daaca67
+\C[6]No! It's break time. \C[11]\N[23]\C[6], play ball with the others. That way you'll fit in a little more.
+
+# Map067 — \C[6]Teacher
+@88dcbfea
+\C[6]We'll have a competition throughout the year. You'll all start with 10 points. I'll ask you 5 questions every session, and each question can add or take away 5 points.
+
+# Map067 — \C[6]Teacher
+@c9d0a2c9
+\C[6]Let's see who can reach 100 points by the end of the game. Let the adventure begin!
+
+# Map067
+@ef5324c2
+\C[6]First question: Why did God the Father send his Son Jesus to earth?
+
+# Map067 — \C[6]Teacher
+@6c10a612
+\C[6]Very good! That one was easy.
+
+# Map067
+@48163f6e
+\C[6]Oh! That's wrong.
+
+# Map067 — \C[6]Teacher
+@1fc6384c
+\C[6]Second question: God sent the angel Gabriel to announce two things:
+
+# Map067 — \C[6]Teacher
+@f38cd57a
+\C[6]Oh, no! That's not the right answer.
+
+# Map067 — \C[6]Teacher
+@65f35804
+\C[6]Third question: Where was Jesus born and where was his cousin John born?
+
+# Map067 — \C[6]Teacher
+@2b4e9094
+\C[6]Perfect! You were paying attention.
+
+# Map067 — \C[6]Teacher
+@202c873f
+\C[6]Fourth question: Jesus, Joseph and Mary fled to Egypt. Why?
+
+# Map067 — \C[6]Teacher
+@4d7cd046
+\C[6]Very good, everyone. Today we'll only do four questions. That's all for today. Turn off the computers.
+
+# Map067 — \C[6]Teacher
+@04ed1567
+\C[6]So far we have seen the Gospel stories of Jesus' childhood. This is what we celebrate and remember: the birth of Jesus. That's what Christmas is all about.
+
+# Map067 — \C[6]Teacher
+@20b31ea1
+\C[6]I invite you to go home and put up your Christmas decorations, so that Jesus is at the center of Christmas. That's all. See you after the holidays!
+
+# Map067 — \C[6]\N[23]
+@3adb05e2
+\C[6]Everyone's gone.
+
+# Map067 — \C[6]Nancy
+@cb0e0631
+\C[6]Please, Miss, such a long list of names. How boring!
+
+# Map067 — \C[6]Teacher
+@f5a41f5f
+\C[6]This list is very long. Do you want to keep reading it? At the end I'll ask you a question worth 5 points.
+
+# Map067
+@33b00f7a
+\C[6]the son of Melchi, the son of Addi, the son of Cosam, the son of Elmadam, the son of Er, the son of Joshua, the son of Eliezer, the son of Jorim, || \C[6]the son of Matthat, the son of Levi, the son of Simeon, the son of Judah, the son of Joseph, the son of Jonam, the son of Eliakim, the son of Melea, || \C[6]the son of Menna, the son of Mattatha, the son of Nathan, the son of David,
+
+# Map067
+@aac2a450
+\C[6]the son of Jesse, the son of Obed, the son of Boaz, the son of Sala, the son of Nahshon, the son of Amminadab, || \C[6]the son of Admin, the son of Arni, the son of Hezron, the son of Perez,
+
+# Map067
+@30e9a7e6
+\C[6]the son of Judah, the son of Jacob, the son of Isaac, the son of Abraham, the son of Terah, the son of Nahor, || \C[6]the son of Serug, the son of Reu, the son of Peleg, the son of Eber,
+
+# Map067
+@bf0845ba
+\C[6]the son of Shelah, the son of Cainan, the son of Arphaxad, the son of Shem, the son of Noah, the son of Lamech, || \C[6]the son of Methuselah, the son of Enoch, the son of Jared,
+
+# Map067
+@f3f4097d
+\C[6]the son of Mahalalel, the son of Cainan, the son of Enosh, the son of Seth, the son of Adam, the son of God.
+
+# Map067 — \C[6]Teacher
+@08ddcf41
+\C[6]Question: What were the names of the sons of Noah, Abraham and David that appear in this list?
+
+# Map067 — \C[6]Teacher
+@d9ae4e13
+\C[6]That's not correct.
+
+# Map067 — \C[6]Teacher
+@52c16a01
+\C[6]Very good!
+
+# Map067 — \C[6]Teacher
+@7ecf12ea
+\C[6]The next day...
+
+# Map067 — \C[6]Teacher
+@53c31d06
+\C[6]Class is almost over. Let's see how many points you score on these 5 questions.
+
+# Map067 — \C[6]Teacher
+@02712bb7
+\C[6]Question 1: After the miraculous catch of fish, what did Jesus say to Peter?
+
+# Map067 — \C[6]Teacher
+@7c326b49
+\C[6]Oh! That answer is wrong.
+
+# Map067 — \C[6]Teacher
+@cba0883d
+\C[6]Question 2: When Jesus healed the paralyzed man, what did he say to him?
+
+# Map067 — \C[6]Teacher
+@df1de2ed
+\C[6]Question 3: Some Pharisees asked: "Why does your teacher eat with tax collectors and sinners?" What did Jesus answer?
+
+# Map067 — \C[6]Teacher
+@5e7b5cc2
+\C[6]Question 4: Jesus taught in parables. What did he compare the Kingdom of Heaven to?
+
+# Map067 — \C[6]Teacher
+@c4cbe96a
+\C[6]Question 5: Jesus freed a man from Gerasa from an evil spirit. What was the spirit's name?
+
+# Map067 — \C[6]Teacher
+@bea964af
+\C[6]As you can see, Jesus faced all kinds of problems. And wherever he went, he healed, set free and loved people. I hope you follow in his footsteps. See you tomorrow.
+
+# Map067 — \C[6]Teacher
+@fbe55404
+\C[6]You need to try to be on time.
+
+# Map067 — \C[6]Teacher
+@3042b8cb
+\C[6]Yesterday we learned about Jesus' first miracles: in Cana, Capernaum, Gerasa... Today Jesus wants to show you the way to happiness: the Beatitudes.
+
+# Map067 — \C[6]Teacher
+@9b1a348c
+\C[6]Let's start session 4.
+
+# Map067 — \C[6]Teacher
+@07a21765
+\C[6]Question 1: In the Sermon on the Mount, Jesus says that Christians are:
+
+# Map067 — \C[6]Teacher
+@cac99479
+\C[6]Oh! That's the wrong answer.
+
+# Map067 — \C[6]Teacher
+@c28aedf7
+\C[6]Question 2: In the Sermon on the Mount, Jesus talks about revenge. What does he say?
+
+# Map067 — \C[6]Teacher
+@9157b761
+\C[6]Question 3: What happens when Jesus preaches in his hometown?
+
+# Map067 — \C[6]Teacher
+@dd6b7d5f
+\C[6]Question 4: Jesus sends out the Twelve to preach. What does he tell them?
+
+# Map067 — \C[6]Teacher
+@54178ace
+\C[6]Question 5: Why did Herod decide to have John the Baptist beheaded?
+
+# Map067 — \C[6]Teacher
+@994cdc5f
+\C[6]As you can see, Jesus faced all kinds of problems. He wasn't welcomed in his own hometown, but he always forgave and loved everyone. See you!
+
+# Map067 — \C[6]Alex
+@7e0f842f
+\C[6]Rodrigo, I've got an idea. Don't tell anyone. We could go to the old house right in front of the school and do some damage there. Do you dare?
+
+# Map067 — \C[6]Rodrigo
+@6e6a83a4
+\C[6]Hmm... my dad's picking me up today. Maybe another day.
+
+# Map067 — \C[6]\N[23]
+@b76a7230
+\C[6]Oh no! That's terrible. That poor house! I'll follow him. I think they said \C[18]the old house is in front of the school.
+
+# Map067 — \C[6]Teacher
+@7aeaa0e7
+\C[6]Good morning!
+
+# Map067 — \C[6]Teacher
+@9c2b0213
+\C[6]Yesterday we heard the Sermon on the Mount with the Beatitudes, saw some miracles and learned about the death of John the Baptist. Ready to learn more about Jesus?
+
+# Map067 — \C[6]Teacher
+@df3c6e66
+\C[6]Let's start session 5.
+
+# Map067 — \C[6]Teacher
+@f6494029
+\C[6]Question 1: Jesus was transfigured (his face changed and his clothes became dazzling white). Which two people from the past were talking with him?
+
+# Map067 — \C[6]Teacher
+@130d09a4
+\C[6]Oh, no! That's the wrong answer...
+
+# Map067 — \C[6]Teacher
+@9dce2765
+\C[6]Question 2: Some Pharisees brought a woman caught in adultery to Jesus, wanting to stone her to death. What did Jesus do?
+
+# Map067 — \C[6]Teacher
+@99178246
+\C[6]Question 3: Where did Jesus get the money to pay the yearly Temple tax?
+
+# Map067 — \C[6]Teacher
+@02cf83ea
+\C[6]Question 4: In the parable of the lost sheep, what does the shepherd (who represents Jesus) do?
+
+# Map067 — \C[6]Teacher
+@d0355131
+\C[6]Question 5: Jesus sent out 72 disciples to spread the Good News. What did he tell them?
+
+# Map067 — \C[6]Teacher
+@91bc88f0
+\C[6]As you can see, Jesus faced all kinds of problems. He wasn't welcomed in his own hometown, but he always forgave and loved everyone. Time for lunch. Enjoy your meal!
+
+# Map067 — \C[6]Teacher
+@3f29e300
+\C[6]Good afternoon!
+
+# Map067 — \C[6]Teacher
+@853d27a8
+\C[6]Ready to learn more about Jesus?
+
+# Map067 — \C[6]Teacher
+@c272aa16
+\C[6]Let's start session 6.
+
+# Map067 — \C[6]Teacher
+@da847c71
+\C[6]Question 1: In Bethany, Martha complains that Mary isn't helping her serve. What does Jesus tell her?
+
+# Map067 — \C[6]Teacher
+@a3452fe4
+\C[6]Oh, no! That's the wrong answer.
+
+# Map067 — \C[6]Teacher
+@a44eeff0
+\C[6]Question 2: On his way to Jerusalem, Jesus meets ten men with leprosy. What happens next?
+
+# Map067 — \C[6]Teacher
+@4674ecf6
+\C[6]Question 3: In the parable of the Pharisee and the tax collector, why does God forgive the tax collector?
+
+# Map067 — \C[6]Teacher
+@18f87400
+\C[6]Question 4: Jesus meets a rich young man who keeps all the commandments. He asks what he must do to receive eternal life. Jesus tells him:
+
+# Map067 — \C[6]Teacher
+@57916231
+\C[6]Question 5: When Jesus meets Zacchaeus in Jericho, what does he say to him?
+
+# Map067 — \C[6]Teacher
+@c024158f
+\C[6]Jesus made friends, and enemies too, wherever he went. It's up to you to decide whether you want to be his friend. You can go now.
+
+# Map067 — \C[6]Teacher
+@b4406e5e
+\C[6]Hello! Today is our last religion class.
+
+# Map067 — \C[6]Teacher
+@294ba4d9
+\C[6]Ready for one last adventure?
+
+# Map067 — \C[6]Teacher
+@6e417ca4
+\C[6]Let's start session 7.
+
+# Map067 — \C[6]Teacher
+@648f271a
+\C[6]Question 1: What did Jesus say when he prayed in the Garden of Gethsemane?
+
+# Map067 — \C[6]Teacher
+@e2439862
+\C[6]Question 2: What did Jesus say to Pontius Pilate?
+
+# Map067 — \C[6]Teacher
+@3761d778
+\C[6]Question 3: What did Jesus say on the cross?
+
+# Map067 — \C[6]Teacher
+@cdb0bf7f
+\C[6]Question 4: When the risen Jesus appeared to the eleven disciples, what did he tell them?
+
+# Map067 — \C[6]Teacher
+@bba05069
+\C[6]Question 5: What did Jesus say before he ascended into Heaven?
+
+# Map067 — \C[6]Teacher
+@6cc14a31
+\C[6]You now have your final score for the game. Take a screenshot and share it with anyone you like (on social media, with your teacher, your priest...).
+
+# Map067 — \C[6]Teacher
+@e5027e13
+\C[6]Religion classes are over. What a shame! I hope you have come to know the love Jesus has for you, and for everyone. I'll miss you. See you soon!
+
+# Map068 (Betzata Pool (Piscina de Betzatá)) — \C[6]Teacher
+@a90ba55c
+\C[6]One man there had been an invalid for thirty-eight years. Jesus saw him lying there and realized that he had spent a long time in this condition.
+
+# Map068 (Betzata Pool (Piscina de Betzatá)) — Jesus
+@e7def7a4
+Do you want to get well?
+
+# Map068 (Betzata Pool (Piscina de Betzatá))
+@e55d0d82
+Sir, I have no one to help me into the pool when the water is stirred. While I am on my way, someone else goes in before me.
+
+# Map068 (Betzata Pool (Piscina de Betzatá)) — Jesus
+@991e096a
+Get up, pick up your mat, and walk.
+
+# Map068 (Betzata Pool (Piscina de Betzatá))
+@f49bff96
+\C[6]Immediately the man was made well, and he picked up his mat and began to walk.
+
+# Map068 (Betzata Pool (Piscina de Betzatá))
+@ee33f374
+Yes!
+
+# Map068 (Betzata Pool (Piscina de Betzatá))
+@f399c207
+\C[6]Now this happened on the Sabbath day, so the Jews said to the man who had been healed:
+
+# Map068 (Betzata Pool (Piscina de Betzatá)) — Pharisee
+@a66312ff
+This is the Sabbath! It is unlawful for you to carry your mat.
+
+# Map068 (Betzata Pool (Piscina de Betzatá))
+@3954e545
+The man who made me well told me, ‘Pick up your mat and walk.’
+
+# Map068 (Betzata Pool (Piscina de Betzatá)) — Pharisee
+@256ca8ae
+Who is this man who told you to pick it up and walk?
+
+# Map068 (Betzata Pool (Piscina de Betzatá))
+@5a14440e
+\C[6]But the man who was healed did not know who it was, for Jesus had slipped away while the crowd was there.
+
+# Map068 (Betzata Pool (Piscina de Betzatá))
+@9289f248
+\C[18]Afterward, Jesus found him in the Temple.
+
+# Map068 (Betzata Pool (Piscina de Betzatá))
+@2a6a8733
+I need money. Can you give me 10 denarii?
+
+# Map068 (Betzata Pool (Piscina de Betzatá))
+@a13570fc
+Then I'll steal 20 denarii from you!
+
+# Map069
+@b8a84d2d
+\C[3]START WITH SESSION 2:
+
+# Map069 — \C[6]God
+@d2f942fa
+\C[6]If you start the game at session 2, your starting grade will be 10 points. If you'd rather keep the grade you had, go back and continue your saved game.
+
+# Map069
+@6bdd7043
+\C[3]START WITH SESSION 3:
+
+# Map069 — \C[6]God
+@79bb198d
+\C[6]If you start the game at session 3, your starting grade will be 10 points. If you'd rather keep the grade you had, go back and continue your saved game.
+
+# Map069
+@6daa5e70
+\C[3]START WITH SESSION 1:
+
+# Map069
+@0af1cf63
+\C[3]START WITH SESSION 4:
+
+# Map069 — \C[6]God
+@86dba066
+\C[6]If you start the game at session 4, your starting grade will be 10 points. If you'd rather keep the grade you had, go back and continue your saved game.
+
+# Map069
+@e42fef40
+\C[3]START WITH SESSION 5:
+
+# Map069 — \C[6]God
+@bc868231
+\C[6]If you start the game at session 5, your starting grade will be 10 points. If you'd rather keep the grade you had, go back and continue your saved game.
+
+# Map069
+@449bb480
+\C[3]START WITH SESSION 6:
+
+# Map069 — \C[6]God
+@003c9589
+\C[6]If you start the game at session 6, your starting grade will be 10 points. If you'd rather keep the grade you had, go back and continue your saved game.
+
+# Map069
+@64b40ccc
+\C[3]START WITH SESSION 7:
+
+# Map069 — \C[6]God
+@7dba0bc0
+\C[6]If you start the game at session 7, your starting grade will be 10 points. If you'd rather keep the grade you had, go back and continue your saved game.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@cf236ca3
+You are the light of the world. A city on a hill cannot be hidden. || Neither do people light a lamp and put it under a basket. Instead, they set it on a stand, and it gives light to everyone in the house.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@50691920
+In the same way, let your light shine before men, that they may see your good deeds and glorify your Father in heaven.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@3920e5b0
+You are the salt of the earth.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@689678f0
+But if the salt loses its savor, how can it be made salty again? It is no longer good for anything, except to be thrown out and trampled by men.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@866624cf
+\C[18]Don't let them trample you, or you'll lose your flavor. This world needs good Christians.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@6eb17a75
+\C[6]You've been trampled. It looks like you didn't understand the part about the salt. Jesus meant that we shouldn't let bad people lead us astray.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@46c2d7c5
+For I tell you that unless your righteousness exceeds that of the scribes and Pharisees, you will never enter the kingdom of heaven.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@bfbc3b54
+You have heard that it was said to the ancients, ‘Do not murder’ and ‘Anyone who murders will be subject to judgment.’ || But I tell you that anyone who is angry with his brother will be subject to judgment. || Again, anyone who says to his brother, ‘You good-for-nothing,’ will be subject to the Sanhedrin. But anyone who says, ‘You fool!’ will be subject to the fire of hell.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@884f0afb
+So if you are offering your gift at the altar and there remember that your brother has something against you, leave your gift there before the altar. || First go and be reconciled to your brother; then come and offer your gift.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@3d28e20d
+Remember to keep the Lord's Day holy.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@f2060ad2
+\C[11]\N[23]\C[6], do you think this is the next commandment?
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@193400e0
+\C[6]That's the wrong answer... You lose 10 denarii.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@b5e67fed
+\C[6]Very good! Keep looking for the right one.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@bd5470de
+\C[6]Very good! Now collect the scrolls.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@8e88595b
+\C[6]That's the wrong answer. You lose 10 denarii. But since I've already told you the answer, collect the scrolls anyway.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@4b487497
+You shall not take the name of the LORD your God in vain.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@3373d510
+You shall have no other gods before me.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — \C[6]Teacher
+@b3d1779c
+\C[11]\N[23]\C[6], do you think this is the first commandment?
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@4e258add
+\C[6]Very good! Now collect the scrolls and take them to the chest.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@d8a2893b
+Honor your father and your mother.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@aa46c81b
+You shall not kill.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@f2767861
+You shall not commit adultery.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@2ba4ac1e
+You shall not steal.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@8369ccdb
+You shall not bear false witness against your neighbor.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@5880fec0
+You shall not covet your neighbor's wife.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@284aa42c
+You shall not covet your neighbor's goods.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — \C[6]Teacher
+@e9a772a2
+\C[6]Not activated, hurry up.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@9d953f9c
+Do not think that I have come to abolish the Law or the Prophets. I have not come to abolish them, but to fulfill them. || For I tell you truly, until heaven and earth pass away, not the smallest letter, not a stroke of a pen, will disappear from the Law until everything is accomplished.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@b35da496
+So then, whoever breaks one of the least of these commandments and teaches others to do likewise will be called least in the kingdom of heaven.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@968096ff
+But whoever practices and teaches them will be called great in the kingdom of heaven.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — \C[6]Teacher
+@4b4752de
+\C[6]I want to be called great in the Kingdom of heaven. That's why I'm teaching you the 10 commandments.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — \C[6]Teacher
+@50f368e8
+\C[6]Start with the first one. \C[18]You'll lose 10 denarii for each mistake.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Peter
+@e60309cd
+My brother... forgive me.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Andrew
+@aa69b9e7
+Don't worry... you know we all make mistakes. I forgive you.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Peter
+@49c699c8
+Are you sure?!
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@d9db0fa6
+Reconcile quickly with your adversary, while you are still on the way to court. || Otherwise, he may hand you over to the judge, and the judge may hand you over to the officer, and you may be thrown into prison. || Truly I tell you, you will not get out until you have paid the last penny.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@34cc2a69
+You have heard that it was said, ‘Do not commit adultery.’ || But I tell you that anyone who looks at a woman to lust after her has already committed adultery with her in his heart.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@0072951b
+If your right eye causes you to sin, gouge it out and throw it away. It is better for you to lose one part of your body than for your whole body to be thrown into hell.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@9fec2502
+And if your right hand causes you to sin, cut it off and throw it away. It is better for you to lose one part of your body than for your whole body to depart into hell.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — \C[6]Teacher
+@2499384f
+\C[6]Looking at people with lust is a sin, whether on the internet or in the street. Here's a challenge:
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@a131ad64
+It has also been said, ‘Whoever divorces his wife must give her a certificate of divorce.’ || But I tell you that anyone who divorces his wife, except for sexual immorality, brings adultery upon her.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Groom
+@4d55bd92
+You disgust me. I want a separation.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Bride
+@2b65e7b1
+Does anyone want to marry me?
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@b7281773
+And he who marries a divorced woman commits adultery.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — \C[6]Teacher
+@6d2c9388
+\C[6]You looked at a woman with lust. You have sinned... this is not the Lord's way.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@3cf5d9a0
+Will you marry me?
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@8522a957
+You have committed adultery. Jesus says that whoever marries a divorced woman commits adultery. Pay 20 denarii for not understanding the Word of God.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@36a39f30
+\C[6]Congratulations! You have understood the effort that love requires.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@fd525558
+Be careful not to perform your righteous acts before men to be seen by them. If you do, you will have no reward from your Father in heaven.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@fc272e08
+So when you give to the needy, do not sound a trumpet before you, as the hypocrites do in the synagogues and on the streets...
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@756b3c70
+...to be honored by men.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Pharisee
+@eba6bd9f
+Look how good I am! I'm going to give money to this woman in need.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@36586797
+But when you give to the needy, do not let your left hand know what your right hand is doing, so that your giving may be in secret. || And your Father, who sees what is done in secret, will reward you.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@9340e1d8
+You have heard that it was said, ‘Love your neighbor’ and ‘Hate your enemy.’ || But I tell you, love your enemies and pray for those who persecute you, that you may be sons of your Father in heaven. || He causes his sun to rise on the evil and the good, and sends rain on the righteous and the unrighteous. || If you love those who love you, what reward will you get? Do not even tax collectors do the same? || And if you greet only your brothers, what are you doing more than others? Do not even Gentiles do the same?
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@3c49c541
+Be perfect, therefore, as your heavenly Father is perfect.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@5783ed97
+Forgive me, brothers... Jesus has made me understand that violence is not the answer.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@fd70899d
+\C[18]Enemies are coming to hurt you... How do you think you should respond?
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@c655cb56
+If someone wants to sue you and take your tunic, let him have your cloak as well; || and if someone forces you to go one mile, go with him two miles.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@30a24ca5
+Give to the one who asks you, and do not turn away from the one who wants to borrow from you.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@7e92f852
+Jesus wants us to be perfect, and to do good to those who hurt us... I don't know if I can do it.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@95d1988c
+You have heard that it was said, ‘Eye for eye and tooth for tooth.’
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@45e4a119
+But I tell you not to resist an evil person. If someone slaps you on your right cheek, turn to him the other also.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@8fab2737
+I don't think I'm doing what Jesus wants. The truth is, every time I hurt someone, I lose the peace in my heart...
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@f7597d98
+Can you give me a piece of bread?
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Judas Iscariot
+@59884277
+Hmm... OK.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@13e773d2
+How can I help you?
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@6007496c
+\C[6]You didn't reach the goal.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@878d697f
+And when you pray, do not be like the hypocrites. For they love to pray standing in the synagogues and on the street corners to be seen by men.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@39856f6f
+Truly I tell you, they already have their full reward.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@b9c8fd3b
+But when you pray, go into your inner room, shut your door, and pray to your Father, who is unseen. And your Father, who sees what is done in secret, will reward you.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@10bdf56c
+And when you pray, do not babble on like pagans, for they think that by their many words they will be heard.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@85f3d389
+Do not be like them, for your Father knows what you need before you ask him.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@87a690b1
+But store up for yourselves treasures in heaven, where moth and rust do not destroy, and where thieves do not break in and steal. || For where your treasure is, there your heart will be also.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — \C[6]Teacher
+@49605b1f
+\C[18]Collect the riches of the earth and take them to Heaven.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — \C[6]Teacher
+@af2f57ef
+\C[18]Open the chest once for every chest you have collected.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@3bb2a6bb
+The eye is the lamp of the body. If your eyes are good, your whole body will be full of light. || But if your eyes are bad, your whole body will be full of darkness. If then the light within you is darkness, how great is that darkness!
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@c7838c92
+No one can serve two masters: Either he will hate the one and love the other, or he will be devoted to the one and despise the other. || You cannot serve both God and money.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@5e5ee22b
+\C[6]Don't fall into the temptation of money. If the devil touches you, you lose.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — God the Father
+@46428a4f
+I am the way of happiness and love. You have chosen well. Now go on to my Son's next lesson.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@75c2f399
+Beware of the temptation of money.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Devil
+@a6ff6b32
+You have fallen into the temptation of money. You lose.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@b6869026
+Therefore I tell you, do not worry about your life, what you will eat or drink; or about your body, what you will wear. || Is not life more than food, and the body more than clothes?
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@dd5b54cd
+Look at the birds of the air: They do not sow or reap or gather into barns, and yet your heavenly Father feeds them.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@4a80e583
+\C[18]Pick the fruit that God the Father gives the birds to feed them. But be careful not to get eaten by the owls.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@c624369c
+Do not judge, or you will be judged. For with the same judgment you pronounce, you will be judged, and with the measure you use, it will be measured to you. || Why do you look at the speck in your brother's eye but fail to notice the beam in your own eye?
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@ae5f2a53
+How can you say to your brother, ‘Let me take the speck out of your eye,’ while there is still a beam in your own eye? You hypocrite!
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@468afe98
+First take the beam out of your own eye, and then you will see clearly to remove the speck from your brother's eye.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Matthew
+@34f4a38a
+Sister, have you seen the speck in your eye? Let me take it out for you.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@fb647d94
+Why are you bothering me, when you don't notice the beam in your own eye?
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@7b6edceb
+You hypocrite! First take the beam out of your own eye, and then you will see clearly to remove the speck from your brother's eye.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@b30b4386
+Do not give dogs what is holy; do not throw your pearls before swine. If you do, they may trample them under their feet, and then turn and tear you to pieces.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Young Jesus
+@cbb51e0b
+Mom, can I have a piece of bread, please?
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Mary
+@7319647c
+Sure, son.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@badf71fb
+Ask, and it will be given to you; seek, and you will find; knock, and the door will be opened to you. For everyone who asks receives.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Young Jesus
+@4dc7a33d
+Hi, Mom!
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Young Jesus
+@3758537e
+Mom, could I have some seafood to eat?
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@6881b259
+x1:\I[260]You got a seafood platter.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@6099787d
+In everything, then, do to others as you would have them do to you. For this is the essence of the Law and the Prophets.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@816d788f
+Beware of false prophets. They come to you in sheep's clothing, but inwardly they are ravenous wolves.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@df3e2486
+By their fruit you will recognize them. Are grapes gathered from thornbushes, or figs from thistles? || Likewise, every good tree bears good fruit, but a bad tree bears bad fruit.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@b7a4e771
+A good tree cannot bear bad fruit, and a bad tree cannot bear good fruit.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — \C[6]Teacher
+@ac741e46
+\C[18]Gather good fruit from good trees. But beware of false prophets. They are actually wolves.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — \C[6]Teacher
+@62361d8d
+\C[18]Get in line.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@98dfb52a
+Next.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@4a72b17c
+Lord, Lord, did we not prophesy in your name, and in your name drive out demons and perform many miracles?
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@90c81c1f
+I never knew you; depart from me, you workers of lawlessness!
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@909f8309
+Therefore everyone who hears these words of mine and acts on them is like a wise man who built his house on the rock.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@099b79fa
+The rain fell, the torrents raged, and the winds blew and beat against that house; yet it did not fall, because its foundation was on the rock.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@fe782b27
+But everyone who hears these words of mine and does not act on them is like a foolish man who built his house on sand.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@12e3554a
+The rain fell, the torrents raged, and the winds blew and beat against that house, and it fell...
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@d36411f1
+...and great was its collapse!
+
+# Map070 (Beatitudes (Bienaventuranzas)) — \C[6]Teacher
+@84da26b6
+\C[6]When Jesus had finished saying these things, the crowds were astonished at his teaching, because he taught as one who had authority, and not as their scribes.
+
+# Map071 — \C[6]Teacher
+@e35d1e28
+\C[6]One Sabbath Jesus was passing through the grainfields, and his disciples began to pick the heads of grain as they walked along.
+
+# Map071 — Pharisee
+@0237c51b
+Look, why are they doing what is unlawful on the Sabbath?
+
+# Map071 — Jesus
+@0026b995
+Have you never read what David did when he and his companions were hungry and in need? || During the high priesthood of Abiathar, he entered the house of God and ate the consecrated bread, which was lawful only for the priests. || And he gave some to his companions as well.
+
+# Map071 — Jesus
+@b6abbc3d
+The Sabbath was made for man, not man for the Sabbath. Therefore, the Son of Man is Lord even of the Sabbath.
+
+# Map071 — Jesus
+@b38d78c2
+Let's go north, my friends.
+
+# Map073 — Leper
+@42338618
+You are the Son of God!
+
+# Map073
+@c6f60d17
+You have healed me. Thank you, Jesus!
+
+# Map073 — Jesus
+@a2cba50a
+Now go, and don't tell anyone about me.
+
+# Map073
+@b816ac1f
+Jesus, teach us more.
+
+# Map073
+@2cc0bade
+Jesus, tell us more.
+
+# Map073 — \C[6]Teacher
+@452135eb
+\C[6]Jesus withdrew with his disciples to the sea, accompanied by a large crowd...
+
+# Map073
+@a1a358fb
+\C[6]...from Galilee, Judea, Jerusalem, Idumea, the region beyond the Jordan, and the vicinity of Tyre and Sidon. || \C[6]The large crowd came to him when they heard what great things he was doing. || \C[6]Jesus asked his disciples to have a boat ready for him so that the crowd would not crush him.
+
+# Map073 — \C[6]Teacher
+@01a1600c
+\C[18]Goal: get to the boat before the disciples leave without you. Be careful with the crowd: they love you very much.
+
+# Map073 — \C[6]Teacher
+@a5a27501
+\C[6]When Jesus saw a large crowd around him, he gave orders to cross to the other side of the sea.
+
+# Map074 (Gergesea) — \C[6]Teacher
+@6cd12fba
+\C[6]One of the scribes came to him.
+
+# Map074 (Gergesea) — Teacher of the Law
+@5320ec4a
+Teacher, I will follow you wherever you go.
+
+# Map074 (Gergesea) — Jesus
+@a54a473b
+Foxes have dens and birds of the air have nests, but the Son of Man has no place to lay his head.
+
+# Map074 (Gergesea)
+@c838f09e
+\C[6]Another of his disciples said:
+
+# Map074 (Gergesea)
+@3d5f011c
+Lord, first let me go and bury my father.
+
+# Map074 (Gergesea) — Jesus
+@92f88ef7
+Follow me, and let the dead bury their own dead.
+
+# Map074 (Gergesea)
+@5e8cbd9a
+\C[6]Then Jesus went up on the mountain and called for those he wanted.
+
+# Map074 (Gergesea) — \C[6]Teacher
+@cb274d36
+\C[6]They came to him, and he appointed twelve of them, whom he designated as apostles.
+
+# Map074 (Gergesea) — Jesus
+@39c346ce
+I have appointed you to be with me, to be sent out to preach, and to have authority to drive out demons.
+
+# Map074 (Gergesea) — Jesus
+@d5710ea2
+Simon (whom he named Peter).
+
+# Map074 (Gergesea) — Jesus
+@e9088823
+James son of Zebedee and his brother John (whom he named Boanerges, meaning “Sons of Thunder”).
+
+# Map074 (Gergesea) — Jesus
+@e78096d9
+Andrew, Philip, Bartholomew, Matthew.
+
+# Map074 (Gergesea) — Jesus
+@c31acb0d
+Thomas, James son of Alphaeus, Thaddaeus, Simon the Zealot, and Judas Iscariot, who betrayed Jesus.
+
+# Map074 (Gergesea)
+@bc2c9a5f
+\C[6]Then Jesus went home, and once again a crowd gathered, so that he and his disciples could not even eat.
+
+# Map075 — \C[6]Teacher
+@f6105dec
+\C[6]When his family heard about this, they went out to take custody of him, saying, “He is out of his mind.”
+
+# Map075 — \C[6]Teacher
+@952d63b0
+\C[6]The scribes who had come down from Jerusalem were saying:
+
+# Map075
+@88c1e59a
+He is possessed by Beelzebul! By the prince of the demons he drives out demons.
+
+# Map075
+@957b28f3
+\C[6]So Jesus called them together and began to speak to them in parables:
+
+# Map075 — Jesus
+@1898d49e
+How can Satan drive out Satan? If a kingdom is divided against itself, it cannot stand. If a house is divided against itself, it cannot stand. || And if Satan is divided and rises against himself, he cannot stand; his end has come.
+
+# Map075 — Jesus
+@eb6242b9
+Truly I tell you, the sons of men will be forgiven all sins and blasphemies, as many as they utter.
+
+# Map075 — Jesus
+@03c9eafb
+But whoever blasphemes against the Holy Spirit will never be forgiven; he is guilty of eternal sin.
+
+# Map075
+@0b4036f1
+\C[6]Jesus made this statement because they were saying, “He has an unclean spirit.” Then Jesus' mother and brothers came and stood outside. || \C[6]They sent someone in to summon him, and a crowd was sitting around him. He was told:
+
+# Map075
+@017d7b7f
+Look, your mother and brothers are outside, asking for you.
+
+# Map075 — Jesus
+@9ea6df68
+Who are my mother and my brothers? || Here are my mother and my brothers! For whoever does the will of God is my brother and sister and mother.
+
+# Map075
+@827f71a5
+\C[6]Jesus went throughout Galilee, teaching in their synagogues, preaching the gospel of the kingdom, and healing every disease and sickness among the people.
+
+# Map075
+@c27a30d0
+\I[99] You found an ax!
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — \C[6]Teacher
+@5137b043
+\C[6]When Jesus saw the crowds, he went up on the mountain and sat down.
+
+# Map077 (Mount Ginosar (Monte Ginosar))
+@f6f4334e
+\C[6]His disciples came to him, and he began to teach them, saying:
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@be0c7505
+Blessed are the poor in spirit, for theirs is the kingdom of heaven. || Blessed are those who mourn, for they will be comforted. Blessed are the meek, for they will inherit the earth.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@28b96957
+Blessed are those who hunger and thirst for righteousness, for they will be filled. || Blessed are the merciful, for they will be shown mercy. Blessed are the pure in heart, for they will see God. || Blessed are the peacemakers, for they will be called sons of God.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@ff81f48d
+Blessed are those who are persecuted because of righteousness, for theirs is the kingdom of heaven.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@ebd5e731
+Blessed are you when people insult you, persecute you, and falsely say all kinds of evil against you because of me. || Rejoice and be glad, because great is your reward in heaven, for in the same way they persecuted the prophets before you.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — \C[6]Teacher
+@50ee60a1
+\C[6]Large crowds followed him, having come from Galilee, the Decapolis, Jerusalem, Judea, and beyond the Jordan.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@5065b853
+Again, you have heard that it was said to the ancients, ‘Do not break your oath, but fulfill your vows to the Lord.’
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@9c79495b
+But I tell you not to swear at all: either by heaven, for it is God's throne; or by the earth, for it is his footstool...
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@c3d29009
+...or by Jerusalem, for it is the city of the great King. Nor should you swear by your head, for you cannot make a single hair white or black. || Simply let your ‘Yes’ be ‘Yes,’ and your ‘No,’ ‘No.’
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@baa31a77
+Anything more comes from the evil one.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@ef7ba7b5
+So then, this is how you should pray:
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@6057cc6d
+Our Father in heaven, hallowed be your name. Your kingdom come, your will be done, on earth as it is in heaven.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@1f6154a5
+Give us this day our daily bread. And forgive us our debts, as we also have forgiven our debtors. || And lead us not into temptation, but deliver us from the evil one.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@eeb80ced
+For if you forgive men their trespasses, your heavenly Father will also forgive you.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@58806e6c
+But if you do not forgive men their trespasses, neither will your Father forgive yours.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@d51c4b22
+When you fast, do not be somber like the hypocrites, for they disfigure their faces to show men they are fasting.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — \C[6]Teacher
+@13d0c28e
+\C[6]Among those listening to Jesus, there is a man with a sad face who is fasting.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@dccd75d1
+But when you fast, anoint your head and wash your face, so that your fasting will not be obvious to men, but only to your Father, who is unseen.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@1df149d0
+And your Father, who sees what is done in secret, will reward you.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — \C[6]Teacher
+@3ec8585f
+\C[6]Jesus, you haven't finished the Sermon on the Mount yet.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@fde72f0f
+Do not store up for yourselves treasures on earth, where moth and rust destroy, and where thieves break in and steal.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@5afd5f32
+I tell you, my friends, do not be afraid of those who kill the body and after that can do no more.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@e1e111ee
+But I will show you whom you should fear: Fear the One who, after you have been killed, has authority to throw you into hell. Yes, I tell you, fear him!
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@d0e7b57f
+Are not five sparrows sold for two pennies? Yet not one of them is forgotten by God. And even the very hairs of your head are all numbered. || So do not be afraid; you are worth more than many sparrows.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Disciple
+@ded5929d
+I'm with you, Jesus. I believe everything you have taught us in this sermon.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@31bf22c3
+I tell you, everyone who confesses me before men, the Son of Man will also confess him before the angels of God.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@2dd8eeba
+But whoever denies me before men will be denied before the angels of God.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@bb5c5f06
+And everyone who speaks a word against the Son of Man will be forgiven, but whoever blasphemes against the Holy Spirit will not be forgiven.
+
+# Map077 (Mount Ginosar (Monte Ginosar))
+@eb641cae
+Teacher, tell my brother to divide the inheritance with me.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@248a29aa
+Man, who appointed me judge or executor between you? || Watch out! Guard yourselves against every form of greed, for one's life does not consist in the abundance of his possessions.
+
+# Map077 (Mount Ginosar (Monte Ginosar))
+@6e7c905f
+\C[6]Then Jesus told them a parable:
+
+# Map078 — Jesus
+@31027d0e
+You fool! This very night your life will be required of you. Then who will own what you have accumulated?
+
+# Map078 — \C[6]Teacher
+@a15907f6
+\C[6]Finally he set off for Capernaum, entering the town from the west.
+
+# Map078 — Jesus
+@c6183cc7
+The ground of a certain rich man produced an abundance. So he thought to himself:
+
+# Map078 — Rich man
+@d352c1f7
+What shall I do, since I have nowhere to store my crops?
+
+# Map078
+@e12445ce
+This is what I will do: I will tear down my barns and will build bigger ones, and there I will store up all my grain and my goods. || Then I will say to myself, “You have plenty of good things laid up for many years. Take it easy. Eat, drink, and be merry!”
+
+# Map079 (Tiberias (Tiberíades)) — \C[6]Teacher
+@eb2056dd
+\C[6]When Jesus had again crossed by boat to the other side, a large crowd gathered around him beside the sea.
+
+# Map079 (Tiberias (Tiberíades))
+@578c09b6
+\C[6]A synagogue leader named Jairus arrived, and seeing Jesus, he fell at his feet and pleaded with him urgently:
+
+# Map079 (Tiberias (Tiberíades)) — Jairus
+@060b932a
+My little daughter is near death. Please come and place your hands on her, so that she will be healed and live.
+
+# Map079 (Tiberias (Tiberíades)) — \C[6]Teacher
+@1f6c3245
+\C[6]So Jesus went with him, and a large crowd followed and pressed around him.
+
+# Map079 (Tiberias (Tiberíades))
+@8742eb5f
+You're late... My daughter is already dead.
+
+# Map079 (Tiberias (Tiberíades)) — Jesus
+@cef90e1e
+Do not be afraid; just believe.
+
+# Map079 (Tiberias (Tiberíades)) — Jesus
+@f01c8836
+Who touched my garments?
+
+# Map079 (Tiberias (Tiberíades)) — Disciple
+@d813b805
+You can see the crowd pressing in on you, and yet you ask, ‘Who touched me?’
+
+# Map079 (Tiberias (Tiberíades))
+@4f162b7c
+It was me, Jesus... I was sick, and I wanted to be healed.
+
+# Map079 (Tiberias (Tiberíades)) — Jesus
+@a3c6838f
+Daughter, your faith has healed you. Go in peace and be free of your affliction.
+
+# Map079 (Tiberias (Tiberíades))
+@a66fcc19
+\C[6]While Jesus was still speaking, messengers from the house of Jairus arrived and said, “Your daughter is dead; why bother the Teacher anymore?”
+
+# Map079 (Tiberias (Tiberíades))
+@121cb5d0
+\C[6]But Jesus overheard their conversation and said to Jairus, “Do not be afraid; just believe.” || \C[6]And he did not allow anyone to accompany him except Peter, James, and John the brother of James.
+
+# Map079 (Tiberias (Tiberíades))
+@09f3eef6
+\C[6]And a woman was there who had suffered from bleeding for twelve years. She had borne much agony under the care of many physicians and had spent all she had, but to no avail. || \C[6]Instead, her condition had only grown worse. When the woman heard about Jesus, she came up through the crowd behind him, for she kept saying:
+
+# Map079 (Tiberias (Tiberíades))
+@cd1d42e8
+“If only I touch his garments, I will be healed.”
+
+# Map079 (Tiberias (Tiberíades)) — \C[6]Teacher
+@b375ca2b
+\C[6]But many people saw them leaving and recognized them. They ran together on foot from all the towns and arrived before them.
+
+# Map079 (Tiberias (Tiberíades))
+@38edc4bf
+If you want to fish, you need a boat license. You can only get one in the city of Gennesaret.
+
+# Map080
+@8d3bd681
+It's a miracle! I'm alive!
+
+# Map080 — Jesus
+@906eb2fb
+Talitha koum!
+
+# Map080
+@3dcf6219
+\C[6]Which means, “Little girl, I say to you, get up!”
+
+# Map080 — Jesus
+@c1db61f0
+Why all this commotion and weeping? The child is not dead, but asleep.
+
+# Map080
+@5690e808
+\C[6]And they laughed at him. After he had put them all outside, he took the child's father and mother and his own companions, and went in to see the child.
+
+# Map080
+@bd7a8a10
+\C[6]Soon afterward, Jesus went to a town called \C[18]Nain. \C[6]His disciples went with him, accompanied by a large crowd.
+
+# Map081 — \C[6]Sister
+@5a9e191b
+\C[6]I love school. Don't you?
+
+# Map081
+@e66794a9
+\C[29]CONGRATULATIONS! YOU HAVE REACHED THE END OF CHAPTER 1 OF THE GAME.
+
+# Map081 — God the Father
+@10d6884d
+\N[23], I invite you now to take a few moments to think about what we have seen in this session. Write down the following questions in your notebook:
+
+# Map081
+@ceb87a8f
+1. How did today's session make you feel? 2. Of what you've seen, what is hard for you to believe? 3. Do you believe that Jesus is God, born by the power of the Spirit? 4. What place does Jesus have in your Christmas?
+
+# Map081 — \C[6]\N[23]
+@9e9379e1
+\C[6]Hello? Who is this?
+
+# Map081
+@3b97104b
+\C[6]...
+
+# Map081
+@5b23cdd2
+\C[29]CONGRATULATIONS! YOU HAVE REACHED THE END OF CHAPTER 3 OF THE GAME.
+
+# Map081
+@54ef301a
+1. How did today's session make you feel? 2. Do you believe that Jesus performed miracles, and still does? ¶ 3. What could you do to spend more of your time on others? 4. || In what situations do you do things just to show off?
+
+# Map081 — \C[6]\N[23]
+@36579d0a
+\C[6]Today I feel something different inside me.
+
+# Map081
+@a580f805
+\C[29]CONGRATULATIONS! YOU HAVE REACHED THE END OF CHAPTER 4 OF THE GAME.
+
+# Map081
+@a619241b
+1. How did today's session make you feel? 2. What did you like most about the Sermon on the Mount? 3. Like John the Baptist, would you give your life for what you believe? 4. || Do you believe that Jesus can give you eternal life?
+
+# Map081 — \C[6]\N[23]
+@e38889fa
+\C[6]Let's see how Alex behaves today. I hope he learns to love like Jesus.
+
+# Map081 — \C[6]\N[23]
+@aa76b38c
+\C[6]Yesterday's Christian youth group was special. Let's see how today goes.
+
+# Map082 (School (Escuela)) — \C[6]Receptionist
+@42bf058b
+\C[6]Hello. How can I help you?
+
+# Map082 (School (Escuela))
+@2420c0ba
+\C[6]You need to go to the first floor. It's the classroom on the left.
+
+# Map082 (School (Escuela))
+@5081c8b8
+\C[6]Only if you're sick. No excuses.
+
+# Map082 (School (Escuela))
+@697d4d68
+\C[6]More or less... but I feel empty inside.
+
+# Map082 (School (Escuela))
+@7e64bf52
+\C[6]On your right. It's the first door you come to.
+
+# Map082 (School (Escuela))
+@00a1818b
+\C[6]On the second floor.
+
+# Map082 (School (Escuela))
+@0fa2324f
+\C[6]How exciting! I hope your classes go well.
+
+# Map082 (School (Escuela))
+@23d39348
+\C[6]Yes, so exciting...
+
+# Map082 (School (Escuela)) — \C[6]Teacher
+@4f139528
+\C[6]May I ask why you're not in class? At your age, Jesus didn't waste time...
+
+# Map082 (School (Escuela))
+@9b8dc8f7
+\C[6]Sorry... I'm late.
+
+# Map082 (School (Escuela)) — Diamond
+@060a6f70
+I love studying. It's amazing. Don't you think?
+
+# Map083
+@45770aaa
+\C[6]The food isn't very good...
+
+# Map083
+@610d755b
+\C[6]I'm so hungry!
+
+# Map083
+@8c14f9bb
+\C[6]Do you want to sit with me?
+
+# Map083
+@55ff4cce
+\C[6]I'll go and find a place to sit.
+
+# Map083
+@a05c37f7
+\C[6]Hi, Anne! Can I sit with you?
+
+# Map083 — \C[6]Anne
+@dc3e1718
+\C[6]Of course!
+
+# Map083 — \C[6]Anne
+@cbea3446
+\C[6]What Alex is doing isn't right. It reminds me of the woman caught in adultery at the Temple. What would Jesus do?
+
+# Map083
+@78984853
+\C[6]I think I know...
+
+# Map083 — \C[6]Alex
+@af24955a
+\C[6]What do you want, \N[23]?
+
+# Map083
+@fb3fafee
+\C[6]You cut in line. That's not OK. Someone has to tell you.
+
+# Map083
+@6b2798a5
+\C[6]That hurt... and I didn't get anything out of it.
+
+# Map083
+@617d9c10
+\C[6]But at the same time, I feel happy. I think I'm learning to live the way Jesus did!
+
+# Map083
+@383acdcf
+\C[6]Lunchtime is over.
+
+# Map083
+@8a174cb3
+\C[29]CONGRATULATIONS! YOU HAVE REACHED THE END OF CHAPTER 5 OF THE GAME.
+
+# Map083 — God the Father
+@ee1d0b9a
+\N[23], I invite you now to think about what we have seen in this session. Write down the following questions in your notebook:
+
+# Map083
+@ffec1b58
+1. Imagine seeing the Transfiguration. How would you feel? 2. Jesus leaves 99 sheep to go and look for you. What do you think about that? 3. What did you like most about this session? 4. Do you pray to Jesus? || Do you think you should pray more?
+
+# Map084 — \C[6]\N[23]
+@1b496b2d
+\C[6]Now I'm going to decorate the house.
+
+# Map085 — Jesus
+@00612b7a
+But when they hand you over, do not worry about how to respond or what to say. In that hour you will be given what to say. || For it will not be you speaking, but the Spirit of your Father speaking through you.
+
+# Map085 — Jesus
+@c2fae4e0
+Beware of men, for they will hand you over to their councils and flog you in their synagogues.
+
+# Map085 — Jesus
+@0fc2c8c7
+On my account you will be brought before governors and kings as witnesses to them and to the Gentiles.
+
+# Map085 — Jesus
+@c7222dd2
+Brother will betray brother to death, and a father his child; children will rise against their parents and have them put to death.
+
+# Map085 — Jesus
+@e9ca90ec
+You will be hated by everyone because of my name, but the one who perseveres to the end will be saved. || When they persecute you in one town, flee to the next.
+
+# Map085 — Jesus
+@64f1d846
+Truly I tell you, you will not reach all the towns of Israel before the Son of Man comes.
+
+# Map085 — \C[6]Teacher
+@238488ec
+\C[6]Hurry, flee to another town!
+
+# Map085
+@d7c63fb1
+You cannot pass.
+
+# Map085 — Jesus
+@b0b60855
+A disciple is not above his teacher, nor a servant above his master. It is enough for a disciple to be like his teacher, and a servant like his master.
+
+# Map085 — Jesus
+@30267d7a
+If the head of the house has been called Beelzebul, how much more the members of his household!
+
+# Map085 — \C[6]Teacher
+@3322e1bd
+\C[6]Congratulations, you have completed the second part of Jesus' instruction.
+
+# Map087
+@e39e6868
+We need help! Evil spirits appear around here at night. Can you help us?
+
+# Map087 — James
+@57e3ccc4
+Of course. We will bless the water from the well, and with prayer we will overcome them. You must fast.
+
+# Map087 — Jesus
+@63644cbd
+Are not two sparrows sold for a penny? Yet not one of them will fall to the ground apart from the will of your Father.
+
+# Map087 — Jesus
+@e1a1ada7
+And even the very hairs of your head are all numbered. So do not be afraid; you are worth more than many sparrows.
+
+# Map087 — John
+@ff835315
+Lord, bless this water that we are going to use for the healing of bodies and the exorcism of evil spirits.
+
+# Map087 — James
+@2874641f
+The devil is coming... Let's get ready to pray like never before.
+
+# Map088
+@fa8f9a4d
+Daughter, where are you going? You're not going after those followers of Jesus, are you? I'll be very angry...
+
+# Map088 — Jesus
+@d005d654
+Do not assume that I have come to bring peace to the earth; I have not come to bring peace, but a sword.
+
+# Map088 — Jesus
+@ca68c9ca
+For I have come to turn ‘a man against his father, a daughter against her mother, a daughter-in-law against her mother-in-law. || A man's enemies will be the members of his own household.’
+
+# Map088
+@9a728bcc
+You're disciples of Christ, right?
+
+# Map088
+@a8e75745
+I also want to follow him, but my father will be angry with me. What should I do?
+
+# Map088 — Nathanael
+@7db78388
+Jesus said: “Anyone who loves his father or mother more than me is not worthy of me; || anyone who loves his son or daughter more than me is not worthy of me.”
+
+# Map088 — Philip
+@3b5fb289
+He also said: “Anyone who does not take up his cross and follow me is not worthy of me. || Whoever finds his life will lose it, and whoever loses his life for my sake will find it.”
+
+# Map088
+@d742f8f4
+I'll follow you!
+
+# Map089 — Jesus
+@2af54b1d
+Are you still so dull? Do you not understand? Nothing that enters a man from the outside can defile him...
+
+# Map089 — Jesus
+@590abcd2
+...because it does not enter his heart, but it goes into the stomach and then is eliminated.
+
+# Map089 — Jesus
+@0de3448c
+Thaddeus, I need to sleep. May I use your bed?
+
+# Map089 — Thaddeus
+@cd251bc9
+Of course, Teacher!
+
+# Map090 (Tyre (Tiro)) — \C[6]Teacher
+@1d4731b2
+\C[18]Enter a hidden house in western Tyre.
+
+# Map090 (Tyre (Tiro)) — \C[6]Teacher
+@1b231826
+\C[6]Not wanting anyone to know he was there, he entered a house, but was unable to escape their notice.
+
+# Map091 — \C[6]Teacher
+@bc3c99eb
+\C[6]Then Jesus left the region of Tyre and went through Sidon to the Sea of Galilee and into the region of the Decapolis.
+
+# Map091 — \C[6]Teacher
+@0f57dc52
+\C[6]A woman whose little daughter had an unclean spirit soon heard about Jesus, and she came and fell at his feet. || \C[6]Now she was a Greek woman of Syrophoenician origin.
+
+# Map091
+@62120387
+\C[6]She kept asking Jesus to drive the demon out of her daughter. But Jesus said:
+
+# Map091 — Jesus
+@107f1910
+First let the children have their fill. For it is not right to take the children's bread and toss it to the dogs.
+
+# Map091
+@7b8a6e9c
+Yes, Lord, even the dogs under the table eat the children's crumbs.
+
+# Map091 — Jesus
+@ab2ca011
+Because of this answer, you may go. The demon has left your daughter.
+
+# Map091
+@184eb63a
+Thank you!
+
+# Map091 — Evil Spirit
+@c996ed6a
+Why did you drive me out of the girl's body? Now fight me!
+
+# Map092 (Sidon)
+@a86807e7
+\C[6]Watch out for wolves! There are lots of them. You'd better buy a breastplate, or they'll tear you to pieces...
+
+# Map093
+@09fc9a66
+\C[6]And looking up to heaven, he sighed deeply and said to him:
+
+# Map093 — Jesus
+@f6e6dc63
+Ephphatha! (which means, “Be opened!”)
+
+# Map093
+@36ad027b
+\C[6]Immediately the man’s ears were opened and his tongue was released, and he began to speak plainly. || \C[6]Jesus ordered them not to tell anyone. But the more he ordered them, the more widely they proclaimed it. || \C[6]The people were utterly astonished and said, “He has done all things well!”
+
+# Map093
+@46f18fa2
+\C[6]Jesus went up on a mountain and sat down.
+
+# Map093 — \C[6]Teacher
+@5cb221a3
+\C[6]So Jesus took him aside privately, away from the crowd, and put his fingers into the man’s ears. Then he spit and touched the man’s tongue.
+
+# Map093
+@1ef1e29c
+\C[6]Large crowds came to him, bringing the lame, the blind, the crippled, the mute, and many others, and laid them at his feet, and he healed them.
+
+# Map093
+@9e0afdf8
+\C[6]The crowd was amazed when they saw the mute speaking, the crippled restored, the lame walking, and the blind seeing. And they glorified the God of Israel.
+
+# Map093 — Jesus
+@d99b60dd
+I have compassion for this crowd, because they have already been with me three days and have nothing to eat. || I do not want to send them away hungry, or they may faint along the way.
+
+# Map093 — James
+@b0822eea
+Where in this desolate place could we find enough bread to feed such a large crowd?
+
+# Map093 — Jesus
+@18f918da
+How many loaves do you have?
+
+# Map093 — John
+@a95f6a08
+Seven, and a few small fish.
+
+# Map093
+@d3552d41
+\C[6]And Jesus instructed the crowd to sit down on the ground. Then he took the seven loaves and the fish.
+
+# Map093
+@1aadcc27
+\C[6]He gave thanks and broke them. Then he gave them to the disciples, and the disciples gave them to the people.
+
+# Map093
+@cefff7de
+\C[6]They all ate and were satisfied, and the disciples picked up seven basketfuls of broken pieces that were left over. || \C[6]A total of four thousand men were fed, besides women and children.
+
+# Map093
+@1e7cd91f
+\C[6]After Jesus had dismissed the crowds, he got into the boat and went to the region of \C[18]Magadan. There you will find Pharisees and scribes.
+
+# Map094 (Magdala (Magadán)) — \C[6]Teacher
+@ff64f5fe
+\C[6]Then some of the scribes and Pharisees said to him:
+
+# Map094 (Magdala (Magadán)) — Pharisee
+@bff9fc90
+Teacher, we want to see a sign from you.
+
+# Map094 (Magdala (Magadán)) — Jesus
+@2877ed39
+A wicked and adulterous generation demands a sign, but none will be given it except the sign of the prophet Jonah.
+
+# Map094 (Magdala (Magadán)) — Jesus
+@203a17cd
+For as Jonah was three days and three nights in the belly of the great fish, so the Son of Man will be three days and three nights in the heart of the earth.
+
+# Map094 (Magdala (Magadán))
+@8d79b21f
+\C[6]You can now go to Bethsaida. There, look for a blind man on the road.
+
+# Map094 (Magdala (Magadán)) — \C[6]Teacher
+@b19b6943
+\C[6]The sea is rough. Better not go by boat.
+
+# Map094 (Magdala (Magadán))
+@8b87a434
+I don't understand why Herod's soldiers have to watch us so closely... At least the Roman soldiers aren't around today.
+
+# Map095 (Caesarea Philippi (Cesarea de Filip)) — \C[6]Teacher
+@fdc39d70
+\C[6]Go to Nathanael's house.
+
+# Map096 — \C[6]Teacher
+@7224a39a
+\C[6]Then Jesus began to teach his disciples that the Son of Man must suffer many things || \C[6]and be rejected by the elders, chief priests, and scribes, and that he must be killed...
+
+# Map096
+@d95c3757
+\C[6]...and after three days rise again. He spoke this message quite frankly.
+
+# Map096
+@50215945
+\C[6]Peter took him aside and began to rebuke him.
+
+# Map096 — Jesus
+@65ef0991
+Get behind me, Satan! For you do not have in mind the things of God, but the things of men.
+
+# Map096 — Jesus
+@60bea9e7
+If anyone wants to come after me, he must deny himself and take up his cross and follow me.
+
+# Map096 — Jesus
+@b5507b7c
+For whoever wants to save his life will lose it, but whoever loses his life for my sake and for the gospel will save it.
+
+# Map096 — \C[6]Teacher
+@f731788d
+\C[6]Six days later, Jesus went to a high mountain.
+
+# Map097 (Mount Tabor (Monte Tabor)) — \C[6]Teacher
+@3ad48d62
+\C[6]When climbing, watch out for birds.
+
+# Map097 (Mount Tabor (Monte Tabor))
+@0e7fa2e8
+\C[6]After six days Jesus took with him Peter, James, and John, and led them up a high mountain by themselves.
+
+# Map097 (Mount Tabor (Monte Tabor)) — \C[6]Teacher
+@4aae2015
+\C[6]There he was transfigured before them.
+
+# Map097 (Mount Tabor (Monte Tabor))
+@766d0149
+\C[6]His clothes became radiantly white, brighter than any launderer on earth could bleach them.
+
+# Map097 (Mount Tabor (Monte Tabor))
+@1269f4b4
+\C[6]And Elijah and Moses appeared before them, talking with Jesus.
+
+# Map097 (Mount Tabor (Monte Tabor)) — Peter
+@59c9f912
+Rabbi, it is good for us to be here. Let us put up three shelters—one for you, one for Moses, and one for Elijah.
+
+# Map097 (Mount Tabor (Monte Tabor))
+@b63c9a0c
+\C[6]For they were all so terrified that Peter did not know what else to say. Then a cloud appeared and enveloped them, and a voice came from the cloud:
+
+# Map097 (Mount Tabor (Monte Tabor)) — God the Father
+@161d5813
+This is my beloved Son. Listen to him!
+
+# Map097 (Mount Tabor (Monte Tabor))
+@a00cff69
+\C[6]Suddenly, when they looked around, they saw no one with them except Jesus.
+
+# Map097 (Mount Tabor (Monte Tabor))
+@59c3ff90
+\C[6]As they were coming down the mountain, Jesus admonished them not to tell anyone what they had seen until the Son of Man had risen from the dead.
+
+# Map097 (Mount Tabor (Monte Tabor)) — Peter
+@d4987100
+Why do the scribes say that Elijah must come first?
+
+# Map097 (Mount Tabor (Monte Tabor)) — Jesus
+@fd90d82e
+Elijah does indeed come first, and he restores all things. Why then is it written that the Son of Man must suffer many things and be rejected?
+
+# Map097 (Mount Tabor (Monte Tabor)) — Jesus
+@877c3854
+But I tell you that Elijah has indeed come, and they have done to him whatever they wished, just as it is written about him.
+
+# Map097 (Mount Tabor (Monte Tabor))
+@b4c3b7b6
+\C[6]When they returned to the other disciples, they saw a large crowd around them, and scribes arguing with them.
+
+# Map097 (Mount Tabor (Monte Tabor))
+@78a52983
+\C[6]As soon as all the people saw Jesus, they were filled with awe and ran to greet him.
+
+# Map097 (Mount Tabor (Monte Tabor)) — Jesus
+@466a6297
+What are you disputing with them?
+
+# Map097 (Mount Tabor (Monte Tabor))
+@bc087a81
+\C[6]Someone in the crowd replied:
+
+# Map097 (Mount Tabor (Monte Tabor))
+@57579258
+Teacher, I brought you my son, who has a spirit that makes him mute. || Whenever it seizes him, it throws him to the ground. He foams at the mouth...
+
+# Map097 (Mount Tabor (Monte Tabor))
+@65fbb313
+...gnashes his teeth, and becomes rigid. I asked your disciples to drive it out, but they were unable.
+
+# Map097 (Mount Tabor (Monte Tabor)) — Jesus
+@b6135228
+O unbelieving generation! How long must I remain with you? How long must I put up with you? Bring the boy to me.
+
+# Map097 (Mount Tabor (Monte Tabor))
+@d506fbc2
+\C[6]So they brought him, and seeing Jesus, the spirit immediately threw the boy into a convulsion. He fell to the ground and rolled around, foaming at the mouth.
+
+# Map097 (Mount Tabor (Monte Tabor))
+@4862b2be
+\C[6]Jesus asked the boy’s father:
+
+# Map097 (Mount Tabor (Monte Tabor)) — Jesus
+@dfc0e04f
+How long has this been with him?
+
+# Map097 (Mount Tabor (Monte Tabor))
+@0184fd8c
+From childhood. It often throws him into the fire or into the water, trying to kill him. || But if you can do anything, have compassion on us and help us.
+
+# Map097 (Mount Tabor (Monte Tabor)) — Jesus
+@82d215d2
+If you can? All things are possible to him who believes!
+
+# Map097 (Mount Tabor (Monte Tabor))
+@b45f12cc
+I do believe; help my unbelief!
+
+# Map097 (Mount Tabor (Monte Tabor))
+@a57cbdc5
+\C[6]When Jesus saw that a crowd had come running, he rebuked the unclean spirit.
+
+# Map097 (Mount Tabor (Monte Tabor)) — Jesus
+@b8f86e1a
+You deaf and mute spirit, I command you to come out and never enter him again.
+
+# Map097 (Mount Tabor (Monte Tabor))
+@a1e48d11
+\C[6]After shrieking and convulsing him violently, the spirit came out. The boy became like a corpse, so that many said, “He is dead.”
+
+# Map097 (Mount Tabor (Monte Tabor))
+@f8c97f0b
+\C[6]But Jesus took him by the hand and helped him to his feet, and he stood up.
+
+# Map097 (Mount Tabor (Monte Tabor))
+@70434352
+\C[6]Oh no! The spirit you drove out is coming for you!
+
+# Map097 (Mount Tabor (Monte Tabor)) — \C[6]Teacher
+@1fffb6db
+\C[6]Well done! Now you can leave the mountain.
+
+# Map097 (Mount Tabor (Monte Tabor)) — \C[6]Teacher
+@dbf3b34e
+\C[6]After this, Jesus traveled throughout Galilee. He did not want to travel in Judea, because the Jews there were trying to kill him.
+
+# Map097 (Mount Tabor (Monte Tabor)) — \C[6]Teacher
+@b268e325
+\C[6]The Jewish Feast of Tabernacles was near, so Jesus’ brothers said to him:
+
+# Map099 (Hospital) — Police
+@c3da5e59
+You can only go through with permission. Ask the hospital receptionist.
+
+# Map099 (Hospital)
+@9d8dd35f
+\C[6]Do you need a doctor?
+
+# Map099 (Hospital) — Nurse
+@ec5e34c4
+Good morning. How can I help you?
+
+# Map099 (Hospital) — Nurse
+@072f756c
+Yes. But be careful not to make any noise.
+
+# Map099 (Hospital) — Nurse
+@690ca371
+I think so. What about you? Do you think it's true?
+
+# Map099 (Hospital) — Nurse
+@2b3d2fe6
+Please don't talk nonsense.
+
+# Map099 (Hospital)
+@5ed6bd54
+\C[6]Will my father recover?
+
+# Map099 (Hospital)
+@303f951e
+\C[6]Will you pray for me? I want to go to Heaven.
+
+# Map099 (Hospital)
+@bf0a79d7
+\C[6]I'm not getting out of here alive...
+
+# Map099 (Hospital) — \C[6]Alex
+@eade64ea
+\C[6]There's a casino in this hospital, which is weird. There's a safe in there, and Adam knows the combination. His dad is a police officer.
+
+# Map099 (Hospital) — \C[6]Adam
+@0ed3ab8f
+\C[6]Yes, my dad is the best. I hope he doesn't get mad...
+
+# Map099 (Hospital) — \C[6]Alex
+@47940d2a
+\C[6]Come on, let's go to the casino!
+
+# Map100
+@a8242ece
+You can't go into this building. It's for the little kids.
+
+# Map100
+@053e6c85
+\C[6]Shh! Don't make any noise. I don't want to go to class. Don't let them see me!
+
+# Map100
+@b6455f66
+\C[6]Nobody passes me the ball...
+
+# Map100
+@8f6f90b0
+\C[6]We're going to win this game!
+
+# Map100
+@facce2bb
+\C[6]Our class is so bad... lucky for you I'm on the team.
+
+# Map100
+@ec28265f
+\C[6]We're the best class.
+
+# Map100
+@8e2ce62f
+\C[6]Goooooooal!!!
+
+# Map100
+@589a267c
+\C[6]We're the best class. You're so bad...
+
+# Map100 — \C[6]\N[23]
+@df0645b7
+\C[6](How strange... I won, but I don't feel any better. Is it because of the story of Jesus and the Samaritan woman? Is it better not to have enemies?)
+
+# Map100 — \C[6]Teacher
+@75433e90
+\C[6]Everyone to class!
+
+# Map100 — \C[6]Teacher
+@bbd0906b
+\C[6]What are you doing here? You should be in class.
+
+# Map100
+@80342574
+\C[11]\N[23],\C[6] we're playing class A against class B. It's the last play of the match and we need you! Get the ball into the goal on the left, and we'll win.
+
+# Map101
+@3514b3be
+\C[6]Are you lost?
+
+# Map101 — Nurse
+@2ca8b9ad
+Obviously... not.
+
+# Map101 — Nurse
+@0d7e68f7
+On planet Earth.
+
+# Map101
+@6fb3222e
+\C[6]Do you want to play with me?
+
+# Map101
+@4ca4fffe
+\C[6]Today's my lucky day.
+
+# Map101
+@0488fc28
+\C[6]I was so hungry!
+
+# Map101 — \C[6]\N[23]
+@47bdc2c5
+\C[6]Hello, can we help you with anything?
+
+# Map101
+@89769b52
+\C[6]I don't feel very well... but thanks for visiting me.
+
+# Map101
+@a77e3a3c
+\C[6]No. But just hearing those words, I already feel better. Thanks.
+
+# Map101
+@92bcc8b2
+\C[6]My son will be fine, you'll see! I trust in God, who gives me strength.
+
+# Map101 — \C[6]Police
+@2d255552
+\C[6]What are you doing here? This area is for patients. Leave, please.
+
+# Map101 — \C[6]\N[23]
+@93e1c978
+\C[6]Hello, how are you?
+
+# Map101
+@7c740556
+\C[6]I've been better. But thanks for asking. You're very kind!
+
+# Map101
+@ef1de734
+You found a lot of money!
+
+# Map101 — \C[6]\N[23]
+@0d0b1149
+\C[6]Wasn't that Anne?
+
+# Map101 — \C[6]\N[23]
+@d8b3bb76
+\C[6]Guys, see you tomorrow. There's something I have to do.
+
+# Map101 — \C[6]Alex
+@6746f1df
+\C[6]No wonder you don't have any friends. You act really weird...
+
+# Map101 — \C[6]Kate
+@0218568c
+\C[6]See you tomorrow.
+
+# Map101 — \C[6]\N[23]
+@c33e48d9
+\C[6]What is Anne doing here?
+
+# Map101 — \C[6]\N[23]
+@21b82552
+\C[6]Hi, Anne! What are you doing here?
+
+# Map101 — \C[6]Anne
+@bc22ccb1
+\C[6]You scared me! Hi, \N[23]. I'm visiting the sick, like Jesus did. He always cared about people's needs, especially the sick. What about you?
+
+# Map101 — \C[6]\N[23]
+@8b69b308
+\C[6](I came here to steal... and I don't feel happy. But Anne looks so happy...)
+
+# Map101 — \C[6]\N[23]
+@a5298766
+\C[6]I came here because I got lost. Can I help you visit the sick?
+
+# Map101 — \C[6]Anne
+@1ef89c16
+\C[6]Sure!
+
+# Map101 — \C[6]Anne
+@9f2ef7c2
+\C[6]\N[23], I had a nice time. Helping people is the Way. I have to go now. See you tomorrow.
+
+# Map101 — \C[6]\N[23]
+@b9ca2553
+\C[6]What a strange feeling... I feel so happy. I wonder why?
+
+# Map101 — \C[6]\N[23]
+@547cf3a7
+\C[6]It's so late! \C[18]I have to go home and sleep. \C[6]I have school tomorrow.
+
+# Map102
+@dab86c68
+\C[6]I don't think any of your relatives are in this hospital...
+
+# Map103
+@028aa7f7
+\C[6]Don't bother people. Go to school.
+
+# Map103 — Nurse
+@219e3806
+I'm writing up a case. Don't bother me.
+
+# Map103
+@77c881b4
+\C[6]We're all going to die...
+
+# Map103
+@6346737a
+\C[6]My elbow hurts a lot...
+
+# Map103 — \C[6]Police
+@e123322d
+\C[6]Get out of here! This is a private area.
+
+# Map104 (Creepy house (Casa espeluznante)) — \C[6]\N[23]
+@b89ce524
+\C[6]I'm too late! What they've done to this poor dog is terrible!
+
+# Map104 (Creepy house (Casa espeluznante)) — \C[6]\N[23]
+@5b28d64a
+\C[6]They've wrecked everything...
+
+# Map105
+@40ba35eb
+\C[6]Hello. Do you want to sit down? My wife isn't here yet.
+
+# Map106
+@560522bd
+Careful! You could burn yourself...
+
+# Map106
+@1c44e277
+What are you doing in my house?!
+
+# Map106
+@ecd957b1
+You got cat food!
+
+# Map107 (Church (Iglesia)) — \C[6]\N[23]
+@06c7bb83
+\C[6]Hello, kitty... are you hungry? Eat this.
+
+# Map107 (Church (Iglesia)) — Priest
+@f8a51fbc
+This cat won't let me concentrate on my sermon. If you calm it down, I'll give you a reward, \C[11]\N[23]\C[0]. I think it's hungry.
+
+# Map107 (Church (Iglesia)) — Priest
+@6d5016ef
+\C[6]Thank you very much, \N[23]! Your reward is a round of applause from our community!
+
+# Map107 (Church (Iglesia)) — \C[6]\N[23]
+@ebbb9570
+\C[6]These footprints... they look like the ones in the creepy house. Could the suspicious person I saw in that house be around here...?
+
+# Map107 (Church (Iglesia))
+@e840736a
+\C[6]I don't think they're following me anymore... Following Jesus is really hard.
+
+# Map107 (Church (Iglesia))
+@0cc5fc75
+\C[6]Anne again? I'm going to ask what she's doing here.
+
+# Map107 (Church (Iglesia)) — \C[6]Anne
+@9c800140
+\C[6]Hi, \N[23]! It's so nice to see you at church. Have you come to pray?
+
+# Map107 (Church (Iglesia)) — \C[6]Anne
+@cd9a14d6
+\C[6]I'm going to the church youth group now. If you want to come, we'll be in the room upstairs.
+
+# Map107 (Church (Iglesia))
+@9c7b5e64
+\C[6]Go to a Christian youth group?
+
+# Map108
+@6be0c12f
+\I[189]You got a Death Note!
+
+# Map108 — \C[6]\N[23]
+@a2991cfc
+\C[6]It's a Death Note! It has the name of whoever wrecked the creepy house. It's evidence of the crime.
+
+# Map114 — \C[6]Teacher
+@64b8fc5c
+\C[6]Hi, \C[11]\N[23]\C[6], this isn't your classroom.
+
+# Map114
+@891ecdae
+\C[6]I love reading. What about you?
+
+# Map114
+@7e40dbcd
+\C[6]We could get together to read some day.
+
+# Map114
+@c594e149
+\C[6]Why do they always punish me?
+
+# Map116 — \C[6]Teacher
+@19e5a35d
+\C[6]Hi, \N[23]. What are you doing here?
+
+# Map119
+@962388ae
+There is nothing inside...
+
+# Map121
+@930d53ae
+What are you doing in my house? Do you want to rob me?
+
+# Map121
+@36f30b02
+Goodness...
+
+# Map123 (Inn (Posada))
+@1cad7a31
+Please don't disturb us. My wife is sleeping.
+
+# Map125
+@a94b910a
+“By order of King Herod, the owners of this house are sentenced to death for repeated failure to pay their taxes. Let everyone take notice. King Herod”
+
+# Map126
+@b570bb15
+What are you doing in my house? Do you want me to call Herod's guard to kill you?
+
+# Map126
+@2d1368c6
+Shhh, don't talk to me. My husband doesn't let me talk to strangers... I feel like his servant. Will men and women ever be equal?
+
+# Map128 (Prison (Prisión))
+@8bbfaac5
+It's locked.
+
+# Map129
+@f372f105
+The ceiling is crumbling. Run!
+
+# Map132 — \C[6]Teacher
+@c7568a54
+\C[6]And all who saw this began to grumble, saying, “He has gone to be the guest of a sinful man!” But Zacchaeus stood up and said to the Lord:
+
+# Map132 — Zacchaeus
+@cbd245f1
+Look, Lord, half of my possessions I give to the poor, and if I have cheated anyone, I will repay it fourfold.
+
+# Map132 — Jesus
+@78918380
+Today salvation has come to this house, because this man too is a son of Abraham. For the Son of Man came to seek and to save the lost.
+
+# Map132
+@3535abb8
+\C[6]While the people were listening to this, Jesus proceeded to tell them a parable, || \C[6]because he was near Jerusalem and they thought the kingdom of God would appear imminently.
+
+# Map132
+@1a3e8fe5
+\C[6]So he said:
+
+# Map134 (Prison (Prisión))
+@d450974f
+A thief has escaped!
+
+# Map139 (Inn (Posada))
+@38fa120e
+\I[314] You find 17 denarii!
+
+# Map143
+@2eb413d5
+Sorry, we have nothing left. People drink too much, don't you think?
+
+# Map144
+@772d8484
+That's the winning beacon! Congratulations, you passed the test.
+
+# Map144
+@104e32f6
+There are 15 beacons. You have one minute to find the winning beacon.
+
+# Map147 (Mount of Olives (Monte de los Olivos)) — \C[6]Teacher
+@5b186b7c
+\C[6]Jesus went to the Mount of Olives.
+
+# Map147 (Mount of Olives (Monte de los Olivos)) — Jesus
+@9508d419
+Thank you, Father...
+
+# Map147 (Mount of Olives (Monte de los Olivos)) — Jesus
+@038b2cab
+Sit here while I go over there and pray.
+
+# Map147 (Mount of Olives (Monte de los Olivos)) — Jesus
+@eb1714f5
+My soul is consumed with sorrow to the point of death. Stay here and keep watch with me.
+
+# Map147 (Mount of Olives (Monte de los Olivos)) — Jesus
+@6dc2c8d9
+Were you not able to keep watch with me for one hour? Watch and pray so that you will not enter into temptation. || For the spirit is willing, but the body is weak. Are you still sleeping and resting? || Look, the hour is near, and the Son of Man is betrayed into the hands of sinners. Rise, let us go! See, my betrayer is approaching!
+
+# Map147 (Mount of Olives (Monte de los Olivos))
+@84d8ee14
+\C[6]While Jesus was still speaking, Judas, one of the Twelve, arrived, accompanied by a large crowd armed with swords and clubs, || \C[6]sent from the chief priests and elders of the people. Now the betrayer had arranged a signal with them:
+
+# Map147 (Mount of Olives (Monte de los Olivos)) — Judas Iscariot
+@a25c1be7
+The one I kiss is the man; arrest him.
+
+# Map147 (Mount of Olives (Monte de los Olivos)) — Judas Iscariot
+@0a845dec
+Greetings, Rabbi!
+
+# Map147 (Mount of Olives (Monte de los Olivos)) — Jesus
+@40298b94
+Friend, do what you came for.
+
+# Map147 (Mount of Olives (Monte de los Olivos))
+@20b0bb80
+\C[6]Then the men stepped forward, seized Jesus, and arrested him. || \C[6]At this, one of Jesus’ companions drew his sword and struck the servant of the high priest, cutting off his ear.
+
+# Map147 (Mount of Olives (Monte de los Olivos)) — Jesus
+@acb645c8
+Are you not aware that I can call on my Father, and he will at once put at my disposal more than twelve legions of angels?
+
+# Map147 (Mount of Olives (Monte de los Olivos)) — Jesus
+@d3b47076
+But how then would the Scriptures be fulfilled that say it must happen this way?
+
+# Map147 (Mount of Olives (Monte de los Olivos)) — Jesus
+@8a876467
+Have you come out with swords and clubs to arrest me as you would an outlaw? Every day I sat teaching in the temple courts, and you did not arrest me. || But this has all happened so that the writings of the prophets would be fulfilled.
+
+# Map147 (Mount of Olives (Monte de los Olivos))
+@76fbd2f4
+\C[6]Then all the disciples deserted him and fled.
+
+# Map147 (Mount of Olives (Monte de los Olivos)) — Jesus
+@a70b5529
+My Father, if this cup cannot pass unless I drink it, may your will be done.
+
+# Map147 (Mount of Olives (Monte de los Olivos))
+@09f6a953
+\C[6]And again Jesus returned and found them sleeping, for their eyes were heavy.
+
+# Map147 (Mount of Olives (Monte de los Olivos))
+@4692dd0c
+\C[6]Those who had arrested Jesus led him away to the house of Caiaphas the high priest, where the scribes and elders had gathered.
+
+# Map147 (Mount of Olives (Monte de los Olivos))
+@5bccd75c
+\C[6]Go to the house of Caiaphas, which is located next to Herod's palace (northwest of the upper city of Jerusalem).
+
+# Map148 — Jesus
+@a16bebd8
+Truly, truly, I tell you, whoever does not enter the sheepfold by the gate, but climbs in some other way, is a thief and a robber.
+
+# Map148 — Jesus
+@316143cf
+But the one who enters by the gate is the shepherd of the sheep.
+
+# Map148 — Jesus
+@5797da2e
+The gatekeeper opens the gate for him, and the sheep listen for his voice.
+
+# Map148 — Jesus
+@69edb64f
+He calls his own sheep by name and leads them out. \C[18]Lead the sheep out.
+
+# Map148 — Jesus
+@9aaf35ec
+When he has brought out all his own, he goes on ahead of them, and his sheep follow him because they know his voice.
+
+# Map148 — Jesus
+@62403a8a
+But they will never follow a stranger; in fact, they will flee from him because they do not recognize his voice.
+
+# Map148 — \C[6]Teacher
+@1285408d
+\C[6]Jesus spoke to them using this illustration, but they did not understand what he was telling them.
+
+# Map148 — \C[6]Teacher
+@0890e624
+\C[6]The Feast of Tabernacles is over. Now \C[18]head to Capernaum. \C[6]Once there, go into \C[18]Peter's mother-in-law's house.
+
+# Map149 — Jesus
+@badf9636
+In the same way, your Father in heaven is not willing that any of these little ones should perish.
+
+# Map149 — Jesus
+@b57133cf
+What do you think? If a man has a hundred sheep and one of them goes astray, || will he not leave the ninety-nine on the hills and go out to search for the one that is lost?
+
+# Map149 — Jesus
+@efdaf585
+And if he finds it, truly I tell you, he rejoices more over that one sheep than over the ninety-nine that did not go astray.
+
+# Map149
+@18af284a
+\C[18]Go find the lost sheep and bring it back. \C[6]Watch out for wolves!
+
+# Map150 — Jesus
+@df648e9c
+The kingdom of heaven is like a king who wanted to settle accounts with his servants.
+
+# Map150 — Jesus
+@85d30837
+As he began the settlements, a debtor owing ten thousand talents (an enormous fortune) was brought to him.
+
+# Map150 — \C[6]Teacher
+@a18ad41b
+\C[6]That servant is you. \C[18]Go and talk to the king to see if he will forgive your debt.
+
+# Map150 — Jesus
+@e38d0c9d
+Since the man was unable to pay, the master ordered that he be sold to pay his debt, along with his wife and children and everything he owned.
+
+# Map150 — Jesus
+@4514f8bc
+Then the servant fell on his knees before him.
+
+# Map150 — Judas Iscariot
+@94e3bc04
+Have patience with me, and I will pay back everything.
+
+# Map150 — Jesus
+@49da598e
+His master had compassion on him, forgave his debt, and released him.
+
+# Map150 — King
+@091a5bb8
+You wicked servant! I forgave all your debt because you begged me. Shouldn’t you have had mercy on your fellow servant, just as I had on you?
+
+# Map150 — Jesus
+@df787cf7
+In anger his master turned him over to the jailers to be tortured, until he should repay all that he owed.
+
+# Map150 — Jesus
+@545f5eea
+That is how my heavenly Father will treat each of you unless you forgive your brother from your heart.
+
+# Map150 — Jesus
+@a96e4398
+But when that servant went out, he found one of his fellow servants who owed him a hundred denarii.
+
+# Map150 — \C[6]Teacher
+@ac36d0d0
+\C[18]Look for him.
+
+# Map150 — Jesus
+@b9b5130c
+He grabbed him and began to choke him.
+
+# Map150 — Judas Iscariot
+@c82ab587
+Pay back what you owe me!
+
+# Map150 — Jesus
+@8d454849
+So his fellow servant fell down and begged him:
+
+# Map150
+@0180b41f
+Have patience with me, and I will pay you back.
+
+# Map150 — Jesus
+@1ee33aa6
+But he refused. Instead, he went and had the man thrown into prison until he could pay his debt.
+
+# Map150
+@deac183d
+\C[18]Put him in jail...
+
+# Map150 — Jesus
+@42598fa6
+When his fellow servants saw what had happened, they were greatly distressed, and they went and recounted all of this to their master.
+
+# Map150 — Jesus
+@2ac39e0a
+Then the master summoned him.
+
+# Map151 — Jesus
+@19c34266
+A man was going down from Jerusalem to Jericho...
+
+# Map151 — Jesus
+@5ec02dd8
+...when he fell into the hands of robbers.
+
+# Map151 — Jesus
+@19c2e376
+They stripped him, beat him, and went away, leaving him half dead.
+
+# Map151 — Jesus
+@189763c5
+Now by chance a priest was going down the same road.
+
+# Map151 — Jesus
+@d1a3ba65
+But when he saw him, he passed by on the other side.
+
+# Map151 — Jesus
+@79a57276
+So too, when a Levite came to that spot and saw him, he passed by on the other side.
+
+# Map151 — Jesus
+@9f06fcc6
+But a Samaritan on a journey came upon him, and when he saw him, he had compassion.
+
+# Map151 — Jesus
+@355c1644
+He went to him and bandaged his wounds, pouring on oil and wine.
+
+# Map151 — Jesus
+@95e1a042
+Then he put him on his own animal, brought him to an inn, and took care of him.
+
+# Map152 — Jesus
+@3a397621
+The next day he took out two denarii and gave them to the innkeeper.
+
+# Map152 — Samaritan
+@5431cd8e
+Take care of him, and on my return I will repay you for any additional expense.
+
+# Map152 — Jesus
+@ffeee64e
+Which of these three do you think was a neighbor to the man who fell into the hands of robbers?
+
+# Map152 — Priest
+@30cd914e
+The one who showed him mercy.
+
+# Map152 — Jesus
+@8ad6e2f6
+Go and do likewise.
+
+# Map153 (Bethany (Betania)) — \C[6]Teacher
+@651160d9
+\C[6]At that time some of those present told Jesus about the Galileans whose blood Pilate had mixed with their sacrifices.
+
+# Map153 (Bethany (Betania)) — Jesus
+@08536c8e
+Do you think that these Galileans were worse sinners than all the other Galileans, because they suffered this way? || No, I tell you. But unless you repent, you too will all perish.
+
+# Map153 (Bethany (Betania)) — Jesus
+@499dd23c
+Or those eighteen who were killed when the tower of Siloam collapsed on them: || Do you think that they were more sinful...
+
+# Map153 (Bethany (Betania)) — Jesus
+@8e2ef4bb
+...than all the others living in Jerusalem? No, I tell you. But unless you repent, you too will all perish.
+
+# Map153 (Bethany (Betania)) — \C[6]Teacher
+@ad728fd9
+\C[6]At that time the Feast of Dedication took place in Jerusalem. It was winter.
+
+# Map153 (Bethany (Betania)) — \C[6]Teacher
+@11202974
+\C[6]When Jesus arrived, he found that Lazarus had already spent four days in the tomb.
+
+# Map153 (Bethany (Betania))
+@1994a0c4
+\C[6]Now Bethany was near Jerusalem, a little less than two miles away, and many of the Jews had come to Martha and Mary to console them in the loss of their brother.
+
+# Map153 (Bethany (Betania)) — Martha
+@aa99f631
+Lord, if you had been here, my brother would not have died. But even now I know that God will give you whatever you ask of him.
+
+# Map153 (Bethany (Betania)) — Jesus
+@847d46ca
+Your brother will rise again.
+
+# Map153 (Bethany (Betania)) — Martha
+@02d3c961
+I know that he will rise again in the resurrection at the last day.
+
+# Map153 (Bethany (Betania)) — Jesus
+@084d8ed5
+I am the resurrection and the life. Whoever believes in me will live, even though he dies. And everyone who lives and believes in me will never die. Do you believe this?
+
+# Map153 (Bethany (Betania)) — Martha
+@75d3bbc4
+Yes, Lord, I believe that you are the Christ, the Son of God, who was to come into the world.
+
+# Map153 (Bethany (Betania))
+@29440454
+\C[6]After Martha had said this, she went back and called her sister Mary aside.
+
+# Map153 (Bethany (Betania)) — \C[6]Teacher
+@31984813
+\C[6]When the Jews who were in the house consoling Mary saw how quickly she got up and went out, they followed her, supposing she was going to the tomb to mourn there.
+
+# Map153 (Bethany (Betania)) — Mary
+@440a4ea4
+Lord, if you had been here, my brother would not have died.
+
+# Map153 (Bethany (Betania)) — Jesus
+@61fb8920
+Where have you put him?
+
+# Map153 (Bethany (Betania)) — Mary
+@3a9d084c
+Come and see, Lord.
+
+# Map153 (Bethany (Betania))
+@8e4a85ae
+\C[6]Jesus wept.
+
+# Map153 (Bethany (Betania))
+@d0557b58
+\C[18]Look for the tomb in Bethany. You will have to move the stone.
+
+# Map153 (Bethany (Betania))
+@1e178bba
+You can move the stone from the sides.
+
+# Map153 (Bethany (Betania))
+@c1c85644
+Then the chief priests and Pharisees convened the Sanhedrin and said:
+
+# Map153 (Bethany (Betania)) — Jesus
+@b6a97398
+Something's wrong with Mary...
+
+# Map153 (Bethany (Betania))
+@b4ed6621
+\C[6]Soon afterward, Jesus traveled from one town and village to another, preaching and proclaiming the good news of the kingdom of God.
+
+# Map153 (Bethany (Betania))
+@fa1457a8
+\C[6]The Twelve were with him, as well as some women who had been healed of evil spirits and infirmities: || \C[6]Mary called Magdalene, from whom seven demons had gone out;
+
+# Map153 (Bethany (Betania))
+@11d75641
+\C[6]Joanna the wife of Herod’s household manager Chuza, Susanna, and many others. These women were ministering to them out of their own means.
+
+# Map153 (Bethany (Betania)) — Jesus
+@eaf260eb
+If anyone comes to me and does not hate his father and mother and wife and children and brothers and sisters—yes, even his own life—he cannot be my disciple.
+
+# Map153 (Bethany (Betania)) — Jesus
+@54e731fa
+And whoever does not carry his cross and follow me cannot be my disciple.
+
+# Map153 (Bethany (Betania)) — \C[6]Teacher
+@fe8a585f
+\C[6]Six days before the Passover, Jesus came to Bethany, the hometown of Lazarus, whom he had raised from the dead.
+
+# Map153 (Bethany (Betania))
+@d0c5e69d
+\C[6]Head to Jerusalem.
+
+# Map154 — \C[6]Teacher
+@1576c56e
+\C[6]As they traveled along, Jesus entered a village where a woman named Martha welcomed him into her home.
+
+# Map154
+@bc4813ca
+\C[6]She had a sister named Mary, who sat at the Lord’s feet listening to his message.
+
+# Map154
+@e656ab8d
+\C[6]But Martha was distracted by all the preparations to be made. She came to Jesus and said:
+
+# Map154 — Martha
+@0eae16f2
+Lord, do you not care that my sister has left me to serve alone? Tell her to help me!
+
+# Map154 — Jesus
+@bc6f20e3
+Martha, Martha, you are worried and upset about many things. But only one thing is necessary. Mary has chosen the good portion, and it will not be taken away from her.
+
+# Map154
+@c0138c8b
+\C[6]Jesus also said to them:
+
+# Map154 — Martha
+@373fe070
+The Teacher is here and is asking for you.
+
+# Map154
+@61f320a5
+And when Mary heard this, she got up quickly and went to him.
+
+# Map154
+@ee214053
+\C[6]Now Jesus had not yet entered the village, but was still at the place where Martha had met him.
+
+# Map154 — Jesus
+@d5987555
+What father among you, if his son asks for a fish, will give him a snake instead?
+
+# Map154 — Jesus
+@44f5b172
+Or if he asks for an egg, will give him a scorpion?
+
+# Map154 — Jesus
+@f2122f72
+So if you who are evil know how to give good gifts to your children, how much more will your Father in heaven give the Holy Spirit to those who ask him!
+
+# Map154
+@f23b3152
+\C[6]I think there are some people coming to see you.
+
+# Map154 — \C[6]Teacher
+@6590055a
+\C[6]Now there was a man of the Pharisees named Nicodemus, a leader of the Jews. He came to Jesus at night and said:
+
+# Map154 — Nicodemus
+@44086521
+Rabbi, we know that you are a teacher who has come from God. For no one could perform the signs you are doing if God were not with him.
+
+# Map154 — Jesus
+@d4e67238
+Truly, truly, I tell you, no one can see the kingdom of God unless he is born again.
+
+# Map154 — Nicodemus
+@1336ce00
+How can a man be born when he is old? Can he enter his mother’s womb a second time to be born?
+
+# Map154 — Jesus
+@08bbc8c5
+Truly, truly, I tell you, no one can enter the kingdom of God unless he is born of water and the Spirit. || Flesh is born of flesh, but spirit is born of the Spirit. Do not be amazed that I said, ‘You must be born again.’ || The wind blows where it wishes. You hear its sound, but you do not know where it comes from or where it is going. So it is with everyone born of the Spirit.
+
+# Map154
+@abc55412
+\C[6]After this they returned to Jerusalem.
+
+# Map154 — \C[6]Teacher
+@6f2524ff
+\C[6]So they hosted a dinner for Jesus there. Martha served, and Lazarus was among those reclining at the table with him.
+
+# Map154
+@6cc19ffa
+\C[6]Then Mary took about a pint of expensive perfume, made of pure nard, and she anointed Jesus’ feet and wiped them with her hair. || \C[6]And the house was filled with the fragrance of the perfume.
+
+# Map154
+@aea818cb
+\C[6]But one of his disciples, Judas Iscariot, who was going to betray him, asked:
+
+# Map154 — Judas Iscariot
+@2431b227
+Why wasn’t this perfume sold for three hundred denarii and the money given to the poor?
+
+# Map154
+@4dc82f0c
+\C[6]Judas did not say this because he cared about the poor, but because he was a thief. As keeper of the money bag, he used to take from what was put into it.
+
+# Map154 — Jesus
+@e7d84314
+Leave her alone. She has kept this perfume in preparation for the day of my burial. The poor you will always have with you, but you will not always have me.
+
+# Map154
+@b6cf7a31
+\C[6]Meanwhile a large crowd of Jews learned that Jesus was there. And they came not only because of him, but also to see Lazarus, whom he had raised from the dead.
+
+# Map154
+@2de8a74a
+\C[6]So the chief priests made plans to kill Lazarus as well, for on account of him many of the Jews were deserting them and believing in Jesus.
+
+# Map154 — \C[6]Teacher
+@80331052
+\C[6]On the first day of the Feast of Unleavened Bread, when the Passover lamb was to be sacrificed, Jesus’ disciples asked him:
+
+# Map154 — James
+@0c62dc7f
+Where do you want us to prepare for you to eat the Passover?
+
+# Map154
+@1cf464e2
+\C[6]So he sent two of his disciples and told them:
+
+# Map154 — Jesus
+@1f795637
+Go into the city, and a man carrying a jug of water will meet you. || Follow him, and whichever house he enters, say to the owner:
+
+# Map154 — Jesus
+@ff24864a
+‘The Teacher asks: Where is my guest room, where I may eat the Passover with my disciples?’ || And he will show you a large upper room, furnished and ready. Make preparations for us there.
+
+# Map154
+@d18aabd9
+\C[18]Head west of the upper city of Jerusalem. Look for a man in front of a house, next to a clay jar.
+
+# Map155 — Jesus
+@9d2d2b81
+Suppose one of you goes to his friend...
+
+# Map155 — Jesus
+@142920d9
+...at midnight and says:
+
+# Map155
+@63f9e538
+Friend, lend me three loaves of bread, because a friend of mine has come to me on a journey, and I have nothing to set before him.
+
+# Map155 — Jesus
+@e39bb80d
+And suppose the one inside answers:
+
+# Map155
+@96170e6b
+Do not bother me. My door is already shut, and my children and I are in bed. I cannot get up to give you anything.
+
+# Map155 — Jesus
+@c5e07eef
+I tell you, even though he will not get up to provide for him because of his friendship, || yet because of the man’s persistence, he will get up and give him as much as he needs.
+
+# Map155 — Jesus
+@4696fbe7
+So I tell you: Ask, and it will be given to you; seek, and you will find; knock, and the door will be opened to you.
+
+# Map155 — Jesus
+@e37df322
+For everyone who asks receives; he who seeks finds; and to him who knocks, the door will be opened.
+
+# Map156 — Jesus
+@6f099490
+A man had a fig tree that was planted in his vineyard. He went to look for fruit on it...
+
+# Map156 — Jesus
+@abf828d5
+...but did not find any. So he said to the keeper of the vineyard:
+
+# Map156
+@4676f9b6
+Look, for the past three years I have come to search for fruit on this fig tree and haven’t found any. Therefore cut it down! Why should it use up the soil?
+
+# Map156
+@831aa49f
+Sir, leave it alone again this year, until I dig around it and fertilize it. || If it bears fruit next year, fine. But if not, you can cut it down.
+
+# Map158 — \C[6]Teacher
+@fbea9595
+\C[6]Again the crowds came to him and he taught them, as was his custom.
+
+# Map158
+@715337cb
+\C[6]Some Pharisees came to test him. “Is it lawful for a man to divorce his wife?” they inquired. Jesus replied:
+
+# Map158 — Jesus
+@d0c87360
+What did Moses command you?
+
+# Map158 — Pharisee
+@a0010a12
+Moses permitted a man to write his wife a certificate of divorce and send her away.
+
+# Map158 — Jesus
+@7658b3c4
+Moses wrote this commandment for you because of your hardness of heart. However, from the beginning of creation, ‘God made them male and female.’
+
+# Map158 — Jesus
+@5e5949b7
+‘For this reason a man will leave his father and mother and be united to his wife, and the two will become one flesh.’ || So they are no longer two, but one flesh. Therefore what God has joined together, let man not separate.
+
+# Map158 — Peter
+@dd98dec4
+Look, we have left everything and followed you.
+
+# Map158 — Jesus
+@74783496
+Truly I tell you, no one who has left home or brothers or sisters or mother or father or children or fields for my sake and for the gospel || will fail to receive a hundredfold in the present age...
+
+# Map158 — Jesus
+@f0a7baad
+...houses and brothers and sisters and mothers and children and fields, along with persecutions—and in the age to come, eternal life.
+
+# Map159 (Synagogue (Sinagoga)) — \C[6]Teacher
+@ea7ff554
+\C[6]One Sabbath Jesus was teaching in one of the synagogues.
+
+# Map159 (Synagogue (Sinagoga))
+@fdcc5b42
+\C[6]A woman there had been disabled by a spirit for eighteen years. She was hunched over and could not stand up straight.
+
+# Map159 (Synagogue (Sinagoga))
+@2ab4ebc0
+\C[6]When Jesus saw her, he called her over and said:
+
+# Map159 (Synagogue (Sinagoga)) — Jesus
+@2a0962bf
+Woman, you are set free from your disability.
+
+# Map159 (Synagogue (Sinagoga))
+@13b22889
+\C[6]Then he placed his hands on her, and immediately she straightened up and began to glorify God.
+
+# Map159 (Synagogue (Sinagoga))
+@75a88313
+\C[6]But the synagogue leader was indignant that Jesus had healed on the Sabbath, and he told the crowd:
+
+# Map159 (Synagogue (Sinagoga)) — Priest
+@08862c18
+There are six days for work. So come and be healed on those days and not on the Sabbath.
+
+# Map159 (Synagogue (Sinagoga)) — Jesus
+@8f6d641e
+You hypocrites! Does not each of you on the Sabbath untie his ox or donkey from the stall and lead it to water?
+
+# Map159 (Synagogue (Sinagoga)) — Jesus
+@79ee041a
+Then should not this daughter of Abraham, whom Satan has kept bound for eighteen long years, be released from her bondage on the Sabbath day?
+
+# Map159 (Synagogue (Sinagoga))
+@d127d8a8
+\C[6]When Jesus said this, all his adversaries were humiliated. And the whole crowd rejoiced at all the glorious things he was doing.
+
+# Map160 — Jesus
+@47838109
+What is the kingdom of God like? To what can I compare it?
+
+# Map160 — Jesus
+@ea2fb6c7
+It is like a mustard seed that a man tossed into his garden.
+
+# Map160 — Jesus
+@d4fa576d
+It grew and became a tree, and the birds of the air nested in its branches.
+
+# Map160
+@019d6bce
+\C[6]Again Jesus asked:
+
+# Map161 — Jesus
+@ef95c38c
+To what can I compare the kingdom of God?
+
+# Map161 — Jesus
+@4ed41e1a
+It is like yeast that a woman took and mixed into three measures of flour...
+
+# Map161 — Jesus
+@af6639f1
+...until all of it had risen.
+
+# Map161
+@f3046f54
+\C[6]Then Jesus traveled throughout the towns and villages, teaching as he made his way toward Jerusalem.
+
+# Map162 — Jesus
+@8ca33759
+...you will stand outside knocking and saying:
+
+# Map162
+@4f1daea5
+Lord, open the door for us.
+
+# Map162
+@19a83355
+I do not know where you are from.
+
+# Map162
+@e40272bc
+We ate and drank with you, and you taught in our streets.
+
+# Map162
+@44a3a3b4
+I tell you, I do not know where you are from. Depart from me, all you evildoers.
+
+# Map162 — Jesus
+@043ab67d
+There will be weeping and gnashing of teeth when you see Abraham, Isaac, Jacob, and all the prophets in the kingdom of God, but you yourselves are thrown out.
+
+# Map162 — Jesus
+@ff1cfa07
+After the master of the house gets up and shuts the door...
+
+# Map163 (House of the pharisee (Casa del fariseo))
+@033a883e
+Blessed is everyone who will eat at the feast in the kingdom of God!
+
+# Map163 (House of the pharisee (Casa del fariseo)) — \C[6]Teacher
+@cd9eeb55
+\C[6]Right there before Jesus was a man whose body was swollen with fluid. So Jesus asked the experts in the law and the Pharisees:
+
+# Map163 (House of the pharisee (Casa del fariseo)) — Jesus
+@72676810
+Is it lawful to heal on the Sabbath or not?
+
+# Map163 (House of the pharisee (Casa del fariseo))
+@31131c0c
+\C[6]But they remained silent. Then Jesus took hold of the man, healed him, and sent him on his way.
+
+# Map163 (House of the pharisee (Casa del fariseo)) — Jesus
+@04e18be5
+Which of you whose son or ox falls into a pit on the Sabbath day will not immediately pull him out?
+
+# Map163 (House of the pharisee (Casa del fariseo))
+@b65325a9
+\C[6]And they were unable to answer these questions.
+
+# Map163 (House of the pharisee (Casa del fariseo))
+@1af4ff2b
+\C[6]When Jesus noticed how the guests chose the places of honor, he told them a parable:
+
+# Map163 (House of the pharisee (Casa del fariseo)) — \C[6]Teacher
+@75dea068
+\C[6]Perfect. This is the Pharisee's house. Now go and sit at his table.
+
+# Map163 (House of the pharisee (Casa del fariseo)) — \C[6]Teacher
+@fc2a5117
+\C[6]Jesus said:
+
+# Map163 (House of the pharisee (Casa del fariseo)) — \C[6]Teacher
+@b00c18fa
+\C[18]Now you can leave this house.
+
+# Map164 — Jesus
+@0dd3c54a
+When you are invited to a wedding banquet, do not sit in the place of honor...
+
+# Map164 — Jesus
+@21cdf90b
+...in case someone more distinguished than you has been invited.
+
+# Map164 — Jesus
+@c1708a16
+Then the host who invited both of you will come and tell you:
+
+# Map164
+@62726688
+Give this man your seat.
+
+# Map164 — Jesus
+@de3e5e5b
+And in humiliation, you will have to take the last place.
+
+# Map164 — Jesus
+@7b960ca5
+But when you are invited, go and sit in the last place...
+
+# Map164 — Jesus
+@eed76658
+...so that your host will come and tell you:
+
+# Map164
+@09b2bb5c
+Friend, move up to a better place.
+
+# Map164 — Jesus
+@76e58b29
+Then you will be honored in front of everyone at the table with you.
+
+# Map164 — Jesus
+@afe3b4fc
+For everyone who exalts himself will be humbled, and the one who humbles himself will be exalted.
+
+# Map164
+@9e4c95a1
+\I[314] You found 5 denarii!
+
+# Map165 — Jesus
+@86e452c1
+A certain man prepared a great banquet and invited many guests.
+
+# Map165 — Jesus
+@e4937b01
+When it was time for the banquet, he sent his servant to tell those who had been invited:
+
+# Map165
+@8527fa3b
+Come, for everything is now ready.
+
+# Map165 — \C[6]Teacher
+@4c33943a
+\C[18]Go and invite people to the dinner.
+
+# Map165 — Jesus
+@e76d5e5c
+Then the owner of the house became angry and said to his servant:
+
+# Map165
+@f86bede2
+Go out quickly into the streets and alleys of the city, and bring in the poor, the crippled, the blind, and the lame.
+
+# Map165 — \C[6]Teacher
+@676cf2e6
+\C[18]Invite at least 3 people.
+
+# Map165 — Servant
+@142634ed
+Sir, what you ordered has been done, and there is still room.
+
+# Map165
+@238372d6
+Go out to the highways and hedges and compel them to come in, so that my house will be full. For I tell you, not one of those men who were invited will taste my banquet.
+
+# Map165 — Jesus
+@6cc3a5f5
+But one after another they all began to make excuses. The first one said:
+
+# Map165
+@69df2786
+I have bought a field, and I need to go see it. Please excuse me.
+
+# Map165 — Jesus
+@fd7529c3
+Another said:
+
+# Map165
+@c2b0adeb
+I have bought five pairs of oxen, and I am going to try them out. Please excuse me.
+
+# Map165
+@0e4a7fe8
+I have married a wife, so I cannot come.
+
+# Map165 — Jesus
+@915cdcac
+The servant returned and reported all this to his master.
+
+# Map165 — Jesus
+@9b5557c0
+The servant replied:
+
+# Map166 — Jesus
+@26983274
+Father, I thank you that you have heard me. I knew that you always hear me, but I say this for the benefit of the people standing here, so they may believe that you sent me.
+
+# Map166
+@de3931ca
+\C[6]Be careful with the drafts: the air is corrosive.
+
+# Map166 — Jesus
+@5790bd1b
+This isn't Lazarus' tomb.
+
+# Map166 — Jesus
+@7f28cd5a
+Lazarus, come out!
+
+# Map166 — \C[6]Teacher
+@00bc3aee
+\C[6]The man who had been dead came out with his hands and feet bound in strips of linen, and his face wrapped in a cloth.
+
+# Map166
+@6dba884d
+\C[6]Therefore many of the Jews who had come to Mary, and had seen what Jesus did, believed in him. But some of them went to the Pharisees and told them what Jesus had done.
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — Priest
+@d858adf1
+What are we to do? This man is performing many signs.
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — Priest
+@d56ae589
+If we let him go on like this, everyone will believe in him, and then the Romans will come and take away both our place and our nation.
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — \C[6]Teacher
+@026864df
+\C[6]But one of them, named Caiaphas, who was high priest that year, said:
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — Caiaphas
+@b86d8428
+You know nothing at all! You do not realize that it is better for you that one man die for the people than that the whole nation perish.
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — \C[6]Teacher
+@b5748ab1
+\C[6]Caiaphas did not say this on his own. Instead, as high priest that year, he was prophesying that Jesus would die for the nation,
+
+# Map167 (House of Caiaphas (Casa de Caifás))
+@acc1645e
+\C[6]and not only for the nation, but also for the scattered children of God, to gather them together into one. || \C[6]So from that day on they plotted to kill him.
+
+# Map167 (House of Caiaphas (Casa de Caifás))
+@9a8f6a75
+\C[6]As a result, Jesus no longer went about publicly among the Jews, but he withdrew to an area near the wilderness, \C[18]to a town called Ephraim. || \C[18]And he stayed there with the disciples.
+
+# Map167 (House of Caiaphas (Casa de Caifás))
+@c556cc08
+\C[18]Go to Ephraim's inn, north of Jerusalem, and get some rest.
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — \C[6]Teacher
+@167c83d9
+\C[6]Then one of the Twelve, the one called Judas Iscariot, went to the chief priests and asked:
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — Judas Iscariot
+@7d9a4e59
+What are you willing to give me if I hand him over to you?
+
+# Map167 (House of Caiaphas (Casa de Caifás))
+@04bac293
+\C[6]And they counted out for him thirty pieces of silver. So from then on Judas looked for an opportunity to betray Jesus.
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — \C[6]Teacher
+@061c0fd1
+\C[6]Now the chief priests and the whole Sanhedrin were seeking false testimony against Jesus in order to put him to death.
+
+# Map167 (House of Caiaphas (Casa de Caifás))
+@9cb4c895
+\C[6]But they did not find any, though many false witnesses came forward. Finally two came forward and declared:
+
+# Map167 (House of Caiaphas (Casa de Caifás))
+@92d4298d
+This man said, ‘I am able to destroy the temple of God and rebuild it in three days.’
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — Caiaphas
+@63ec4ac4
+Have you no answer? What are these men testifying against you?
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — Caiaphas
+@33305aca
+I charge you under oath by the living God: Tell us if you are the Christ, the Son of God.
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — Jesus
+@5d0bf8db
+You have said it yourself. But I say to all of you, from now on you will see the Son of Man sitting at the right hand of Power and coming on the clouds of heaven.
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — Caiaphas
+@2537ff69
+He has blasphemed! Why do we need any more witnesses? Look, now you have heard the blasphemy. What do you think?
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — Priest
+@28c9b81f
+He deserves to die.
+
+# Map167 (House of Caiaphas (Casa de Caifás))
+@d0cf4c41
+\C[6]Then they spit in his face and struck him. Others slapped him and said:
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — Priest
+@85429342
+Prophesy to us, Christ! Who hit you?
+
+# Map167 (House of Caiaphas (Casa de Caifás))
+@4ff6cf93
+\C[6]Meanwhile, Peter was sitting out in the courtyard, and a servant girl came up to him and said:
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — Servant
+@72607137
+You also were with Jesus the Galilean.
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — Peter
+@9be78ba6
+I do not know what you are talking about.
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — Servant
+@b68f65c8
+This man was with Jesus of Nazareth.
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — Peter
+@92871a89
+I swear I do not know the man!
+
+# Map167 (House of Caiaphas (Casa de Caifás))
+@88d8db1f
+Surely you are one of them, for your accent gives you away.
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — Peter
+@1537ab09
+May God curse me if I lie! I swear I do not know the man!
+
+# Map167 (House of Caiaphas (Casa de Caifás))
+@14692563
+\C[6]And immediately a rooster crowed. Then Peter remembered the word that Jesus had spoken: “Before the rooster crows, you will deny me three times.”
+
+# Map167 (House of Caiaphas (Casa de Caifás))
+@69cfa064
+\C[6]Peter followed Jesus at a distance, right up to the courtyard of the high priest. And he went in and sat down with the guards to see the outcome.
+
+# Map167 (House of Caiaphas (Casa de Caifás))
+@e1f87997
+\C[6]When Judas, who had betrayed him, saw that Jesus was condemned, he was filled with remorse and returned the thirty pieces of silver to the chief priests and elders.
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — Judas Iscariot
+@696138d0
+I have sinned by betraying innocent blood.
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — Priest
+@37e0d728
+What is that to us? You bear the responsibility.
+
+# Map167 (House of Caiaphas (Casa de Caifás))
+@6615f75d
+\C[6]So Judas threw the silver into the temple and left. Then he went away and hanged himself.
+
+# Map167 (House of Caiaphas (Casa de Caifás))
+@26dda710
+\C[6]Then the whole council rose and led Jesus away to Pilate.
+
+# Map167 (House of Caiaphas (Casa de Caifás))
+@e4a0fdfa
+\C[18]Lead Jesus to the new city (north of Jerusalem), to the Antonia Fortress in the east of the new city. OK?
+
+# Map167 (House of Caiaphas (Casa de Caifás)) — Priest
+@6c27f635
+It is unlawful to put this into the treasury, since it is blood money.
+
+# Map167 (House of Caiaphas (Casa de Caifás))
+@2bfa6df7
+\C[6]After conferring together, they used the money to buy the potter’s field as a burial place for foreigners. || \C[6]That is why it has been called the Field of Blood to this day.
+
+# Map167 (House of Caiaphas (Casa de Caifás))
+@e019c6c2
+\C[6]Then what was spoken through Jeremiah the prophet was fulfilled:
+
+# Map167 (House of Caiaphas (Casa de Caifás))
+@279a5cc3
+\C[6]“They took the thirty pieces of silver, the price set on him by the people of Israel, || \C[6]and they gave them for the potter’s field, as the Lord had commanded me.”
+
+# Map169 (Inn (Posada)) — James
+@6f0508db
+Lord, do you want us to call down fire from heaven to consume them?
+
+# Map169 (Inn (Posada))
+@2c25060d
+\C[6]But Jesus turned and rebuked them. And he and his disciples went on to another village.
+
+# Map169 (Inn (Posada))
+@0f999b47
+\C[6]Go to Sychar (in Samaria).
+
+# Map169 (Inn (Posada)) — \C[6]Teacher
+@e8983adb
+\C[6]As the day of his ascension approached, Jesus resolutely set out for Jerusalem.
+
+# Map169 (Inn (Posada))
+@7a43a7c3
+\C[6]He sent messengers on ahead, who went into a village of the Samaritans to make arrangements for him. || \C[6]But the people there refused to welcome him, because he was heading for Jerusalem. || \C[6]When the disciples James and John saw this, they asked:
+
+# Map170
+@786956b2
+\I[314] You find 7 denarii!
+
+# Map170 — Jesus
+@ee323d50
+For a while he refused, but later he said to himself:
+
+# Map170 — Judge
+@406b80c5
+Though I neither fear God nor respect men, yet because this widow keeps pestering me, I will give her justice. || Otherwise, she will wear me out with her perpetual requests.
+
+# Map170 — Jesus
+@9fc62775
+Listen to the words of the unjust judge. Will not God bring about justice for his chosen ones who cry out to him day and night? Will he delay in helping them?
+
+# Map170 — Jesus
+@fbadf679
+I tell you, he will promptly carry out justice on their behalf. Nevertheless, when the Son of Man comes, will he find faith on earth?
+
+# Map170 — \C[6]Teacher
+@1019085d
+\C[6]Jesus also told this parable to some who trusted in their own righteousness and viewed others with contempt.
+
+# Map170 — Jesus
+@e0baf5c0
+In a certain town there was a judge who neither feared God nor respected men.
+
+# Map170 — Jesus
+@c78ceb2c
+And there was a widow in that town who kept appealing to him, ‘Give me justice against my adversary.’
+
+# Map171 — Jesus
+@b911f72c
+Two men went up to the temple to pray:
+
+# Map171 — Jesus
+@c0527e09
+One was a Pharisee.
+
+# Map171 — Jesus
+@40ce3dad
+The other was a tax collector.
+
+# Map171 — Jesus
+@05c1b2ed
+The Pharisee stood by himself and prayed:
+
+# Map171 — Pharisee
+@892fc2f7
+God, I thank you that I am not like other men—swindlers, evildoers, adulterers—or even like this tax collector.
+
+# Map171
+@8610f521
+I fast twice a week and pay a tenth of all that I acquire.
+
+# Map171 — Jesus
+@481acdab
+But the tax collector stood at a distance, unwilling even to lift up his eyes to heaven. Instead, he beat his breast and said:
+
+# Map171 — Matthew
+@e99095c8
+God, have mercy on me, a sinner!
+
+# Map171 — Jesus
+@afd50d11
+I tell you, this man, rather than the Pharisee, went home justified.
+
+# Map171 — \C[6]Teacher
+@ff67a894
+\C[6]Jesus left Capernaum and went into the region of Judea, beyond the Jordan.
+
+# Map172
+@a47b91be
+\C[6]Again Jesus took the Twelve aside and began to tell them what was going to happen to him:
+
+# Map172 — Jesus
+@4decdc56
+Look, we are going up to Jerusalem, and the Son of Man will be delivered over to the chief priests and scribes.
+
+# Map172 — Jesus
+@3b49cec0
+They will condemn him to death and will deliver him over to the Gentiles, who will mock him and spit on him and flog him and kill him. || And after three days he will rise again.
+
+# Map172
+@b014370a
+\C[6]Then James and John, the sons of Zebedee, came to Jesus.
+
+# Map172 — James
+@05549596
+Teacher, we want you to do for us whatever we ask.
+
+# Map172 — John
+@24d2e23a
+Grant that one of us may sit at your right hand and the other at your left in your glory.
+
+# Map172 — Jesus
+@fecbcad6
+You do not know what you are asking. Can you drink the cup I will drink, or be baptized with the baptism I will undergo?
+
+# Map172 — James
+@30a7f932
+We can.
+
+# Map172 — Jesus
+@d327fc35
+You will drink the cup that I drink, and you will be baptized with the baptism that I undergo. || But to sit at my right or left is not mine to grant. These seats belong to those for whom they have been prepared.
+
+# Map172 — \C[6]Teacher
+@72824c48
+\C[6]As Jesus and his disciples were going up the road to Jerusalem, he was walking ahead of them. || \C[6]The disciples were amazed, but those who followed were afraid.
+
+# Map172
+@9fea7d52
+\C[6]When the ten heard about this, they became indignant with James and John.
+
+# Map173 — Jesus
+@254a3d0b
+A man of noble birth went to a distant country to lay claim to his kingship and then return.
+
+# Map173 — Jesus
+@1ef80b7b
+Beforehand, he called ten of his servants and gave them ten minas, and he said:
+
+# Map173
+@32ad10c2
+Conduct business with this until I return.
+
+# Map173 — Jesus
+@ccc9d299
+The first servant came forward and said:
+
+# Map173
+@b8655efa
+Master, your mina has produced ten more minas.
+
+# Map173
+@49f66a02
+Well done, good servant! Because you have been faithful in a very small matter, you shall have authority over ten cities.
+
+# Map173 — Jesus
+@3a419aba
+But his subjects hated him and sent a delegation after him to say:
+
+# Map173
+@1f502c7d
+We do not want this man to rule over us.
+
+# Map173 — Jesus
+@a72dc6ff
+But he was made king.
+
+# Map173 — Jesus
+@b78c636e
+When he returned after receiving his kingship, he summoned the servants to whom he had given the money, to find out what each one had earned.
+
+# Map173 — Jesus
+@772888fd
+The second servant came and said:
+
+# Map173
+@8ccdf4f3
+Master, your mina has made five minas.
+
+# Map173
+@4d4e4bc8
+You shall have authority over five cities.
+
+# Map173 — Jesus
+@596defdb
+Then another servant came and said:
+
+# Map173
+@75ada4cc
+Master, here is your mina, which I have laid away in a piece of cloth. For I was afraid of you, because you are a harsh man. || You withdraw what you did not deposit and reap what you did not sow.
+
+# Map173
+@814262b1
+You wicked servant, I will judge you by your own words. So you knew that I am a harsh man, withdrawing what I did not deposit and reaping what I did not sow?
+
+# Map173
+@2d185824
+Why then did you not deposit my money in the bank, and upon my return I could have collected it with interest?
+
+# Map173 — Jesus
+@25da464b
+Then he told those standing by:
+
+# Map173
+@7d21040e
+Take the mina from him and give it to the one who has ten minas.
+
+# Map173
+@aef6ba2d
+Master, he already has ten!
+
+# Map173
+@7e32922a
+I tell you that everyone who has will be given more; but the one who does not have, even what he has will be taken away from him.
+
+# Map173
+@e520777e
+And these enemies of mine who were unwilling for me to rule over them, bring them here and slay them in front of me.
+
+# Map173
+@9aab71b2
+\C[18]Now leave Jericho by the north road. \C[6]Okay?
+
+# Map174 — Jesus
+@c5537653
+The kingdom of heaven is like a landowner who went out early in the morning to hire workers for his vineyard.
+
+# Map174 — Jesus
+@9decc468
+He agreed to pay them a denarius for the day and sent them into his vineyard.
+
+# Map174 — Jesus
+@fdefe469
+About nine in the morning he went out and saw others standing in the marketplace doing nothing.
+
+# Map174
+@9923b1d9
+You also go into my vineyard, and I will pay you whatever is right.
+
+# Map174 — Jesus
+@f94d7537
+So they went. He went out again about noon and about three in the afternoon and did the same thing. || About five in the afternoon he went out and found still others standing around.
+
+# Map174
+@15f11227
+Why have you been standing here all day long doing nothing?
+
+# Map174
+@5c567d5c
+Because no one has hired us.
+
+# Map174
+@7f399b74
+You also go into my vineyard.
+
+# Map174 — Jesus
+@f5b61850
+When evening came, the owner of the vineyard said to his foreman:
+
+# Map174
+@b685e2d8
+Call the workers and pay them their wages, starting with the last ones hired and moving on to the first.
+
+# Map174 — Jesus
+@9b34a27d
+The workers who were hired about five in the afternoon came and each received a denarius.
+
+# Map174 — Jesus
+@d69a62ed
+So when the original workers came, they assumed they would receive more. But each of them also received a denarius.
+
+# Map174 — Jesus
+@c6abcd8b
+On receiving their pay, they began to grumble against the landowner.
+
+# Map174
+@5aa27fe2
+These men who were hired last worked only one hour, and you have made them equal to us who have borne the burden and the scorching heat of the day.
+
+# Map174 — Jesus
+@2ac5a14b
+But he answered one of them:
+
+# Map174
+@7b0a600e
+Friend, I am not being unfair to you. Did you not agree with me on one denarius? Take your pay and go.
+
+# Map174
+@8e6fe1a8
+I want to give this last man the same as I gave you. Do I not have the right to do as I please with what is mine?
+
+# Map174
+@a673f585
+Or are you envious because I am generous?
+
+# Map174 — Jesus
+@319e0f7d
+So the last will be first, and the first will be last.
+
+# Map174 — \C[6]Teacher
+@dc75dae3
+\C[6]Then one of the Pharisees invited Jesus to eat with him, and he entered the Pharisee’s house and reclined at the table.
+
+# Map174
+@4d6626b2
+\C[6]Go to Bethany and enter the house of Simon the Pharisee. Okay?
+
+# Map175 (Casa Simón el Fariseo) — \C[6]Teacher
+@9fb423e7
+\C[6]When a sinful woman from that town learned that Jesus was dining there, she brought an alabaster jar of perfume.
+
+# Map175 (Casa Simón el Fariseo)
+@99e09813
+\C[6]As she stood behind him at his feet weeping, she began to wet his feet with her tears and wipe them with her hair.
+
+# Map175 (Casa Simón el Fariseo)
+@98e25e26
+\C[6]Then she kissed his feet and anointed them with the perfume.
+
+# Map175 (Casa Simón el Fariseo)
+@83032e27
+\C[6]When the Pharisee who had invited Jesus saw this, he said to himself:
+
+# Map175 (Casa Simón el Fariseo) — Simon (Pharisee)
+@00bfba4b
+If this man were a prophet, he would know who this is and what kind of woman is touching him—for she is a sinner!
+
+# Map175 (Casa Simón el Fariseo) — Jesus
+@c933c768
+Simon, I have something to tell you.
+
+# Map175 (Casa Simón el Fariseo) — Simon (Pharisee)
+@7d58fbf4
+Tell me, Teacher.
+
+# Map175 (Casa Simón el Fariseo) — Jesus
+@cdc06dad
+Two men were debtors to a certain moneylender. One owed him five hundred denarii, and the other fifty. || When they were unable to repay him, he forgave both of them.
+
+# Map175 (Casa Simón el Fariseo) — Jesus
+@62a9becc
+Which one, then, will love him more?
+
+# Map175 (Casa Simón el Fariseo)
+@f2b3a051
+I suppose the one who was forgiven more.
+
+# Map175 (Casa Simón el Fariseo) — Jesus
+@956c2f41
+You have judged correctly.
+
+# Map175 (Casa Simón el Fariseo) — Jesus
+@b82a2b38
+Your sins are forgiven.
+
+# Map175 (Casa Simón el Fariseo) — Simon
+@000f0e17
+Who is this who even forgives sins?
+
+# Map175 (Casa Simón el Fariseo) — Jesus
+@fcb4fe4f
+Your faith has saved you; go in peace.
+
+# Map176 (Bethfague (Betfagué) )
+@2051ad38
+Why are you untying the colt?
+
+# Map176 (Bethfague (Betfagué) ) — \C[6]Teacher
+@448e5e6f
+\C[6]The disciples answered as Jesus had instructed them, and the people gave them permission.
+
+# Map177 — Jesus
+@4cea60c1
+There was a man who had two sons.
+
+# Map177 — Jesus
+@4b97547b
+The younger son said to him:
+
+# Map177 — Prodigal son
+@6cfbc9bc
+Father, give me my share of the estate.
+
+# Map177 — Jesus
+@bc90d7bf
+So he divided his property between them.
+
+# Map177 — Jesus
+@255140e3
+After a few days, the younger son got everything together and journeyed to a distant country, where he squandered his wealth in wild living.
+
+# Map177 — Jesus
+@067990d5
+After he had spent all he had, a severe famine swept through that country, and he began to be in need.
+
+# Map177 — Jesus
+@8ef17c1e
+So he went and hired himself out to a citizen of that country, who sent him into his fields to feed the pigs.
+
+# Map177 — Jesus
+@f7695d58
+He longed to fill his belly with the pods the pigs were eating, but no one would give him a thing.
+
+# Map177 — Jesus
+@03ea634c
+Finally he came to his senses and said:
+
+# Map177 — Prodigal son
+@1e1755b2
+How many of my father’s hired servants have plenty of food, but here I am, starving to death!
+
+# Map177 — Prodigal son
+@5a6bdbc3
+I will get up and go back to my father and say to him, ‘Father, I have sinned against heaven and against you. || I am no longer worthy to be called your son. Make me like one of your hired servants.’
+
+# Map177 — Jesus
+@b358e616
+So he got up and went to his father.
+
+# Map177 — Jesus
+@92eec9eb
+But while he was still in the distance, his father saw him and was filled with compassion. He ran to his son, embraced him, and kissed him.
+
+# Map177 — Prodigal son
+@f4245da4
+Father, I have sinned against heaven and against you. I am no longer worthy to be called your son.
+
+# Map177 — Jesus
+@a760dd15
+But the father said to his servants:
+
+# Map177 — Father
+@e593d56b
+Quick! Bring the best robe and put it on him. Put a ring on his finger and sandals on his feet.
+
+# Map177 — Father
+@48d812bb
+Bring the fattened calf and kill it. Let us feast and celebrate. || For this son of mine was dead and is alive again! He was lost and is found!
+
+# Map177 — Jesus
+@451e41db
+So they began to celebrate.
+
+# Map177 — Jesus
+@61d1708e
+Meanwhile the older son was in the field, and as he approached the house, he heard music and dancing.
+
+# Map177 — Jesus
+@8242d9a4
+So he called one of the servants and asked what was going on.
+
+# Map177 — Servant
+@fac66f6d
+Your brother has returned, and your father has killed the fattened calf, because he has him back safe and sound.
+
+# Map177 — Jesus
+@350e840c
+The older son became angry and refused to go in. So his father came out and pleaded with him. But he answered his father:
+
+# Map177 — Older brother
+@cb651273
+Look, all these years I have served you and never disobeyed a commandment of yours. || Yet you never gave me even a young goat so I could celebrate with my friends. || But when this son of yours returns from squandering your wealth with prostitutes, you kill the fattened calf for him!
+
+# Map177 — Father
+@39c5ee41
+Son, you are always with me, and all that is mine is yours.
+
+# Map177 — Father
+@3e096f1e
+But it was fitting to celebrate and be glad, because this brother of yours was dead and is alive again; he was lost and is found.
+
+# Map177 — \C[6]Teacher
+@e31b41a8
+\C[18]Head to Bethany, to the house of Martha, Mary, and Lazarus. Okay?
+
+# Map178 (Cenacle (Cenáculo)) — Jesus
+@5b3a4750
+This very night you will all fall away on account of me. For it is written: ‘I will strike the Shepherd, and the sheep of the flock will be scattered.’
+
+# Map178 (Cenacle (Cenáculo)) — Jesus
+@09be71de
+But after I have risen, I will go ahead of you into Galilee.
+
+# Map178 (Cenacle (Cenáculo)) — Peter
+@66409b73
+Even if all fall away on account of you, I never will.
+
+# Map178 (Cenacle (Cenáculo)) — Jesus
+@eb879b6f
+Truly I tell you, this very night, before the rooster crows, you will deny me three times.
+
+# Map178 (Cenacle (Cenáculo)) — Peter
+@1befecfd
+Even if I have to die with you, I will never deny you.
+
+# Map179 — \C[6]Teacher
+@81f27e97
+\C[6]So the disciples left and went into the city, where they found everything as Jesus had described. And they prepared the Passover.
+
+# Map179
+@c9529b64
+\C[6]When evening came, Jesus arrived with the Twelve. And while they were reclining and eating, Jesus said:
+
+# Map179 — Jesus
+@642e3822
+I am the way and the truth and the life. No one comes to the Father except through me.
+
+# Map179 — Jesus
+@aee01092
+If you had known me, you would know my Father as well. From now on you do know him and have seen him.
+
+# Map179 — Philip
+@261cfecc
+Lord, show us the Father, and that will be enough for us.
+
+# Map179 — Jesus
+@35b36313
+Philip, I have been with you all this time, and still you do not know me? Anyone who has seen me has seen the Father. || How can you say, ‘Show us the Father’? Do you not believe that I am in the Father and the Father is in me? || The words I say to you, I do not speak on my own. Instead, it is the Father dwelling in me, performing his works.
+
+# Map179 — Jesus
+@850c23c4
+Truly I tell you, one of you who is eating with me will betray me.
+
+# Map179 — Thomas
+@aedb9408
+Surely not I?
+
+# Map179 — Jesus
+@757f09ce
+It is one of the Twelve—the one who is dipping his hand into the bowl with me. || The Son of Man will go just as it is written about him, but woe to that man by whom he is betrayed!
+
+# Map179 — Jesus
+@b5454982
+It would be better for him if he had not been born.
+
+# Map179 — Judas Iscariot
+@ac7aa2d8
+Surely not I, Rabbi?
+
+# Map179 — Jesus
+@0bdfb51e
+You have said it yourself.
+
+# Map179
+@3c16e059
+\C[6]While they were eating, Jesus took bread, spoke a blessing and broke it, and gave it to the disciples.
+
+# Map179 — Jesus
+@c1894fac
+Take it; this is my body.
+
+# Map179
+@74145e4b
+\C[6]Then he took the cup, gave thanks, and gave it to them, and they all drank from it. He said to them:
+
+# Map179 — Jesus
+@1e5ebd90
+This is my blood of the covenant, which is poured out for many. || Truly I tell you, I will no longer drink of the fruit of the vine until that day when I drink it anew in the kingdom of God.
+
+# Map179
+@0e77561f
+\C[6]And when they had sung a hymn, they went out to the Mount of Olives.
+
+# Map179 — \C[6]Teacher
+@4fb57411
+\C[6]It was the first day of the week, and that very evening the disciples were together with the doors locked for fear of the Jews.
+
+# Map179
+@f7d09052
+\C[6]Jesus came and stood among them.
+
+# Map179 — Jesus
+@2235c513
+Peace be with you.
+
+# Map179 — Jesus
+@eabd148e
+Peace be with you. As the Father has sent me, so also I am sending you.
+
+# Map179 — Jesus
+@cd31a349
+Receive the Holy Spirit. If you forgive anyone his sins, they are forgiven; if you withhold forgiveness from anyone, it is withheld.
+
+# Map179 — Peter
+@6febe5d5
+We have seen the Lord!
+
+# Map179 — Thomas
+@7bd846f3
+Unless I see the nail marks in his hands, and put my finger where the nails have been, and put my hand into his side, I will never believe.
+
+# Map179
+@2901cae7
+\C[6]Eight days later, his disciples were once again inside with the doors locked, and Thomas was with them. Jesus came and stood among them and said:
+
+# Map179 — Jesus
+@be7ec2e0
+Put your finger here and look at my hands. Reach out your hand and put it into my side. Stop doubting and believe.
+
+# Map179 — Thomas
+@1843a380
+My Lord and my God!
+
+# Map179 — Jesus
+@46b87155
+Because you have seen me, you have believed; blessed are those who have not seen and yet have believed.
+
+# Map179
+@30985a7c
+\C[18]Head to Capernaum. Go to the lake to fish.
+
+# Map180 (Jerusalem (New City) / Jerusalén (Ciudad Nueva)) — \C[6]Teacher
+@0bf6aed0
+\C[6]You died before your time!
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Caiaphas
+@36c93029
+We found this man subverting our nation, forbidding payment of taxes to Caesar, and proclaiming himself to be Christ, a King.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Pilate
+@fae4e6f6
+Are you the King of the Jews?
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Jesus
+@31f59621
+You have said so.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Pilate
+@50eb1fe4
+I find no basis for a charge against this man.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Priest
+@cdb1d954
+He stirs up the people all over Judea with his teaching. He began in Galilee and has come all the way here.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — \C[6]Teacher
+@26829549
+\C[6]When Pilate heard this, he asked if the man was a Galilean. || \C[6]And learning that Jesus was under Herod’s jurisdiction, he sent him to Herod, who himself was in Jerusalem at that time.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — \C[6]Teacher
+@c7293e43
+\C[18]Take Jesus to Herod. He is in his palace, northwest of the Upper City of Jerusalem. Understood?
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Pilate
+@cce1884a
+What accusation are you bringing against this man?
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Caiaphas
+@260dee10
+If he were not a criminal, we would not have handed him over to you.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Pilate
+@1925468d
+You take him and judge him by your own law.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Priest
+@c7ae7825
+We are not permitted to execute anyone.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Jesus
+@a8c2bd56
+Are you saying this on your own, or did others tell you about me?
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Pilate
+@56df8185
+Am I a Jew? Your own people and chief priests handed you over to me. What have you done?
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Jesus
+@0da02717
+My kingdom is not of this world; if it were, my servants would fight to prevent my arrest by the Jews.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Jesus
+@33c0e28f
+But now my kingdom is not of this realm.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Pilate
+@5ef9ae6b
+Then you are a king!
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Jesus
+@97c7037f
+You say that I am a king. For this reason I was born and have come into the world, to testify to the truth. Everyone who belongs to the truth listens to my voice.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Pilate
+@9573106a
+What is truth?
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Pilate
+@9ec9c4a8
+I find no basis for a charge against him.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Pilate
+@84cdf7c2
+But it is your custom that I release to you one prisoner at the Passover. So then, do you want me to release to you the King of the Jews?
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Caiaphas
+@55466d8e
+Not this man, but Barabbas!
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — \C[6]Teacher
+@1fed49e4
+\C[6]Then Pilate took Jesus and had him flogged. \C[18]Take Jesus to your right; there you will find the wooden post to tie him to.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia))
+@7ff9bc03
+\C[6]The soldiers twisted together a crown of thorns, set it on his head, and dressed him in a purple robe.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia))
+@899bc242
+Look, I am bringing him out to you to let you know that I find no basis for a charge against him. Here is the man!
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Priest
+@656f6ef7
+Crucify him! Crucify him!
+
+# Map181 (Antonia Fortress (Fortaleza Antonia))
+@00c6289b
+You take him and crucify him, for I find no basis for a charge against him.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia))
+@9312f1b4
+We have a law, and according to that law he must die, because he declared himself to be the Son of God.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia))
+@19a067b6
+If you release this man, you are no friend of Caesar. Anyone who declares himself a king is defying Caesar.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia))
+@c8fce514
+\C[6]And the soldiers took Jesus away.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia))
+@69ed5018
+\C[6]As the soldiers led Jesus away, Simon of Cyrene was on his way in from the country.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia))
+@d1ab87de
+\C[6]They seized him, and they put the cross on him to carry behind Jesus.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — \C[6]Teacher
+@4229c979
+\C[6]Two others, who were criminals, were also led away to be executed with Jesus.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota))
+@6daddbf4
+\C[6]When they came to the place called The Skull, they crucified him there, along with the criminals, one on his right and the other on his left.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Jesus
+@a9f67fd5
+Woman, here is your son.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Jesus
+@ec95dddf
+Here is your mother.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Jesus
+@3bdf2842
+Father, forgive them, for they do not know what they are doing.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Priest
+@b9d94fda
+He saved others; let him save himself if he is the Christ of God, the Chosen One.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Roman Soldier
+@617e9e75
+If you are the King of the Jews, save yourself!
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Criminal
+@a75e5e2f
+Are you not the Christ? Save yourself and us!
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Dimas
+@af2be494
+Do you not even fear God, since you are under the same judgment? || We are punished justly, for we are receiving what our actions deserve. But this man has done nothing wrong.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Dimas
+@35847892
+Jesus, remember me when you come into your kingdom!
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Jesus
+@ff4ae3d9
+Truly I tell you, today you will be with me in Paradise.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Jesus
+@d0eb4077
+Eloi, Eloi, lema sabachthani? (which means: “My God, my God, why have you forsaken me?”)
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Jesus
+@4aa37259
+I am thirsty.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Jesus
+@3bb40b27
+It is finished!
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Jesus
+@0557816f
+Father, into your hands I commit my spirit.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — \C[6]Teacher
+@7f8fe5d8
+\C[6]It was the day of Preparation, and the next day was a High Sabbath.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota))
+@18c559e3
+\C[6]In order that the bodies would not remain on the cross during the Sabbath, the Jews asked Pilate to have the legs broken and the bodies removed.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota))
+@332e8aad
+\C[6]So the soldiers came and broke the legs of the first man who had been crucified with Jesus, and those of the other. || \C[6]But when they came to Jesus and saw that he was already dead, they did not break his legs.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota))
+@95ba8ed2
+\C[6]Instead, one of the soldiers pierced his side with a spear, and immediately blood and water flowed out.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Roman centurion
+@f3952c88
+Surely this was a righteous man.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — \C[6]Teacher
+@89fef14c
+\C[6]Now there was a Council member named Joseph, a good and righteous man, who had not consented to their decision or action. || \C[6]He was from the Judean town of Arimathea and was waiting for the kingdom of God.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota))
+@0048603c
+\C[6]He went to Pilate to ask for the body of Jesus. || \C[6]Then he took it down, wrapped it in a linen cloth, and placed it in a tomb cut into the rock, where no one had yet been laid. || \C[6]It was Preparation Day, and the Sabbath was beginning.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota))
+@c58bdc6a
+\C[6]The women who had come with Jesus from Galilee followed, and they saw the tomb and how his body was placed.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — \C[6]Teacher
+@03d9ecef
+\C[6]This is Sheol, where souls wait until they can go to heaven. Take as many souls as you can to heaven.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — \C[6]Teacher
+@f5ca7826
+\C[6]Early on the first day of the week, while it was still dark, Mary Magdalene went to the tomb and saw that the stone had been removed from the entrance.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — \C[6]Teacher
+@ab22e24b
+\C[6]But Mary stood outside the tomb weeping.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota))
+@958f4119
+\C[6]And as she wept, she bent down to look into the tomb, || \C[6]and she saw two angels in white sitting where the body of Jesus had lain, one at the head and the other at the feet.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Angel
+@1102f20c
+Woman, why are you weeping?
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Mary of Magdala
+@4fc7e069
+Because they have taken my Lord away, and I do not know where they have put him.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — ...
+@29cd0633
+Woman, why are you weeping? Whom are you seeking?
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Mary of Magdala
+@1297a984
+Sir, if you have carried him off, tell me where you have put him, and I will get him.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — ...
+@cdb6a1d4
+Mary!
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Mary of Magdala
+@efa7bf63
+Rabboni! (which means “Teacher”)
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Jesus
+@a27eb659
+Do not cling to me, for I have not yet ascended to the Father. || But go and tell my brothers, ‘I am ascending to my Father and your Father, to my God and your God.’
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota))
+@6feee090
+\C[6]Mary Magdalene went and announced to the disciples, “I have seen the Lord!” And she told them what he had said to her.
+
+# Map183 (Sheol) — \C[6]Teacher
+@5a3153ad
+\C[6]The next day, the one after Preparation Day, the chief priests and Pharisees assembled before Pilate and said:
+
+# Map183 (Sheol) — Priest
+@28674e5c
+Sir, we remember that while he was alive that deceiver said, ‘After three days I will rise again.’ || So give the order that the tomb be secured until the third day. || Otherwise, his disciples may come and steal him away and tell the people he has risen from the dead. And this last deception would be worse than the first.
+
+# Map183 (Sheol) — Pontius Pilate
+@5c94a6ba
+You have a guard. Go, make the tomb as secure as you know how.
+
+# Map184 (Emmaus (Emmaús)) — Jesus
+@dc16cf4a
+What are you discussing so intently as you walk along?
+
+# Map184 (Emmaus (Emmaús)) — Cleopas
+@ede30c60
+Are you the only visitor to Jerusalem who does not know the things that have happened there in recent days?
+
+# Map184 (Emmaus (Emmaús)) — Jesus
+@67003e28
+What things?
+
+# Map184 (Emmaus (Emmaús)) — Cleopas
+@9d8ac986
+The events involving Jesus of Nazareth. This man was a prophet, powerful in speech and action before God and all the people.
+
+# Map184 (Emmaus (Emmaús))
+@750f88f3
+Our chief priests and rulers delivered him up to the sentence of death, and they crucified him. But we were hoping he was the One who would redeem Israel.
+
+# Map184 (Emmaus (Emmaús)) — Jesus
+@3c8a7e42
+O foolish ones, and slow of heart to believe all that the prophets have spoken! Was it not necessary for the Christ to suffer these things and then to enter his glory?
+
+# Map184 (Emmaus (Emmaús))
+@c3721af8
+\C[6]And beginning with Moses and all the Prophets, Jesus explained to them what was written in all the Scriptures about himself.
+
+# Map184 (Emmaus (Emmaús))
+@9d2fbc12
+Stay with us, for it is nearly evening and the day is almost over.
+
+# Map184 (Emmaus (Emmaús)) — \C[6]Teacher
+@33a63d7e
+\C[6]That same day two of Jesus’ followers were going to a village called Emmaus, about seven miles from Jerusalem. || \C[6]They were talking with each other about everything that had happened.
+
+# Map184 (Emmaus (Emmaús))
+@352ecb39
+\C[6]And as they talked and deliberated, Jesus himself came up and walked along with them. But their eyes were kept from recognizing him. He asked them:
+
+# Map185
+@322daaab
+\C[6]So he went in to stay with them. While he was reclining at the table with them, he took bread, spoke a blessing and broke it, and gave it to them.
+
+# Map185
+@41759328
+\C[6]Then their eyes were opened and they recognized Jesus—and he disappeared from their sight. They asked each other:
+
+# Map185
+@72c3bbb3
+Were not our hearts burning within us as he spoke with us on the road and opened the Scriptures to us?
+
+# Map185
+@6569b115
+\C[6]And they got up that very hour and returned to Jerusalem. There they found the Eleven and those with them, gathered together and saying:
+
+# Map185
+@12dda024
+The Lord has indeed risen and has appeared to Simon!
+
+# Map185
+@2901bcc0
+Sit down.
+
+# Map186 — Jesus
+@e5fcf449
+All authority in heaven and on earth has been given to me. || Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, || and teaching them to obey all that I have commanded you. And surely I am with you always, even to the end of the age.
+
+# Map186 — \C[6]Teacher
+@c9418df2
+\C[6]After the Lord Jesus had spoken to them, he was taken up into heaven and sat down at the right hand of God.
+
+# Map186
+@8bcb206e
+\C[6]And they went out and preached everywhere, and the Lord worked through them, confirming his word by the signs that accompanied it.
+
+# Map187
+@c60f36ae
+\C[6]You came! How exciting!
+
+# Map187
+@e1da179b
+\C[6]So what exactly do you do here?
+
+# Map187
+@7e6d257d
+\C[6]Here we make good friends, have a drink, play games, have debates and listen to really great talks!
+
+# Map187
+@ac9ee347
+\C[6]Sounds great!
+
+# Map187
+@c3553fd1
+\C[29]CONGRATULATIONS! YOU HAVE REACHED THE END OF CHAPTER 6 OF THE GAME.
+
+# Map187
+@4c7f40c9
+1. What do you admire most about Jesus? 2. What qualities do you look for in a friend? 3. Would you like to go to a Christian youth group? 4. Are you afraid to be yourself around your friends?
+
+# Map187
+@3fed767e
+\C[6]Here I've found a group of friends where I don't feel judged for who I am.
+
+# Map187
+@fcd1be50
+\C[6]Welcome to Bethany, the church youth group. Do you want to join?
+
+# Map187 — \C[6]Faith educator
+@69ca9d5c
+\C[6]I love talking about Jesus. I'm giving a talk soon. If you'd like, take a seat.
+
+# Map187
+@19aa021b
+\C[6]Jesus is the best! I think I'll read one of these Bibles.
+
+# Map187
+@808df326
+\C[6]Wow! So many people. It looks like a great atmosphere. Where could Anne be?

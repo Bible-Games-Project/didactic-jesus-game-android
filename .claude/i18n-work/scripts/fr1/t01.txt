@@ -1,0 +1,401 @@
+0	\C[6]Professeure
+1	Jean le Baptiste
+2	Jésus
+3	Dieu le Père
+4	Prêtre de Jérusalem
+5	Diable
+6	Simon
+7	André
+8	Jean
+9	Mal
+10	Belle-mère de Simon
+11	Docteur de la Loi
+12	Nathanaël
+13	Pierre
+14	Joan Sabé
+15	Marie
+16	Jacques
+17	Thaddée
+18	\C[6]Mère
+19	\C[6]Grande sœur
+20	\C[6]Père
+21	\C[6]Police
+22	\C[6]Alex
+23	Oriol Sabé
+24	\C[6]\N[23]
+25	Homme possédé
+26	Foule
+27	Alex
+28	\C[6]Kate
+29	\C[6]Maman
+30	\C[6]Papa
+31	Thaddée, apôtre
+32	Bartimée
+33	Philippe
+34	Esprit Saint
+35	Ange Gabriel
+36	Marié
+37	Mariée
+38	Prêtre
+39	Fonctionnaire royal
+40	Zacharie
+41	Archange Gabriel
+42	Joseph
+43	Anne
+44	Joachim
+45	Squatteur
+46	Élisabeth
+47	Voisin
+48	Ange
+49	Anges
+50	Soldat romain
+51	Hérode Ier le Grand
+52	Balthazar
+53	Melchior
+54	Hérode Antipas
+55	Fille d'Hérode
+56	Femme d'Hérode
+57	Juif
+58	Zacharie (prêtre)
+59	Siméon
+60	Anne (fille de Phanuel)
+61	Pharisien
+62	Marie de Magdala
+63	Centurion romain
+64	Matthieu
+65	Thomas
+66	Lévi
+67	Disciple
+68	Collecteur d'impôts
+69	Esclave
+70	Samaritaine
+71	Lépreux
+72	Possédé
+73	\C[6]Adam
+74	\C[6]Nancy
+75	\C[6]Oscar
+76	\C[29]DIEU
+77	\C[6]Rodrigo
+78	Judas Iscariote
+79	Jésus enfant
+80	Homme riche
+81	Jaïre
+82	\C[6]Sœur
+83	Dieu
+84	\C[6]Réceptionniste
+85	Diamond
+86	\C[6]Anne
+87	Esprit mauvais
+88	Police
+89	Infirmière
+90	Zachée
+91	Roi
+92	Marthe
+93	Nicodème
+94	Serviteur
+95	Caïphe
+96	Juge
+97	Simon (pharisien)
+98	Fils prodigue
+99	Père
+100	Frère aîné
+101	Pilate
+102	Joan
+103	Malfaiteur
+104	Dismas
+105	Centurion romain
+106	...
+107	Ponce Pilate
+108	Cléophas
+109	\C[6]Catéchiste
+110	\C[18]Va dans le désert de Jéricho
+111	Les changer en pain
+112	Ne pas les changer en pain
+113	Sauter
+114	Ne pas sauter
+115	S'agenouiller
+116	Rester debout
+117	\C[18]D'accord !
+118	\C[18]Va à Cana.
+119	\C[18]Va te reposer à l'auberge de Naïn.
+120	\C[18]Parle avec elle.
+121	\C[6]Guéris autant de malades que possible, ici à Naïn.
+122	\C[18]Va à la synagogue de Nazareth.
+123	\C[18]Parle à Lévi au bord du lac
+124	Cela veut dire que Dieu ne sème pas le mal. C'est le Mauvais qui le fait.
+125	Cela veut dire que Jésus vient sur terre semer la graine, et que le diable la ramasse.
+126	Cela veut dire que justes et pécheurs vivent ensemble, mais que nous irons tous au Ciel.
+127	\C[18]Monte dans la barque à Capharnaüm
+128	\C[18]Attrape le poisson rouge !
+129	\C[18]Paie l'impôt.
+130	Pourquoi as-tu fait ce jeu ?
+131	Comment puis-je aider ?
+132	Qui t'a aidé ?
+133	Non, merci.
+134	Prie pour moi et pour le projet :
+135	Suis-moi sur les réseaux sociaux :
+136	Inscris-toi avec ton e-mail :
+137	Envoie-moi tes idées, questions, demandes...
+138	Fais un don pour améliorer les jeux :
+139	Twitter
+140	Instagram
+141	Patreon
+142	Tumblr
+143	--Une autre fois peut-être--
+144	PayPal
+145	\C[18]Monte dans la barque à Magadan (Magdala) et va vers Capharnaüm
+146	\C[18]Allons-y !
+147	\C[18]Va à Bethesda (au nord de Jérusalem)
+148	\C[18]Va à Jérusalem, dans la ville basse.
+149	\C[18]Va à Jérusalem, dans la ville haute.
+150	\C[18]Va à Bethphagé (près de Béthanie)
+151	\C[18]Répare le pont de Capharnaüm
+152	Accepter l'argent
+153	Refuser l'argent
+154	Aller à l'église dès que je peux
+155	Y aller de temps en temps
+156	Seulement aux grandes occasions
+157	Ne jamais y aller
+158	Lui donner la preuve
+159	Garder la preuve
+160	\C[6]Va à l'église
+161	Je vais demander
+162	Je ferais mieux de ne rien dire
+163	Suivre les traces de pas
+164	Pardonner
+165	Condamner
+166	\C[18]Va vers le sud.
+167	OK
+168	Oui. Je t'aime, maman.
+169	Où ?
+170	OK. Je t'aime, papa.
+171	Je n'ai pas sommeil...
+172	Regarder la télé
+173	Parler avec ma famille
+174	\C[18]Va parler à maman
+175	\C[18]Va chez Thaddée, ici à Bethsaïde
+176	\C[18]Va à Tyr.
+177	\C[18]Va à Césarée de Philippe.
+178	\C[18]Parle à Bartimée
+179	Promis !
+180	\C[18]Parfait !
+181	\C[18]Fuis vers la falaise (ouest) et guéris les malades
+182	\C[18]Va sur la montagne entre Nazareth et Cana
+183	\C[18]Attrape l'âne
+184	\C[18]Va à Hébron.
+185	\C[18]Va au Temple de Jérusalem
+186	\C[18]Va là où vivait Joseph
+187	\C[18]Oui
+188	\C[18]Va chez le voisin.
+189	\C[18]Va voir Joseph.
+190	\C[18]Va chez Marie.
+191	\C[18]Fais l'offrande au Temple.
+192	\C[18]Va dormir à l'auberge de Capharnaüm.
+193	\C[18]Parle à Marie.
+194	\C[18]Va voir Jésus dans l'étable de Bethléem
+195	\C[18]Rejoins Jésus près de Nazareth
+196	\C[18]Emmène-le chez Pilate
+197	\C[18]Fuis !
+198	\C[18]Achète 2 tourterelles ou pigeons (au marché du Temple)
+199	\C[18]Prêche aux docteurs de la Loi
+200	\C[18]Va sur la route entre Jérusalem et la Samarie. Un pharisien t'y espionne.
+201	\C[18]Va au mont des Oliviers (Gethsémani)
+202	\C[18]Parle à une femme blonde au marché du Temple
+203	\C[18]Va à la piscine de la ville basse de Jérusalem.
+204	\C[18]Cours ! Sauve-toi !
+205	\C[18]Répare le pont au sud du Jourdain
+206	\C[18]Va à Béthanie (chez Marthe et Marie)
+207	\C[18]Va vers le nord
+208	\C[18]Va à Béthanie.
+209	\C[18]D'accord.
+210	Merci !
+211	\C[18]Prends la barque pour Tibériade
+212	\C[18]Prends la barque pour Bethsaïde
+213	\C[18]Va à la synagogue
+214	\C[18]Parle aux gens pour les faire sortir !
+215	\C[18]Monte par le sentier étroit
+216	\C[18]Retourne auprès de Jésus
+217	\C[18]Dirige-toi vers le Temple
+218	\C[18]Parle aux gens près de l'hippodrome
+219	\C[18]Va en Égypte !
+220	\C[18]Va à Nazareth
+221	\C[18]Va baptiser
+222	\C[18]Passe par Sychar (Samarie), mais sois {prudent|prudente}.
+223	\C[18]Va au puits.
+224	\C[6]D'accord !
+225	\C[18]Va à Cana, au sud.
+226	\C[18]Monte dans la barque.
+227	\C[18]Maintenant, va à la plage de Génésareth.
+228	\C[18]Convertis 5 personnes.
+229	Essaie !
+230	\C[18]Compris.
+231	\C[18]Super !
+232	\C[18]Monte dans la barque à Capharnaüm.
+233	\C[18]Va à Bethsaïde.
+234	\C[18]Va chez la belle-mère de Pierre.
+235	\C[18]Oui.
+236	\C[18]Va à la synagogue.
+237	Cela veut dire qu'il faut bien arroser les plantes.
+238	Cela veut dire que beaucoup entendent le message sans le suivre : ils ne portent pas de fruit.
+239	Cela veut dire qu'il faut donner son temps et son argent pour la cause du Christ.
+240	Cela veut dire que Jésus est le Sauveur, et qu'en Lui seul nous sommes vraiment heureux.
+241	Les relire
+242	Aller à la séance suivante
+243	Parce qu'il devait être dans la maison de son Père.
+244	Parce qu'il avait peur d'être vu avec ses parents.
+245	Parce qu'il voulait apprendre les Écritures auprès des maîtres.
+246	Parce que les docteurs de la Loi l'avaient enlevé.
+247	Changer des pierres en pain.
+248	Sauter d'une falaise.
+249	Prêter serment au nom de Dieu.
+250	S'agenouiller devant Satan.
+251	Pierre, Philippe, Jean, Jacques.
+252	Simon, André, Barthélemy, Jean.
+253	Pierre, Philippe, Barthélemy, André.
+254	Simon, Jean, André, Jacques.
+255	Parce qu'il l'avait déjà prévu.
+256	Parce que sa mère le lui a demandé.
+257	Parce qu'il aime beaucoup le vin.
+258	Parce que les serviteurs le lui ont demandé.
+259	Les Samaritains.
+260	Les Hébreux.
+261	Les Grecs.
+262	Les Américains.
+263	Super !
+264	Quelle barbe... Je peux faire autre chose ?
+265	Pour nous sauver de nos péchés.
+266	Parce que nous lui manquions.
+267	Pour devenir célèbre.
+268	Pour nous juger.
+269	Jésus naîtra de la Vierge Marie + sa cousine aura un fils nommé Zacharie.
+270	Jésus sera conçu par l'Esprit Saint + Élisabeth aura un fils dans sa vieillesse.
+271	Jésus naîtra à Nazareth + Élisabeth aura un fils nommé Zacharie.
+272	Jésus naîtra à Bethléem + Zacharie aura un fils nommé Zacharie.
+273	Jésus : Nazareth. Jean : Capharnaüm.
+274	Jésus : Nazareth. Jean : Hébron.
+275	Jésus : Bethléem. Jean : Capharnaüm.
+276	Jésus : Bethléem. Jean : Hébron.
+277	Hérode voulait voir Jésus, mais sa famille ne voulait pas fréquenter les rois.
+278	Les mages ont dit à Hérode où était Jésus pour qu'il le tue, contre une récompense.
+279	Hérode a fait tuer tous les garçons de moins de deux ans à Bethléem et alentour.
+280	Ils n'ont pas fui. Ils voulaient juste visiter l'Égypte.
+281	\C[18]Rentre à la maison
+282	Mathusalem (fils de Noé) / Mattathias (fils d'Abraham) / Isaac (fils de David)
+283	Nahor (fils de Noé) / Isaac (fils d'Abraham) / Térah (fils de David)
+284	Sem (fils de Noé) / Isaac (fils d'Abraham) / Nathan (fils de David)
+285	Sois sans crainte. Désormais, tu pêcheras des hommes.
+286	N'aie pas peur. Avec l'amour, tout est possible.
+287	Celui qui me suit sera heureux pour toujours.
+288	La barque coule.
+289	Tais-toi ! Sors de cet homme !
+290	Allons dans les villages voisins, pour que j'y prêche aussi.
+291	Garde-toi d'en parler à personne.
+292	Tes péchés sont pardonnés.
+293	Si l'un de vous a une brebis qui tombe dans un trou le jour du sabbat, ne la sortira-t-il pas ?
+294	Voici mon serviteur que j'ai choisi, mon bien-aimé, en qui mon âme se réjouit.
+295	Ce ne sont pas les bien-portants qui ont besoin du médecin, mais les malades.
+296	Celui qui n'est pas avec moi est contre moi, et celui qui ne rassemble pas avec moi disperse.
+297	À une graine de moutarde.
+298	À un trésor caché.
+299	À une perle de grande valeur.
+300	Toutes les réponses sont justes.
+301	Légion.
+302	Bastion.
+303	Béelzéboul.
+304	Lucifer.
+305	Le sel de la terre et la lumière du monde
+306	La moutarde et la lumière du monde
+307	Le sel et la graine du monde
+308	Aucune de ces réponses
+309	Œil pour œil, dent pour dent
+310	Si quelqu'un te gifle sur la joue droite, tends-lui aussi l'autre
+311	Tout reste à venir
+312	Se venger seulement des péchés contre l'Esprit Saint
+313	On ne l'accueille pas
+314	On le lapide
+315	Tous sont émerveillés et apprennent de lui
+316	Aucune n'est correcte
+317	Je vous envoie comme des brebis dans un enclos
+318	Je vous envoie comme des anges dans un monde de ténèbres
+319	Je vous envoie comme une lumière dans un lieu obscur
+320	Je vous envoie comme des brebis au milieu des loups
+321	Hérode n'aimait pas Jean
+322	La femme d'Hérode était tombée amoureuse de Jean
+323	Pour tenir une promesse faite à la fille de sa femme
+324	J'y vais
+325	Séphora et Ramsès
+326	Abraham et Jacob
+327	Joseph et Isaac
+328	Moïse et Élie
+329	Il se baissa et se mit à écrire sur le sol avec son doigt.
+330	Il leur dit : « Que celui d'entre vous qui est sans péché lui jette la première pierre. »
+331	Il dit à la femme : « Va, et désormais ne pèche plus. »
+332	Toutes ces réponses sont justes.
+333	Caché dans sa chambre
+334	Dans la bouche d'un poisson
+335	Dans la poche de Judas
+336	Il n'a pas payé l'impôt
+337	Il laisse les 99 brebis et part chercher celle qui est perdue.
+338	Il reste avec le troupeau et pleure la brebis perdue.
+339	Il se plaint des loups qui tuent son troupeau.
+340	Aucune de ces réponses.
+341	Ne prendre qu'une bourse, un sac et des sandales.
+342	Je vous envoie comme des agneaux au milieu des loups.
+343	Dans toute maison où vous entrez, dites d'abord : « Que Dieu vous bénisse. »
+344	Allez manger à la cafétéria.
+345	Marie a choisi la pire part, et elle ne lui sera pas enlevée.
+346	Marthe, Marthe, tu t'inquiètes et tu t'agites pour bien des choses. Une seule est nécessaire.
+347	Que celui qui est sans péché jette la première pierre.
+348	Jésus les guérit tous, mais un seul revient le remercier.
+349	Jésus ne les guérit pas, car leur cœur est endurci.
+350	Jésus les regarde tristement et prend pitié de certains.
+351	Jésus les guérit, et ils font une fête pour lui.
+352	Parce que c'était un collecteur d'impôts, et Jésus le savait.
+353	Parce que le pharisien avait été dur avec lui.
+354	Parce qu'il se frappait la poitrine en disant : « Mon Dieu, prends pitié du pécheur que je suis ! »
+355	Parce que Dieu préfère pardonner à un collecteur d'impôts qu'à un pharisien.
+356	Donne ton corps et ton âme à Dieu. Ainsi, personne ne pourra rien te reprocher.
+357	Donne de l'argent à tes voisins et enterre tes morts : tu auras un trésor au ciel.
+358	Vends tout ce que tu as et donne-le aux pauvres... Puis viens, suis-moi.
+359	Zachée, descends vite, car aujourd'hui je dois demeurer chez toi.
+360	Aujourd'hui le salut est venu pour cette maison... Le Fils de l'homme est venu chercher et sauver ce qui était perdu.
+361	Il leur raconta, à lui et à la foule, la parabole des pièces d'or.
+362	\C[6]Rentre à la maison
+363	Asseyez-vous ici pendant que je vais là-bas pour prier.
+364	Mon âme est triste à en mourir.
+365	Mon Père, s'il est possible, que cette coupe passe loin de moi.
+366	Je suis venu rendre témoignage à la vérité. Quiconque est de la vérité écoute ma voix.
+367	Mon royaume est de ce monde, et j'enverrai une armée d'anges pour me défendre.
+368	Vous, les Romains, n'avez pas le pouvoir de me crucifier.
+369	Aucune n'est correcte.
+370	Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?
+371	J'ai soif.
+372	Père, pardonne-leur, car ils ne savent pas ce qu'ils font.
+373	De quoi discutez-vous ainsi en marchant ?
+374	La paix soit avec vous.
+375	Esprits sans intelligence, cœurs lents à croire tout ce qu'ont dit les prophètes !
+376	Tout pouvoir m'a été donné au ciel et sur la terre.
+377	Allez donc, de toutes les nations faites des disciples.
+378	Et moi, je suis avec vous tous les jours, jusqu'à la fin du monde.
+379	\C[18]Fais une capture d'écran
+380	\C[18]Va au Temple parler à l'homme qui a été guéri
+381	Séance 2 : (1re année) Baptême, tentations, premier miracle, disciples
+382	Séance 3 : Séjour à Capharnaüm, miracles, paraboles, exorcismes
+383	Séance 4 : (2e année) Jérusalem, les Douze, Béatitudes, miracles, mort de Jean-Baptiste
+384	Séance 5 : (3e année) Guérisons, Transfiguration, fête des Tentes, paraboles, prière
+385	Séance 6 : Béthanie, Dédicace, guérisons, paraboles, Lazare, Zachée, Bartimée
+386	Séance 7 : Jeudi saint, Passion, Résurrection, Ascension
+387	\C[18]Allume toutes les lampes. Tu as 25 secondes.
+388	\C[18]Mets les 10 commandements dans l'ordre
+389	\C[18]Ne regarde aucune femme à la piscine. Cours !
+390	\C[18]Achète du pain pour quelqu'un dans le besoin.
+391	\C[18]Ramasse l'épée.
+392	\C[18]Je vais essayer !
+393	\C[18]Dirige-toi vers Capharnaüm
+394	\C[18]Cueille quelques épis de blé.
+395	\C[18]Parle aux gens entre Génésareth et Magdala
+396	\C[18]Va vers Gergésa.
+397	\C[18]La montagne est au nord de Gergésa.
+398	\C[18]Va à la maison à l'est de Gergésa.
+399	\C[18]Va manger.
+400	\C[18]Va au mont Ginosar

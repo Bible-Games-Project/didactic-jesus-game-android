@@ -1,0 +1,160 @@
+901	Il te faut 50 unités de bois pour réparer le pont.
+902	Il te faut 50 unités de bois et un marteau pour le réparer. Les meilleurs marteaux se vendent à Béthanie.
+903	Au dire des gens, qui suis-je ?
+904	Pour les uns, Jean le Baptiste ; pour d'autres, Élie ; pour d'autres encore, l'un des prophètes.
+905	Et vous, que dites-vous ? Pour vous, qui suis-je ?
+906	Tu es le Christ.
+907	\C[6]Et Jésus leur défendit sévèrement de parler de lui à personne.
+908	\I[314] Tu as trouvé 11 deniers !
+909	\C[6]Tu ferais mieux d'acheter un chandelier. C'est dangereux d'avancer dans le noir.
+910	Joseph, aide-moi, à nous deux nous pourrons rouler la pierre.
+911	Je veux être baptisé... où est Jésus ?
+912	Avance au large, et jetez vos filets pour la pêche.
+913	Maître, nous avons peiné toute la nuit sans rien prendre. Mais sur ta parole, je vais jeter les filets.
+914	Si tu veux pêcher dans la mer Rouge, je peux te prêter mon bateau de pêche. Mais il te faut d'abord un permis bateau, qu'on obtient au village de Génésareth.
+915	Si tu veux, je peux te louer mon bateau de pêche. Seulement 3 deniers.
+916	Le port est plein. On ne peut pas entrer en bateau.
+917	Venez à l'écart, dans un endroit désert, et reposez-vous un peu.
+918	\C[6]Car il y avait tant de gens qui allaient et venaient qu'ils n'avaient même pas le temps de manger. Ils partirent donc en barque, à l'écart, vers un endroit désert.
+919	\C[6]Bravo. Maintenant, va à Capharnaüm, à l'est du village.
+920	\C[6]On lui amena un sourd qui avait du mal à parler, et on supplia Jésus de poser la main sur lui.
+921	\C[6]Quelque temps après, il y eut une fête juive, et Jésus monta à Jérusalem. || \C[6]Or il existe à Jérusalem, près de la porte des Brebis, une piscine entourée de cinq colonnades couvertes, qu'on appelle en hébreu Bethesda.
+922	Pars d'ici et va en Judée, pour que tes disciples là-bas voient aussi les œuvres que tu fais.
+923	Car personne n'agit en secret quand il veut être connu. Puisque tu fais ces choses, montre-toi au monde.
+924	\C[6]En effet, même ses frères ne croyaient pas en lui.
+925	Pour vous, le moment est toujours favorable, mais mon temps n'est pas encore venu. Le monde ne peut pas vous haïr, mais moi, il me hait, parce que je témoigne que ses œuvres sont mauvaises.
+926	Montez à la fête, vous. Moi, je ne monte pas à cette fête, car mon temps n'est pas encore venu.
+927	\C[6]Après avoir dit cela, Jésus resta en Galilée. Mais lorsque ses frères furent montés à la fête, il y monta lui aussi, non pas ouvertement, mais en secret.
+928	\C[6]Le lendemain, comme ils quittaient Béthanie, Jésus eut faim.
+929	\C[6]Voyant de loin un figuier couvert de feuilles, il alla voir s'il y trouverait des fruits. || \C[6]Mais en arrivant, il ne trouva que des feuilles, car ce n'était pas la saison des figues. Alors il dit à l'arbre :
+930	Que plus jamais personne ne mange de ton fruit !
+931	\C[6]Comme ils approchaient de Jérusalem, vers Bethphagé et Béthanie, près du mont des Oliviers, Jésus envoya deux de ses disciples en leur disant :
+932	Allez au village qui est en face de vous (\C[18]Bethphagé\C[0]) ; dès que vous y entrerez, || vous trouverez un ânon attaché, sur lequel personne ne s'est encore assis. Détachez-le et amenez-le.
+933	Si quelqu'un vous demande : « Pourquoi faites-vous cela ? », répondez : « Le Seigneur en a besoin, et il le renverra bientôt. »
+934	\C[6]Ils amenèrent l'ânon à Jésus, jetèrent sur lui leurs manteaux, et Jésus s'assit dessus.
+935	\C[6]Beaucoup étendirent leurs manteaux sur le chemin, d'autres des branches coupées dans les champs.
+936	Hosanna ! Béni soit celui qui vient au nom du Seigneur ! Béni soit le règne qui vient, celui de notre père David ! Hosanna au plus haut des cieux !
+937	\C[6]Le matin, en repassant, ils virent le figuier desséché jusqu'aux racines. Pierre se souvint et dit :
+938	Rabbi, regarde ! Le figuier que tu as maudit est desséché.
+939	Ayez foi en Dieu. Amen, je vous le dis : si quelqu'un dit à cette montagne : « Soulève-toi et jette-toi dans la mer », || et s'il ne doute pas dans son cœur, mais croit que ce qu'il dit arrivera, cela lui sera accordé.
+940	C'est pourquoi je vous dis : tout ce que vous demandez dans la prière, croyez que vous l'avez reçu, et cela vous sera accordé.
+941	Et quand vous êtes debout pour prier, si vous avez quelque chose contre quelqu'un, pardonnez-lui, afin que votre Père qui est aux cieux vous pardonne aussi vos fautes.
+942	\C[6]Traverse la grotte, puis entre dans la synagogue et guéris la femme malade.
+943	\C[6]Entre trois et six heures du matin, Jésus vint vers eux en marchant sur la mer.
+944	\C[6]En le voyant marcher sur la mer, les disciples furent terrifiés :
+945	C'est un fantôme !
+946	Confiance ! C'est moi. N'ayez pas peur.
+947	\C[6]Quand ils furent remontés dans la barque, le vent tomba. Alors ceux qui étaient dans la barque se prosternèrent devant lui.
+948	\C[18]Récupère du bois pour réparer le pont de pierre cassé entre Capharnaüm et Bethsaïde.
+949	\C[6]Bravo, tu as accompli la première partie des instructions de Jésus.
+950	Le royaume des cieux est tout proche !
+951	\C[6]\N[23], suis les instructions du Maître : va guérir et prêcher.
+952	Merci ! Accepte cet argent comme récompense, je t'en prie.
+953	\C[6]\N[23], tu n'as pas entendu ce qu'a dit Jésus ? « Vous avez reçu gratuitement ; donnez gratuitement. » Tu vas devoir recommencer.
+954	\C[6]Bravo, \N[23]. Jésus a dit : « Vous avez reçu gratuitement ; donnez gratuitement. » \C[18]Mission accomplie !
+955	Tu n'as pas encore fini toute la mission. Tu ne peux pas passer.
+956	Sors de ma maison !
+957	Ce jeu raconte l'histoire de notre {héros|héroïne}, qui vient d'emménager dans une nouvelle maison et d'arriver dans une nouvelle école, et qui va commencer à se poser toutes ces questions.
+958	Alors rejoins-moi dans cette aventure pour découvrir quel chemin choisira notre {héros|héroïne}, et quels défis et aventures l'attendent.
+959	\C[6]Les enfants, amusez-vous bien pour votre premier jour d'école.
+960	\C[6]Oui, maman !
+961	\C[6]Nous allons nous installer dans la nouvelle maison. À cet après-midi.
+962	\C[6]Oui, papa !
+963	\C[6]Au revoir, maman ! Au revoir, papa !
+964	\C[6]Je ne veux pas aller à l'école...
+965	\C[6]Allez, on entre, on est en retard.
+966	\C[6]J'ai besoin d'une pause.
+967	\C[6]Bientôt, je vais devoir planter les tomates. Tu veux m'aider ?
+968	\C[6]C'est très gentil, mais je n'ai pas besoin d'aide.
+969	\C[6]J'en ai marre de devoir emmener ma grand-mère à l'église... Quand je serai plus grand, je n'irai plus. Et toi ?
+970	\C[6]Pourquoi on doit aller à l'école ?
+971	\C[6]Quelqu'un a saccagé cette maison. Ce n'était pas toi, hein ? Si tu trouves quelque chose d'utile, préviens-moi.
+972	\C[6]Tu as une preuve ? Voyons le nom...
+973	\C[6]C'est un élève de l'école ! Je ne l'aurais jamais deviné... Je vais l'arrêter.
+974	\C[6]Qu'est-ce que vous faites ici ?
+975	\C[6]Et ces couteaux... ?
+976	\C[6]On a remarqué que tu es à fond dans les trucs sur Jésus, et ça ne nous plaît pas. Alors on est là pour te tabasser !
+977	\C[6]Oh non ! S'ils m'attrapent, c'est fini pour moi. Je dois me cacher... mais où aller ? J'ai une idée !
+978	J'aime jouer de la flûte. Et toi ?
+979	\C[6]Il y a un policier... Je me demande ce qui s'est passé.
+980	\C[6]Il y a des traces de pas ici. Je pense qu'elles sont à celui qui était à l'intérieur.
+981	\C[6]Monsieur l'agent, je suis désolé, je ne l'ai pas fait exprès. J'ai tué le chien parce que je croyais que c'était un cambrioleur.
+982	x1:\I[163] Éclat du Ciel
+983	\C[6]J'ai la preuve que c'est votre fils qui a saccagé la maison abandonnée.
+984	\C[6]\N[23], tu crois que je devrais être miséricordieux et lui pardonner ?
+985	\C[6]En cours de religion, j'apprends qu'il faut pardonner soixante-dix-sept fois, c'est-à-dire toujours ! Alors... pardonnons-lui !
+986	\C[6]Pas de punition pour cette fois. Mais que ça ne se reproduise pas.
+987	\C[6]On ne vous apprend rien en cours de religion ? Tu ne sais pas que Jésus nous demande de pardonner soixante-dix-sept fois, c'est-à-dire toujours ? Alors... on lui pardonne !
+988	\C[6]Je crois que vous avez raison ! J'apprends tellement de choses.
+989	\C[6]Il est l'heure de rentrer à la maison et de dormir.
+990	\C[6]À bientôt.
+991	\C[6]Salut !
+992	Tu veux savoir qui a rendu ce jeu possible ? || D'abord, je remercie Dieu de m'aimer autant. Sans Lui, je n'aurais rien pu faire, et rien de ce que j'ai fait n'aurait de sens. || Ensuite, je remercie ma femme et mes enfants pour leur soutien et pour tout le temps qu'ils m'ont laissé pour travailler sur le jeu (j'estime y avoir passé plus de 600 heures). || Merci à mon élève M.O., qui m'a donné l'idée de faire un jeu vidéo chrétien pendant un cours de religion. Merci beaucoup. || Merci à toute ma famille, à mes amis et à mes élèves. Ils ont tous fait de moi ce que je suis aujourd'hui, et rien ne serait pareil sans eux. || Merci aux personnes qui m'ont soutenu financièrement : Yorse et Diamond Kelley. Merci surtout d'avoir cru en moi et en ce projet. Vous m'avez aidé à rêver. || Enfin, je veux remercier les personnes qui ont rendu possible cette traduction de la Bible :
+993	Bonjour, tu as besoin d'acheter quelque chose ?
+994	Que me veux-tu, Jésus, Fils du Dieu Très-Haut ? Je t'en supplie par Dieu, ne me tourmente pas !
+995	Sors de cet homme, esprit impur !
+996	Il faudra m'y obliger !
+997	\C[6]Les gardiens des porcs s'enfuirent et annoncèrent la nouvelle dans la ville et dans la campagne, et les gens vinrent voir ce qui s'était passé.
+998	\C[6]Arrivés près de Jésus, ils virent l'homme qui avait été possédé par la légion de démons, assis, habillé et dans son bon sens ; et ils furent saisis de crainte. || \C[6]Les témoins leur racontèrent ce qui était arrivé au possédé et aux porcs. \C[18]Attention, ils veulent te faire du mal ! Quitte Gérasa.
+999	\C[6]Dès que Jésus fut descendu de la barque, un homme possédé d'un esprit impur sortit des tombeaux et vint à sa rencontre.
+1000	\C[6]Cet homme habitait dans les tombeaux, et personne ne pouvait plus l'attacher, même avec des chaînes. || \C[6]On l'avait souvent lié avec des fers et des chaînes, mais il avait brisé les chaînes et cassé les fers. Personne n'avait la force de le maîtriser. || \C[6]Nuit et jour, dans les tombeaux et sur les montagnes, il ne cessait de crier et de se blesser avec des pierres.
+1001	Malédiction...
+1002	Quel est ton nom ?
+1003	Mon nom est Légion, car nous sommes nombreux.
+1004	Envoie-nous dans les porcs, pour que nous entrions en eux.
+1005	Allez.
+1006	\I[81]Il n'a pas pu te voler : tu portes une ceinture de protection !
+1007	\I[74] On t'a volé 25 deniers !
+1008	\I[314] Tu as trouvé 80 deniers !
+1009	Beaucoup de gens se demandent si ce qui s'est passé dans la vie de mon Fils, Jésus, il y a plus de deux mille ans, était réel... ou juste un événement isolé qui ne compte plus aujourd'hui.
+1010	La vie passe vite, et les questions demeurent : Qui est Jésus ? Est-il vraiment ressuscité ? La vie éternelle existe-t-elle ?
+1011	Et si tout cela est vrai... cela vaut-il la peine de suivre Jésus ? C'est à toi de répondre à ces questions.
+1012	Choisis ton personnage :
+1013	\C[6]Hé ! Par ici !
+1014	\C[6]\N[23], j'ai une idée. Si tu veux être notre {ami|amie}... on peut aller voler des trucs à l'hôpital. Les gens là-bas sont très malades, ils ne s'en rendront pas compte. || \C[6]Tu es {partant|partante} ?
+1015	\C[6]L'hôpital est au sud de la ville. On te suit, \N[23].
+1016	\C[6](Je n'ai pas envie d'y aller... mais c'est le seul moyen de me faire des amis.)
+1017	\C[6]Je ne vous connais pas... je peux être votre {ami|amie} ?
+1018	\C[6]Maman, j'ai aimé l'école, surtout le cours de religion.
+1019	\C[6]Tu ne sais pas à quel point ça me rend heureuse.
+1020	\C[6]On nous a demandé de décorer nos maisons, pour nous rappeler qu'à Noël on fête l'anniversaire de Jésus.
+1021	\C[6]Excellente idée. \C[18]Les décorations sont en haut, dans le débarras. D'accord ?
+1022	\C[18]Les décorations sont en haut, dans le débarras.
+1023	\C[6]Bonjour, mon cœur.
+1024	Cette couronne a 4 bougies, pour se préparer à la naissance de Jésus pendant quatre semaines.
+1025	\C[6]Merci, mon cœur. Comme ça, ce sera plus facile de nous rappeler le vrai sens de Noël : Jésus. \C[18]Maintenant, va dans ta chambre dormir.
+1026	\C[11]\N[23], \C[18]c'est l'heure d'aller au lit. Va dans ta chambre te reposer.
+1027	\C[6]Qui applaudit... ?
+1028	\C[6]Je me suis tellement {amusé|amusée} !
+1029	\I[314] Tu as trouvé 17 deniers !
+1030	\C[6]Les pharisiens et quelques scribes venus de Jérusalem se rassemblèrent autour de Jésus.
+1031	\C[6]Ils virent quelques-uns de ses disciples manger avec des mains impures, c'est-à-dire non lavées.
+1032	Bonjour, Maître, voici ma maison. Entrez tous.
+1033	Écoutez-moi tous, et comprenez : rien de ce qui entre dans l'homme depuis l'extérieur ne peut le rendre impur ; || mais ce qui sort de l'homme, voilà ce qui le rend impur.
+1034	\C[6]Jésus partit de là et se rendit dans la région de Tyr.
+1035	\C[6]Arrivés à Bethsaïde, des gens lui amenèrent un aveugle et le supplièrent de le toucher.
+1036	\C[6]Jésus prit l'aveugle par la main et le conduisit hors du village.
+1037	\C[6]Puis il lui mit de la salive sur les yeux et posa les mains sur lui. « Vois-tu quelque chose ? » lui demanda-t-il.
+1038	Je vois les gens, mais ils ressemblent à des arbres qui marchent.
+1039	\C[6]Jésus posa de nouveau les mains sur les yeux de l'homme ; quand il les ouvrit, il avait retrouvé la vue et voyait tout clairement. || \C[6]Jésus le renvoya chez lui en disant :
+1040	Ne rentre pas dans le village.
+1041	\C[6]Puis Jésus et ses disciples partirent vers les villages autour de \C[18]Césarée de Philippe.
+1042	On dirait que c'est fermé...
+1043	Le désert est à l'est de Jéricho. Fais attention, c'est dangereux.
+1044	Un cercueil... un jour, nous mourrons tous. \C[11]\N[23]\C[0], as-tu peur de mourir ?
+1045	C'est normal... mais ne t'inquiète pas. La mort sur terre est le début de la vie éternelle.
+1046	\C[11]\N[23]\C[0], si tu as perdu quelqu'un dans ta vie, je t'invite maintenant à prier pour son âme.
+1047	Super ! Je suppose que tu n'as pas peur parce que tu crois en la vie éternelle.
+1048	Cette route mène au désert de Jéricho. Attention, il y a des esprits mauvais.
+1049	\C[6]Il y avait un homme appelé Zachée, chef des collecteurs d'impôts, et il était très riche. || \C[6]Il cherchait à voir qui était Jésus, mais il n'y arrivait pas à cause de la foule, car il était de petite taille.
+1050	\C[6]Il courut donc en avant et grimpa sur un sycomore pour le voir, car Jésus allait passer par là.
+1051	Que veux-tu que je fasse pour toi ?
+1052	Rabbouni, que je retrouve la vue.
+1053	\C[6]Aussitôt, il retrouva la vue et suivit Jésus sur le chemin.
+1054	\C[6]Il lui dit :
+1055	Zachée, descends vite, car aujourd'hui je dois demeurer chez toi.
+1056	\C[6]Zachée descendit vite et l'accueillit avec joie.
+1057	\C[18]Va chez Zachée. \C[6]C'est ici, dans la ville de Jéricho.
+1058	\C[6]Puis ils arrivèrent à Jéricho. || \C[6]Comme Jésus sortait de Jéricho avec ses disciples et une foule nombreuse, un mendiant aveugle, Bartimée, fils de Timée, était assis au bord du chemin.
+1059	\C[6]Quand il apprit que c'était Jésus de Nazareth, il se mit à crier :
+1060	Jésus, Fils de David, prends pitié de moi !

@@ -1,0 +1,320 @@
+401	\C[18]Trouve-le.
+402	\C[18]Remonte sur le mont Ginosar.
+403	\C[18]Va chez le chef de la synagogue.
+404	\C[18]Dirige-toi vers Capharnaüm.
+405	\C[18]Va à Naïn.
+406	Aller à l'école
+407	Retourner au lit
+408	Me rendormir
+409	\C[6]Où est ma classe ?
+410	\C[6]Je peux rentrer chez moi ?
+411	\C[6]Vous êtes heureux ?
+412	\C[6]Où est la cour de récré ?
+413	\C[6]Où est la cantine ?
+414	\C[18]Je crois que je vais m'asseoir à côté d'Anne !
+415	\C[18]Va parler à Alex.
+416	Aller en classe.
+417	\C[18]Va dormir.
+418	\C[18]Passe par Sidon, et suis la route.
+419	\C[18]Va à Magadan et parle aux pharisiens.
+420	\C[18]Va à Bethsaïde et cherche un aveugle.
+421	\C[18]Il est tard. Dors dans le lit d'amis.
+422	\C[18]Va au mont Thabor.
+423	\C[18]Entre dans la grotte.
+424	Je peux aller voir ma grand-mère malade ?
+425	Jésus est-il vivant ?
+426	Je peux voler quelque chose ?
+427	\C[18]Va au casino
+428	\C[18]OK
+429	Vous pouvez me donner de l'argent ?
+430	Où sommes-nous ?
+431	\C[18]Va la voir
+432	\C[18]Rends visite à autant de malades que possible
+433	\C[18]Va dans ma chambre et dors
+434	\C[18]Sortir faire la fête
+435	\C[6]Suis Anne.
+436	\C[18]Je vais parler à la police !
+437	Moi aussi
+438	Je n'aime pas ça
+439	Lire quelque chose
+440	Jouer à Didactic Jesus Game
+441	\C[18]Trouve un endroit confortable et prie un peu.
+442	\C[6]Et au matin, \C[18]il retourna au Temple.
+443	\C[18]Parle à Pierre.
+444	\C[18]Va chez Pierre.
+445	\C[18]Va au Temple.
+446	\C[18]Allons-y.
+447	\C[6]D'accord.
+448	\C[18]Sors de la maison.
+449	\C[18]Dirige-toi vers Jéricho.
+450	\C[18]Cherche le tombeau de Lazare.
+451	\C[18]Va à l'auberge d'Éphraïm, au nord de Jérusalem
+452	\C[18]Va à la forteresse Antonia (ville neuve de Jérusalem)
+453	\C[6]Compris.
+454	\C[18]Va en Pérée.
+455	\C[18]Va à Jéricho.
+456	\C[18]Quitte Jéricho par la route du nord.
+457	\C[18]Va à Béthanie
+458	\C[18]Va au mont des Oliviers
+459	\C[18]Va au palais d'Hérode (ville haute de Jérusalem).
+460	\C[18]Prends Jésus et fais-le flageller.
+461	Ouiiiiiiiii
+462	Jésus jeune
+463	Simon
+464	Pierre
+465	André
+466	Jacques
+467	Jean
+468	Matthieu
+469	Lévi
+470	Zacharie
+471	Marie
+472	Joseph
+473	Jésus enfant
+474	Melchior
+475	Gaspard
+476	Balthazar
+477	Philippe
+478	Nathanaël
+479	Barthélemy
+480	Oiseau
+481	Voleur
+482	Brebis
+483	Fermier
+484	Professeure
+485	Élève
+486	Sel
+487	Thomas
+488	Jacques, fils d'Alphée
+489	Thaddée
+490	Simon le Zélote
+491	Judas Iscariote
+492	Lumière
+493	Voiture
+494	Sœur
+495	Jésus glorieux
+496	Hérode Antipas
+497	Le tétrarque
+498	Âne
+499	Ballon
+500	Alex
+501	Kate
+502	Adam
+503	Marie-Madeleine
+504	Roi
+505	Jeanne
+506	Femme de Chouza
+507	Chouza, son mari, est l'intendant d'Hérode
+508	Suzanne
+509	Soldat
+510	Cavalier
+511	Simon de Cyrène
+512	Croix
+513	Anne
+514	Roi mage
+515	Joueur
+516	Fils de Dieu
+517	Famille de Jésus
+518	Apôtre
+519	Céleste
+520	Narrateur
+521	Au hasard
+522	Élèves
+523	Coca-Cola
+524	Cela n'a aucun effet
+525	Poulet
+526	Pain
+527	Trésor
+528	Bois
+529	Sert à réparer les ponts
+530	Nourriture pour chat
+531	Fruits de mer
+532	Éclats du Ciel
+533	Si tu réunis 10 éclats du Ciel,\ntu gagneras un beau prix.
+534	Death Note
+535	Preuve écrite du délit
+536	Chandelier
+537	Indispensable pour voir dans le noir
+538	Carte d'Israël
+539	Carte d'Israël au temps de Jésus
+540	Permis bateau
+541	Indispensable pour pêcher en bateau
+542	Poisson
+543	Peut s'échanger contre de l'argent
+544	Fruits
+545	Légumes
+546	Lait
+547	Bouteille d'eau
+548	Bouteille de vin
+549	Colombe
+550	Animal offert en sacrifice et en offrande à Dieu
+551	Pigeon
+552	Porc
+553	Brebis
+554	Clé de la prison d'Égypte
+555	Sert à ouvrir les cellules de la prison
+556	Drachme
+557	Monnaie. Chaque année, chacun devait payer une didrachme\n(= 2 drachmes) pour le Temple.
+558	Faucille
+559	Indispensable pour récolter les légumes
+560	Tire-lait
+561	Sert à traire les animaux
+562	Filet
+563	Sert à attraper des poissons
+564	Hache
+565	Sert à couper du bois
+566	Marteau
+567	Sert à réparer : ponts, maisons...
+568	Ceinture
+569	Utile contre les voleurs
+570	Eau bénite
+571	Repousse les esprits
+572	Chaussures
+573	Parfaites pour ne pas se piquer les pieds
+574	Cuirasse anti-loups
+575	Utile pour repousser les loups
+576	Bouclier
+577	Utile contre les serpents
+578	Masque
+579	Protège de la lèpre : le Covid de l'époque
+580	Loup
+581	Possession
+582	Lévi
+583	Pharisien
+584	Fauve du désert
+585	Fille qui squatte chez Marie
+586	Docteur de la Loi
+587	Démon
+588	Juif 1
+589	Juif 2
+590	Juive 1
+591	Juive 2
+592	Niveau
+593	Nv.
+594	Vie
+595	Vie
+596	Note
+597	Note
+598	Objet
+599	Formation
+600	Sauvegarder
+601	Quitter
+602	Options
+603	Arme
+604	Armure
+605	Objet clé
+606	Équiper
+607	Nouvelle partie
+608	Continuer
+609	Écran titre
+610	Annuler
+611	Acheter
+612	Vendre
+613	Vie max.
+614	Note max.
+615	Toujours courir
+616	Mémoriser la commande
+617	Interface tactile
+618	Volume de la musique
+619	Volume de l'ambiance
+620	Volume des mélodies
+621	Volume des effets
+622	Possédé
+623	Où veux-tu sauvegarder ?
+624	Choisis le fichier à charger
+625	Fichier
+626	Sauvegarde auto
+627	%1 a perdu.
+628	Tu reçois %1 %2 !
+629	Tu obtiens %1\G !
+630	Tu obtiens %1 !
+631	%1 est maintenant %2 %3 !
+632	%1 appris !
+633	%1 utilise %2 !
+634	Un coup impressionnant !
+635	Un coup douloureux !
+636	%1 subit %2 points de dégâts !
+637	%1 récupère %3 %2 !
+638	%1 gagne %3 %2 !
+639	%1 perd %3 %2 !
+640	%1 se fait drainer %3 %2 !
+641	%1 ne subit aucun dégât !
+642	Raté ! %1 ne subit aucun dégât !
+643	%1 esquive l'attaque !
+644	%1 annule la magie !
+645	%1 renvoie la magie !
+646	%1 contre-attaque !
+647	%1 protège %2 !
+648	%2 de %1 augmente !
+649	%2 de %1 diminue !
+650	%2 de %1 redevient normal !
+651	Aucun effet sur %1 !
+652	Béthanie de Transjordanie
+653	Désert de Jéricho
+654	Naïn
+655	Synagogue
+656	Auberge
+657	ISRAËL
+658	Village
+659	Boutique
+660	Gérasa
+661	Maison
+662	Bethsaïde
+663	Jéricho
+664	Ciel
+665	Cana
+666	Intérieur du Temple
+667	Nazareth
+668	Hébron
+669	Bethléem
+670	Palais d'Hérode
+671	Extérieur du Temple
+672	Jérusalem (ville haute)
+673	Capharnaüm
+674	Jérusalem (ville basse)
+675	Égypte
+676	Jourdain
+677	Aïnone
+678	Sychar (Samarie)
+679	Génésareth
+680	Piscine de Bethzatha
+681	Béatitudes
+682	Gergésa
+683	Mont Ginosar
+684	Tibériade
+685	École
+686	Tyr
+687	Sidon
+688	Magdala (Magadan)
+689	Césarée de Philippe
+690	Mont Thabor
+691	Hôpital
+692	Maison qui fait peur
+693	Église
+694	Prison
+695	Mont des Oliviers
+696	Béthanie
+697	Maison du pharisien
+698	Maison de Caïphe
+699	Éphraïm
+700	Maison de Simon le pharisien
+701	Bethphagé
+702	Cénacle
+703	Jérusalem (ville neuve)
+704	Forteresse Antonia
+705	Mont du Crâne (Golgotha)
+706	Shéol
+707	Emmaüs
+708	\C[6]Tu as échoué... mais Jésus, lui, n'échoue jamais.
+709	\C[6]Tu as réussi ! Par tes prières et tes exorcismes, les esprits mauvais ont fui. Tu peux retourner auprès du Maître.
+710	Un tremblement de terre ! Mets-toi à l'abri !
+711	Ce sera bientôt fini.
+712	C'est fini...
+713	Dépêche-toi !
+714	Tu as échoué... mais Jésus, lui, n'échoue jamais. Tu as besoin de t'entraîner encore.
+715	Convertissez-vous à Dieu, confessez vos péchés et soyez baptisés...
+716	Voici l'Agneau de Dieu, qui enlève le péché du monde ! || C'est de lui que j'ai dit : « Après moi vient un homme qui m'a devancé, car avant moi il était. » || Moi-même, je ne le connaissais pas, mais c'est pour qu'il soit manifesté à Israël que je suis venu baptiser dans l'eau.
+717	C'est moi qui ai besoin d'être baptisé par toi, et c'est toi qui viens à moi ?
+718	Laisse faire pour le moment. Il convient que nous accomplissions ainsi toute justice.
+719	Tu es sûr que tu veux que je te baptise ?
+720	Voici mon Fils bien-aimé, en qui j'ai mis toute ma joie !
