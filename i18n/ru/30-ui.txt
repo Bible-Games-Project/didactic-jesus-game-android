@@ -346,3 +346,12 @@
 
 @ui:OFF
 ВЫКЛ
+
+@ui:Game Over
+Игра окончена
+
+@ui:Continue
+Продолжить
+
+@ui:To Title
+В начало

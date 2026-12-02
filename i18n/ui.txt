@@ -122,3 +122,7 @@ Battle UI
 Autosave
 ON
 OFF
+# Game Over screen
+Game Over
+Continue
+To Title

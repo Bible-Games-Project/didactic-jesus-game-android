@@ -346,3 +346,12 @@ SIM
 
 @ui:OFF
 NÃO
+
+@ui:Game Over
+Fim de jogo
+
+@ui:Continue
+Continuar
+
+@ui:To Title
+Ir ao título

@@ -64,3 +64,9 @@ the equipment slots) are listed in `i18n/ui.txt` and translated as `@ui:<text>` 
 (`i18n/<code>/30-ui.txt`; `%1` = a number or a name). The plugin swaps them where they are
 drawn, so a new label from a plugin only needs a line in `ui.txt` and its translations.
 They must fit narrow cells: check the item screen and the options in the game.
+
+Pictures with words in them: the map of Israel has a copy per language
+(`img/pictures/Mapa Israel Png_<code>.png`, also es and ca), made by
+`node scripts/i18n/map-labels/make.mjs <code>…` (place names in `names.js`; what it needs is at
+the top of `make.mjs`). The plugin loads the right copy (`LOCALIZED_PICTURES`). The Game Over
+screen is plain text (`@ui:Game Over`).

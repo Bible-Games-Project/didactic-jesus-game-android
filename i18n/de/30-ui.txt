@@ -346,3 +346,12 @@ AN
 
 @ui:OFF
 AUS
+
+@ui:Game Over
+Spiel vorbei
+
+@ui:Continue
+Fortsetzen
+
+@ui:To Title
+Zum Titel

@@ -346,3 +346,12 @@ AÇIK
 
 @ui:OFF
 KAPALI
+
+@ui:Game Over
+Oyun bitti
+
+@ui:Continue
+Devam et
+
+@ui:To Title
+Başlangıca dön

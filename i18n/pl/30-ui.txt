@@ -346,3 +346,12 @@ WŁ.
 
 @ui:OFF
 WYŁ.
+
+@ui:Game Over
+Koniec gry
+
+@ui:Continue
+Kontynuuj
+
+@ui:To Title
+Do tytułu

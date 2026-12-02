@@ -346,3 +346,12 @@ SÌ
 
 @ui:OFF
 NO
+
+@ui:Game Over
+Partita finita
+
+@ui:Continue
+Continua
+
+@ui:To Title
+Al titolo

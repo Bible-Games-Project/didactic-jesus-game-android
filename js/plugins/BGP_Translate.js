@@ -483,6 +483,43 @@
     return active() && name ? tr("db", name) : name;
   };
 
+  // Pictures with the place names drawn in each language: img/pictures/<name>_<code>.png
+  // (made by scripts/i18n/map-labels/). Spanish and Catalan follow their switches.
+  const LOCALIZED_PICTURES = {
+    "Mapa Israel Png": ["es", "ca", "fr", "de", "it", "pt-BR", "pl", "ru", "ja", "ko", "tr", "ar", "zh-Hans"],
+  };
+  const pictureLang = () => {
+    if (lang()) return lang();
+    if (!$gameSwitches || $gameSwitches.value(562)) return null;
+    return $gameSwitches.value(563) ? "es" : $gameSwitches.value(564) ? "ca" : null;
+  };
+  const _ImageManager_loadPicture = ImageManager.loadPicture;
+  ImageManager.loadPicture = function(filename) {
+    const code = filename && LOCALIZED_PICTURES[filename] ? pictureLang() : null;
+    if (code && LOCALIZED_PICTURES[filename].includes(code)) filename += "_" + code;
+    return _ImageManager_loadPicture.call(this, filename);
+  };
+
+  // Game Over: a plain dark screen with the words, instead of the old picture (it had
+  // English text and an advert in it).
+  Scene_Gameover.prototype.createBackground = function() {
+    const w = Graphics.width, h = Graphics.height, bitmap = new Bitmap(w, h);
+    const ctx = bitmap.context, grad = ctx.createRadialGradient(w / 2, h * 0.4, 0, w / 2, h * 0.4, w * 0.7);
+    grad.addColorStop(0, "#2a0d0d");
+    grad.addColorStop(1, "#000000");
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, w, h);
+    bitmap.fontFace = $gameSystem.mainFontFace();
+    bitmap.fontBold = true;
+    bitmap.fontSize = Math.round(Math.min(96, w / 9));
+    bitmap.textColor = "#f3e6c8";
+    bitmap.outlineColor = "rgba(120, 10, 10, 0.9)";
+    bitmap.outlineWidth = 8;
+    bitmap.drawText(uiText("Game Over"), 0, h * 0.4 - 60, w, 120, "center");
+    this._backSprite = new Sprite(bitmap);
+    this.addChild(this._backSprite);
+  };
+
   // For checks from the browser console: BGP_Translate.layout("text", true)
   window.BGP_Translate = { layout, get pack() { return pack; }, get code() { return packCode; }, requestPack };
 })();

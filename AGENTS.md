@@ -17,4 +17,6 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   (adds them to the Map069 language menu, runs the English branch, remembers the choice for
   the title screen). After changing English text, `scripts/i18n/todo.mjs <code>` lists what
   each language must redo. Interface labels from plugin settings:
-  `i18n/ui.txt`. Not translated: text inside images (map of Israel, Game Over).
+  `i18n/ui.txt`. The map of Israel has one picture per language (`Mapa Israel Png_<code>.png`,
+  drawn by `scripts/i18n/map-labels/make.mjs`, chosen by the plugin; es/ca by switch). Game Over
+  is drawn as text by the plugin (`img/system/GameOver.png` is no longer used).

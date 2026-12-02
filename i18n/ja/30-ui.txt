@@ -346,3 +346,12 @@ ON
 
 @ui:OFF
 OFF
+
+@ui:Game Over
+ゲームオーバー
+
+@ui:Continue
+つづける
+
+@ui:To Title
+タイトルへ

@@ -346,3 +346,12 @@ NEW!
 
 @ui:OFF
 关
+
+@ui:Game Over
+游戏结束
+
+@ui:Continue
+继续
+
+@ui:To Title
+返回标题

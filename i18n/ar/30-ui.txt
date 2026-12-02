@@ -346,3 +346,12 @@
 
 @ui:OFF
 إيقاف
+
+@ui:Game Over
+انتهت اللعبة
+
+@ui:Continue
+متابعة
+
+@ui:To Title
+إلى البداية
