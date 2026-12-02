@@ -1,0 +1,359 @@
+@7cfe719a
+Maria, va' nella stanza degli ospiti a riposare; è molto tardi. D'accordo?
+
+@6a6dc88d
+\C[6]Maria rimase con Elisabetta circa tre mesi, poi tornò a casa sua. || \C[6]Per Elisabetta intanto si compì il tempo del parto, e diede alla luce un figlio.
+
+@d1cb98c9
+\C[6]I vicini e i parenti udirono che il Signore aveva manifestato in lei la sua grande misericordia, e si rallegravano con lei. || \C[6]L'ottavo giorno vennero per circoncidere il bambino e volevano chiamarlo con il nome di suo padre, Zaccaria.
+
+@0eee8b1f
+Vado a vedere la circoncisione. Devono essere a casa di un amico, qui a Ebron.
+
+@da3ef00b
+Questa bambola mette un po' i brividi...
+
+@e3e8d6b5
+Dovrebbe chiamarsi come suo padre, Zaccaria.
+
+@4cc18433
+No! Si chiamerà Giovanni.
+
+@da67ae51
+Ma non c'è nessuno nella tua parentela che si chiami così! Zaccaria, tu che ne dici?
+
+@8a8af04c
+Ah, è vero, non puoi parlare... Scrivilo.
+
+@c91ea164
+Ha scritto: «Giovanni è il suo nome».
+
+@ccdfbdaa
+\C[6]All'istante a Zaccaria si aprì la bocca e gli si sciolse la lingua, e parlava benedicendo Dio.
+
+@099d359a
+Posso parlare!
+
+@2c57ab62
+\C[6]Zaccaria, padre di Giovanni, fu colmato di Spirito Santo e profetò dicendo:
+
+@00687258
+Benedetto il Signore, Dio d'Israele, perché ha visitato e redento il suo popolo. || Ha suscitato per noi un potente Salvatore nella casa di Davide, suo servo, come aveva detto per bocca dei suoi santi profeti d'un tempo: || salvezza dai nostri nemici e dalle mani di quanti ci odiano, per usare misericordia verso i nostri padri e ricordarsi della sua santa alleanza, || del giuramento fatto ad Abramo, nostro padre, di concederci, liberati dalle mani dei nemici, di servirlo senza timore, || in santità e giustizia al suo cospetto, per tutti i nostri giorni. E tu, bambino, sarai chiamato profeta dell'Altissimo, || perché andrai innanzi al Signore a preparargli le strade, per dare al suo popolo la conoscenza della salvezza nel perdono dei suoi peccati, || grazie alla tenera misericordia del nostro Dio, per cui verrà a visitarci dall'alto un sole che sorge, || per risplendere su quelli che stanno nelle tenebre e nell'ombra di morte, e dirigere i nostri passi sulla via della pace.
+
+@e1eefc1c
+\C[6]Maria rimase con Elisabetta circa tre mesi, poi tornò a casa sua, a Nazaret.
+
+@f1024474
+\C[6]Mentre però stava considerando queste cose, ecco, gli apparve in sogno un angelo del Signore e gli disse:
+
+@04d92544
+Giuseppe, figlio di Davide, non temere di prendere con te Maria come tua sposa, perché il bambino concepito in lei viene dallo Spirito Santo.
+
+@642e647a
+Ella darà alla luce un figlio e tu lo chiamerai Gesù, perché egli salverà il suo popolo dai suoi peccati.
+
+@d6ac5e94
+\C[6]Tutto questo è avvenuto perché si compisse ciò che il Signore aveva detto per mezzo del profeta: || \C[6]«Ecco, la vergine concepirà e darà alla luce un figlio, e lo chiameranno Emmanuele»
+
+@6b74daad
+\C[6](che significa «Dio con noi»).
+
+@34c30156
+\C[6]Quando si destò dal sonno, Giuseppe fece come gli aveva ordinato l'angelo del Signore e prese con sé la sua sposa. Ma non ebbe rapporti con lei finché ella diede alla luce un figlio. || \C[6]E lui lo chiamò Gesù.
+
+@40f3bd92
+\C[6]In quei giorni uscì un decreto di Cesare Augusto che ordinava il censimento di tutto l'impero. || \C[6]Questo primo censimento fu fatto quando Quirinio era governatore della Siria.
+
+@ff07cd9d
+\C[6]Tutti andavano a farsi registrare, ciascuno nella propria città. || \C[6]Anche Giuseppe, dalla Galilea, dalla città di Nazaret, salì in Giudea alla città di Davide chiamata Betlemme, perché era della casa e della famiglia di Davide. || \C[6]Andò a farsi registrare insieme a Maria, sua promessa sposa, che era incinta.
+
+@2158a4a4
+\C[6]Devo andare a prendere Maria a casa sua. Poi andremo a Betlemme. Capito, \C[11]\N[23]\C[6]?
+
+@d240e5a1
+Mi scusi, signore. Sarebbe così gentile da darci un posto per dormire?
+
+@965e2a19
+La mia casa è piena. Posso offrirvi solo la stalla al piano di sopra.
+
+@f2ec2337
+Grazie, signore.
+
+@bc04968f
+\C[18]Cerca un posto dove passare la notte.
+
+@241aa946
+\C[6]Mentre si trovavano a Betlemme, si compirono per Maria i giorni del parto.
+
+@2dd05b5d
+\C[6]Diede alla luce il suo figlio primogenito. Lo avvolse in fasce e lo pose in una mangiatoia, perché per loro non c'era posto nell'alloggio.
+
+@5d12da88
+\C[6]Un angelo del Signore si presentò a loro e la gloria del Signore li avvolse di luce. Furono presi da grande timore, ma l'angelo disse loro:
+
+@1d41d52e
+Non temete! Ecco, vi annuncio una grande gioia, che sarà di tutto il popolo: || oggi, nella città di Davide, è nato per voi un Salvatore, che è Cristo Signore! || Questo per voi sarà il segno: troverete un bambino avvolto in fasce, adagiato in una mangiatoia.
+
+@d42fa5a1
+Gloria a Dio nel più alto dei cieli e sulla terra pace agli uomini che egli ama!
+
+@9aacc30e
+Andiamo fino a Betlemme, a vedere questo avvenimento che il Signore ci ha fatto conoscere.
+
+@d3d84ce5
+\C[6]Andarono senza indugio e trovarono Maria e Giuseppe e il bambino, adagiato nella mangiatoia. || \C[6]E dopo averlo visto, riferirono ciò che del bambino era stato detto loro. || \C[6]Tutti quelli che udivano si stupirono delle cose dette loro dai pastori. Maria, da parte sua, custodiva tutte queste cose, meditandole nel suo cuore.
+
+@178bd208
+\C[6]I pastori se ne tornarono, glorificando e lodando Dio per tutto quello che avevano udito e visto, com'era stato detto loro dall'angelo.
+
+@2103076a
+\C[6]In quel tempo alcuni Magi giunsero da oriente a Gerusalemme.
+
+@0526f27d
+Ogni uomo deve registrare la sua famiglia nel luogo dove è nato. || Vuoi registrarti?
+
+@2c4e2719
+\C[6]Entrati nella casa, videro il bambino con Maria sua madre, si prostrarono e lo adorarono.
+
+@4ab7d676
+\C[6]Poi aprirono i loro scrigni e gli offrirono in dono oro, incenso e mirra.
+
+@c030ca84
+\C[6]Quando furono compiuti gli otto giorni prescritti per la circoncisione, gli fu messo nome Gesù, come era stato chiamato dall'angelo prima di essere concepito. || \C[6]Quando furono compiuti i giorni della loro purificazione secondo la legge di Mosè, lo portarono a Gerusalemme per presentarlo al Signore, || \C[6]come è scritto nella legge del Signore: «Ogni maschio primogenito sarà sacro al Signore». || \C[6]Andarono quindi a offrire il sacrificio prescritto dalla legge del Signore: «Una coppia di tortore o due giovani colombi».
+
+@b1907cf7
+Non hanno più vino.
+
+@617da76d
+Donna, che cosa c'è tra me e te? Non è ancora giunta la mia ora.
+
+@37fd963a
+Qualsiasi cosa vi dica, fatela.
+
+@481934b8
+\C[6]Vi erano là sei anfore di pietra per la purificazione rituale dei Giudei. Ognuna poteva contenere dagli 80 ai 120 litri.
+
+@23a74f63
+Riempite d'acqua le anfore.
+
+@ee5d85f7
+Incredibile!
+
+@a71a5f3b
+Ora prendetene un po' e portatelo al maestro di tavola.
+
+@be423665
+\C[6]Essi lo fecero, e il maestro di tavola assaggiò l'acqua diventata vino. || \C[6]Non sapeva da dove venisse, ma i servi che avevano attinto l'acqua lo sapevano. Allora chiamò lo sposo in disparte e gli disse:
+
+@1c1fa4a2
+Tutti servono prima il vino buono e, quando gli invitati hanno già bevuto molto, quello meno buono. Tu invece hai tenuto da parte il vino buono finora!
+
+@68387199
+\C[6]Questo, a Cana di Galilea, fu l'inizio dei segni compiuti da Gesù. Egli manifestò la sua gloria e i suoi discepoli credettero in lui.
+
+@210365dd
+\C[6]Dopo questo fatto, Gesù scese a Cafarnao con sua madre, i suoi fratelli e i suoi discepoli, e là rimasero pochi giorni.
+
+@4b83aed9
+\C[6]C'era la madre di Gesù.
+
+@6a983f04
+Benvenuti, sapienti d'Oriente.
+
+@e2039957
+Grazie mille, Maestà.
+
+@aabf28a5
+Dov'è colui che è nato, il re dei Giudei? Abbiamo visto spuntare la sua stella e siamo venuti ad adorarlo.
+
+@b823bed6
+\C[6]All'udire questo, il re Erode restò turbato e con lui tutta Gerusalemme. || \C[6]Riuniti tutti i capi dei sacerdoti e gli scribi del popolo, domandò loro:
+
+@d72b296b
+Dove deve nascere il Cristo?
+
+@21103420
+A Betlemme di Giudea. || Perché così è scritto per mezzo del profeta:
+
+@f1bd4dad
+«E tu, Betlemme, terra di Giuda, non sei davvero l'ultima delle città principali di Giuda: da te infatti uscirà un capo che sarà il pastore del mio popolo, Israele».
+
+@0c555161
+\C[6]Allora Erode, chiamati segretamente i Magi, si fece dire da loro con esattezza il tempo in cui era apparsa la stella. || \C[6]E mandandoli a Betlemme disse:
+
+@e60a08e2
+Andate e informatevi accuratamente sul bambino e, quando l'avrete trovato, fatemelo sapere, perché anch'io venga ad adorarlo.
+
+@e68d9729
+\C[6]Udito il re, essi partirono. Ed ecco, la stella che avevano visto spuntare li precedeva, finché giunse e si fermò sopra il luogo dove si trovava il bambino. || \C[6]Al vedere la stella, provarono una gioia grandissima.
+
+@8eec59e4
+\C[6]Erodiade covava rancore contro Giovanni e voleva farlo uccidere, ma non ci riusciva, perché Erode temeva Giovanni e lo proteggeva, || \C[6]sapendolo uomo giusto e santo. Quando lo ascoltava restava molto perplesso, eppure lo ascoltava volentieri.
+
+@0eedfd6d
+\C[6]Entrata la figlia di Erodiade, danzò e piacque a Erode e ai suoi ospiti. Allora il re disse alla ragazza:
+
+@799bc5bd
+Chiedimi quello che vuoi e io te lo darò. Te lo giuro: qualsiasi cosa mi chiederai, te la darò, fosse anche la metà del mio regno!
+
+@8a4695a2
+\C[6]Lei uscì e disse a sua madre:
+
+@637345ea
+Che cosa devo chiedere?
+
+@83797d27
+La testa di Giovanni il Battista.
+
+@d00d14ff
+\C[6]E subito, entrata in fretta dal re, fece la sua richiesta:
+
+@fdfe0bdd
+Voglio che tu mi dia subito, su un vassoio, la testa di Giovanni il Battista.
+
+@a760c848
+\C[6]Il re divenne molto triste, ma a motivo del giuramento e degli ospiti non volle opporle un rifiuto.
+
+@1c110c09
+\C[6]E subito il re ordinò che gli portassero la testa di Giovanni.
+
+@0a2b35db
+\C[6]Mandò una guardia, che andò e lo decapitò in prigione. Portò la testa di Giovanni su un vassoio e la diede alla ragazza, e la ragazza la diede a sua madre. || \C[6]I discepoli di Giovanni, saputo il fatto, vennero, presero il suo corpo e lo posero in un sepolcro.
+
+@e999fc00
+\C[6]Intanto gli apostoli si riunirono attorno a Gesù e gli riferirono tutto quello che avevano fatto e insegnato.
+
+@d35db4fb
+\I[314] Hai trovato 10 denari!
+
+@63f7d316
+\C[6]Vedendo Gesù, Erode si rallegrò molto. Da molto tempo infatti desiderava vederlo, perché aveva sentito parlare di lui e sperava di vedergli fare qualche miracolo.
+
+@09634643
+\C[6]Erode lo interrogò a lungo, ma Gesù non gli rispose nulla. Intanto i capi dei sacerdoti e gli scribi stavano lì e lo accusavano con insistenza.
+
+@0cf6e6ea
+\C[6]Anche Erode, con i suoi soldati, lo insultò e lo schernì. Lo rivestì di una veste splendida e lo rimandò a Pilato.
+
+@ade0381f
+\C[6]In quel giorno Erode e Pilato diventarono amici; prima infatti c'era stata inimicizia tra loro.
+
+@d304d4cc
+Perché mi parli? Vuoi morire?
+
+@05e45ade
+Zaccaria, oggi tocca a te prestare servizio davanti a Dio. Devi entrare da solo nel santuario per bruciare l'incenso. Noi pregheremo fuori.
+
+@fab79ce7
+Perché ci hai messo tanto?
+
+@e9ef659a
+Che cosa è successo?
+
+@40567ff2
+Deve aver avuto una visione del Signore!
+
+@51558ce3
+\C[6]Compiuti i giorni del suo servizio, Zaccaria tornò a casa. || \C[6]Dopo quei giorni Elisabetta, sua moglie, concepì e si tenne nascosta per cinque mesi.
+
+@9494ac45
+Ecco che cosa ha fatto per me il Signore. In questi giorni si è degnato di togliere la mia vergogna fra gli uomini.
+
+@3f15e57c
+\C[6]...Al sesto mese, l'angelo Gabriele fu mandato da Dio in una città della Galilea chiamata Nazaret, || \C[6]a una vergine, promessa sposa di un uomo della casa di Davide di nome Giuseppe. La vergine si chiamava Maria.
+
+@e6f47fdd
+\C[6]Al tempo di Erode, re della Giudea, c'era un sacerdote di nome Zaccaria, della classe di Abia.
+
+@697e7bc8
+\C[6]Sua moglie Elisabetta discendeva da Aronne. || \C[6]Erano entrambi giusti davanti a Dio e osservavano in modo irreprensibile tutti i comandamenti e le prescrizioni del Signore.
+
+@c1612bb9
+\C[6]Ma non avevano figli, perché Elisabetta era sterile, ed erano tutti e due avanti negli anni.
+
+@dcb62a97
+Zaccaria, l'agnello del sacrificio è scappato. Prendilo e vieni subito all'altare.
+
+@1497c63b
+Ecco, sei guarito. Non peccare più, perché non ti accada qualcosa di peggio.
+
+@3898ae88
+\C[6]Quell'uomo se ne andò e disse ai Giudei che era stato Gesù a guarirlo. || \C[6]Per questo i Giudei perseguitavano Gesù, perché faceva tali cose di sabato.
+
+@03260b6e
+\C[6]Ma Gesù rispose loro:
+
+@6248894e
+Il Padre mio agisce anche ora, e anch'io agisco.
+
+@15170293
+\C[6]Per questo i Giudei cercavano ancora di più di ucciderlo, || \C[6]perché non soltanto violava il sabato, ma chiamava Dio suo Padre, facendosi uguale a Dio.
+
+@5cf67e8f
+Ora combatti!
+
+@e478a050
+\C[18]Scappa dai Giudei finché non finisce il tempo, senza uscire dal Tempio.
+
+@ccd8d64b
+Adonai (Signore), oggi ti offriamo la vita di questo agnello per la famiglia che ce l'ha portato. Benedici questa famiglia.
+
+@78be3684
+Ben fatto. Ora entra nel santuario. I sacerdoti ti aspettano all'ingresso.
+
+@7272edee
+Ogni maschio primogenito sarà sacro al Signore. Dovete offrire il sacrificio prescritto dalla legge del Signore: una coppia di tortore o due giovani colombi. || Andate a comprarli.
+
+@8a1049f6
+\C[6]A Gerusalemme c'era un uomo di nome Simeone, giusto e pio, che aspettava la consolazione d'Israele, e lo Spirito Santo era su di lui.
+
+@43fa4f2c
+\C[6]Lo Spirito Santo gli aveva preannunciato che non avrebbe visto la morte senza prima aver veduto il Cristo del Signore.
+
+@b5d94286
+\C[6]Mosso dallo Spirito, Simeone si recò al tempio. E mentre i genitori vi portavano il bambino Gesù per fare ciò che la Legge prescriveva a suo riguardo...
+
+@d5d3107c
+\C[6]Simeone lo accolse tra le braccia e benedisse Dio dicendo:
+
+@87720fa7
+Ora, Signore, lascia che il tuo servo vada in pace, secondo la tua parola, perché i miei occhi hanno visto la tua salvezza, || preparata da te davanti a tutti i popoli: luce per rivelarti alle genti e gloria del tuo popolo, Israele.
+
+@f361b6fb
+Ecco, questo bambino è posto per la caduta e la risurrezione di molti in Israele, e come segno di contraddizione, || affinché siano svelati i pensieri di molti cuori; e anche a te una spada trafiggerà l'anima.
+
+@812cfbe6
+\C[6]C'era anche una profetessa, Anna, figlia di Fanuele, della tribù di Aser. Era molto avanzata in età.
+
+@b8f14f9b
+\C[6]Era vissuta con il marito sette anni dopo il matrimonio, e poi era rimasta vedova fino a ottantaquattro anni. Non si allontanava mai dal tempio, servendo Dio notte e giorno con digiuni e preghiere. || \C[6]Sopraggiunta in quel momento, si mise anche lei a lodare Dio:
+
+@4d107606
+Grazie a Dio per questo bambino!
+
+@60213d89
+Vedo che li avete già comprati. Ora farò il sacrificio. Potete andare.
+
+@0196f622
+\C[18]Maria, Giuseppe e Gesù tornarono a Betlemme. Questa volta abitarono in casa dell'uomo che aveva prestato loro la stalla. \C[6]Va bene?
+
+@75025119
+Desideri qualcosa?
+
+@9b1d56bb
+Papà, mamma, vado a fare un giro intorno al Tempio.
+
+@859633b5
+Va bene, figlio mio. Ma stai attento.
+
+@bf69365b
+\C[6]Trascorsi i giorni della festa, mentre riprendevano la via del ritorno, il fanciullo Gesù rimase a Gerusalemme, senza che i genitori se ne accorgessero.
+
+@f12d4ffe
+\C[6]Credendo che egli fosse nella comitiva, fecero una giornata di viaggio, e poi si misero a cercarlo tra i parenti e i conoscenti. || \C[6]Non avendolo trovato, tornarono in cerca di lui a Gerusalemme.
+
+@cf60344a
+Vado ad annunciare la Buona Notizia ai dottori della Legge! \C[11]\N[23]\C[0], mi aiuti? Parla con tutte le persone che incontri, ma fai attenzione...
+
+@0f5e72c3
+Ciao, dottore della Legge. Mi lasci spiegarti il significato delle Scritture?

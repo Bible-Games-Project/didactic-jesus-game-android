@@ -1,0 +1,359 @@
+@e0be321f
+Sono io, che parlo con te.
+
+@200f7dbe
+\C[6]In quel momento giunsero i suoi discepoli e si meravigliavano che parlasse con una donna. || \C[6]La donna intanto lasciò la sua anfora, andò in città e disse alla gente:
+
+@e46f8c45
+Venite a vedere un uomo che mi ha detto tutto quello che ho fatto. Che sia lui il Cristo?
+
+@afcfe598
+Rabbì, mangia qualcosa.
+
+@eada0917
+Io ho da mangiare un cibo che voi non conoscete.
+
+@f92b16c9
+Qualcuno gli ha forse portato da mangiare?
+
+@0589024e
+\C[6]Molti Samaritani di quella città credettero in Gesù per la parola della donna, che testimoniava: «Mi ha detto tutto quello che ho fatto».
+
+@ba671b62
+Gesù, resta con noi, per favore!
+
+@82bf27b1
+\C[6]E Gesù rimase là due giorni.
+
+@7d60f537
+\C[6]Attenzione alla gente di Samaria... non va d'accordo con i Giudei. Stanne alla larga.
+
+@c6303a04
+\C[6]Dopo due giorni Gesù partì per la Galilea. Egli stesso infatti aveva dichiarato che un profeta non riceve onore nella propria patria.
+
+@d8caaaa1
+\C[18]Gesù tornò a Cana di Galilea (a sud), dove aveva cambiato l'acqua in vino.
+
+@cab49baa
+\C[6]Entrando in un villaggio, gli vennero incontro dieci lebbrosi. Si fermarono a distanza e dissero ad alta voce:
+
+@73a42b6d
+Gesù, maestro, abbi pietà di noi!
+
+@afa4b30a
+Andate a presentarvi ai sacerdoti.
+
+@feb547fa
+\C[6]E mentre essi andavano, furono purificati.
+
+@a2212309
+\C[6]Uno di loro, vedendosi guarito, tornò indietro lodando Dio a gran voce. Si prostrò ai piedi di Gesù per ringraziarlo. Era un Samaritano.
+
+@d3d5cef1
+Non ne sono stati purificati dieci? E gli altri nove dove sono? Non si è trovato nessuno che tornasse indietro a rendere gloria a Dio, all'infuori di questo straniero?
+
+@8ded48b7
+Àlzati e va'; la tua fede ti ha salvato!
+
+@c5117bea
+\C[18]Vai a Cafarnao. Lì, vai in riva al mare e parla con un gruppo di bambini che vogliono sentire un'altra parabola.
+
+@b0d567ca
+\C[6]Gesù andò di nuovo a Cana di Galilea, dove aveva cambiato l'acqua in vino.
+
+@a0ccead3
+\C[6]Una volta Gesù stava presso il lago di Genèsaret e la folla gli faceva ressa attorno per ascoltare la parola di Dio.
+
+@95c95b95
+\C[6]Vide due barche accostate alla sponda. I pescatori erano scesi e lavavano le reti. || \C[6]Salì in una barca, che era di Simone, e lo pregò di scostarsi un poco da terra.
+
+@ffc03e61
+Pentiti dei tuoi peccati e sarai salvato.
+
+@f5b59dac
+\C[6]Ben fatto, \C[11]\N[23]\C[6]! Sai proprio diffondere la Buona Notizia.
+
+@7e0ebc01
+\C[18]Missione: predica alla gente di Genèsaret e converti più persone che puoi.
+
+@c96a6dd6
+Stiamo pregando. Non disturbare.
+
+@e059cb8d
+Se vuoi pescare, ti serve la licenza per la barca. Vuoi fare l'esame? \C[18]Vai alla tua destra.
+
+@7d78d8d6
+Se vuoi pescare, ti serve la licenza per la barca. Vuoi fare l'esame? Ogni tentativo costa 30 denari.
+
+@d7562b50
+Abbiamo già detto al Maestro che abbiamo pescato tutta la notte...
+
+@17da5aca
+Non si fida di noi...?
+
+@6eae3a5b
+...
+
+@7621aebe
+\C[6]Fecero così e presero una quantità enorme di pesci, tanto che le loro reti quasi si rompevano. Allora fecero cenno ai compagni dell'altra barca di venire ad aiutarli.
+
+@c0163ca1
+\C[6]Essi vennero e riempirono tutte e due le barche fino a farle quasi affondare. Al vedere questo, Simon Pietro si gettò alle ginocchia di Gesù, dicendo:
+
+@6b244bdd
+Signore, allontanati da me, perché sono un peccatore.
+
+@864f3461
+\C[6]Lo stupore infatti aveva preso lui e tutti quelli che erano con lui per la pesca che avevano fatto; così pure Giacomo e Giovanni, figli di Zebedeo, che erano soci di Simone. || \C[6]Gesù disse a Simone:
+
+@7f4bd735
+Non temere; d'ora in poi sarai pescatore di uomini.
+
+@8a42fd43
+\C[6]E, tirate le barche a terra, lasciarono tutto e lo seguirono.
+
+@5417dd94
+Maestro, tuo cugino Giovanni Battista è in prigione.
+
+@143a2aa0
+\C[6]Quando Gesù seppe che Giovanni era stato arrestato, si ritirò nella Galilea. || \C[6]Lasciò Nazaret e andò ad abitare a Cafarnao, sulla riva del mare, nel territorio di Zàbulon e di Nèftali,
+
+@05d205b2
+\C[6]perché si compisse ciò che era stato detto per mezzo del profeta Isaia: «Terra di Zàbulon e terra di Nèftali, sulla via del mare, oltre il Giordano, Galilea delle genti! || \C[6]Il popolo che abitava nelle tenebre vide una grande luce; per quelli che abitavano in regione e ombra di morte una luce è sorta».
+
+@95392323
+\C[6]Da allora Gesù cominciò a predicare e a dire: «Convertitevi, perché il regno dei cieli è vicino».
+
+@b7b3c806
+\C[18]Gesù andò alla sinagoga di Cafarnao.
+
+@2219dfe1
+\C[6]Gesù e i suoi compagni andarono a Cafarnao e subito, entrato di sabato nella sinagoga, Gesù si mise a insegnare. \C[18](Dalla bimah.)
+
+@aee07f00
+Oggi voglio spiegarvi il significato delle Scritture.
+
+@ede1a9f6
+\C[6]Ed erano stupiti del suo insegnamento: egli infatti insegnava loro come uno che ha autorità, e non come gli scribi.
+
+@8ffb15ee
+\C[6]D'un tratto, nella sinagoga, un uomo posseduto da uno spirito impuro cominciò a gridare:
+
+@d11e6e3b
+Che vuoi da noi, Gesù Nazareno? Sei venuto a rovinarci? Io so chi tu sei: il Santo di Dio!
+
+@84dd4e06
+Taci! Esci da lui!
+
+@7509a217
+Prendimi, se ci riesci!
+
+@32f563b3
+Che sia lui il Figlio di Davide?
+
+@89a0cd76
+Costui scaccia i demòni soltanto per mezzo di Beelzebùl, capo dei demòni.
+
+@dc8e8417
+Ogni regno diviso in se stesso va in rovina, e nessuna città o famiglia divisa in se stessa potrà reggersi. || Se Satana scaccia Satana, è diviso in se stesso. Come potrà dunque reggersi il suo regno? || E se io scaccio i demòni per mezzo di Beelzebùl, i vostri figli per mezzo di chi li scacciano? Perciò saranno loro i vostri giudici. || Ma se io scaccio i demòni per mezzo dello Spirito di Dio, allora è giunto fra voi il regno di Dio.
+
+@bf2608af
+Infatti nessuno può entrare nella casa di un uomo forte e rapire i suoi beni, se prima non lo lega. Soltanto allora potrà saccheggiargli la casa.
+
+@ed0bbe97
+Chi non è con me è contro di me, e chi non raccoglie con me disperde.
+
+@50e01c9d
+Perciò io vi dico: qualunque peccato e bestemmia verrà perdonata agli uomini, ma la bestemmia contro lo Spirito non sarà perdonata. || A chi parlerà contro il Figlio dell'uomo sarà perdonato; ma a chi parlerà contro lo Spirito Santo non sarà perdonato, né in questo mondo né in quello futuro.
+
+@6a753f43
+Così sicuro di te... Vieni con noi, ti mostreremo una cosa.
+
+@7f3fa45f
+\C[6]Gesù si mise di nuovo a insegnare lungo il mare.
+
+@ace46825
+\C[6]Si riunì attorno a lui una folla enorme, tanto che egli salì su una barca e si mise a sedere stando in mare, mentre tutta la folla era a terra lungo la riva. || \C[6]Insegnava loro molte cose con parabole.
+
+@bf0f5ed9
+È lecito in giorno di sabato fare del bene o fare del male, salvare una vita o ucciderla?
+
+@2a692a90
+\C[6]Ma essi tacevano. Gesù, guardandoli tutt'intorno con indignazione, rattristato per la durezza dei loro cuori, || \C[6]disse all'uomo:
+
+@51196045
+Tendi la mano!
+
+@89c08d7a
+\C[6]Egli la tese e la sua mano fu guarita.
+
+@632c093a
+Grazie, Gesù!
+
+@f9b3a6b1
+\C[6]E i farisei uscirono subito con gli erodiani e tennero consiglio contro di lui per farlo morire.
+
+@b7fd8ae7
+\C[6]Gesù però, avendolo saputo, si allontanò di là. Molti lo seguirono ed egli li guarì tutti, e impose loro di non divulgarlo.
+
+@1c25e1f4
+\C[6]In quel tempo gli fu portato un indemoniato, cieco e muto, ed egli lo guarì, sicché il muto parlava e vedeva.
+
+@dba5b4b7
+\C[6]Vi era lì un uomo che aveva una mano paralizzata. || \C[6]Stavano a vedere se lo guariva in giorno di sabato, per accusarlo.
+
+@022a5acd
+Alzati, vieni qui in mezzo!
+
+@8d27acfa
+Tu, riacquista la vista e la parola.
+
+@12fb7d38
+Stai bene?
+
+@a44122e9
+\C[6]Vai a parlare dal leggio.
+
+@b929fc05
+Io sono il pane vivo, disceso dal cielo. Se uno mangia di questo pane vivrà in eterno. || E il pane che io darò è la mia carne per la vita del mondo.
+
+@ca283858
+Tutto ciò che il Padre mi dà verrà a me; colui che viene a me, io non lo caccerò fuori, || perché sono disceso dal cielo non per fare la mia volontà, ma la volontà di colui che mi ha mandato.
+
+@d21036e3
+E questa è la volontà di colui che mi ha mandato: che io non perda nulla di quanto egli mi ha dato, ma che lo risusciti nell'ultimo giorno.
+
+@bf4b020f
+Questa infatti è la volontà del Padre mio: che chiunque vede il Figlio e crede in lui abbia la vita eterna; e io lo risusciterò nell'ultimo giorno.
+
+@7c8f576c
+\C[6]Allora i Giudei si misero a mormorare contro di lui.
+
+@2180e6f0
+Ti rendo lode, Padre, Signore del cielo e della terra, perché hai nascosto queste cose ai sapienti e ai dotti e le hai rivelate ai piccoli.
+
+@58a5c5b6
+Sì, o Padre, perché così hai deciso nella tua benevolenza. Tutto è stato dato a me dal Padre mio; || nessuno conosce il Figlio se non il Padre, e nessuno conosce il Padre se non il Figlio e colui al quale il Figlio vorrà rivelarlo.
+
+@a169d90c
+Venite a me, voi tutti che siete stanchi e oppressi, e io vi darò ristoro. || Prendete il mio giogo sopra di voi e imparate da me, che sono mite e umile di cuore, e troverete ristoro per le vostre anime. || Il mio giogo infatti è dolce e il mio peso leggero.
+
+@16e3960e
+\C[6]I settantadue tornarono pieni di gioia.
+
+@8be70a26
+Signore, anche i demòni si sottomettono a noi nel tuo nome.
+
+@498f240e
+Vedevo Satana cadere dal cielo come una folgore. || Ecco, io vi ho dato il potere di camminare sopra serpenti e scorpioni e sopra tutta la potenza del nemico: nulla potrà danneggiarvi. || Non rallegratevi però perché i demòni si sottomettono a voi; rallegratevi piuttosto perché i vostri nomi sono scritti nei cieli.
+
+@ed1342a1
+Sì, o Padre, perché così hai deciso nella tua benevolenza.
+
+@452c8294
+Maestro, che cosa devo fare per ereditare la vita eterna?
+
+@e5551eed
+Che cosa sta scritto nella Legge? Come leggi?
+
+@8556fb12
+‘Amerai il Signore tuo Dio con tutto il tuo cuore, con tutta la tua anima, con tutta la tua forza e con tutta la tua mente, e il tuo prossimo come te stesso’.
+
+@22a44356
+Hai risposto bene; fa' questo e vivrai.
+
+@d12bb434
+E chi è il mio prossimo?
+
+@6d8d6427
+\C[6]Gesù rispose:
+
+@c6fbec74
+Che è mai questo? Un insegnamento nuovo, dato con autorità! Comanda perfino agli spiriti impuri e gli obbediscono!
+
+@90d16f13
+\C[6]La sua fama si diffuse subito dovunque, in tutta la regione della Galilea.
+
+@10e532bf
+\C[6]Usciti dalla sinagoga, Gesù e i suoi compagni andarono subito nella casa di Simone e Andrea, in compagnia di Giacomo e Giovanni. \C[18](A Cafarnao.)
+
+@ccb9c21b
+\C[6]Ora \C[18]vai a Betania, il paese dove vivono Maria, Marta e Lazzaro, gli amici di Gesù. Trovali e parla con Marta. \C[6]Va bene?
+
+@35f2bda2
+\C[6]Venne da Gesù un lebbroso, che lo supplicava in ginocchio:
+
+@36864c68
+Se vuoi, puoi purificarmi!
+
+@fa6b4d79
+\C[6]Ne ebbe compassione, tese la mano, lo toccò.
+
+@678f7e1e
+Lo voglio, sii purificato!
+
+@93bae66a
+Mi hai guarito!
+
+@8bd7c971
+\C[6]E subito la lebbra scomparve da lui ed egli fu purificato. E, ammonendolo severamente, lo cacciò via subito:
+
+@8c59df7a
+Guarda di non dire niente a nessuno; va', invece, a mostrarti al sacerdote e offri per la tua purificazione quello che Mosè ha prescritto, come testimonianza per loro.
+
+@3afbc265
+\C[6]Ma quello si allontanò e si mise a proclamare e a divulgare il fatto. || \C[6]Perciò Gesù non poteva più entrare pubblicamente in una città, ma rimaneva fuori, in luoghi deserti; e venivano a lui da ogni parte.
+
+@991ff75e
+\C[18]Torna a Cafarnao, a casa della suocera di Simone.
+
+@e47a3f90
+\C[6]Attenzione alla lebbra! Si diffonde nell'aria. Puoi comprare una mascherina. È il COVID di 2000 anni fa. Va bene?
+
+@ad4aeb28
+\C[6]Non toccare i lebbrosi. Non puoi proteggerti da loro, nemmeno con la mascherina!
+
+@48b1a109
+\C[6]Più tardi, mentre Gesù sedeva a tavola nella casa di Matteo, sopraggiunsero molti pubblicani e peccatori e si misero a tavola con lui e con i suoi discepoli.
+
+@7963038d
+Come mai il vostro maestro mangia insieme ai pubblicani e ai peccatori?
+
+@ab6453dc
+Non sono i sani che hanno bisogno del medico, ma i malati. || Andate a imparare che cosa vuol dire: ‘Misericordia io voglio e non sacrifici’.
+
+@c32ce626
+\C[6]Gesù entrò di nuovo nella sinagoga.
+
+@e60efd86
+Ascoltate! Vi racconterò alcune parabole.
+
+@3a08004f
+Ho sonno.
+
+@4b651451
+Zzz...
+
+@453347a3
+\C[6]Ci fu una grande tempesta di vento e le onde si rovesciavano nella barca, tanto che ormai era piena.
+
+@94e52eb1
+\C[6]Gesù se ne stava a poppa, sul cuscino, e dormiva.
+
+@fbed07d4
+Maestro, non t'importa che siamo perduti?
+
+@5edf871a
+Taci, calmati!
+
+@b0f12523
+Perché avete paura? Non avete ancora fede?
+
+@e8b7dda0
+Chi è dunque costui, che anche il vento e il mare gli obbediscono?
+
+@e0c21c15
+\C[6]Giunsero all'altra riva del mare, nel paese dei Geraseni.
+
+@73584589
+\C[6]Espose loro un'altra parabola:

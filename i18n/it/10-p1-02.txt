@@ -1,0 +1,359 @@
+@choice:Yes
+Sì
+
+@choice:No
+No
+
+@choice:\C[18]Go to the desert of Jericho
+\C[18]Vai nel deserto di Gerico
+
+@choice:Turn them into bread
+Trasformale in pane
+
+@choice:Don't turn them into bread
+Non trasformarle in pane
+
+@choice:Jump
+Salta
+
+@choice:Don't jump
+Non saltare
+
+@choice:Kneel
+Inginocchiati
+
+@choice:Stay standing
+Resta in piedi
+
+@choice:\C[18]Ok!
+\C[18]Va bene!
+
+@choice:\C[18]Go to Cana.
+\C[18]Vai a Cana.
+
+@choice:\C[18]Go to rest at the inn in Nain.
+\C[18]Vai a riposare alla locanda di Nain.
+
+@choice:\C[18]Talk with her.
+\C[18]Parla con lei.
+
+@choice:\C[6]Heal as many sick people as you can, here in Nain.
+\C[6]Guarisci più malati che puoi, qui a Nain.
+
+@choice:\C[18]Go to the synagogue in Nazareth.
+\C[18]Vai alla sinagoga di Nazaret.
+
+@choice:\C[18]Talk to Levi on the lakeshore
+\C[18]Parla con Levi sulla riva del lago
+
+@choice:It means that God does not sow evil. It is the evil one who does it.
+Significa che Dio non semina il male. È il maligno a farlo.
+
+@choice:It means that Jesus comes to earth to sow seed, and the devil picks it up.
+Significa che Gesù viene sulla terra a seminare, e il diavolo raccoglie il seme.
+
+@choice:It means that the righteous and sinners live together, but we will all go to Heaven.
+Significa che giusti e peccatori vivono insieme, ma andremo tutti in Paradiso.
+
+@choice:\C[18]Board the boat in Capernaum
+\C[18]Sali sulla barca a Cafarnao
+
+@choice:\C[18]Catch the red fish!
+\C[18]Pesca il pesce rosso!
+
+@choice:\C[18]Pay the tax.
+\C[18]Paga la tassa.
+
+@choice:Why did you make the game?
+Perché hai creato il gioco?
+
+@choice:How can I help?
+Come posso aiutare?
+
+@choice:Who helped you?
+Chi ti ha aiutato?
+
+@choice:No, thank you.
+No, grazie.
+
+@choice:Pray for me and the project:
+Prega per me e per il progetto:
+
+@choice:Follow me on social media:
+Seguimi sui social:
+
+@choice:Sign up with your email:
+Iscriviti con la tua email:
+
+@choice:Send me suggestions, questions, requests...
+Mandami suggerimenti, domande, richieste...
+
+@choice:Donate to help improve the games:
+Fai una donazione per migliorare i giochi:
+
+@choice:Twitter
+Twitter
+
+@choice:Instagram
+Instagram
+
+@choice:Patreon
+Patreon
+
+@choice:Tumblr
+Tumblr
+
+@choice:--Maybe another time--
+--Magari un'altra volta--
+
+@choice:PayPal
+PayPal
+
+@choice:\C[18]Board the boat in Magadan (Magdala) and head to Capernaum
+\C[18]Sali sulla barca a Magadan (Magdala) e vai verso Cafarnao
+
+@choice:\C[18]Let's go!
+\C[18]Andiamo!
+
+@choice:\C[18]Go to Bethesda (north of Jerusalem)
+\C[18]Vai a Betzatà (a nord di Gerusalemme)
+
+@choice:\C[18]Go to Jerusalem, in the lower city.
+\C[18]Vai a Gerusalemme, nella città bassa.
+
+@choice:\C[18]Go to Jerusalem, to the upper city.
+\C[18]Vai a Gerusalemme, nella città alta.
+
+@choice:\C[18]Go to Bethphage (near Bethany)
+\C[18]Vai a Betfage (vicino a Betania)
+
+@choice:\C[18]Repair the Capernaum bridge
+\C[18]Ripara il ponte di Cafarnao
+
+@choice:Accept the money
+Accetta i soldi
+
+@choice:Don't accept the money
+Non accettare i soldi
+
+@choice:Go to church whenever I can
+Vado in chiesa ogni volta che posso
+
+@choice:Go from time to time
+Ci vado ogni tanto
+
+@choice:Only on special occasions
+Solo nelle occasioni speciali
+
+@choice:Never go
+Non ci vado mai
+
+@choice:Give him the proof
+Dagli la prova
+
+@choice:Keep the proof
+Tieni la prova
+
+@choice:\C[6]Go to the church
+\C[6]Vai in chiesa
+
+@choice:I'm going to ask
+Lo chiedo
+
+@choice:I'd better not say anything
+Meglio non dire niente
+
+@choice:Follow the footprints
+Segui le impronte
+
+@choice:Forgive
+Perdona
+
+@choice:Condemn
+Condanna
+
+@choice:\C[18]Go south.
+\C[18]Vai a sud.
+
+@choice:Girl
+Ragazza
+
+@choice:Boy
+Ragazzo
+
+@choice:OK
+OK
+
+@choice:Yes. I love you, Mom.
+Sì. Ti voglio bene, mamma.
+
+@choice:Where?
+Dove?
+
+@choice:OK. I love you, Dad.
+Va bene. Ti voglio bene, papà.
+
+@choice:I'm not sleepy...
+Non ho sonno...
+
+@choice:Watch TV
+Guardo la TV
+
+@choice:Talk to my family
+Parlo con la mia famiglia
+
+@choice:\C[18]Go and talk to Mom
+\C[18]Vai a parlare con la mamma
+
+@choice:\C[18]Go to Thaddeus' house, here in Bethsaida
+\C[18]Vai a casa di Taddeo, qui a Betsaida
+
+@choice:\C[18]Go to Tyre.
+\C[18]Vai a Tiro.
+
+@choice:\C[18]Go to Caesarea Philippi.
+\C[18]Vai a Cesarea di Filippo.
+
+@choice:\C[18]Talk to Bartimaeus
+\C[18]Parla con Bartimeo
+
+@choice:I will!
+Lo farò!
+
+@choice:\C[18]Perfect!
+\C[18]Perfetto!
+
+@choice:\C[18]Flee to the cliff (west) and heal the sick
+\C[18]Fuggi verso la scogliera (ovest) e guarisci i malati
+
+@choice:\C[18]Go to the mountain between Nazareth and Cana
+\C[18]Vai sul monte tra Nazaret e Cana
+
+@choice:\C[18]Capture the donkey
+\C[18]Cattura l'asino
+
+@choice:\C[18]Go to Hebron.
+\C[18]Vai a Ebron.
+
+@choice:\C[18]Go to the Temple in Jerusalem
+\C[18]Vai al Tempio di Gerusalemme
+
+@choice:\C[18]Go to where Joseph used to live
+\C[18]Vai dove abitava Giuseppe
+
+@choice:\C[18]Yes
+\C[18]Sì
+
+@choice:\C[18]Go to the neighbor's house.
+\C[18]Vai a casa del vicino.
+
+@choice:\C[18]Go to see Joseph.
+\C[18]Vai da Giuseppe.
+
+@choice:\C[18]Go to Mary's house.
+\C[18]Vai a casa di Maria.
+
+@choice:\C[18]Make the offering in the Temple.
+\C[18]Fai l'offerta al Tempio.
+
+@choice:\C[18]Go to sleep at the Capernaum inn.
+\C[18]Vai a dormire alla locanda di Cafarnao.
+
+@choice:\C[18]Talk to Mary.
+\C[18]Parla con Maria.
+
+@choice:\C[18]Go and see Jesus in the stable in Bethlehem
+\C[18]Vai a vedere Gesù nella stalla di Betlemme
+
+@choice:\C[18]Meet Jesus near Nazareth
+\C[18]Incontra Gesù vicino a Nazaret
+
+@choice:\C[18]Take him to Pilate
+\C[18]Portalo da Pilato
+
+@choice:\C[18]Run away!
+\C[18]Scappa!
+
+@choice:\C[18]Buy 2 doves or pigeons (in the Temple market)
+\C[18]Compra 2 tortore o colombi (al mercato del Tempio)
+
+@choice:\C[18]Preach to the teachers of the Law
+\C[18]Predica ai dottori della Legge
+
+@choice:\C[18]Go to the road between Jerusalem and Samaria. You will find a Pharisee spying on you.
+\C[18]Vai sulla strada tra Gerusalemme e la Samaria. Troverai un fariseo che ti spia.
+
+@choice:\C[18]Go to the Mount of Olives (Gethsemane)
+\C[18]Vai al Monte degli Ulivi (Getsemani)
+
+@choice:\C[18]Talk to a blonde woman in the Temple market
+\C[18]Parla con una donna bionda al mercato del Tempio
+
+@choice:\C[18]Go to the pool in the lower city of Jerusalem.
+\C[18]Vai alla piscina nella città bassa di Gerusalemme.
+
+@choice:\C[18]Run! Save yourself!
+\C[18]Corri! Mettiti in salvo!
+
+@choice:\C[18]Repair the bridge south of the Jordan
+\C[18]Ripara il ponte a sud del Giordano
+
+@choice:\C[18]Go to Bethany (to the house of Martha and Mary)
+\C[18]Vai a Betania (a casa di Marta e Maria)
+
+@choice:\C[18]Go north
+\C[18]Vai a nord
+
+@choice:\C[18]Go to Bethany.
+\C[18]Vai a Betania.
+
+@choice:\C[18]OK.
+\C[18]Va bene.
+
+@choice:Thank you!
+Grazie!
+
+@choice:\C[18]Take the boat to Tiberias
+\C[18]Prendi la barca per Tiberiade
+
+@choice:\C[18]Take the boat to Bethsaida
+\C[18]Prendi la barca per Betsaida
+
+@choice:\C[18]Go to the synagogue
+\C[18]Vai alla sinagoga
+
+@choice:\C[18]Talk to people to get them out!
+\C[18]Parla con la gente per farla uscire!
+
+@choice:\C[18]Go up the narrow path
+\C[18]Sali per il sentiero stretto
+
+@choice:\C[18]Return to Jesus
+\C[18]Torna da Gesù
+
+@choice:\C[18]Head to the Temple
+\C[18]Dirigiti al Tempio
+
+@choice:\C[18]Talk to the people near the hippodrome
+\C[18]Parla con la gente vicino all'ippodromo
+
+@choice:\C[18]Go to Egypt!
+\C[18]Vai in Egitto!
+
+@choice:\C[18]Go to Nazareth
+\C[18]Vai a Nazaret
+
+@choice:\C[18]Go and baptize
+\C[18]Vai a battezzare
+
+@choice:\C[18]Go through Sychar (Samaria), but be careful.
+\C[18]Passa per Sicar (Samaria), ma fai attenzione.
+
+@choice:\C[18]Go to the well.
+\C[18]Vai al pozzo.
+
+@choice:\C[6]OK!
+\C[6]Va bene!
+
+@choice:\C[18]Go to Cana, south.
+\C[18]Vai a Cana, a sud.

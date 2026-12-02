@@ -1,0 +1,341 @@
+@choice:Jesus heals them all, but only one comes back to thank him.
+Gesù li guarisce tutti, ma solo uno torna a ringraziarlo.
+
+@choice:Jesus doesn't heal them because their hearts are hard.
+Gesù non li guarisce perché hanno il cuore duro.
+
+@choice:Jesus looks at them sadly and takes pity on some of them.
+Gesù li guarda con tristezza e ha pietà di alcuni.
+
+@choice:Jesus heals them, and they throw a party for him.
+Gesù li guarisce e loro fanno una festa per lui.
+
+@choice:Because he was a tax collector, and Jesus knew it.
+Perché era un pubblicano, e Gesù lo sapeva.
+
+@choice:Because the Pharisee had been harsh with him.
+Perché il fariseo era stato duro con lui.
+
+@choice:Because he beat his breast and said: “God, have mercy on me, a sinner!”
+Perché si batteva il petto e diceva: «O Dio, abbi pietà di me peccatore!»
+
+@choice:Because God would rather forgive a tax collector than a Pharisee.
+Perché Dio preferisce perdonare un pubblicano che un fariseo.
+
+@choice:Give your body and soul to God. That way, no one can blame you for anything.
+Dona corpo e anima a Dio. Così nessuno potrà rimproverarti nulla.
+
+@choice:Give money to your neighbors and bury your dead, and you will have treasure in heaven.
+Dai soldi ai tuoi vicini e seppellisci i tuoi morti, e avrai un tesoro in cielo.
+
+@choice:Sell everything you own and give to the poor... Then come, follow me.
+Vendi tutto quello che hai e dallo ai poveri... Poi vieni e seguimi.
+
+@choice:Zacchaeus, hurry down, for I must stay at your house today.
+Zaccheo, scendi subito, perché oggi devo fermarmi a casa tua.
+
+@choice:Today salvation has come to this house... The Son of Man came to seek and to save the lost.
+Oggi la salvezza è entrata in questa casa... Il Figlio dell'uomo cerca e salva i perduti.
+
+@choice:He told him and the crowd the parable of the gold coins.
+Raccontò a lui e alla folla la parabola delle monete d'oro.
+
+@choice:\C[6]Go home
+\C[6]Vai a casa
+
+@choice:Sit here while I go over there and pray.
+Sedetevi qui, mentre io vado là a pregare.
+
+@choice:My soul is consumed with sorrow to the point of death.
+La mia anima è triste fino alla morte.
+
+@choice:My Father, if it is possible, let this cup pass from me.
+Padre mio, se è possibile, passi da me questo calice.
+
+@choice:I came to testify to the truth. Everyone who belongs to the truth listens to my voice.
+Sono venuto per dare testimonianza alla verità. Chi è dalla verità ascolta la mia voce.
+
+@choice:My kingdom is in this world, and I will send an army of angels to defend me.
+Il mio regno è di questo mondo, e manderò un esercito di angeli a difendermi.
+
+@choice:You Romans have no authority to crucify me.
+Voi romani non avete il potere di crocifiggermi.
+
+@choice:None of these is correct.
+Nessuna è giusta.
+
+@choice:My God, my God, why have you forsaken me?
+Dio mio, Dio mio, perché mi hai abbandonato?
+
+@choice:I am thirsty.
+Ho sete.
+
+@choice:Father, forgive them, for they do not know what they are doing.
+Padre, perdonali, perché non sanno quello che fanno.
+
+@choice:What are you discussing so intently as you walk along?
+Di che cosa state discutendo così animatamente lungo la strada?
+
+@choice:Peace be with you.
+Pace a voi.
+
+@choice:O foolish ones, and slow of heart to believe all that the prophets have spoken!
+Stolti e lenti di cuore a credere a tutto ciò che hanno detto i profeti!
+
+@choice:All authority in heaven and on earth has been given to me.
+Mi è stato dato ogni potere in cielo e in terra.
+
+@choice:Therefore go and make disciples of all nations.
+Andate dunque e fate discepoli tutti i popoli.
+
+@choice:And surely I am with you always, even to the end of the age.
+Ed ecco, io sono con voi tutti i giorni, fino alla fine del mondo.
+
+@choice:\C[18]Take a screenshot
+\C[18]Fai uno screenshot
+
+@choice:\C[18]Go to the Temple and talk to the man who was healed
+\C[18]Vai al Tempio e parla con l'uomo guarito
+
+@choice:Session 2: (1st year) Baptism, temptations, first miracle, disciples
+Sessione 2: (1º anno) Battesimo, tentazioni, primo miracolo, discepoli
+
+@choice:Session 3: Stay in Capernaum, miracles, parables, exorcisms
+Sessione 3: Soggiorno a Cafarnao, miracoli, parabole, esorcismi
+
+@choice:Session 4: (2nd year) Jerusalem, the Twelve, Beatitudes, miracles, John the Baptist dies
+Sessione 4: (2º anno) Gerusalemme, i Dodici, Beatitudini, miracoli, morte del Battista
+
+@choice:Session 5: (3rd year) Healings, Transfiguration, Feast of Tabernacles, parables, prayer
+Sessione 5: (3º anno) Guarigioni, Trasfigurazione, festa delle Capanne, parabole, preghiera
+
+@choice:Session 6: Bethany, Feast of Dedication, healings, parables, Lazarus, Zacchaeus, Bartimaeus
+Sessione 6: Betania, Dedicazione, guarigioni, parabole, Lazzaro, Zaccheo, Bartimeo
+
+@choice:Session 7: Holy Thursday, Passion, Resurrection, Ascension
+Sessione 7: Giovedì santo, Passione, Risurrezione, Ascensione
+
+@choice:\C[18]Light all the lamps. You have 25 seconds.
+\C[18]Accendi tutte le lampade. Hai 25 secondi.
+
+@choice:\C[18]Put the 10 commandments in order
+\C[18]Metti in ordine i 10 comandamenti
+
+@choice:\C[18]Don't look at any woman in the pool. Run!
+\C[18]Non guardare nessuna donna nella piscina. Corri!
+
+@choice:\C[18]Buy some bread for someone in need.
+\C[18]Compra del pane per chi ne ha bisogno.
+
+@choice:\C[18]Pick up the sword.
+\C[18]Raccogli la spada.
+
+@choice:\C[18]I'll try!
+\C[18]Ci provo!
+
+@choice:\C[18]Head to Capernaum
+\C[18]Dirigiti a Cafarnao
+
+@choice:\C[18]Pick some heads of wheat.
+\C[18]Cogli qualche spiga di grano.
+
+@choice:\C[18]Talk to the people between Gennesaret and Magdala
+\C[18]Parla con la gente tra Genèsaret e Magdala
+
+@choice:\C[18]Head to Gergesea.
+\C[18]Dirigiti a Gergesa.
+
+@choice:\C[18]The mountain is north of Gergesea.
+\C[18]Il monte è a nord di Gergesa.
+
+@choice:\C[18]Go to the house east of Gergesea.
+\C[18]Vai alla casa a est di Gergesa.
+
+@choice:\C[18]Go to eat.
+\C[18]Vai a mangiare.
+
+@choice:\C[18]Go to Mount Ginosar
+\C[18]Vai al monte Ginosar
+
+@choice:\C[18]Find him.
+\C[18]Trovalo.
+
+@choice:\C[18]Go back up Mount Ginosar.
+\C[18]Risali sul monte Ginosar.
+
+@choice:\C[18]Go to the house of the synagogue official.
+\C[18]Vai a casa del capo della sinagoga.
+
+@choice:\C[18]Head to Capernaum.
+\C[18]Dirigiti a Cafarnao.
+
+@choice:\C[18]Go to Nain.
+\C[18]Vai a Nain.
+
+@choice:Go to school
+Vado a scuola
+
+@choice:Back to bed
+Torno a letto
+
+@choice:Back to sleep
+Torno a dormire
+
+@choice:\C[6]Where's my classroom?
+\C[6]Dov'è la mia classe?
+
+@choice:\C[6]Can I go home?
+\C[6]Posso andare a casa?
+
+@choice:\C[6]Are you happy?
+\C[6]Sei felice?
+
+@choice:\C[6]Where's the playground?
+\C[6]Dov'è il cortile?
+
+@choice:\C[6]Where's the cafeteria?
+\C[6]Dov'è la mensa?
+
+@choice:\C[18]I think I'll sit next to Anne!
+\C[18]Mi siedo vicino ad Anne!
+
+@choice:\C[18]Go talk to Alex.
+\C[18]Vai a parlare con Alex.
+
+@choice:Go to class.
+Vado in classe.
+
+@choice:\C[18]Go to sleep.
+\C[18]Vai a dormire.
+
+@choice:\C[18]Go through Sidon, and follow the road.
+\C[18]Passa per Sidone e segui la strada.
+
+@choice:\C[18]Go to Magadan and talk to the Pharisees.
+\C[18]Vai a Magadan e parla con i farisei.
+
+@choice:\C[18]Go to Bethsaida and look for a blind man.
+\C[18]Vai a Betsaida e cerca un cieco.
+
+@choice:\C[18]It's late. Sleep in the guest bed.
+\C[18]È tardi. Dormi nel letto degli ospiti.
+
+@choice:\C[18]Go to Mount Tabor.
+\C[18]Vai sul monte Tabor.
+
+@choice:\C[18]Enter the cave.
+\C[18]Entra nella grotta.
+
+@choice:Can I visit my sick grandmother?
+Posso andare a trovare la nonna malata?
+
+@choice:Is Jesus alive?
+Gesù è vivo?
+
+@choice:Can I steal something?
+Posso rubare qualcosa?
+
+@choice:\C[18]Go to the casino
+\C[18]Vai al casinò
+
+@choice:\C[18]OK
+\C[18]OK
+
+@choice:Can you give me some money?
+Mi dai un po' di soldi?
+
+@choice:Where are we?
+Dove siamo?
+
+@choice:\C[18]Go to see her
+\C[18]Vai a trovarla
+
+@choice:\C[18]Visit as many patients as you can
+\C[18]Visita più pazienti che puoi
+
+@choice:\C[18]Go to my room and sleep
+\C[18]Vado in camera a dormire
+
+@choice:\C[18]Go out partying
+\C[18]Esco a far festa
+
+@choice:\C[6]Follow Anne.
+\C[6]Segui Anne.
+
+@choice:\C[18]I'm going to talk to the police!
+\C[18]Vado a parlare con la polizia!
+
+@choice:Me too
+Anch'io
+
+@choice:I don't like it
+Non mi piace
+
+@choice:Read something
+Leggo qualcosa
+
+@choice:Play Didactic Jesus Game
+Gioco a Didactic Jesus Game
+
+@choice:\C[18]Find a comfortable place and pray a little.
+\C[18]Trova un posto comodo e prega un po'.
+
+@choice:\C[6]And in the morning \C[18]he returned to the Temple.
+\C[6]E al mattino \C[18]tornò al Tempio.
+
+@choice:\C[18]Talk to Peter.
+\C[18]Parla con Pietro.
+
+@choice:\C[18]Go to Peter's house.
+\C[18]Vai a casa di Pietro.
+
+@choice:\C[18]Go to the Temple.
+\C[18]Vai al Tempio.
+
+@choice:\C[18]Let's go.
+\C[18]Andiamo.
+
+@choice:\C[6]Okay.
+\C[6]D'accordo.
+
+@choice:\C[18]Get out of the house.
+\C[18]Esci di casa.
+
+@choice:\C[18]Head to Jericho.
+\C[18]Dirigiti a Gerico.
+
+@choice:\C[18]Look for the tomb of Lazarus.
+\C[18]Cerca la tomba di Lazzaro.
+
+@choice:\C[18]Go to Ephraim's inn, north of Jerusalem
+\C[18]Vai alla locanda di Efraim, a nord di Gerusalemme
+
+@choice:\C[18]Go to the Antonia Fortress (new city of Jerusalem)
+\C[18]Vai alla Fortezza Antonia (città nuova di Gerusalemme)
+
+@choice:\C[6]Understood.
+\C[6]Capito.
+
+@choice:\C[18]Go to Perea.
+\C[18]Vai in Perea.
+
+@choice:\C[18]Go to Jericho.
+\C[18]Vai a Gerico.
+
+@choice:\C[18]Leave Jericho by the north road.
+\C[18]Esci da Gerico per la strada a nord.
+
+@choice:\C[18]Go to Bethany
+\C[18]Vai a Betania
+
+@choice:\C[18]Go to the Mount of Olives
+\C[18]Vai al Monte degli Ulivi
+
+@choice:\C[18]Go to Herod's palace (Upper City of Jerusalem).
+\C[18]Vai al palazzo di Erode (città alta di Gerusalemme).
+
+@choice:\C[18]Take Jesus and have him whipped.
+\C[18]Prendi Gesù e fallo flagellare.
+
+@choice:Yeeeeeeees
+Sììììììììì

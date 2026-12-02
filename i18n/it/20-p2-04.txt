@@ -1,0 +1,359 @@
+@697d4d68
+\C[6]Più o meno... ma mi sento {vuoto|vuota} dentro.
+
+@7e64bf52
+\C[6]Alla tua destra. È la prima porta che trovi.
+
+@00a1818b
+\C[6]Al secondo piano.
+
+@0fa2324f
+\C[6]Che emozione! Spero che le tue lezioni vadano bene.
+
+@23d39348
+\C[6]Sì, che emozione...
+
+@4f139528
+\C[6]Posso chiederti perché non sei in classe? Alla tua età, Gesù non perdeva tempo...
+
+@9b8dc8f7
+\C[6]Mi scusi... sono in ritardo.
+
+@060a6f70
+Adoro studiare. È fantastico. Non trovi?
+
+@45770aaa
+\C[6]Il cibo non è un granché...
+
+@610d755b
+\C[6]Ho una fame!
+
+@8c14f9bb
+\C[6]Vuoi sederti con me?
+
+@55ff4cce
+\C[6]Vado a cercare un posto dove sedermi.
+
+@a05c37f7
+\C[6]Ciao, Anna! Posso sedermi con te?
+
+@dc3e1718
+\C[6]Certo!
+
+@cbea3446
+\C[6]Quello che fa Alex non è giusto. Mi ricorda la donna sorpresa in adulterio al Tempio. Che cosa farebbe Gesù?
+
+@78984853
+\C[6]Credo di saperlo...
+
+@af24955a
+\C[6]Che cosa vuoi, \N[23]?
+
+@fb3fafee
+\C[6]Hai saltato la fila. Non va bene. Qualcuno deve dirtelo.
+
+@6b2798a5
+\C[6]Mi ha fatto male... e non ci ho guadagnato niente.
+
+@617d9c10
+\C[6]Ma allo stesso tempo mi sento felice. Credo di stare imparando a vivere come Gesù!
+
+@383acdcf
+\C[6]La pausa pranzo è finita.
+
+@8a174cb3
+\C[29]CONGRATULAZIONI! HAI RAGGIUNTO LA FINE DEL CAPITOLO 5 DEL GIOCO.
+
+@ee1d0b9a
+\N[23], ora ti invito a riflettere su ciò che abbiamo visto in questa sessione. Scrivi sul tuo quaderno le seguenti domande:
+
+@ffec1b58
+1. Immagina di vedere la Trasfigurazione. Come ti sentiresti? 2. Gesù lascia 99 pecore per venire a cercare te. Che cosa ne pensi? 3. Che cosa ti è piaciuto di più di questa sessione? 4. Preghi Gesù? || Pensi di dover pregare di più?
+
+@1b496b2d
+\C[6]Ora vado a decorare la casa.
+
+@00612b7a
+Ma quando vi consegneranno, non preoccupatevi di come rispondere o di che cosa dire: in quel momento vi sarà dato ciò che dovrete dire. || Perché non sarete voi a parlare, ma lo Spirito del Padre vostro parlerà per mezzo di voi.
+
+@c2fae4e0
+Guardatevi dagli uomini, perché vi consegneranno ai loro tribunali e vi flagelleranno nelle loro sinagoghe.
+
+@0fc2c8c7
+Per causa mia sarete portati davanti a governatori e re, per dare testimonianza a loro e ai pagani.
+
+@c7222dd2
+Il fratello consegnerà a morte il fratello, e il padre il figlio; i figli si ribelleranno ai genitori e li faranno morire.
+
+@e9ca90ec
+Sarete odiati da tutti a causa del mio nome, ma chi persevererà fino alla fine sarà salvato. || Quando vi perseguiteranno in una città, fuggite in un'altra.
+
+@64f1d846
+In verità vi dico: non finirete di percorrere le città d'Israele prima che venga il Figlio dell'uomo.
+
+@238488ec
+\C[6]Presto, fuggi in un'altra città!
+
+@d7c63fb1
+Non puoi passare.
+
+@b0b60855
+Un discepolo non è più grande del suo maestro, né un servo più grande del suo padrone. Basta al discepolo essere come il suo maestro, e al servo come il suo padrone.
+
+@30267d7a
+Se hanno chiamato Beelzebùl il padrone di casa, quanto più chiameranno così quelli della sua famiglia!
+
+@3322e1bd
+\C[6]Congratulazioni, hai completato la seconda parte dell'insegnamento di Gesù.
+
+@e39e6868
+Abbiamo bisogno di aiuto! Di notte da queste parti compaiono spiriti maligni. Potete aiutarci?
+
+@57e3ccc4
+Certo. Benediremo l'acqua del pozzo e con la preghiera li vinceremo. Voi dovete digiunare.
+
+@63644cbd
+Due passeri non si vendono forse per un soldo? Eppure nessuno di essi cadrà a terra senza il volere del Padre vostro.
+
+@e1a1ada7
+Perfino i capelli del vostro capo sono tutti contati. Non abbiate dunque paura: voi valete più di molti passeri.
+
+@ff835315
+Signore, benedici quest'acqua che useremo per guarire i corpi e scacciare gli spiriti maligni.
+
+@2874641f
+Il diavolo sta arrivando... Prepariamoci a pregare come mai prima d'ora.
+
+@fa8f9a4d
+Figlia, dove vai? Non starai andando dietro a quei seguaci di Gesù, vero? Mi arrabbierò moltissimo...
+
+@d005d654
+Non crediate che io sia venuto a portare la pace sulla terra; non sono venuto a portare la pace, ma una spada.
+
+@ca68c9ca
+Sono venuto infatti a mettere "l'uomo contro suo padre, la figlia contro sua madre, la nuora contro sua suocera; || e i nemici dell'uomo saranno quelli della sua stessa casa".
+
+@9a728bcc
+Siete discepoli di Cristo, vero?
+
+@a8e75745
+Anch'io voglio seguirlo, ma mio padre si arrabbierà con me. Che cosa devo fare?
+
+@7db78388
+Gesù ha detto: "Chi ama suo padre o sua madre più di me non è degno di me; || chi ama suo figlio o sua figlia più di me non è degno di me".
+
+@3b5fb289
+Ha detto anche: "Chi non prende la sua croce e non mi segue non è degno di me. || Chi avrà trovato la sua vita la perderà, e chi avrà perduto la sua vita per causa mia la troverà".
+
+@d742f8f4
+Vi seguirò!
+
+@2af54b1d
+Siete ancora così duri a capire? Non capite che niente di ciò che entra nell'uomo dall'esterno può renderlo impuro...
+
+@590abcd2
+...perché non entra nel suo cuore, ma va nello stomaco e poi viene eliminato?
+
+@0de3448c
+Taddeo, ho bisogno di dormire. Posso usare il tuo letto?
+
+@cd251bc9
+Certo, Maestro!
+
+@1d4731b2
+\C[18]Entra in una casa nascosta nella parte ovest di Tiro.
+
+@1b231826
+\C[6]Entrò in una casa e non voleva che nessuno lo sapesse, ma non poté restare nascosto.
+
+@bc3c99eb
+\C[6]Poi Gesù lasciò la regione di Tiro e, passando per Sidone, andò verso il mare di Galilea, nel territorio della Decàpoli.
+
+@0f57dc52
+\C[6]Una donna, la cui figlioletta aveva uno spirito impuro, sentì subito parlare di Gesù; venne e si gettò ai suoi piedi. || \C[6]Questa donna era greca, di origine siro-fenicia.
+
+@62120387
+\C[6]Continuava a pregare Gesù di scacciare il demonio da sua figlia. Ma Gesù le disse:
+
+@107f1910
+Lascia prima che si sazino i figli. Non è giusto prendere il pane dei figli e gettarlo ai cagnolini.
+
+@7b8a6e9c
+Sì, Signore, ma anche i cagnolini sotto la tavola mangiano le briciole dei figli.
+
+@ab2ca011
+Per questa tua parola, va': il demonio è uscito da tua figlia.
+
+@184eb63a
+Grazie!
+
+@c996ed6a
+Perché mi hai scacciato dal corpo della ragazza? Ora combatti contro di me!
+
+@a86807e7
+\C[6]Attenzione ai lupi! Ce ne sono tantissimi. Faresti meglio a comprare una corazza, o ti sbraneranno...
+
+@09fc9a66
+\C[6]Poi, alzando gli occhi al cielo, emise un profondo sospiro e gli disse:
+
+@f6e6dc63
+Effatà! (che significa: "Apriti!")
+
+@36ad027b
+\C[6]Subito gli si aprirono le orecchie, gli si sciolse la lingua e cominciò a parlare correttamente. || \C[6]Gesù ordinò loro di non dirlo a nessuno. Ma più lo ordinava, più essi lo proclamavano. || \C[6]E, pieni di stupore, la gente diceva: "Ha fatto bene ogni cosa!"
+
+@46f18fa2
+\C[6]Gesù salì sul monte e si sedette.
+
+@5cb221a3
+\C[6]Allora Gesù lo prese in disparte, lontano dalla folla, e gli mise le dita negli orecchi. Poi sputò e gli toccò la lingua.
+
+@1ef1e29c
+\C[6]Grandi folle venivano da lui, portando zoppi, ciechi, storpi, muti e molti altri; li deponevano ai suoi piedi, ed egli li guariva.
+
+@9e0afdf8
+\C[6]La folla era piena di stupore nel vedere i muti che parlavano, gli storpi guariti, gli zoppi che camminavano e i ciechi che vedevano. E lodavano il Dio d'Israele.
+
+@d99b60dd
+Sento compassione per questa folla: sono già tre giorni che stanno con me e non hanno niente da mangiare. || Non voglio rimandarli digiuni, perché non svengano lungo la strada.
+
+@b0822eea
+Dove potremmo trovare, in questo luogo deserto, abbastanza pane per sfamare una folla così grande?
+
+@18f918da
+Quanti pani avete?
+
+@a95f6a08
+Sette, e pochi pesciolini.
+
+@d3552d41
+\C[6]Allora Gesù ordinò alla folla di sedersi per terra. Poi prese i sette pani e i pesci.
+
+@1aadcc27
+\C[6]Rese grazie e li spezzò. Poi li diede ai discepoli, e i discepoli alla gente.
+
+@cefff7de
+\C[6]Tutti mangiarono e furono saziati, e i discepoli raccolsero sette ceste piene dei pezzi avanzati. || \C[6]Quelli che avevano mangiato erano quattromila uomini, senza contare le donne e i bambini.
+
+@1e7cd91f
+\C[6]Dopo aver congedato la folla, Gesù salì sulla barca e andò nella regione di \C[18]Magadàn. Lì troverai farisei e scribi.
+
+@ff64f5fe
+\C[6]Allora alcuni scribi e farisei gli dissero:
+
+@bff9fc90
+Maestro, vogliamo vedere un segno da te.
+
+@2877ed39
+Una generazione malvagia e adultera pretende un segno, ma non le sarà dato altro segno se non quello del profeta Giona.
+
+@203a17cd
+Come infatti Giona rimase tre giorni e tre notti nel ventre del grande pesce, così il Figlio dell'uomo resterà tre giorni e tre notti nel cuore della terra.
+
+@8d79b21f
+\C[6]Ora puoi andare a Betsàida. Lì, cerca un cieco lungo la strada.
+
+@b19b6943
+\C[6]Il mare è agitato. Meglio non andare in barca.
+
+@8b87a434
+Non capisco perché i soldati di Erode ci debbano sorvegliare così da vicino... Almeno oggi i soldati romani non sono in giro.
+
+@fdc39d70
+\C[6]Va' a casa di Natanaele.
+
+@7224a39a
+\C[6]E Gesù cominciò a insegnare ai suoi discepoli che il Figlio dell'uomo doveva soffrire molto || \C[6]ed essere rifiutato dagli anziani, dai capi dei sacerdoti e dagli scribi, e che doveva essere ucciso...
+
+@d95c3757
+\C[6]...e dopo tre giorni risorgere. Diceva queste cose apertamente.
+
+@50215945
+\C[6]Pietro lo prese in disparte e cominciò a rimproverarlo.
+
+@65ef0991
+Va' dietro a me, Satana! Perché tu non pensi secondo Dio, ma secondo gli uomini.
+
+@60bea9e7
+Se qualcuno vuole venire dietro a me, rinneghi sé stesso, prenda la sua croce e mi segua.
+
+@b5507b7c
+Perché chi vuole salvare la propria vita la perderà; ma chi perderà la propria vita per causa mia e del Vangelo, la salverà.
+
+@f731788d
+\C[6]Sei giorni dopo, Gesù andò su un alto monte.
+
+@3ad48d62
+\C[6]Durante la salita, attenzione agli uccelli.
+
+@0e7fa2e8
+\C[6]Sei giorni dopo, Gesù prese con sé Pietro, Giacomo e Giovanni e li condusse su un alto monte, in disparte, loro soli.
+
+@4aae2015
+\C[6]Lì fu trasfigurato davanti a loro.
+
+@766d0149
+\C[6]Le sue vesti divennero splendenti, bianchissime: nessun lavandaio sulla terra potrebbe renderle così bianche.
+
+@1269f4b4
+\C[6]E apparvero loro Elia e Mosè, che parlavano con Gesù.
+
+@59c9f912
+Rabbì, è bello per noi stare qui. Facciamo tre tende: una per te, una per Mosè e una per Elia.
+
+@b63c9a0c
+\C[6]Erano tutti così spaventati che Pietro non sapeva che cos'altro dire. Poi venne una nube che li avvolse, e dalla nube uscì una voce:
+
+@161d5813
+Questo è il Figlio mio, l'amato: ascoltatelo!
+
+@a00cff69
+\C[6]E all'improvviso, guardandosi intorno, non videro più nessuno con loro, se non Gesù solo.
+
+@59c3ff90
+\C[6]Mentre scendevano dal monte, Gesù ordinò loro di non raccontare a nessuno ciò che avevano visto, finché il Figlio dell'uomo non fosse risorto dai morti.
+
+@d4987100
+Perché gli scribi dicono che prima deve venire Elia?
+
+@fd90d82e
+Sì, prima viene Elia e ristabilisce ogni cosa. Ma allora perché sta scritto che il Figlio dell'uomo deve soffrire molto ed essere disprezzato?
+
+@877c3854
+Io però vi dico che Elia è già venuto, e gli hanno fatto quello che hanno voluto, come sta scritto di lui.
+
+@b4c3b7b6
+\C[6]Quando tornarono dagli altri discepoli, videro intorno a loro una grande folla e alcuni scribi che discutevano con loro.
+
+@78a52983
+\C[6]Appena la gente vide Gesù, fu piena di meraviglia e corse a salutarlo.
+
+@466a6297
+Di che cosa discutete con loro?
+
+@bc087a81
+\C[6]Uno della folla rispose:
+
+@57579258
+Maestro, ti ho portato mio figlio, che ha uno spirito che lo rende muto. || Quando lo afferra, lo getta a terra. Lui schiuma dalla bocca...
+
+@65fbb313
+...digrigna i denti e si irrigidisce. Ho chiesto ai tuoi discepoli di scacciarlo, ma non ci sono riusciti.
+
+@b6135228
+O generazione incredula! Fino a quando starò con voi? Fino a quando dovrò sopportarvi? Portatemi il ragazzo.
+
+@d506fbc2
+\C[6]Glielo portarono e, appena vide Gesù, lo spirito scosse il ragazzo con convulsioni. Il ragazzo cadde a terra e si rotolava, schiumando dalla bocca.
+
+@4862b2be
+\C[6]Gesù chiese al padre del ragazzo:
+
+@dfc0e04f
+Da quanto tempo gli succede questo?
+
+@0184fd8c
+Fin da bambino. Spesso lo getta nel fuoco o nell'acqua per ucciderlo. || Ma se puoi fare qualcosa, abbi pietà di noi e aiutaci.
+
+@82d215d2
+Se puoi? Tutto è possibile per chi crede!

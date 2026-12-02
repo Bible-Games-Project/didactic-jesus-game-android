@@ -1,0 +1,347 @@
+@db:Level (Nivel)
+Livello
+
+@db:Lv.
+Liv.
+
+@db:Life (Vida)
+Vita
+
+@db:Lf.
+Vita
+
+@db:Mark (Nota)
+Voto
+
+@db:Mrk.
+Voto
+
+@db:Object (Objeto)
+Oggetti
+
+@db:Formation (Formación)
+Formazione
+
+@db:Save (Guardar)
+Salva
+
+@db:Quit (Salir)
+Esci
+
+@db:Options (Opciones)
+Opzioni
+
+@db:Weapon (Arma)
+Arma
+
+@db:Armor (Armadura)
+Armatura
+
+@db:Key object (Objeto clave)
+Oggetti chiave
+
+@db:Equip
+Equipaggia
+
+@db:New Game (Partida Nueva)
+Nuova partita
+
+@db:Continue (Continuar)
+Continua
+
+@db:Go to Title (Ir al Título)
+Torna al titolo
+
+@db:Cancel (Cancelar)
+Annulla
+
+@db:Buy (Comprar)
+Compra
+
+@db:Sell (Vender)
+Vendi
+
+@db:Max. Life (Vida)
+Vita max.
+
+@db:Max. Mark (Nota)
+Voto max.
+
+@db:Always run (Correr siempre)
+Corri sempre
+
+@db:Recordar comando
+Ricorda comando
+
+@db:IU táctil
+Interfaccia touch
+
+@db:(Music volume) Volumen de música 
+Volume musica
+
+@db:Environment volume (Volumen de ambiente)
+Volume ambiente
+
+@db:Melody volume (Volumen de melodía)
+Volume melodie
+
+@db:Effects volume (Volumen de efectos)
+Volume effetti
+
+@db:Have (Tienes)
+Possiedi
+
+@db:Where do you want to save? (¿Dónde quieres guardar?)
+Dove vuoi salvare?
+
+@db:Select which file to upload (Seleccione qué archivo cargar)
+Quale file vuoi caricare?
+
+@db:File (Archivo)
+File
+
+@db:Autosave (Autoguardado)
+Salvataggio automatico
+
+@db:%1 ha perdido.
+%1 ha perso.
+
+@db:¡Recibes %1 %2!
+Ricevi %1 %2!
+
+@db:¡Obtienes %1\G!
+Ottieni %1\G!
+
+@db:¡Obtienes %1!
+Ottieni %1!
+
+@db:¡%1 está ahora a %2 %3!
+%1 è ora al %2 %3!
+
+@db:¡Ha aprendido %1!
+Hai imparato %1!
+
+@db:¡%1 usa %2!
+%1 usa %2!
+
+@db:¡Un golpe impresionante!
+Un colpo formidabile!
+
+@db:¡Un golpe doloroso!
+Un colpo doloroso!
+
+@db:¡%1 ha recibido un daño de %2!
+%1 subisce %2 danni!
+
+@db:¡%1 ha recuperado %3 %2!
+%1 recupera %3 %2!
+
+@db:¡%1 ha obtenido %3 %2!
+%1 ottiene %3 %2!
+
+@db:¡%1 ha perdido %3 %2!
+%1 perde %3 %2!
+
+@db:¡A %1 le han drenado %3 %2!
+A %1 sono stati sottratti %3 %2!
+
+@db:¡%1 no ha recibido ningún daño!
+%1 non subisce danni!
+
+@db:¡Fallo! ¡%1 no ha recibido ningún daño!
+Mancato! %1 non subisce danni!
+
+@db:¡%1 ha esquivado el ataque!
+%1 schiva l'attacco!
+
+@db:¡%1 ha anulado la magia!
+%1 annulla la magia!
+
+@db:¡%1 ha reflejado la magia!
+%1 riflette la magia!
+
+@db:¡%1 ha contraatacado!
+%1 contrattacca!
+
+@db:¡%1 ha protegido a %2!
+%1 protegge %2!
+
+@db:¡Ha subido %2 de %1!
+%2 di %1 aumenta!
+
+@db:¡Ha bajado %2 de %1!
+%2 di %1 diminuisce!
+
+@db:¡%2 de %1 ha vuelto a la normalidad!
+%2 di %1 torna normale!
+
+@db:¡No ha tenido efecto en %1!
+Nessun effetto su %1!
+
+@db:Bethany of Transjordan (Betania de Transjordania)
+Betania oltre il Giordano
+
+@db:Jericho Desert (Desierto de Jericó)
+Deserto di Gerico
+
+@db:Nain
+Nain
+
+@db:Synagogue (Sinagoga)
+Sinagoga
+
+@db:Inn (Posada)
+Locanda
+
+@db:ISRAEL
+ISRAELE
+
+@db:Town (Pueblo)
+Villaggio
+
+@db:Shop (Tienda)
+Negozio
+
+@db:Gerash (Gerasa)
+Gerasa
+
+@db:Home (Hogar)
+Casa
+
+@db:Bethsaida
+Betsaida
+
+@db:Jericho (Jericó)
+Gerico
+
+@db:Heaven (Cielo)
+Cielo
+
+@db:Cana (Caná)
+Cana
+
+@db:Inside the Temple (Interior del Templo)
+Interno del Tempio
+
+@db:Nazareth (Nazaret)
+Nazaret
+
+@db:Hebron
+Ebron
+
+@db:Bethlehem (Belén)
+Betlemme
+
+@db:Herod's Palace (Palacio de Herodes)
+Palazzo di Erode
+
+@db:Outside of the Temple (Exterior del Templo)
+Esterno del Tempio
+
+@db:Jerusalem (upper city) / Jerusalén (ciudad alta)
+Gerusalemme (città alta)
+
+@db:Capernaum (Cafarnaún)
+Cafarnao
+
+@db:Jerusalem (Lower City) / Jerusalén (Ciudad Baja)
+Gerusalemme (città bassa)
+
+@db:Egypt (Egipto)
+Egitto
+
+@db:Jordan river (Río Jordan)
+Fiume Giordano
+
+@db:Aenon (Enón)
+Ennon
+
+@db:Sychar (Samaria)
+Sicar (Samaria)
+
+@db:Gennesaret (Genesaret)
+Genèsaret
+
+@db:Betzata Pool (Piscina de Betzatá)
+Piscina di Betzatà
+
+@db:Beatitudes (Bienaventuranzas)
+Beatitudini
+
+@db:Gergesea
+Gergesa
+
+@db:Mount Ginosar (Monte Ginosar)
+Monte Ginosar
+
+@db:Tiberias (Tiberíades)
+Tiberiade
+
+@db:School (Escuela)
+Scuola
+
+@db:Tyre (Tiro)
+Tiro
+
+@db:Sidon
+Sidone
+
+@db:Magdala (Magadán)
+Magdala
+
+@db:Caesarea Philippi (Cesarea de Filip)
+Cesarea di Filippo
+
+@db:Mount Tabor (Monte Tabor)
+Monte Tabor
+
+@db:Hospital
+Ospedale
+
+@db:Creepy house (Casa espeluznante)
+Casa spettrale
+
+@db:Church (Iglesia)
+Chiesa
+
+@db:Prison (Prisión)
+Prigione
+
+@db:Mount of Olives (Monte de los Olivos)
+Monte degli Ulivi
+
+@db:Bethany (Betania)
+Betania
+
+@db:House of the pharisee (Casa del fariseo)
+Casa del fariseo
+
+@db:House of Caiaphas (Casa de Caifás)
+Casa di Caifa
+
+@db:Ephraim (Efraín)
+Efraim
+
+@db:Casa Simón el Fariseo
+Casa di Simone il fariseo
+
+@db:Bethfague (Betfagué) 
+Betfage
+
+@db:Cenacle (Cenáculo)
+Cenacolo
+
+@db:Jerusalem (New City) / Jerusalén (Ciudad Nueva)
+Gerusalemme (città nuova)
+
+@db:Antonia Fortress (Fortaleza Antonia)
+Fortezza Antonia
+
+@db:Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)
+Monte del Cranio (Golgota)
+
+@db:Sheol
+Sheol
+
+@db:Emmaus (Emmaús)
+Emmaus

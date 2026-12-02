@@ -1,0 +1,365 @@
+@choice:\C[18]Get on the boat.
+\C[18]Sali sulla barca.
+
+@choice:\C[18]Now head to Gennesaret Beach.
+\C[18]Ora vai alla spiaggia di Genèsaret.
+
+@choice:\C[18]Convert 5 people.
+\C[18]Converti 5 persone.
+
+@choice:Try it!
+Provaci!
+
+@choice:\C[18]Got it.
+\C[18]Capito.
+
+@choice:\C[18]Great!
+\C[18]Fantastico!
+
+@choice:\C[18]Get on the boat at Capernaum.
+\C[18]Sali sulla barca a Cafarnao.
+
+@choice:\C[18]Go to Bethsaida.
+\C[18]Vai a Betsaida.
+
+@choice:\C[18]Go to Peter's mother-in-law's house.
+\C[18]Vai a casa della suocera di Pietro.
+
+@choice:\C[18]Yes.
+\C[18]Sì.
+
+@choice:\C[18]Go to the synagogue.
+\C[18]Vai alla sinagoga.
+
+@choice:It means that you have to water the plants well.
+Significa che bisogna annaffiare bene le piante.
+
+@choice:It means that many hear the message but don't follow it, so they bear no fruit.
+Significa che molti ascoltano il messaggio ma non lo seguono, e così non portano frutto.
+
+@choice:It means that you have to give your time and money for the cause of Christ.
+Significa che bisogna dare tempo e denaro per la causa di Cristo.
+
+@choice:It means that Jesus is the Savior, and that only in Him can we be truly happy.
+Significa che Gesù è il Salvatore, e che solo in Lui possiamo essere davvero felici.
+
+@choice:Read them again
+Leggi di nuovo
+
+@choice:Go to the next session
+Vai alla sessione successiva
+
+@choice:Because he had to be in his Father's house.
+Perché doveva essere nella casa del Padre suo.
+
+@choice:Because he was afraid of being seen with his parents.
+Perché aveva paura di farsi vedere con i suoi genitori.
+
+@choice:Because he wanted to learn more about the Scriptures from the teachers.
+Perché voleva imparare di più sulle Scritture dai maestri.
+
+@choice:Because the teachers of the Law had kidnapped him.
+Perché i dottori della Legge lo avevano rapito.
+
+@choice:Turn stones into bread.
+Trasformare le pietre in pane.
+
+@choice:Jump off a cliff.
+Buttarsi da un precipizio.
+
+@choice:Swear an oath in God's name.
+Giurare nel nome di Dio.
+
+@choice:Kneel before Satan.
+Inginocchiarsi davanti a Satana.
+
+@choice:Peter, Philip, John, James.
+Pietro, Filippo, Giovanni, Giacomo.
+
+@choice:Simon, Andrew, Bartholomew, John.
+Simone, Andrea, Bartolomeo, Giovanni.
+
+@choice:Peter, Philip, Bartholomew, Andrew.
+Pietro, Filippo, Bartolomeo, Andrea.
+
+@choice:Simon, John, Andrew, James.
+Simone, Giovanni, Andrea, Giacomo.
+
+@choice:Because he already had it planned.
+Perché l'aveva già programmato.
+
+@choice:Because his mother asked him to.
+Perché glielo chiese sua madre.
+
+@choice:Because he really likes wine.
+Perché il vino gli piace molto.
+
+@choice:Because the servants asked him to.
+Perché glielo chiesero i servi.
+
+@choice:The Samaritans.
+I samaritani.
+
+@choice:The Hebrews.
+Gli ebrei.
+
+@choice:The Greeks.
+I greci.
+
+@choice:The Americans.
+Gli americani.
+
+@choice:Great!
+Fantastico!
+
+@choice:What a drag... Can I do something else?
+Che noia... Posso fare altro?
+
+@choice:To save us from our sins.
+Per salvarci dai nostri peccati.
+
+@choice:Because he missed us.
+Perché gli mancavamo.
+
+@choice:To become famous.
+Per diventare famoso.
+
+@choice:To judge us.
+Per giudicarci.
+
+@choice:Jesus will be born of the Virgin Mary + his cousin will have a son named Zechariah.
+Gesù nascerà dalla Vergine Maria + sua cugina avrà un figlio di nome Zaccaria.
+
+@choice:Jesus will be conceived by the Holy Spirit + Elizabeth will have a son in her old age.
+Gesù sarà concepito per opera dello Spirito Santo + Elisabetta avrà un figlio da anziana.
+
+@choice:Jesus will be born in Nazareth + Elizabeth will have a son named Zechariah.
+Gesù nascerà a Nazaret + Elisabetta avrà un figlio di nome Zaccaria.
+
+@choice:Jesus will be born in Bethlehem + Zechariah will have a son named Zechariah.
+Gesù nascerà a Betlemme + Zaccaria avrà un figlio di nome Zaccaria.
+
+@choice:Jesus: Nazareth. John: Capernaum.
+Gesù: Nazaret. Giovanni: Cafarnao.
+
+@choice:Jesus: Nazareth. John: Hebron.
+Gesù: Nazaret. Giovanni: Ebron.
+
+@choice:Jesus: Bethlehem. John: Capernaum.
+Gesù: Betlemme. Giovanni: Cafarnao.
+
+@choice:Jesus: Bethlehem. John: Hebron.
+Gesù: Betlemme. Giovanni: Ebron.
+
+@choice:Herod wanted to meet Jesus, but his family didn't want to mix with royalty.
+Erode voleva conoscere Gesù, ma la sua famiglia non voleva frequentare i re.
+
+@choice:The wise men told Herod where Jesus was so he could kill him, in exchange for a reward.
+I Magi dissero a Erode dov'era Gesù perché lo uccidesse, in cambio di una ricompensa.
+
+@choice:Herod ordered all the boys under two in and around Bethlehem to be killed.
+Erode ordinò di uccidere tutti i bambini sotto i due anni a Betlemme e dintorni.
+
+@choice:They didn't flee. They just wanted to see Egypt.
+Non fuggirono. Volevano solo vedere l'Egitto.
+
+@choice:\C[18]Go home
+\C[18]Vai a casa
+
+@choice:Methuselah (son of Noah) / Mattathias (son of Abraham) / Isaac (son of David)
+Matusalemme (figlio di Noè) / Mattatia (figlio di Abramo) / Isacco (figlio di Davide)
+
+@choice:Nahor (son of Noah) / Isaac (son of Abraham) / Terah (son of David)
+Nacor (figlio di Noè) / Isacco (figlio di Abramo) / Terach (figlio di Davide)
+
+@choice:Shem (son of Noah) / Isaac (son of Abraham) / Nathan (son of David)
+Sem (figlio di Noè) / Isacco (figlio di Abramo) / Natan (figlio di Davide)
+
+@choice:Do not be afraid. From now on you will catch men.
+Non temere. D'ora in poi sarai pescatore di uomini.
+
+@choice:Don't be afraid. With love, everything is possible.
+Non temere. Con l'amore tutto è possibile.
+
+@choice:Whoever follows me will be happy forever.
+Chi mi segue sarà felice per sempre.
+
+@choice:The boat sinks.
+La barca affonda.
+
+@choice:Be silent! Come out of him!
+Taci! Esci da lui!
+
+@choice:Let us go on to the neighboring towns so I can preach there as well.
+Andiamo nei villaggi vicini, perché io predichi anche là.
+
+@choice:See that you don't tell anyone.
+Guarda di non dirlo a nessuno.
+
+@choice:Your sins are forgiven.
+I tuoi peccati sono perdonati.
+
+@choice:If one of you has a sheep and it falls into a pit on the Sabbath, will he not lift it out?
+Se uno di voi ha una pecora che di sabato cade in una fossa, non la tirerà fuori?
+
+@choice:Here is my servant, whom I have chosen, my beloved, in whom my soul delights.
+Ecco il mio servo, che ho scelto, il mio amato, nel quale la mia anima si compiace.
+
+@choice:It is not the healthy who need a doctor, but the sick.
+Non sono i sani ad aver bisogno del medico, ma i malati.
+
+@choice:He who is not with me is against me, and he who does not gather with me scatters.
+Chi non è con me è contro di me, e chi non raccoglie con me disperde.
+
+@choice:To a mustard seed.
+A un granello di senape.
+
+@choice:To a hidden treasure.
+A un tesoro nascosto.
+
+@choice:To a pearl of great value.
+A una perla di grande valore.
+
+@choice:All the answers are correct.
+Tutte le risposte sono giuste.
+
+@choice:Legion.
+Legione.
+
+@choice:Bastion.
+Bastione.
+
+@choice:Beelzebul.
+Beelzebùl.
+
+@choice:Lucifer.
+Lucifero.
+
+@choice:The salt of the earth and the light of the world
+Il sale della terra e la luce del mondo
+
+@choice:The mustard and the light of the world
+La senape e la luce del mondo
+
+@choice:The salt and the seed of the world
+Il sale e il seme del mondo
+
+@choice:None of the above
+Nessuna delle precedenti
+
+@choice:An eye for an eye and a tooth for a tooth
+Occhio per occhio e dente per dente
+
+@choice:If someone slaps you on your right cheek, turn to him the other also
+Se qualcuno ti dà uno schiaffo sulla guancia destra, porgigli anche l'altra
+
+@choice:Everything is yet to come
+Tutto deve ancora venire
+
+@choice:Take revenge only for sins against the Holy Spirit
+Vendicati solo dei peccati contro lo Spirito Santo
+
+@choice:He is not welcomed
+Non viene accolto
+
+@choice:They stone him
+Lo lapidano
+
+@choice:Everyone is amazed and learns from him
+Tutti si stupiscono e imparano da lui
+
+@choice:None of these is correct
+Nessuna è giusta
+
+@choice:I am sending you out like sheep in a pen
+Io vi mando come pecore in un recinto
+
+@choice:I am sending you out like angels in a world of darkness
+Io vi mando come angeli in un mondo di tenebre
+
+@choice:I am sending you out like a light in a dark place
+Io vi mando come una luce in un luogo buio
+
+@choice:I am sending you out like sheep among wolves
+Io vi mando come pecore in mezzo ai lupi
+
+@choice:Herod didn't like John
+A Erode Giovanni non piaceva
+
+@choice:Herod's wife had fallen in love with John
+La moglie di Erode si era innamorata di Giovanni
+
+@choice:To keep a promise he had made to his wife's daughter
+Per mantenere una promessa fatta alla figlia di sua moglie
+
+@choice:I'll go there
+Ci vado
+
+@choice:Zipporah and Rameses
+Sipporà e Ramses
+
+@choice:Abraham and Jacob
+Abramo e Giacobbe
+
+@choice:Joseph and Isaac
+Giuseppe e Isacco
+
+@choice:Moses and Elijah
+Mosè ed Elia
+
+@choice:He bent down and began to write on the ground with his finger.
+Si chinò e cominciò a scrivere per terra con il dito.
+
+@choice:He told them: “Let him who is without sin among you be the first to cast a stone at her.”
+Disse loro: «Chi di voi è senza peccato, scagli per primo la pietra contro di lei».
+
+@choice:He told the woman: “Now go and sin no more.”
+Disse alla donna: «Ora va' e non peccare più».
+
+@choice:All of these are correct.
+Sono tutte giuste.
+
+@choice:Hidden in his room
+Nascoste nella sua stanza
+
+@choice:In the mouth of a fish
+Nella bocca di un pesce
+
+@choice:In Judas' pocket
+Nella tasca di Giuda
+
+@choice:He didn't pay the tax
+Non pagò la tassa
+
+@choice:He leaves the 99 sheep and goes looking for the lost one.
+Lascia le 99 pecore e va a cercare quella perduta.
+
+@choice:He stays with the rest of the flock and mourns the lost one.
+Resta con il resto del gregge e piange quella perduta.
+
+@choice:He complains about the wolves that are killing his flock.
+Si lamenta dei lupi che uccidono il suo gregge.
+
+@choice:None of the above.
+Nessuna delle precedenti.
+
+@choice:Take only a purse, a bag and sandals.
+Prendete solo una borsa, una sacca e i sandali.
+
+@choice:I am sending you out like lambs among wolves.
+Io vi mando come agnelli in mezzo ai lupi.
+
+@choice:Whatever house you enter, begin by saying: “God bless you.”
+In qualunque casa entriate, dite prima: «Dio vi benedica».
+
+@choice:Go and eat in the cafeteria.
+Andate a mangiare in mensa.
+
+@choice:Mary has chosen the worst portion, and it will not be taken away from her.
+Maria ha scelto la parte peggiore, e non le sarà tolta.
+
+@choice:Martha, Martha, you are worried and upset about many things. Only one thing is necessary.
+Marta, Marta, ti preoccupi e ti agiti per molte cose. Una sola è necessaria.
+
+@choice:Let him who is without sin be the first to cast a stone.
+Chi è senza peccato scagli per primo la pietra.

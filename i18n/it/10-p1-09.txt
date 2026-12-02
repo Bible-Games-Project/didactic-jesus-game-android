@@ -1,0 +1,359 @@
+@13004ee7
+\C[18]Procurati il legno per riparare il ponte di pietra rotto tra le città di Cafarnao e Betsaida.
+
+@8de3da53
+\C[6]Complimenti, hai completato la prima parte delle istruzioni di Gesù.
+
+@d595dde1
+Il regno dei cieli è vicino!
+
+@96019b64
+\C[6]\N[23], segui le istruzioni del Maestro: va' a guarire e a predicare.
+
+@d14571b3
+Grazie! Accetta questi soldi come ricompensa, per favore.
+
+@7aaba23d
+\C[6]\N[23], non hai sentito cosa ha detto Gesù? «Gratuitamente avete ricevuto, gratuitamente date». Dovrai ricominciare.
+
+@ccce25cb
+\C[6]Ben fatto, \N[23]. Gesù ha detto: «Gratuitamente avete ricevuto, gratuitamente date». \C[18]Missione compiuta!
+
+@e95d7f1c
+Non hai ancora finito tutta la missione. Non puoi passare.
+
+@6abae7cb
+Fuori da casa mia!
+
+@107a9ab6
+Questo gioco racconta la storia di chi ne è protagonista: una persona che ha appena cambiato casa e scuola, e che comincerà a farsi tutte queste domande.
+
+@9af7ca2f
+Allora vieni con me in questa avventura, per scoprire quale strada verrà scelta e quali sfide e avventure ci aspettano.
+
+@9215b5f1
+\C[6]Ragazzi, divertitevi il primo giorno di scuola.
+
+@c4355adb
+\C[6]Sì, mamma!
+
+@eacc5684
+\C[6]Noi ci sistemiamo nella casa nuova. Ci vediamo oggi pomeriggio.
+
+@ffc27118
+\C[6]Sì, papà!
+
+@0f91af52
+\C[6]Ciao, mamma! Ciao, papà!
+
+@5b10a9ec
+\C[6]Non voglio andare a scuola...
+
+@e249d3c5
+\C[6]Dai, entriamo, siamo in ritardo.
+
+@a3ca9576
+\C[6]Ho bisogno di una pausa.
+
+@9085469e
+\C[6]Presto dovrò piantare i pomodori. Mi vuoi aiutare?
+
+@c4a40036
+\C[6]Sei molto gentile, ma non ho bisogno di aiuto.
+
+@87408fc8
+\C[6]Sono stufo di dover accompagnare mia nonna in chiesa... Quando sarò grande non ci andrò più. E tu?
+
+@91a0a54d
+\C[6]Perché dobbiamo andare a scuola?
+
+@3e1bef6f
+\C[6]Qualcuno ha devastato questa casa. Non sei {stato|stata} tu, vero? Se trovi qualcosa che possa servire, fammelo sapere.
+
+@1e492ccb
+\C[6]Hai una prova? Vediamo il nome...
+
+@27a4ba1c
+\C[6]È uno studente della scuola! Non l'avrei mai detto... Vado ad arrestarlo.
+
+@339a4d7c
+\C[6]Che ci fai qui?
+
+@5e1fd884
+\C[6]E quei coltelli...?
+
+@c6604e31
+\C[6]Abbiamo notato che sei {fissato|fissata} con questa roba di Gesù, e non ci piace. Quindi siamo qui per picchiarti!
+
+@c04c8053
+\C[6]Oh no! Se mi prendono, è finita. Devo nascondermi... ma dove posso andare? Ho un'idea!
+
+@7e4b6dd3
+Mi piace suonare il flauto. E a te?
+
+@5efd2f86
+\C[6]C'è un poliziotto... chissà cos'è successo.
+
+@1a333755
+\C[6]Qui ci sono delle impronte. Credo che siano di chi era dentro.
+
+@e17ba75d
+\C[6]Agente, mi dispiace, non l'ho fatto apposta. Ho ucciso il cane perché pensavo che fosse un ladro.
+
+@16c2bf3b
+x1:\I[163] Frammento di Cielo
+
+@1ac19416
+\C[6]Ho le prove che è stato suo figlio a devastare la casa abbandonata.
+
+@32756626
+\C[6]\N[23], secondo te dovrei avere misericordia e perdonarlo?
+
+@b26e1901
+\C[6]All'ora di religione sto imparando che dobbiamo perdonare settantasette volte, cioè sempre! Quindi... perdoniamolo!
+
+@daf25648
+\C[6]Per questa volta non ci sarà nessuna punizione. Ma che non succeda più.
+
+@21f769e7
+\C[6]Non vi insegnano niente all'ora di religione? Non sai che Gesù ci chiede di perdonare settantasette volte, cioè sempre? Quindi... lo perdoniamo!
+
+@c5dc194c
+\C[6]Credo che abbia ragione! Sto imparando tantissimo.
+
+@e14cc315
+\C[6]È ora di tornare a casa a dormire.
+
+@9a83f73f
+\C[6]A presto.
+
+@41bf1a1e
+\C[6]Ciao!
+
+@8fd5f9f7
+Vuoi sapere chi ha reso possibile questo gioco? || Prima di tutto, ringrazio Dio perché mi ama tanto. Senza di Lui non avrei potuto fare nulla, e niente di ciò che ho fatto avrebbe senso. || Poi ringrazio mia moglie e i miei figli per il loro sostegno e per tutto il tempo che mi hanno concesso per lavorare al gioco (credo di averci dedicato più di 600 ore). || Grazie al mio alunno M.O., che durante l'ora di religione mi ha dato l'idea di creare un videogioco cristiano. Grazie di cuore. || Grazie ai miei parenti, ai miei amici e ai miei alunni. Mi hanno reso la persona che sono oggi, e senza di loro niente sarebbe lo stesso. || Grazie alle persone che mi hanno sostenuto economicamente: Yorse e Diamond Kelley. Soprattutto, grazie per aver creduto in me e in questo progetto. Mi avete aiutato a sognare. || Infine, voglio ringraziare le persone che hanno reso possibile questa traduzione della Bibbia:
+
+@cc2cb4f4
+Ciao, ti serve comprare qualcosa?
+
+@4d6941ef
+Che vuoi da me, Gesù, Figlio del Dio Altissimo? Ti scongiuro, in nome di Dio, non tormentarmi!
+
+@44b9d1da
+Esci da quest'uomo, spirito impuro!
+
+@e814d029
+Dovrai costringermi!
+
+@55c24ac2
+\C[6]I mandriani dei porci fuggirono e portarono la notizia in città e nelle campagne, e la gente venne a vedere che cosa fosse successo.
+
+@3c5db5d4
+\C[6]Arrivati da Gesù, videro l'uomo che era stato posseduto dalla legione di demoni seduto, vestito e sano di mente; ed ebbero paura. || \C[6]Quelli che avevano visto raccontarono ciò che era accaduto all'indemoniato e ai porci. \C[18]Attenzione, vogliono farti del male! Esci da Gerasa.
+
+@e44ae7ac
+\C[6]Appena Gesù scese dalla barca, gli venne incontro dai sepolcri un uomo posseduto da uno spirito impuro.
+
+@af9e264e
+\C[6]Quest'uomo viveva tra i sepolcri e nessuno riusciva più a tenerlo legato, neanche con le catene. || \C[6]Molte volte era stato legato con ceppi e catene, ma aveva spezzato le catene e frantumato i ceppi. Nessuno aveva la forza di domarlo. || \C[6]Notte e giorno, tra i sepolcri e sui monti, gridava e si percuoteva con le pietre.
+
+@8f7b23fb
+Maledizione...
+
+@21eb497b
+Qual è il tuo nome?
+
+@7e1f4991
+Il mio nome è Legione, perché siamo in molti.
+
+@04bcf7c2
+Mandaci nei porci, perché entriamo in essi.
+
+@0e2e83a3
+Andate.
+
+@0449f219
+\I[81]Non è riuscito a derubarti: indossi una cintura protettiva!
+
+@8966518a
+\I[74] Ti hanno rubato 25 denari!
+
+@62c6dd0a
+\I[314] Hai trovato 80 denari!
+
+@20fa1e5a
+Molte persone si chiedono se ciò che è accaduto nella vita di mio Figlio Gesù, più di duemila anni fa, sia stato reale... o solo un fatto isolato che oggi non conta.
+
+@f1e103f9
+La vita passa in fretta, e le domande restano: chi è Gesù? È davvero risorto dai morti? Esiste la vita eterna?
+
+@0f3309b3
+E se tutto questo è vero... vale la pena seguire Gesù? Dovrai rispondere tu a queste domande.
+
+@8f274098
+Scegli il personaggio:
+
+@afb92772
+\C[6]Ehi! Di qua!
+
+@3527dfb7
+\C[6]\N[23], ho un'idea. Se vuoi essere {nostro|nostra} {amico|amica}... possiamo andare a rubare delle cose all'ospedale. Lì sono tutti molto malati, non se ne accorgeranno. || \C[6]Ci stai?
+
+@e2606730
+\C[6]L'ospedale è a sud della città. Ti seguiamo, \N[23].
+
+@545f1aa4
+\C[6](Non voglio andarci... ma è l'unico modo per farmi degli amici.)
+
+@39145f3f
+\C[6]Non ti conosco... possiamo diventare amici?
+
+@1e191587
+\C[6]Mamma, la scuola mi è piaciuta, soprattutto l'ora di religione.
+
+@85b661c3
+\C[6]Non sai quanto mi rende felice.
+
+@ef02dbcb
+\C[6]Ci hanno chiesto di decorare le nostre case, per ricordarci che a Natale festeggiamo il compleanno di Gesù.
+
+@15f7a13d
+\C[6]Mi sembra un'ottima idea. \C[18]Le decorazioni sono di sopra, nel ripostiglio. Va bene?
+
+@3788e51e
+\C[18]Le decorazioni sono di sopra, nel ripostiglio.
+
+@2a38a500
+\C[6]Ciao, tesoro.
+
+@6df57c95
+Questa corona ha 4 candele, per prepararci alla nascita di Gesù durante quattro settimane.
+
+@42974039
+\C[6]Grazie, tesoro. Così ci sarà più facile ricordare il vero significato del Natale: Gesù. \C[18]Ora va' in camera tua a dormire.
+
+@9f78a454
+\C[11]\N[23], \C[18]è ora di andare a letto. Va' in camera tua a riposare.
+
+@20770835
+\C[6]Chi sta applaudendo...?
+
+@aea9fb8d
+\C[6]Mi sono {divertito|divertita} tantissimo!
+
+@3e031444
+\I[314] Hai trovato 17 denari!
+
+@0f6f9bf3
+\C[6]Allora si riunirono attorno a Gesù i farisei e alcuni scribi venuti da Gerusalemme.
+
+@d1cd4e60
+\C[6]Videro che alcuni dei suoi discepoli prendevano cibo con mani impure, cioè non lavate.
+
+@6eef3fa4
+Ciao, Maestro, questa è casa mia. Entrate tutti.
+
+@a9b51653
+Ascoltatemi tutti e comprendete bene: non c'è nulla fuori dell'uomo che, entrando in lui, possa renderlo impuro; || ma sono le cose che escono dall'uomo a renderlo impuro.
+
+@761a25c2
+\C[6]Gesù partì di là e andò nella regione di Tiro.
+
+@13823548
+\C[6]Giunsero a Betsaida, e gli condussero un cieco, pregandolo di toccarlo.
+
+@4b79e74e
+\C[6]Gesù prese il cieco per mano e lo condusse fuori dal villaggio.
+
+@85caf634
+\C[6]Poi gli mise della saliva sugli occhi e gli impose le mani. «Vedi qualcosa?», gli chiese.
+
+@7d7c2c7e
+Vedo la gente, ma sembrano alberi che camminano.
+
+@15eba7d9
+\C[6]Allora Gesù gli impose di nuovo le mani sugli occhi; quando li aprì, la vista gli fu restituita e vedeva tutto chiaramente. || \C[6]Gesù lo rimandò a casa dicendo:
+
+@1cb3ca81
+Non entrare nemmeno nel villaggio.
+
+@1242469f
+\C[6]Poi Gesù partì con i suoi discepoli verso i villaggi intorno a \C[18]Cesarea di Filippo.
+
+@5138e5f3
+Sembra chiuso...
+
+@00788e80
+Il deserto è a est di Gerico. Fai attenzione, è pericoloso.
+
+@5c366113
+Una bara... un giorno moriremo tutti. \C[11]\N[23]\C[0], hai paura di morire?
+
+@5298f026
+È normale... ma non preoccuparti. La morte terrena è l'inizio della vita eterna.
+
+@6f7bac7c
+\C[11]\N[23]\C[0], se hai perso qualcuno nella tua vita, ti invito ora a pregare per la sua anima.
+
+@ecca398e
+Fantastico! Immagino che tu non abbia paura perché credi nella vita eterna.
+
+@e53bfafd
+Questa strada porta al deserto di Gerico. Fai attenzione, ci sono spiriti maligni.
+
+@731e9f6a
+\C[6]C'era un uomo di nome Zaccheo, capo dei pubblicani, molto ricco. || \C[6]Cercava di vedere chi fosse Gesù, ma non ci riusciva a causa della folla, perché era piccolo di statura.
+
+@ab60d1a6
+\C[6]Allora corse avanti e, per vederlo, salì su un sicomoro, perché Gesù doveva passare di là.
+
+@81b5b4bb
+Che cosa vuoi che io faccia per te?
+
+@86cdd3ad
+Rabbunì, che io veda di nuovo!
+
+@5b5317c3
+\C[6]E subito riacquistò la vista e seguiva Gesù lungo la strada.
+
+@2372ffad
+\C[6]Disse:
+
+@86b92613
+Zaccheo, scendi subito, perché oggi devo fermarmi a casa tua.
+
+@0ed31e55
+\C[6]Zaccheo scese in fretta e lo accolse pieno di gioia.
+
+@4d1c236c
+\C[18]Vai a casa di Zaccheo. \C[6]È qui, nella città di Gerico.
+
+@90d1209a
+\C[6]Poi giunsero a Gerico. || \C[6]Mentre Gesù usciva da Gerico insieme ai discepoli e a molta folla, il figlio di Timeo, Bartimeo, che era cieco, sedeva lungo la strada a mendicare.
+
+@21c42326
+\C[6]Sentendo che era Gesù di Nazaret, cominciò a gridare:
+
+@6c1927d9
+Gesù, Figlio di Davide, abbi pietà di me!
+
+@f8c2f13d
+\C[6]Molti lo rimproveravano perché tacesse, ma lui gridava ancora più forte:
+
+@708eb362
+Figlio di Davide, abbi pietà di me!
+
+@74508a17
+Chiamatelo.
+
+@a1322f9b
+Coraggio! Alzati, ti chiama!
+
+@437fe78a
+\C[6]Gettato via il mantello, Bartimeo balzò in piedi e venne da Gesù.
+
+@a2b77761
+Filippo, seguimi.
+
+@9588f632
+\C[6]Filippo era di Betsaida, la città di Andrea e di Pietro. Filippo trovò Natanaele (Bartolomeo).

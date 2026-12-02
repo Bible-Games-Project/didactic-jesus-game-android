@@ -1,0 +1,359 @@
+@79997683
+Il regno dei cieli è simile ancora a una rete gettata nel mare, che raccoglie ogni genere di pesci. || Quando è piena, i pescatori la tirano a riva, si siedono, raccolgono i pesci buoni nei canestri e buttano via i cattivi. || Così sarà alla fine del mondo: verranno gli angeli e separeranno i malvagi dai giusti...
+
+@3cbe0605
+...e li getteranno nella fornace ardente, dove sarà pianto e stridore di denti.
+
+@cea40c2a
+Avete capito tutte queste cose?
+
+@c53c562d
+Sì.
+
+@ff0d328b
+Per questo ogni scriba divenuto discepolo del regno dei cieli è simile a un padrone di casa che estrae dal suo tesoro cose nuove e cose antiche.
+
+@f915d7b9
+\C[6]Terminate queste parabole, Gesù partì di là e disse:
+
+@80eaa079
+Passiamo all'altra riva del lago.
+
+@d47812fe
+\C[6]È usanza purificarsi prima di entrare.
+
+@5786022e
+x0:\I[7]Non ha nessun effetto, ma che bontà!
+
+@f7d09d6d
+Che cosa ne pensi, Simone? I re della terra da chi riscuotono le tasse e i tributi: dai propri figli o dagli estranei?
+
+@745794d2
+Dagli estranei.
+
+@b7e7e917
+Quindi i figli sono liberi. Ma per non scandalizzarli, va' al mare e getta l'amo.
+
+@0a116b90
+Prendi il primo pesce che abboccherà \C[18]in questo villaggio, \C[0]aprigli la bocca e troverai una moneta da quattro dracme. Capito? \C[18]È un pesce rosso.
+
+@7e61006a
+Prendila e consegnala a loro per me e per te. Poi torna qui.
+
+@79710624
+Fatto, Maestro.
+
+@54138b72
+Grazie, Pietro.
+
+@ecf06483
+\I[260] Hai trovato una rete!
+
+@5e829df4
+Il prezzo è di 35 denari a notte. Vuoi fermarti?
+
+@031ed66a
+Non hai abbastanza soldi.
+
+@79341ef4
+\C[6]I discepoli di Giovanni gli (a Giovanni Battista) riferirono tutte queste cose. Allora Giovanni chiamò due dei suoi discepoli e li mandò dal Signore.
+
+@5e8b2066
+\C[6]Quando si alzò per leggere, gli fu dato il rotolo del profeta Isaia.
+
+@39fb74d2
+\C[6]...Aperto il rotolo, trovò il passo dove era scritto:
+
+@e41242b6
+Lo Spirito del Signore è sopra di me; per questo mi ha unto per annunciare ai poveri la buona notizia. || Mi ha mandato a proclamare ai prigionieri la liberazione e ai ciechi la vista,
+
+@23606584
+a rimettere in libertà gli oppressi, a proclamare l'anno di grazia del Signore.
+
+@53008199
+\C[6]Poi riavvolse il rotolo, lo riconsegnò all'inserviente e sedette.
+
+@2b1d645d
+\C[6]Gli occhi di tutti nella sinagoga erano fissi su di lui. Allora cominciò a dire:
+
+@546b0ba8
+Oggi si è compiuta questa Scrittura che voi avete ascoltato.
+
+@e009ecac
+\C[6]Tutti gli davano testimonianza ed erano meravigliati delle parole di grazia che uscivano dalla sua bocca.
+
+@a4243a1f
+Non è il figlio di Giuseppe?
+
+@e68ecfd2
+Certamente mi citerete questo proverbio: «Medico, cura te stesso! || Quello che abbiamo sentito che hai fatto a Cafarnao, fallo anche qui, nella tua patria».
+
+@714fbd81
+In verità vi dico: nessun profeta è ben accolto nella sua patria.
+
+@dd978f04
+\C[6]All'udire queste cose, tutti nella sinagoga si riempirono di sdegno. || \C[6]Si alzarono, lo cacciarono fuori della città e lo condussero fin sul ciglio del monte sul quale era costruita la loro città, per gettarlo giù dal precipizio.
+
+@1a8001ee
+\C[6]Ma Gesù, passando in mezzo a loro, se ne andò.
+
+@f98d3567
+\C[6]Secondo il suo solito, di sabato entrò nella sinagoga e si alzò a leggere.
+
+@a06effd7
+\C[6]Poi Gesù percorreva i villaggi d'intorno, insegnando alla gente.
+
+@83923baa
+\C[6]Chiamò a sé i Dodici e cominciò a mandarli a due a due, dando loro potere sugli spiriti impuri. || \C[6]Li mandò con queste istruzioni:
+
+@0c57b508
+Non andate fra i pagani e non entrate nelle città dei samaritani. Andate piuttosto alle pecore perdute della casa d'Israele. || Strada facendo, predicate: «Il regno dei cieli è vicino». Guarite i malati, risuscitate i morti, purificate i lebbrosi, scacciate i demoni.
+
+@68d275f7
+Gratuitamente avete ricevuto, gratuitamente date.
+
+@6b88b79f
+\C[6]Vai con Taddeo e Giuda e metti in pratica la prima parte delle istruzioni di Gesù. \C[18]Scegli una delle 6 strade verso sud.
+
+@e735b434
+Ecco, io vi mando come pecore in mezzo ai lupi; siate dunque prudenti come i serpenti e semplici come le colombe.
+
+@2d6ef44a
+\C[6]Vai con Giacomo di Alfeo e Matteo e metti in pratica la seconda parte delle istruzioni di Gesù. \C[18]Scegli un'altra delle 6 strade verso sud.
+
+@cf07cb95
+Ah!
+
+@3d8b0095
+Non prendete nulla per il viaggio, tranne un bastone: né pane, né sacca, né denaro nella cintura. Calzate i sandali, ma non portate due tuniche.
+
+@d1e7bed9
+Quando entrate in una casa, rimanetevi finché non partirete da quel luogo.
+
+@17a2e156
+Se qualcuno non vi accoglie e non vi ascolta, quando uscite da quel luogo scuotete la polvere dai vostri piedi, come testimonianza contro di loro.
+
+@ef079709
+Non abbiate paura di quelli che uccidono il corpo, ma non possono uccidere l'anima. Temete piuttosto colui che può distruggere l'anima e il corpo nella Geenna.
+
+@1e0b9e1f
+Non abbiate dunque paura di loro. Non c'è nulla di nascosto che non sarà svelato, né di segreto che non sarà conosciuto. || Quello che io vi dico nelle tenebre, ditelo nella luce; e quello che ascoltate all'orecchio, annunciatelo dalle terrazze.
+
+@1aad3ab4
+\C[6]Vai con i fratelli Giovanni e Giacomo e metti in pratica la terza parte delle istruzioni di Gesù. \C[18]Scegli un'altra delle 6 strade verso sud.
+
+@c37c1cea
+Perciò chiunque mi riconoscerà davanti agli uomini, anch'io lo riconoscerò davanti al Padre mio che è nei cieli. || Chi invece mi rinnegherà davanti agli uomini, anch'io lo rinnegherò davanti al Padre mio che è nei cieli.
+
+@a22961d0
+\C[6]Vai con Filippo e Natanaele e metti in pratica la quarta parte delle istruzioni di Gesù. \C[18]Scegli un'altra delle 6 strade verso sud.
+
+@42d6ffe2
+Chi accoglie voi accoglie me, e chi accoglie me accoglie colui che mi ha mandato. || Chi accoglie un profeta perché è un profeta, avrà la ricompensa del profeta.
+
+@13b1c227
+E chi accoglie un giusto perché è un giusto, avrà la ricompensa del giusto.
+
+@f5dc178f
+E chi avrà dato da bere anche solo un bicchiere d'acqua fresca a uno di questi piccoli perché è mio discepolo, in verità vi dico, non perderà la sua ricompensa.
+
+@51cca216
+\C[6]Quando Gesù ebbe finito di dare istruzioni ai suoi dodici discepoli, partì di là per insegnare e predicare nelle loro città.
+
+@2627c73c
+\C[6]Il re Erode sentì parlare di Gesù, perché il suo nome era diventato famoso.
+
+@8e61710f
+\C[6]La gente diceva: «Giovanni il Battista è risorto dai morti! Per questo ha il potere di fare prodigi». || \C[6]Altri dicevano: «È Elia», e altri ancora: «È un profeta, come uno degli antichi profeti». || \C[6]Ma Erode, sentendo questo, diceva: «Giovanni, che io ho fatto decapitare, è risorto!»
+
+@8a791150
+\C[6]Erode infatti aveva fatto arrestare Giovanni e lo aveva fatto incatenare in prigione a causa di Erodiade, moglie di suo fratello Filippo, che egli aveva sposato. || \C[6]Giovanni infatti diceva a Erode: «Non ti è lecito tenere la moglie di tuo fratello!»
+
+@aba881ba
+\I[110] Hai trovato un martello!
+
+@76e55d20
+\I[314] Hai trovato 43 denari!
+
+@d0c1ff70
+Signore, sono pochi quelli che si salvano?
+
+@489fbc8d
+Sforzatevi di entrare per la porta stretta. Perché molti, io vi dico, cercheranno di entrare, ma non ci riusciranno.
+
+@41377752
+Ciao! Mi chiamo Joan Sabé e sono il creatore di Bible Games Project. Piacere di conoscerti, e grazie mille per aver giocato al primo gioco cristiano che ho creato.
+
+@7087ba6a
+Hai qualche domanda?
+
+@d4502e6d
+Il mio obiettivo è aiutare le persone a scoprire quanto Dio ci ama. Dio è vivo e ci ama! Per questo creo videogiochi cristiani: per far conoscere Gesù. || Spero che questo gioco aiuti le persone a leggere il Vangelo. Lo so, c'è molto testo, ma... non pensi che valga la pena leggere il Vangelo almeno una volta nella vita?
+
+@9220e8aa
+Ci sono vari modi per aiutarmi. Eccone alcuni:
+
+@ea63134e
+Di' con me: "Gesù, ti chiediamo che questo non sia un gioco qualunque, ma che ci avvicini a Te. Aiutaci a conoscerti, amarti e seguirti. Te lo chiediamo nel tuo nome. Amen."
+
+@9ba8988c
+Vuoi seguirmi adesso?
+
+@91bb2666
+Fantastico!
+
+@ed250db5
+Lasciami la tua email e ti avviserò quando creerò nuovi giochi. Prometto che non ti manderò spam. Puoi iscriverti su www.biblegamesproject.com. || Vuoi farlo adesso?
+
+@ab23a776
+Dovrai aprire la tua email. Il mio indirizzo è biblegamesproject@gmail.com.
+
+@318fe50e
+Ho speso più di 800 dollari e oltre 600 ore per creare questo gioco. I soldi mi aiutano a comprare risorse migliori (musica, personaggi, software, collaboratori...). || Ho già cominciato a lavorare al mio prossimo gioco. Non perdertelo! || Ogni aiuto è prezioso, e ti ringrazio in anticipo. Puoi donare tramite due piattaforme (su entrambe puoi scegliere una donazione singola o mensile):
+
+@b4888f21
+Vuoi sapere chi ha reso possibile questo gioco? || Prima di tutto, ringrazio Dio perché mi ama tanto. Senza di Lui non avrei potuto fare nulla, e niente di ciò che ho fatto avrebbe senso. || Poi ringrazio mia moglie e i miei figli per il loro sostegno e per tutto il tempo che mi hanno concesso per lavorare al gioco (credo di averci dedicato più di 600 ore). || Grazie al mio alunno M.O., che durante l'ora di religione mi ha dato l'idea di creare un videogioco cristiano. Grazie di cuore. || Grazie ai miei parenti, ai miei amici e ai miei alunni. Mi hanno reso la persona che sono oggi, e senza di loro niente sarebbe lo stesso. || Grazie alle persone che mi hanno sostenuto economicamente: Yorse, Diamond Kelley e Harknessgal. Grazie per aver creduto in me e in questo progetto. Mi avete aiutato a sognare. || Infine, voglio ringraziare le persone che hanno reso possibile questa traduzione della Bibbia:
+
+@623c22ee
+Le citazioni bibliche sono tradotte e adattate dalla Berean Standard Bible (BSB), che i suoi traduttori hanno dedicato al pubblico dominio. Maggiori informazioni su BereanBible.com.
+
+@aac730b9
+Ti servono 50 unità di legno per riparare il ponte.
+
+@2690ffa8
+Ti servono 50 unità di legno e un martello per ripararlo. I martelli migliori si vendono a Betania.
+
+@d80a2a16
+La gente chi dice che io sia?
+
+@029ce2a1
+Alcuni dicono Giovanni il Battista; altri Elia; e altri ancora uno dei profeti.
+
+@0a71ca09
+Ma voi, chi dite che io sia?
+
+@32380511
+Tu sei il Cristo.
+
+@8a99cd52
+\C[6]E Gesù ordinò loro severamente di non parlare di lui a nessuno.
+
+@3b6e14e1
+\I[314] Hai trovato 11 denari!
+
+@22914813
+\C[6]Meglio che compri un candelabro. È pericoloso andare al buio.
+
+@5b16bde6
+Giuseppe, aiutami: insieme possiamo spostare la pietra.
+
+@b8ced8e5
+Voglio farmi battezzare... dov'è Gesù?
+
+@47608e07
+Prendi il largo e gettate le vostre reti per la pesca.
+
+@296f164d
+Maestro, abbiamo faticato tutta la notte e non abbiamo preso nulla. Ma sulla tua parola getterò le reti.
+
+@6dbea993
+Se vuoi pescare nel Mar Rosso, posso prestarti la mia barca da pesca. Ma prima ti serve la patente nautica, nella città di Genèsaret.
+
+@a8ff2bc8
+Se vuoi, posso noleggiarti la mia barca da pesca. Costa solo 3 denari.
+
+@5ae63469
+Il porto è pieno. Non possiamo entrare con la barca.
+
+@ab0e12ea
+Venite in disparte con me, in un luogo deserto, e riposatevi un po'.
+
+@995ead42
+\C[6]Erano infatti molti quelli che andavano e venivano, e non avevano neanche il tempo di mangiare. Allora se ne andarono in barca verso un luogo deserto, in disparte.
+
+@13102905
+\C[6]Ben fatto. Ora vai a Cafarnao, a est del villaggio.
+
+@68d0715b
+\C[6]Gli portarono un sordo che parlava a fatica e lo pregarono di imporgli la mano.
+
+@a6e42e67
+\C[6]Dopo questi fatti, ci fu una festa dei Giudei e Gesù salì a Gerusalemme. || \C[6]A Gerusalemme, presso la porta delle Pecore, c'è una piscina con cinque portici, chiamata in ebraico Betzatà.
+
+@ff00ba73
+Parti di qui e va' in Giudea, perché anche i tuoi discepoli vedano le opere che compi.
+
+@afcb9ad7
+Nessuno infatti, se vuole essere riconosciuto pubblicamente, agisce di nascosto. Se fai queste cose, manifesta te stesso al mondo!
+
+@5394fb71
+\C[6]Neppure i suoi fratelli infatti credevano in lui.
+
+@b1a11578
+Il vostro tempo è sempre pronto, ma il mio tempo non è ancora venuto. Il mondo non può odiare voi, ma odia me, perché io testimonio che le sue opere sono malvagie.
+
+@2d9edcf8
+Salite voi alla festa. Io non salgo a questa festa, perché il mio tempo non è ancora compiuto.
+
+@98118c25
+\C[6]Dette queste cose, Gesù restò in Galilea. Ma quando i suoi fratelli salirono alla festa, vi salì anche lui: non pubblicamente, ma di nascosto.
+
+@3aa3156a
+\C[6]Il giorno dopo, mentre uscivano da Betania, Gesù ebbe fame.
+
+@7ed92f98
+\C[6]Avendo visto da lontano un albero di fichi che aveva delle foglie, si avvicinò per vedere se vi trovasse qualche frutto. || \C[6]Ma quando vi giunse, non trovò altro che foglie, perché non era la stagione dei fichi. Allora disse all'albero:
+
+@b2dbd943
+Nessuno mangi mai più i tuoi frutti.
+
+@d8f69483
+\C[6]Quando furono vicini a Gerusalemme, verso Betfage e Betania, presso il Monte degli Ulivi, Gesù mandò due dei suoi discepoli dicendo loro:
+
+@fe83809f
+Andate nel villaggio di fronte a voi (\C[18]Betfage\C[0]), e appena entrati || troverete legato un puledro, sul quale nessuno è mai salito. Slegatelo e portatelo qui.
+
+@9d5f34c6
+E se qualcuno vi chiede: «Perché fate questo?», rispondete: «Il Signore ne ha bisogno, ma lo rimanderà qui subito».
+
+@c39a2c2f
+\C[6]Condussero il puledro da Gesù, vi gettarono sopra i loro mantelli ed egli vi salì sopra.
+
+@a1677cef
+\C[6]Molti stendevano i propri mantelli sulla strada, altri invece delle fronde tagliate nei campi.
+
+@aecabb57
+Osanna! Benedetto colui che viene nel nome del Signore! Benedetto il Regno che viene, del nostro padre Davide! Osanna nel più alto dei cieli!
+
+@11a5cb8c
+\C[6]La mattina seguente, passando, videro l'albero di fichi seccato fin dalle radici. Pietro si ricordò e disse:
+
+@401da110
+Rabbì, guarda! L'albero di fichi che hai maledetto si è seccato.
+
+@c7b7178c
+Abbiate fede in Dio! In verità vi dico: se uno dicesse a questo monte: «Lèvati e gettati nel mare», || senza dubitare nel suo cuore, ma credendo che quanto dice avverrà, ciò gli avverrà.
+
+@7c1c81f9
+Per questo vi dico: tutto quello che chiedete nella preghiera, abbiate fede di averlo ottenuto e vi accadrà.
+
+@e4c8eba0
+E quando vi mettete a pregare, se avete qualcosa contro qualcuno, perdonate, perché anche il Padre vostro che è nei cieli perdoni a voi le vostre colpe.
+
+@d6d5bf88
+\C[6]Attraversa la grotta, poi entra nella sinagoga e guarisci la donna malata.
+
+@b095a615
+\C[6]Tra le tre e le sei del mattino, Gesù andò verso di loro camminando sul mare.
+
+@f5e3a0f1
+\C[6]Quando i discepoli lo videro camminare sul mare, furono sconvolti:
+
+@02296b7f
+È un fantasma!
+
+@0748d055
+Coraggio, sono io. Non abbiate paura.
+
+@6b07c068
+\C[6]Appena risalirono sulla barca, il vento cessò. Quelli che erano sulla barca si prostrarono davanti a lui.

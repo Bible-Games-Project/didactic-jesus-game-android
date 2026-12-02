@@ -1,0 +1,359 @@
+@6bdd7043
+\C[3]INIZIA DALLA SESSIONE 3:
+
+@79bb198d
+\C[6]Se inizi il gioco dalla sessione 3, il tuo voto di partenza sarà di 10 punti. Se preferisci mantenere il voto che avevi, torna indietro e continua la partita salvata.
+
+@6daa5e70
+\C[3]INIZIA DALLA SESSIONE 1:
+
+@574755b7
+\C[6]Ciao, sono Dio. Vuoi cominciare dall'inizio?
+
+@d5b717e4
+\C[6]Allora, da quale sessione vuoi cominciare?
+
+@0af1cf63
+\C[3]INIZIA DALLA SESSIONE 4:
+
+@86dba066
+\C[6]Se inizi il gioco dalla sessione 4, il tuo voto di partenza sarà di 10 punti. Se preferisci mantenere il voto che avevi, torna indietro e continua la partita salvata.
+
+@e42fef40
+\C[3]INIZIA DALLA SESSIONE 5:
+
+@bc868231
+\C[6]Se inizi il gioco dalla sessione 5, il tuo voto di partenza sarà di 10 punti. Se preferisci mantenere il voto che avevi, torna indietro e continua la partita salvata.
+
+@449bb480
+\C[3]INIZIA DALLA SESSIONE 6:
+
+@003c9589
+\C[6]Se inizi il gioco dalla sessione 6, il tuo voto di partenza sarà di 10 punti. Se preferisci mantenere il voto che avevi, torna indietro e continua la partita salvata.
+
+@64b40ccc
+\C[3]INIZIA DALLA SESSIONE 7:
+
+@7dba0bc0
+\C[6]Se inizi il gioco dalla sessione 7, il tuo voto di partenza sarà di 10 punti. Se preferisci mantenere il voto che avevi, torna indietro e continua la partita salvata.
+
+@cf236ca3
+Voi siete la luce del mondo. Una città costruita su un monte non può rimanere nascosta. || E nessuno accende una lampada per metterla sotto un cesto; la si mette invece sul lampadario, e fa luce a tutti quelli che sono in casa.
+
+@50691920
+Così anche la vostra luce brilli davanti agli uomini, perché vedano le vostre buone opere e glorifichino il Padre vostro che è nei cieli.
+
+@3920e5b0
+Voi siete il sale della terra.
+
+@689678f0
+Ma se il sale perde il suo sapore, come potrà tornare salato? Non serve più a niente, se non a essere buttato via e calpestato dalla gente.
+
+@866624cf
+\C[18]Non lasciarti calpestare, o perderai il tuo sapore. Questo mondo ha bisogno di buoni cristiani.
+
+@6eb17a75
+\C[6]Ti hanno {calpestato|calpestata}. Sembra che tu non abbia capito la parte del sale. Gesù voleva dire che non dobbiamo lasciarci sviare dalle persone cattive.
+
+@46c2d7c5
+Perché vi dico che, se la vostra giustizia non sarà più grande di quella degli scribi e dei farisei, non entrerete mai nel regno dei cieli.
+
+@bfbc3b54
+Avete sentito che fu detto agli antichi: "Non uccidere" e "Chi uccide dovrà rispondere davanti al giudizio". || Io invece vi dico che chiunque è arrabbiato con suo fratello dovrà rispondere davanti al giudizio. || E chi dice a suo fratello: "Buono a nulla", dovrà rispondere davanti al sinedrio; e chi gli dice: "Stolto!", sarà condannato al fuoco dell'inferno.
+
+@884f0afb
+Se dunque stai portando la tua offerta all'altare e lì ti ricordi che tuo fratello ha qualcosa contro di te, lascia la tua offerta lì, davanti all'altare. || Va' prima a fare pace con tuo fratello, e poi vieni a presentare la tua offerta.
+
+@3d28e20d
+Ricordati di santificare le feste.
+
+@f2060ad2
+\C[11]\N[23]\C[6], pensi che questo sia il comandamento successivo?
+
+@193400e0
+\C[6]Risposta sbagliata... Perdi 10 denari.
+
+@b5e67fed
+\C[6]Molto bene! Continua a cercare quello giusto.
+
+@bd5470de
+\C[6]Molto bene! Ora raccogli i rotoli.
+
+@8e88595b
+\C[6]Risposta sbagliata. Perdi 10 denari. Ma visto che ti ho già detto la risposta, raccogli comunque i rotoli.
+
+@4b487497
+Non nominare il nome di Dio invano.
+
+@3373d510
+Non avrai altro Dio fuori di me.
+
+@b3d1779c
+\C[11]\N[23]\C[6], pensi che questo sia il primo comandamento?
+
+@4e258add
+\C[6]Molto bene! Ora raccogli i rotoli e portali nel baule.
+
+@d8a2893b
+Onora il padre e la madre.
+
+@aa46c81b
+Non uccidere.
+
+@f2767861
+Non commettere adulterio.
+
+@2ba4ac1e
+Non rubare.
+
+@8369ccdb
+Non dire falsa testimonianza contro il tuo prossimo.
+
+@5880fec0
+Non desiderare la donna d'altri.
+
+@284aa42c
+Non desiderare la roba d'altri.
+
+@e9a772a2
+\C[6]Non attivato, sbrigati.
+
+@9d953f9c
+Non pensate che io sia venuto ad abolire la Legge o i Profeti. Non sono venuto ad abolirli, ma a portarli a compimento. || Perché in verità vi dico: finché il cielo e la terra non passeranno, neppure la più piccola lettera, neppure un trattino di penna sparirà dalla Legge, finché tutto non sarà compiuto.
+
+@b35da496
+Perciò chi trasgredisce anche uno solo di questi comandamenti più piccoli e insegna agli altri a fare lo stesso, sarà chiamato il più piccolo nel regno dei cieli.
+
+@968096ff
+Chi invece li mette in pratica e li insegna, sarà chiamato grande nel regno dei cieli.
+
+@4b4752de
+\C[6]Voglio essere chiamata grande nel Regno dei cieli. Per questo vi insegno i 10 comandamenti.
+
+@50f368e8
+\C[6]Comincia dal primo. \C[18]Perderai 10 denari per ogni errore.
+
+@e60309cd
+Fratello mio... perdonami.
+
+@aa69b9e7
+Non preoccuparti... sai che tutti sbagliamo. Ti perdono.
+
+@49c699c8
+Davvero?!
+
+@d9db0fa6
+Fa' pace in fretta con il tuo avversario, mentre sei ancora per strada con lui verso il tribunale. || Altrimenti potrebbe consegnarti al giudice, e il giudice alla guardia, e potresti finire in prigione. || In verità ti dico: non uscirai di lì finché non avrai pagato fino all'ultimo centesimo.
+
+@34cc2a69
+Avete sentito che fu detto: "Non commettere adulterio". || Io invece vi dico che chiunque guarda una donna per desiderarla ha già commesso adulterio con lei nel suo cuore.
+
+@0072951b
+Se il tuo occhio destro ti fa cadere nel peccato, strappalo e gettalo via. È meglio per te perdere una parte del tuo corpo, piuttosto che tutto il tuo corpo sia gettato all'inferno.
+
+@9fec2502
+E se la tua mano destra ti fa cadere nel peccato, tagliala e gettala via. È meglio per te perdere una parte del tuo corpo, piuttosto che tutto il tuo corpo finisca all'inferno.
+
+@2499384f
+\C[6]Guardare le persone con desiderio impuro è un peccato, sia su internet sia per strada. Ecco una sfida:
+
+@a131ad64
+È stato anche detto: "Chi ripudia sua moglie le dia un atto di ripudio". || Io invece vi dico che chiunque ripudia sua moglie, tranne in caso di immoralità sessuale, la espone all'adulterio.
+
+@4d55bd92
+Mi fai schifo. Voglio separarmi.
+
+@2b65e7b1
+Qualcuno mi vuole sposare?
+
+@b7281773
+E chiunque sposa una donna ripudiata commette adulterio.
+
+@6d2c9388
+\C[6]Hai guardato una donna con desiderio impuro. Hai peccato... questa non è la via del Signore.
+
+@3cf5d9a0
+Mi vuoi sposare?
+
+@8522a957
+Hai commesso adulterio. Gesù dice che chi sposa una donna ripudiata commette adulterio. Paga 20 denari per non aver capito la Parola di Dio.
+
+@36a39f30
+\C[6]Congratulazioni! Hai capito lo sforzo che l'amore richiede.
+
+@fd525558
+Fate attenzione a non compiere le vostre opere buone davanti agli uomini per farvi vedere da loro. Altrimenti non avrete nessuna ricompensa dal Padre vostro che è nei cieli.
+
+@fc272e08
+Perciò, quando dai qualcosa ai poveri, non suonare la tromba davanti a te, come fanno gli ipocriti nelle sinagoghe e per le strade...
+
+@756b3c70
+...per essere onorati dagli uomini.
+
+@eba6bd9f
+Guardate quanto sono buono! Darò dei soldi a questa donna bisognosa.
+
+@36586797
+Tu invece, quando dai qualcosa ai poveri, la tua mano sinistra non sappia ciò che fa la destra, perché il tuo dono resti segreto. || E il Padre tuo, che vede ciò che si fa in segreto, ti ricompenserà.
+
+@9340e1d8
+Avete sentito che fu detto: "Ama il tuo prossimo" e "Odia il tuo nemico". || Io invece vi dico: amate i vostri nemici e pregate per quelli che vi perseguitano, perché siate figli del Padre vostro che è nei cieli. || Egli fa sorgere il suo sole sui cattivi e sui buoni, e manda la pioggia sui giusti e sugli ingiusti. || Se amate quelli che vi amano, quale ricompensa avrete? Non fanno lo stesso anche i pubblicani? || E se salutate solo i vostri fratelli, che cosa fate più degli altri? Non fanno lo stesso anche i pagani?
+
+@3c49c541
+Siate dunque perfetti, come è perfetto il Padre vostro celeste.
+
+@5783ed97
+Perdonatemi, fratelli... Gesù mi ha fatto capire che la violenza non è la risposta.
+
+@fd70899d
+\C[18]Arrivano dei nemici per farti del male... Come pensi di dover rispondere?
+
+@c655cb56
+Se qualcuno vuole farti causa per prenderti la tunica, lasciagli anche il mantello; || e se qualcuno ti obbliga a fare un miglio con lui, fanne due.
+
+@30a24ca5
+Da' a chi ti chiede, e non voltare le spalle a chi ti chiede un prestito.
+
+@7e92f852
+Gesù vuole che siamo perfetti e che facciamo del bene a chi ci fa del male... Non so se ce la faccio.
+
+@95d1988c
+Avete inteso che fu detto: "Occhio per occhio e dente per dente".
+
+@45e4a119
+Io invece vi dico: non opponetevi al malvagio. Se qualcuno ti dà uno schiaffo sulla guancia destra, porgigli anche l'altra.
+
+@8fab2737
+Non credo di fare quello che vuole Gesù. La verità è che ogni volta che faccio del male a qualcuno, perdo la pace del cuore...
+
+@f7597d98
+Mi puoi dare un pezzo di pane?
+
+@59884277
+Mmm... va bene.
+
+@13e773d2
+Come posso aiutarti?
+
+@6007496c
+\C[6]Non hai raggiunto l'obiettivo.
+
+@878d697f
+E quando pregate, non siate come gli ipocriti. A loro piace pregare stando in piedi nelle sinagoghe e agli angoli delle strade, per farsi vedere dagli uomini.
+
+@39856f6f
+In verità vi dico: hanno già ricevuto tutta la loro ricompensa.
+
+@b9c8fd3b
+Tu invece, quando preghi, entra nella tua stanza, chiudi la porta e prega il Padre tuo, che non si vede. E il Padre tuo, che vede ciò che si fa in segreto, ti ricompenserà.
+
+@10bdf56c
+E quando pregate, non usate tante parole a vuoto come i pagani, che pensano di essere ascoltati grazie alle loro molte parole.
+
+@85f3d389
+Non siate come loro, perché il Padre vostro sa di che cosa avete bisogno prima che glielo chiediate.
+
+@87a690b1
+Accumulate invece per voi tesori in cielo, dove né la tarma né la ruggine distruggono e dove i ladri non entrano a rubare. || Perché dov'è il tuo tesoro, là sarà anche il tuo cuore.
+
+@49605b1f
+\C[18]Raccogli le ricchezze della terra e portale in Cielo.
+
+@af2f57ef
+\C[18]Apri il baule una volta per ogni baule che hai raccolto.
+
+@3bb2a6bb
+L'occhio è la lampada del corpo. Se il tuo occhio è buono, tutto il tuo corpo sarà pieno di luce. || Ma se il tuo occhio è cattivo, tutto il tuo corpo sarà pieno di tenebre. Se dunque la luce che è in te è tenebra, quanto grandi saranno quelle tenebre!
+
+@c7838c92
+Nessuno può servire due padroni: o odierà l'uno e amerà l'altro, oppure sarà fedele all'uno e disprezzerà l'altro. || Non potete servire Dio e il denaro.
+
+@5e5ee22b
+\C[6]Non cadere nella tentazione del denaro. Se il diavolo ti tocca, perdi.
+
+@46428a4f
+Io sono la via della felicità e dell'amore. Hai scelto bene. Ora passa alla prossima lezione di mio Figlio.
+
+@75c2f399
+Attenzione alla tentazione del denaro.
+
+@a6ff6b32
+Sei {caduto|caduta} nella tentazione del denaro. Hai perso.
+
+@b6869026
+Per questo vi dico: non preoccupatevi per la vostra vita, di che cosa mangerete o berrete, né per il vostro corpo, di che cosa indosserete. || La vita non vale forse più del cibo, e il corpo più dei vestiti?
+
+@dd5b54cd
+Guardate gli uccelli del cielo: non seminano, non mietono e non raccolgono nei granai, eppure il Padre vostro celeste li nutre.
+
+@4a80e583
+\C[18]Raccogli i frutti che Dio Padre dà agli uccelli per nutrirli. Ma {attento|attenta} a non farti mangiare dai gufi.
+
+@c624369c
+Non giudicate, per non essere giudicati. Perché con il giudizio con cui giudicate sarete giudicati, e con la misura con cui misurate sarete misurati. || Perché guardi la pagliuzza nell'occhio di tuo fratello e non ti accorgi della trave che hai nel tuo?
+
+@ae5f2a53
+Come puoi dire a tuo fratello: "Lascia che ti tolga la pagliuzza dall'occhio", mentre nel tuo occhio c'è ancora una trave? Ipocrita!
+
+@468afe98
+Togli prima la trave dal tuo occhio e allora ci vedrai bene per togliere la pagliuzza dall'occhio di tuo fratello.
+
+@34f4a38a
+Sorella, hai visto la pagliuzza nel tuo occhio? Lascia che te la tolga.
+
+@fb647d94
+Perché mi infastidisci, quando non ti accorgi della trave nel tuo occhio?
+
+@7b6edceb
+Ipocrita! Togli prima la trave dal tuo occhio e allora ci vedrai bene per togliere la pagliuzza dall'occhio di tuo fratello.
+
+@b30b4386
+Non date ai cani ciò che è santo e non gettate le vostre perle davanti ai porci. Altrimenti potrebbero calpestarle con le zampe e poi rivoltarsi per sbranarvi.
+
+@cbb51e0b
+Mamma, posso avere un pezzo di pane, per favore?
+
+@7319647c
+Certo, figlio mio.
+
+@badf71fb
+Chiedete e vi sarà dato; cercate e troverete; bussate e vi sarà aperto. Perché chiunque chiede riceve.
+
+@4dc7a33d
+Ciao, mamma!
+
+@3758537e
+Mamma, potrei mangiare un po' di frutti di mare?
+
+@6881b259
+x1:\I[260]Hai ottenuto un piatto di frutti di mare.
+
+@6099787d
+In tutto, dunque, fate agli altri quello che vorreste che gli altri facessero a voi. Questa infatti è la sostanza della Legge e dei Profeti.
+
+@816d788f
+Guardatevi dai falsi profeti. Vengono da voi travestiti da pecore, ma dentro sono lupi feroci.
+
+@df3e2486
+Li riconoscerete dai loro frutti. Si raccoglie forse uva dalle spine o fichi dai cardi? || Così ogni albero buono dà frutti buoni, ma l'albero cattivo dà frutti cattivi.
+
+@b7a4e771
+Un albero buono non può dare frutti cattivi, e un albero cattivo non può dare frutti buoni.
+
+@ac741e46
+\C[18]Raccogli i frutti buoni dagli alberi buoni. Ma {attento|attenta} ai falsi profeti. In realtà sono lupi.
+
+@62361d8d
+\C[18]Mettiti in fila.
+
+@98dfb52a
+Il prossimo.
+
+@4a72b17c
+Signore, Signore, non abbiamo forse profetato nel tuo nome, e nel tuo nome scacciato demòni e compiuto molti miracoli?
+
+@90c81c1f
+Non vi ho mai conosciuti. Allontanatevi da me, voi che fate il male!
+
+@909f8309
+Perciò chiunque ascolta queste mie parole e le mette in pratica è come un uomo saggio che ha costruito la sua casa sulla roccia.
