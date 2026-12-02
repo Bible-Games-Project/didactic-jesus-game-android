@@ -1,0 +1,348 @@
+# Speaker names, choices and database texts
+@ui:Denarii (Denarios)
+Denarii (Denarios)
+
+@ui:Arma
+Arma
+
+@ui:Escudo
+Escudo
+
+@ui:Casco
+Casco
+
+@ui:Coraza
+Coraza
+
+@ui:Accesorio
+Accesorio
+
+@ui:Time
+Time
+
+@ui:Biography
+Biography
+
+@ui:General
+General
+
+@ui:Parameters
+Parameters
+
+@ui:Properties
+Properties
+
+@ui:Elements
+Elements
+
+@ui:Field
+Field
+
+@ui:Battle
+Battle
+
+@ui:Consumable
+Consumable
+
+@ui:Nonconsumable
+Nonconsumable
+
+@ui:Usable
+Usable
+
+@ui:Materials
+Materials
+
+@ui:Special Items
+Special Items
+
+@ui:Unique Items
+Unique Items
+
+@ui:Switch Category
+Switch Category
+
+@ui:Remove
+Remove
+
+@ui:Unequip
+Unequip
+
+@ui:NEW!
+NEW!
+
+@ui:Type
+Type
+
+@ui:Accuracy
+Accuracy
+
+@ui:Applies
+Applies
+
+@ui:Removes
+Removes
+
+@ui:Element
+Element
+
+@ui:No Element
+No Element
+
+@ui:Hits
+Hits
+
+@ui:Speed
+Speed
+
+@ui:Fastest
+Fastest
+
+@ui:Faster
+Faster
+
+@ui:Fast
+Fast
+
+@ui:Normal
+Normal
+
+@ui:Slow
+Slow
+
+@ui:Slower
+Slower
+
+@ui:Slowest
+Slowest
+
+@ui:Neutral
+Neutral
+
+@ui:Physical
+Physical
+
+@ui:Magical
+Magical
+
+@ui:Anytime Use
+Anytime Use
+
+@ui:Battle-Only
+Battle-Only
+
+@ui:Field-Only
+Field-Only
+
+@ui:No Target
+No Target
+
+@ui:User
+User
+
+@ui:1 Ally
+1 Ally
+
+@ui:1 Foe
+1 Foe
+
+@ui:Random Foe
+Random Foe
+
+@ui:%1 Random Foes
+%1 Random Foes
+
+@ui:%1 Random Allies
+%1 Random Allies
+
+@ui:%1 Random Units
+%1 Random Units
+
+@ui:All Allies
+All Allies
+
+@ui:All Foes
+All Foes
+
+@ui:Alive Allies
+Alive Allies
+
+@ui:Dead Ally
+Dead Ally
+
+@ui:Dead Allies
+Dead Allies
+
+@ui:Any Ally
+Any Ally
+
+@ui:Other Allies
+Other Allies
+
+@ui:Everybody
+Everybody
+
+@ui:%1 Damage
+%1 Damage
+
+@ui:%1 Recovery
+%1 Recovery
+
+@ui:%1 Damage Multiplier
+%1 Damage Multiplier
+
+@ui:%1 Recovery Multiplier
+%1 Recovery Multiplier
+
+@ui:%1 Drain Multiplier
+%1 Drain Multiplier
+
+@ui:User %1
+User %1
+
+@ui:Save Successful!
+Save Successful!
+
+@ui:Could not save!
+Could not save!
+
+@ui:Could not load save file!
+Could not load save file!
+
+@ui:Autosaved!
+Autosaved!
+
+@ui:Autosave failed!
+Autosave failed!
+
+@ui:Pick a file to start a new game.
+Pick a file to start a new game.
+
+@ui:Exploration
+Exploration
+
+@ui:Screen
+Screen
+
+@ui:Display FPS
+Display FPS
+
+@ui:Full Screen
+Full Screen
+
+@ui:Stretch Screen
+Stretch Screen
+
+@ui:Special Effects
+Special Effects
+
+@ui:Audio
+Audio
+
+@ui:Volume
+Volume
+
+@ui:Master Volume
+Master Volume
+
+@ui:Advanced Sound Options
+Advanced Sound Options
+
+@ui:Sound Effects
+Sound Effects
+
+@ui:Letter Sounds
+Letter Sounds
+
+@ui:Cursor SFX
+Cursor SFX
+
+@ui:Confirm SFX
+Confirm SFX
+
+@ui:Cancel SFX
+Cancel SFX
+
+@ui:Buzzer SFX
+Buzzer SFX
+
+@ui:Cursor %1
+Cursor %1
+
+@ui:Confirm %1
+Confirm %1
+
+@ui:Cancel %1
+Cancel %1
+
+@ui:Buzzer %1
+Buzzer %1
+
+@ui:UI
+UI
+
+@ui:Windows
+Windows
+
+@ui:Window Tone: Red
+Window Tone: Red
+
+@ui:Window Tone: Green
+Window Tone: Green
+
+@ui:Window Tone: Blue
+Window Tone: Blue
+
+@ui:Text
+Text
+
+@ui:Text Font
+Text Font
+
+@ui:Default
+Default
+
+@ui:Recommended
+Recommended
+
+@ui:Custom
+Custom
+
+@ui:Text Speed
+Text Speed
+
+@ui:Instant
+Instant
+
+@ui:Touch Input
+Touch Input
+
+@ui:Button Position
+Button Position
+
+@ui:Hover Select
+Hover Select
+
+@ui:Menu Arrangement
+Menu Arrangement
+
+@ui:Menu Style
+Menu Style
+
+@ui:Help Window Position
+Help Window Position
+
+@ui:Input Window Position
+Input Window Position
+
+@ui:Battle UI
+Battle UI
+
+@ui:Autosave
+Autosave
+
+@ui:ON
+ON
+
+@ui:OFF
+OFF
