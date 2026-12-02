@@ -1,0 +1,926 @@
+# Español: the database texts (written "English (Español)" in the editor) and the interface
+# labels, in this language only. Packed by scripts/i18n/pack-base.mjs into data/i18n/base-es.json.
+
+@db:Jesus (Jesús)
+Jesús
+
+@db:Young Jesus (Jesús Joven)
+Jesús joven
+
+@db:Simon (Simón)
+Simón
+
+@db:Peter (Pedro)
+Pedro
+
+@db:Andrew (Andrés)
+Andrés
+
+@db:James (Santiago)
+Santiago
+
+@db:John (Juan)
+Juan
+
+@db:Matthew (Mateo)
+Mateo
+
+@db:Levi
+Leví
+
+@db:Zacharias (Zacarías)
+Zacarías
+
+@db:Mary (María)
+María
+
+@db:Joseph (José)
+José
+
+@db:Baby Jesus (Jesús Bebé)
+Niño Jesús
+
+@db:Melchior (Melchor)
+Melchor
+
+@db:Balthazar (Baltasar)
+Baltasar
+
+@db:Philip (Felipe)
+Felipe
+
+@db:Nathanael (Natanael)
+Natanael
+
+@db:Bartholomew (Bartolomé)
+Bartolomé
+
+@db:Bird (Ave)
+Ave
+
+@db:Thief (Ladrón)
+Ladrón
+
+@db:Sheep (Oveja)
+Oveja
+
+@db:Farmer (Granjero)
+Granjero
+
+@db:Teacher (Maestra)
+Maestra
+
+@db:Student
+Alumno
+
+@db:Salt (Sal)
+Sal
+
+@db:Thomas (Tomás)
+Tomás
+
+@db:James son of Alphaeus (Santiago hijo de Alfeo)
+Santiago hijo de Alfeo
+
+@db:Thaddeus (Tadeo)
+Tadeo
+
+@db:Simon the Canaanite (Simón el Cananeo)
+Simón el Cananeo
+
+@db:Judas Iscariot (Judas Iscariote)
+Judas Iscariote
+
+@db:Light (Luz)
+Luz
+
+@db:Car (Coche)
+Coche
+
+@db:Sister (Hermana)
+Hermana
+
+@db:Glorious Jesus (Jesús Glorioso)
+Jesús glorioso
+
+@db:Herod Antipas (Herodes Antipas)
+Herodes Antipas
+
+@db:The tetrarch (El Tetrarca)
+El tetrarca
+
+@db:Donkey (Burro)
+Burro
+
+@db:Ball (Pelota)
+Pelota
+
+@db:Mary Magdalene (María Magdalena)
+María Magdalena
+
+@db:King (Rey)
+Rey
+
+@db:Joan (Juana)
+Juana
+
+@db:Cuza's wife
+Esposa de Cuza
+
+@db:Cuza, her husband, is Herod's steward\n(Cuza, su marido, es el administrador de Herodes)
+Cuza, su marido, es el administrador de Herodes
+
+@db:Suzanne (Susana)
+Susana
+
+@db:Soldier (Soldado)
+Soldado
+
+@db:Horse soldier (Soldado a cavallo)
+Soldado a caballo
+
+@db:Simon of Cyrene (Simón de Cirene)
+Simón de Cirene
+
+@db:Cross (Cruz)
+Cruz
+
+@db:Anne
+Ana
+
+@db:Wise Man (Reyes Magos)
+Rey Mago
+
+@db:Player (Jugador)
+Jugador
+
+@db:Son of God (Hijo de Dios)
+Hijo de Dios
+
+@db:Family of Jesus (Família de Jesús)
+Familia de Jesús
+
+@db:Apostle (Apóstol)
+Apóstol
+
+@db:Heavenly (Celestial)
+Celestial
+
+@db:Storyteller (Narrador)
+Narrador
+
+@db:Random
+Aleatorio
+
+@db:Students (Alumnos)
+Alumnos
+
+@db:Coke (Coca-cola)
+Coca-cola
+
+@db:This has no effect\n(No tiene ningún efecto)
+No tiene ningún efecto
+
+@db:Chicken (Pollo)
+Pollo
+
+@db:Bread (Pan)
+Pan
+
+@db:Treasure / Tesoro
+Tesoro
+
+@db:Wood (Madera)
+Madera
+
+@db:This is used to repair bridges\n(Se utiliza para reparar puentes)
+Se utiliza para reparar puentes
+
+@db:Cat food (Comida para gato)
+Comida para gato
+
+@db:Seafood / Marisco
+Marisco
+
+@db:Heaven Shards (Fragmento del Cielo)
+Fragmento del Cielo
+
+@db:If you collect 10 Heaven Shards, you'll get a hefty prize.\n(Si consigues 10 fragmentos del Cielo, tendrás un suculento premio)
+Si consigues 10 fragmentos del Cielo, tendrás un suculento premio.
+
+@db:There is written evidence of the crime\n(Hay escritas pruebas del delito)
+Contiene pruebas escritas del delito
+
+@db:Chandelier (Candelabro)
+Candelabro
+
+@db:This is necessary to see in the dark\n(Esto es necesario para ver en la oscuridad)
+Es necesario para ver en la oscuridad
+
+@db:Map of Israel (Mapa de Israel)
+Mapa de Israel
+
+@db:Map of Israel at the time of Jesus\n(Mapa de Israel en tiempos de Jesús)
+Mapa de Israel en tiempos de Jesús
+
+@db:Boat Driving License (Carné de conducir bote)
+Licencia de barca
+
+@db:This is necessary for boat fishing\n(Necesario para pescar con bote)
+Es necesario para pescar con barca
+
+@db:Fish (Pescado)
+Pescado
+
+@db:It can be exchanged for money\n(Se puede cambiar por dinero)
+Se puede cambiar por dinero
+
+@db:Fruit (Fruta)
+Fruta
+
+@db:Vegetables (Hortalizas)
+Hortalizas
+
+@db:Milk (Leche)
+Leche
+
+@db:Wine bottle (Botella de vino)
+Botella de vino
+
+@db:Dove (Pichón)
+Pichón
+
+@db:(Animal used for sacrifice and offerings to God)\nAnimal utilizado para el sacrificio y las ofrendas a Dios
+Animal utilizado para el sacrificio y las ofrendas a Dios
+
+@db:Pigeon (Tórtola)
+Tórtola
+
+@db:Egypt Prison Key (Llave Prisión Egipto)
+Llave de la prisión de Egipto
+
+@db:This is used to open the prison cells\n(Esto sirve para abrir las celdas de la prisión)
+Sirve para abrir las celdas de la prisión
+
+@db:Drachm (Dracma)
+Dracma
+
+@db:Currency. Every year, each person had to pay a didrachma (= 2 drachmas) for the Temple.\n(Moneda. Cada año, cada persona tenía que pagar un didracma (= 2 dracmas) para el Templo.)
+Moneda.\nCada año, cada persona tenía que pagar un didracma (= 2 dracmas) para el Templo.
+
+@db:Sickle (Hoz)
+Hoz
+
+@db:This is necessary to collect vegetables\n(Esto es necesario para recoger las hortalizas)
+Es necesaria para recoger las hortalizas
+
+@db:Breast pump (Saca leches)
+Cubo de ordeñar
+
+@db:This is used to get milk from animals\n(Esto se utiliza para sacar la leche de los animales)
+Sirve para ordeñar a los animales
+
+@db:Net (Red)
+Red
+
+@db:This is for catching fish\n(Sirve para pescar peces)
+Sirve para pescar peces
+
+@db:Ax (Hacha)
+Hacha
+
+@db:It is used to cut wood\n(Sirve para cortar madera)
+Sirve para cortar madera
+
+@db:Hammer (Martillo)
+Martillo
+
+@db:It is used to repair things: bridges, houses...\n(Sirve para reparar cosas: puentes, casas...
+Sirve para reparar cosas: puentes, casas...
+
+@db:Belt (Cinturón)
+Cinturón
+
+@db:Good for preventing robberies from thieves\n(Bueno para evitar robos de ladrones)
+Bueno para evitar robos de ladrones
+
+@db:Holy water (Agua bendita)
+Agua bendita
+
+@db:Repellent against spirits\n(Repelente contra espíritus)
+Repelente contra espíritus
+
+@db:Shoes (Zapatos)
+Zapatos
+
+@db:Perfect for not pricking your feet\n(Perfecto para no pinchar tus pies)
+Perfectos para no pincharte los pies
+
+@db:Wolf Breastplate (Coraza de lobos)
+Coraza contra lobos
+
+@db:Good for repelling wolf attacks\n(Bueno para repelar ataques de lobos)
+Buena para repeler ataques de lobos
+
+@db:Shield (Escudo)
+Escudo
+
+@db:Good against snakes\n(Bueno contra serpientes)
+Bueno contra serpientes
+
+@db:Face mask (Mascarilla)
+Mascarilla
+
+@db:Repellent against leprosy: the Covid of the time\n(Repelente contra la lepra: el Covid de la época)
+Repelente contra la lepra: el Covid de la época
+
+@db:Fiera desierto
+Fiera del desierto
+
+@db:Niña ocupa casa María
+Niña que ocupa la casa de María
+
+@db:Level (Nivel)
+Nivel
+
+@db:Lv.
+Nv.
+
+@db:Life (Vida)
+Vida
+
+@db:Lf.
+Vida
+
+@db:Mark (Nota)
+Nota
+
+@db:Mrk.
+Nota
+
+@db:Object (Objeto)
+Objetos
+
+@db:Formation (Formación)
+Formación
+
+@db:Save (Guardar)
+Guardar
+
+@db:Quit (Salir)
+Salir
+
+@db:Options (Opciones)
+Ajustes
+
+@db:Weapon (Arma)
+Arma
+
+@db:Armor (Armadura)
+Armadura
+
+@db:Key object (Objeto clave)
+Objetos clave
+
+@db:Equip
+Equipar
+
+@db:New Game (Partida Nueva)
+Nueva partida
+
+@db:Continue (Continuar)
+Continuar
+
+@db:Go to Title (Ir al Título)
+Volver al título
+
+@db:Cancel (Cancelar)
+Cancelar
+
+@db:Buy (Comprar)
+Comprar
+
+@db:Sell (Vender)
+Vender
+
+@db:Max. Life (Vida)
+Vida máx.
+
+@db:Max. Mark (Nota)
+Nota máx.
+
+@db:Always run (Correr siempre)
+Correr siempre
+
+@db:(Music volume) Volumen de música 
+Volumen de música
+
+@db:Environment volume (Volumen de ambiente)
+Volumen de ambiente
+
+@db:Melody volume (Volumen de melodía)
+Volumen de melodía
+
+@db:Effects volume (Volumen de efectos)
+Volumen de efectos
+
+@db:Have (Tienes)
+Tienes
+
+@db:Where do you want to save? (¿Dónde quieres guardar?)
+¿Dónde quieres guardar?
+
+@db:Select which file to upload (Seleccione qué archivo cargar)
+¿Qué archivo quieres cargar?
+
+@db:File (Archivo)
+Archivo
+
+@db:Autosave (Autoguardado)
+Autoguardado
+
+@db:Bethany of Transjordan (Betania de Transjordania)
+Betania de Transjordania
+
+@db:Jericho Desert (Desierto de Jericó)
+Desierto de Jericó
+
+@db:Nain
+Naín
+
+@db:Synagogue (Sinagoga)
+Sinagoga
+
+@db:Inn (Posada)
+Posada
+
+@db:Town (Pueblo)
+Pueblo
+
+@db:Shop (Tienda)
+Tienda
+
+@db:Gerash (Gerasa)
+Gerasa
+
+@db:Home (Hogar)
+Casa
+
+@db:Bethsaida
+Betsaida
+
+@db:Jericho (Jericó)
+Jericó
+
+@db:Heaven (Cielo)
+Cielo
+
+@db:Cana (Caná)
+Caná
+
+@db:Inside the Temple (Interior del Templo)
+Interior del Templo
+
+@db:Nazareth (Nazaret)
+Nazaret
+
+@db:Hebron
+Hebrón
+
+@db:Bethlehem (Belén)
+Belén
+
+@db:Herod's Palace (Palacio de Herodes)
+Palacio de Herodes
+
+@db:Outside of the Temple (Exterior del Templo)
+Exterior del Templo
+
+@db:Jerusalem (upper city) / Jerusalén (ciudad alta)
+Jerusalén (ciudad alta)
+
+@db:Capernaum (Cafarnaún)
+Cafarnaún
+
+@db:Jerusalem (Lower City) / Jerusalén (Ciudad Baja)
+Jerusalén (ciudad baja)
+
+@db:Egypt (Egipto)
+Egipto
+
+@db:Jordan river (Río Jordan)
+Río Jordán
+
+@db:Aenon (Enón)
+Enón
+
+@db:Sychar (Samaria)
+Sicar
+
+@db:Gennesaret (Genesaret)
+Genesaret
+
+@db:Betzata Pool (Piscina de Betzatá)
+Piscina de Betzatá
+
+@db:Beatitudes (Bienaventuranzas)
+Bienaventuranzas
+
+@db:Gergesea
+Gergesa
+
+@db:Mount Ginosar (Monte Ginosar)
+Monte Ginosar
+
+@db:Tiberias (Tiberíades)
+Tiberíades
+
+@db:School (Escuela)
+Escuela
+
+@db:Tyre (Tiro)
+Tiro
+
+@db:Sidon
+Sidón
+
+@db:Magdala (Magadán)
+Magdala
+
+@db:Caesarea Philippi (Cesarea de Filip)
+Cesarea de Filipo
+
+@db:Mount Tabor (Monte Tabor)
+Monte Tabor
+
+@db:Creepy house (Casa espeluznante)
+Casa espeluznante
+
+@db:Church (Iglesia)
+Iglesia
+
+@db:Prison (Prisión)
+Prisión
+
+@db:Mount of Olives (Monte de los Olivos)
+Monte de los Olivos
+
+@db:Bethany (Betania)
+Betania
+
+@db:House of the pharisee (Casa del fariseo)
+Casa del fariseo
+
+@db:House of Caiaphas (Casa de Caifás)
+Casa de Caifás
+
+@db:Ephraim (Efraín)
+Efraín
+
+@db:Casa Simón el Fariseo
+Casa de Simón el fariseo
+
+@db:Bethfague (Betfagué) 
+Betfagé
+
+@db:Cenacle (Cenáculo)
+Cenáculo
+
+@db:Jerusalem (New City) / Jerusalén (Ciudad Nueva)
+Jerusalén (ciudad nueva)
+
+@db:Antonia Fortress (Fortaleza Antonia)
+Fortaleza Antonia
+
+@db:Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)
+Gólgota (Monte de la Calavera)
+
+@db:Sheol
+Seol
+
+@db:Emmaus (Emmaús)
+Emaús
+
+@ui:Denarii (Denarios)
+Denarios
+
+@ui:Time
+Tiempo
+
+@ui:Biography
+Biografía
+
+@ui:Parameters
+Parámetros
+
+@ui:Properties
+Propiedades
+
+@ui:Elements
+Elementos
+
+@ui:Field
+Campo
+
+@ui:Battle
+Batalla
+
+@ui:Consumable
+Consumible
+
+@ui:Nonconsumable
+No consumible
+
+@ui:Materials
+Materiales
+
+@ui:Special Items
+Objetos especiales
+
+@ui:Unique Items
+Objetos únicos
+
+@ui:Switch Category
+Cambiar categoría
+
+@ui:Remove
+Quitar
+
+@ui:Unequip
+Desequipar
+
+@ui:NEW!
+¡NUEVO!
+
+@ui:Type
+Tipo
+
+@ui:Accuracy
+Precisión
+
+@ui:Applies
+Aplica
+
+@ui:Removes
+Elimina
+
+@ui:Element
+Elemento
+
+@ui:No Element
+Sin elemento
+
+@ui:Hits
+Golpes
+
+@ui:Speed
+Velocidad
+
+@ui:Fastest
+Rapidísima
+
+@ui:Faster
+Muy rápida
+
+@ui:Fast
+Rápida
+
+@ui:Slow
+Lenta
+
+@ui:Slower
+Muy lenta
+
+@ui:Slowest
+Lentísima
+
+@ui:Neutral
+Neutro
+
+@ui:Physical
+Físico
+
+@ui:Magical
+Mágico
+
+@ui:Anytime Use
+Uso en cualquier momento
+
+@ui:Battle-Only
+Solo en batalla
+
+@ui:Field-Only
+Solo fuera de batalla
+
+@ui:No Target
+Sin objetivo
+
+@ui:User
+Usuario
+
+@ui:1 Ally
+1 aliado
+
+@ui:1 Foe
+1 enemigo
+
+@ui:Random Foe
+Enemigo al azar
+
+@ui:%1 Random Foes
+%1 enemigos al azar
+
+@ui:%1 Random Allies
+%1 aliados al azar
+
+@ui:%1 Random Units
+%1 al azar
+
+@ui:All Allies
+Todos los aliados
+
+@ui:All Foes
+Todos los enemigos
+
+@ui:Alive Allies
+Aliados vivos
+
+@ui:Dead Ally
+Aliado caído
+
+@ui:Dead Allies
+Aliados caídos
+
+@ui:Any Ally
+Cualquier aliado
+
+@ui:Other Allies
+Otros aliados
+
+@ui:Everybody
+Todos
+
+@ui:%1 Damage
+Daño a %1
+
+@ui:%1 Recovery
+Recupera %1
+
+@ui:%1 Damage Multiplier
+Multiplicador de daño a %1
+
+@ui:%1 Recovery Multiplier
+Multiplicador de recuperación de %1
+
+@ui:%1 Drain Multiplier
+Multiplicador de drenaje de %1
+
+@ui:User %1
+%1 del usuario
+
+@ui:Save Successful!
+¡Partida guardada!
+
+@ui:Could not save!
+¡No se ha podido guardar!
+
+@ui:Could not load save file!
+¡No se ha podido cargar la partida!
+
+@ui:Autosaved!
+¡Guardado automático!
+
+@ui:Autosave failed!
+¡Error al guardar automáticamente!
+
+@ui:Pick a file to start a new game.
+Elige un archivo para empezar una partida nueva.
+
+@ui:Exploration
+Exploración
+
+@ui:Screen
+Pantalla
+
+@ui:Display FPS
+Mostrar FPS
+
+@ui:Full Screen
+Pantalla completa
+
+@ui:Stretch Screen
+Estirar pantalla
+
+@ui:Special Effects
+Efectos especiales
+
+@ui:Volume
+Volumen
+
+@ui:Master Volume
+Volumen general
+
+@ui:Advanced Sound Options
+Opciones de sonido avanzadas
+
+@ui:Sound Effects
+Efectos de sonido
+
+@ui:Letter Sounds
+Sonido de letras
+
+@ui:Cursor SFX
+Sonido del cursor
+
+@ui:Confirm SFX
+Sonido de confirmar
+
+@ui:Cancel SFX
+Sonido de cancelar
+
+@ui:Buzzer SFX
+Sonido de error
+
+@ui:Confirm %1
+Confirmar %1
+
+@ui:Cancel %1
+Cancelar %1
+
+@ui:Buzzer %1
+Error %1
+
+@ui:UI
+Interfaz
+
+@ui:Windows
+Ventanas
+
+@ui:Window Tone: Red
+Tono de ventana: rojo
+
+@ui:Window Tone: Green
+Tono de ventana: verde
+
+@ui:Window Tone: Blue
+Tono de ventana: azul
+
+@ui:Text
+Texto
+
+@ui:Text Font
+Tipo de letra
+
+@ui:Default
+Predeterminado
+
+@ui:Recommended
+Recomendado
+
+@ui:Custom
+Personalizado
+
+@ui:Text Speed
+Velocidad del texto
+
+@ui:Instant
+Instantáneo
+
+@ui:Touch Input
+Control táctil
+
+@ui:Button Position
+Posición de los botones
+
+@ui:Hover Select
+Seleccionar al pasar
+
+@ui:Menu Arrangement
+Disposición del menú
+
+@ui:Menu Style
+Estilo del menú
+
+@ui:Help Window Position
+Posición de la ayuda
+
+@ui:Input Window Position
+Posición de la entrada
+
+@ui:Battle UI
+Interfaz de batalla
+
+@ui:Autosave
+Autoguardado
+
+@ui:ON
+SÍ
+
+@ui:OFF
+NO
+
+@ui:Continue
+Continuar
+
+@ui:To Title
+Volver al título

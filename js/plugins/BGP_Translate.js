@@ -57,7 +57,15 @@
 
   function loadLanguages() {
     loadJson("languages.json", data => { window.$bgpLanguages = data; }, () => { window.$bgpLanguages = []; });
+    for (const code of BASE_CODES) {
+      loadJson("base-" + code + ".json", data => { basePacks[code] = data; }, () => { basePacks[code] = {}; });
+    }
   }
+  // English, Spanish and Catalan: the database writes names and menu terms "English (Español)";
+  // data/i18n/base-<code>.json (scripts/i18n/pack-base.mjs) has them in one language only.
+  const BASE_CODES = ["en", "es", "ca"];
+  const basePacks = {};
+  const basePacksReady = () => BASE_CODES.every(c => basePacks[c]);
 
   function requestPack(code) {
     if (!code || packCode === code || loading === code) return;
@@ -103,7 +111,7 @@
 
   const _Scene_Boot_isReady = Scene_Boot.prototype.isReady;
   Scene_Boot.prototype.isReady = function() {
-    if (!_Scene_Boot_isReady.call(this) || window.$bgpLanguages === null) return false;
+    if (!_Scene_Boot_isReady.call(this) || window.$bgpLanguages === null || !basePacksReady()) return false;
     const code = ConfigManager.bgpLang;
     if (!offered(code)) return true;
     requestPack(code);
@@ -112,8 +120,7 @@
 
   function useLanguage(code) {
     $gameSystem._bgpLang = code || null;
-    if (!code) { restoreDatabase(); return; }
-    if (packCode === code) translateDatabase(); else requestPack(code);
+    if (!code || packCode === code) translateDatabase(); else requestPack(code);
   }
 
   // A saved game remembers its language: load its translations before the map.
@@ -423,7 +430,8 @@
       const db = a.actor(), prev = shown[id];
       for (const k of ["name", "nickname", "profile"]) {
         const own = "_" + k, orig = originals.db[0][id] && originals.db[0][id][k];
-        if (a[own] === orig || (prev && a[own] === prev[k])) a[own] = db[k];
+        const before = orig != null && BASE_CODES.map(c => basePacks[c] && basePacks[c].db && basePacks[c].db[norm(orig)]);
+        if (a[own] === orig || (prev && a[own] === prev[k]) || (before && before.includes(a[own]))) a[own] = db[k];
       }
       now[id] = { name: db.name, nickname: db.nickname, profile: db.profile };
     });
@@ -440,11 +448,26 @@
     syncActors();
   }
 
+  // The texts of the database and the interface: the extra language's pack, or for English,
+  // Spanish and Catalan their base pack (following the language switches during a game).
+  function textPack() {
+    if (active()) return pack;
+    if (lang()) return null; // still loading
+    return basePacks[currentLanguage()] || null;
+  }
+  const textKey = () => (active() ? packCode : lang() ? "" : currentLanguage());
+  const trDb = s => { const p = textPack(), t = p && p.db && s != null ? p.db[norm(s)] : null; return t != null ? t : s; };
+  let appliedKey = null;
+  function refreshDatabase() {
+    if ($dataSystem && textKey() !== appliedKey) translateDatabase();
+  }
+
   function translateDatabase() {
     snapshot();
     restoreDatabase();
-    if (!active()) return;
-    const t = s => (typeof s === "string" && s ? tr("db", s).replace(/\\n(?!\[)/g, "\n") : s);
+    appliedKey = textKey();
+    if (!textPack()) return;
+    const t = s => (typeof s === "string" && s ? trDb(s).replace(/\\n(?!\[)/g, "\n") : s);
     DB().forEach(([arr, keys]) => arr.forEach(o => { if (o) for (const k of keys) o[k] = t(o[k]); }));
     const terms = $dataSystem.terms;
     for (const k of ["basic", "commands", "params"]) terms[k] = terms[k].map(t);
@@ -460,7 +483,8 @@
   // They are swapped where they are drawn and measured, so the windows keep their layout.
   let uiPatterns = null, uiPatternsOf = null;
   function uiText(s) {
-    if (!active() || !pack.ui || typeof s !== "string" || !s) return s;
+    const pack = textPack();
+    if (!pack || !pack.ui || typeof s !== "string" || !s) return s;
     const key = s.trim();
     if (!key || key.length > 60) return s;
     let t = pack.ui[key];
@@ -518,7 +542,7 @@
   const _Game_Map_displayName = Game_Map.prototype.displayName;
   Game_Map.prototype.displayName = function() {
     const name = _Game_Map_displayName.call(this);
-    return active() && name ? tr("db", name) : name;
+    return name ? trDb(name) : name;
   };
 
   // Pictures with the place names drawn in each language: img/pictures/<name>_<code>.png
@@ -558,9 +582,21 @@
     this.addChild(this._backSprite);
   };
 
+  // The language switches (menu at the start, settings) and each new scene bring the texts up to date.
+  const _Game_Switches_setValue = Game_Switches.prototype.setValue;
+  Game_Switches.prototype.setValue = function(switchId, value) {
+    _Game_Switches_setValue.call(this, switchId, value);
+    if (switchId >= 562 && switchId <= 564) refreshDatabase();
+  };
+  const _Scene_Base_start = Scene_Base.prototype.start;
+  Scene_Base.prototype.start = function() {
+    refreshDatabase();
+    _Scene_Base_start.call(this);
+  };
+
   // For checks from the browser console: BGP_Translate.layout("text", true)
   window.BGP_Translate = {
     layout, get pack() { return pack; }, get code() { return packCode; }, requestPack,
-    setLanguage, currentLanguage, isPackReady, uiText,
+    setLanguage, currentLanguage, isPackReady, uiText, refreshDatabase,
   };
 })();

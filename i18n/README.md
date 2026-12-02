@@ -70,3 +70,11 @@ Pictures with words in them: the map of Israel has a copy per language
 `node scripts/i18n/map-labels/make.mjs <code>…` (place names in `names.js`; what it needs is at
 the top of `make.mjs`). The plugin loads the right copy (`LOCALIZED_PICTURES`). The Game Over
 screen is plain text (`@ui:Game Over`).
+
+## Database and interface in English, Spanish and Catalan
+
+The database writes names and menu terms in two languages ("Coke (Coca-cola)", "Object
+(Objeto)"). `i18n/base/<en|es|ca>.txt` has each of them in one language only (`@db:`/`@ui:`
+blocks as above), packed by `node scripts/i18n/pack-base.mjs` into `data/i18n/base-<code>.json`.
+The plugin uses them following the language switches (or the language chosen on the first
+screen). A new database text needs a block in each of the three files.

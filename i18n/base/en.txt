@@ -1,0 +1,704 @@
+# English: the database texts (written "English (Español)" in the editor) and the interface
+# labels, in this language only. Packed by scripts/i18n/pack-base.mjs into data/i18n/base-en.json.
+
+@db:Jesus (Jesús)
+Jesus
+
+@db:Young Jesus (Jesús Joven)
+Young Jesus
+
+@db:Simon (Simón)
+Simon
+
+@db:Peter (Pedro)
+Peter
+
+@db:Andrew (Andrés)
+Andrew
+
+@db:James (Santiago)
+James
+
+@db:John (Juan)
+John
+
+@db:Matthew (Mateo)
+Matthew
+
+@db:Zacharias (Zacarías)
+Zechariah
+
+@db:Mary (María)
+Mary
+
+@db:Joseph (José)
+Joseph
+
+@db:Baby Jesus (Jesús Bebé)
+Baby Jesus
+
+@db:Melchior (Melchor)
+Melchior
+
+@db:Balthazar (Baltasar)
+Balthazar
+
+@db:Philip (Felipe)
+Philip
+
+@db:Nathanael (Natanael)
+Nathanael
+
+@db:Bartholomew (Bartolomé)
+Bartholomew
+
+@db:Bird (Ave)
+Bird
+
+@db:Thief (Ladrón)
+Thief
+
+@db:Sheep (Oveja)
+Sheep
+
+@db:Farmer (Granjero)
+Farmer
+
+@db:Teacher (Maestra)
+Teacher
+
+@db:Salt (Sal)
+Salt
+
+@db:Thomas (Tomás)
+Thomas
+
+@db:James son of Alphaeus (Santiago hijo de Alfeo)
+James son of Alphaeus
+
+@db:Thaddeus (Tadeo)
+Thaddeus
+
+@db:Simon the Canaanite (Simón el Cananeo)
+Simon the Canaanite
+
+@db:Judas Iscariot (Judas Iscariote)
+Judas Iscariot
+
+@db:Light (Luz)
+Light
+
+@db:Car (Coche)
+Car
+
+@db:Sister (Hermana)
+Sister
+
+@db:Glorious Jesus (Jesús Glorioso)
+Glorious Jesus
+
+@db:Herod Antipas (Herodes Antipas)
+Herod Antipas
+
+@db:The tetrarch (El Tetrarca)
+The Tetrarch
+
+@db:Donkey (Burro)
+Donkey
+
+@db:Ball (Pelota)
+Ball
+
+@db:Mary Magdalene (María Magdalena)
+Mary Magdalene
+
+@db:King (Rey)
+King
+
+@db:Joan (Juana)
+Joanna
+
+@db:Cuza, her husband, is Herod's steward\n(Cuza, su marido, es el administrador de Herodes)
+Cuza, her husband, is Herod's steward
+
+@db:Suzanne (Susana)
+Susanna
+
+@db:Soldier (Soldado)
+Soldier
+
+@db:Horse soldier (Soldado a cavallo)
+Mounted soldier
+
+@db:Simon of Cyrene (Simón de Cirene)
+Simon of Cyrene
+
+@db:Cross (Cruz)
+Cross
+
+@db:Wise Man (Reyes Magos)
+Wise Man
+
+@db:Player (Jugador)
+Player
+
+@db:Son of God (Hijo de Dios)
+Son of God
+
+@db:Family of Jesus (Família de Jesús)
+Family of Jesus
+
+@db:Apostle (Apóstol)
+Apostle
+
+@db:Heavenly (Celestial)
+Heavenly
+
+@db:Storyteller (Narrador)
+Storyteller
+
+@db:Students (Alumnos)
+Students
+
+@db:Coke (Coca-cola)
+Coke
+
+@db:This has no effect\n(No tiene ningún efecto)
+This has no effect
+
+@db:Chicken (Pollo)
+Chicken
+
+@db:Bread (Pan)
+Bread
+
+@db:Treasure / Tesoro
+Treasure
+
+@db:Wood (Madera)
+Wood
+
+@db:This is used to repair bridges\n(Se utiliza para reparar puentes)
+Used to repair bridges
+
+@db:Cat food (Comida para gato)
+Cat food
+
+@db:Seafood / Marisco
+Seafood
+
+@db:Heaven Shards (Fragmento del Cielo)
+Heaven Shard
+
+@db:If you collect 10 Heaven Shards, you'll get a hefty prize.\n(Si consigues 10 fragmentos del Cielo, tendrás un suculento premio)
+If you collect 10 Heaven Shards, you'll get a great prize.
+
+@db:There is written evidence of the crime\n(Hay escritas pruebas del delito)
+It holds written proof of the crime
+
+@db:Chandelier (Candelabro)
+Lampstand
+
+@db:This is necessary to see in the dark\n(Esto es necesario para ver en la oscuridad)
+You need this to see in the dark
+
+@db:Map of Israel (Mapa de Israel)
+Map of Israel
+
+@db:Map of Israel at the time of Jesus\n(Mapa de Israel en tiempos de Jesús)
+Map of Israel in the time of Jesus
+
+@db:Boat Driving License (Carné de conducir bote)
+Boat licence
+
+@db:This is necessary for boat fishing\n(Necesario para pescar con bote)
+You need this to fish from a boat
+
+@db:Fish (Pescado)
+Fish
+
+@db:It can be exchanged for money\n(Se puede cambiar por dinero)
+It can be exchanged for money
+
+@db:Fruit (Fruta)
+Fruit
+
+@db:Vegetables (Hortalizas)
+Vegetables
+
+@db:Milk (Leche)
+Milk
+
+@db:Botella de agua
+Water bottle
+
+@db:Wine bottle (Botella de vino)
+Wine bottle
+
+@db:Dove (Pichón)
+Dove
+
+@db:(Animal used for sacrifice and offerings to God)\nAnimal utilizado para el sacrificio y las ofrendas a Dios
+Animal used for sacrifices and offerings to God
+
+@db:Pigeon (Tórtola)
+Pigeon
+
+@db:Cerdo
+Pig
+
+@db:Oveja
+Sheep
+
+@db:Egypt Prison Key (Llave Prisión Egipto)
+Egypt prison key
+
+@db:This is used to open the prison cells\n(Esto sirve para abrir las celdas de la prisión)
+Used to open the prison cells
+
+@db:Drachm (Dracma)
+Drachma
+
+@db:Currency. Every year, each person had to pay a didrachma (= 2 drachmas) for the Temple.\n(Moneda. Cada año, cada persona tenía que pagar un didracma (= 2 dracmas) para el Templo.)
+Currency.\nEvery year, each person had to pay a didrachma (= 2 drachmas) for the Temple.
+
+@db:Sickle (Hoz)
+Sickle
+
+@db:This is necessary to collect vegetables\n(Esto es necesario para recoger las hortalizas)
+You need this to harvest vegetables
+
+@db:Breast pump (Saca leches)
+Milking pail
+
+@db:This is used to get milk from animals\n(Esto se utiliza para sacar la leche de los animales)
+Used to milk animals
+
+@db:Net (Red)
+Net
+
+@db:This is for catching fish\n(Sirve para pescar peces)
+Used to catch fish
+
+@db:Ax (Hacha)
+Axe
+
+@db:It is used to cut wood\n(Sirve para cortar madera)
+Used to cut wood
+
+@db:Hammer (Martillo)
+Hammer
+
+@db:It is used to repair things: bridges, houses...\n(Sirve para reparar cosas: puentes, casas...
+Used to repair things: bridges, houses...
+
+@db:Belt (Cinturón)
+Belt
+
+@db:Good for preventing robberies from thieves\n(Bueno para evitar robos de ladrones)
+Good for stopping thieves from robbing you
+
+@db:Holy water (Agua bendita)
+Holy water
+
+@db:Repellent against spirits\n(Repelente contra espíritus)
+Keeps spirits away
+
+@db:Shoes (Zapatos)
+Shoes
+
+@db:Perfect for not pricking your feet\n(Perfecto para no pinchar tus pies)
+Perfect for not hurting your feet
+
+@db:Wolf Breastplate (Coraza de lobos)
+Wolf breastplate
+
+@db:Good for repelling wolf attacks\n(Bueno para repelar ataques de lobos)
+Good for fending off wolf attacks
+
+@db:Shield (Escudo)
+Shield
+
+@db:Good against snakes\n(Bueno contra serpientes)
+Good against snakes
+
+@db:Face mask (Mascarilla)
+Face mask
+
+@db:Repellent against leprosy: the Covid of the time\n(Repelente contra la lepra: el Covid de la época)
+Protects against leprosy: the Covid of the time
+
+@db:Lobo
+Wolf
+
+@db:Posesión
+Possession
+
+@db:Leví
+Levi
+
+@db:Fariseo
+Pharisee
+
+@db:Fiera desierto
+Desert beast
+
+@db:Niña ocupa casa María
+Girl squatting in Mary's house
+
+@db:Maestro de la ley
+Teacher of the law
+
+@db:Demonio
+Demon
+
+@db:Judío 1
+Jew 1
+
+@db:Judío 2
+Jew 2
+
+@db:Judía 1
+Jewish woman 1
+
+@db:Judía 2
+Jewish woman 2
+
+@db:Level (Nivel)
+Level
+
+@db:Life (Vida)
+Life
+
+@db:Lf.
+Life
+
+@db:Mark (Nota)
+Mark
+
+@db:Mrk.
+Mark
+
+@db:Object (Objeto)
+Items
+
+@db:Formation (Formación)
+Formation
+
+@db:Save (Guardar)
+Save
+
+@db:Quit (Salir)
+Quit
+
+@db:Options (Opciones)
+Settings
+
+@db:Weapon (Arma)
+Weapon
+
+@db:Armor (Armadura)
+Armor
+
+@db:Key object (Objeto clave)
+Key items
+
+@db:New Game (Partida Nueva)
+New Game
+
+@db:Continue (Continuar)
+Continue
+
+@db:Go to Title (Ir al Título)
+To Title
+
+@db:Cancel (Cancelar)
+Cancel
+
+@db:Buy (Comprar)
+Buy
+
+@db:Sell (Vender)
+Sell
+
+@db:Max. Life (Vida)
+Max. Life
+
+@db:Max. Mark (Nota)
+Max. Mark
+
+@db:Always run (Correr siempre)
+Always run
+
+@db:Recordar comando
+Remember command
+
+@db:IU táctil
+Touch UI
+
+@db:(Music volume) Volumen de música 
+Music volume
+
+@db:Environment volume (Volumen de ambiente)
+Ambience volume
+
+@db:Melody volume (Volumen de melodía)
+Melody volume
+
+@db:Effects volume (Volumen de efectos)
+Effects volume
+
+@db:Have (Tienes)
+Have
+
+@db:Where do you want to save? (¿Dónde quieres guardar?)
+Where do you want to save?
+
+@db:Select which file to upload (Seleccione qué archivo cargar)
+Which file do you want to load?
+
+@db:File (Archivo)
+File
+
+@db:Autosave (Autoguardado)
+Autosave
+
+@db:%1 ha perdido.
+%1 was defeated.
+
+@db:¡Recibes %1 %2!
+You receive %1 %2!
+
+@db:¡Obtienes %1\G!
+You get %1\G!
+
+@db:¡Obtienes %1!
+You get %1!
+
+@db:¡%1 está ahora a %2 %3!
+%1 is now %2 %3!
+
+@db:¡Ha aprendido %1!
+Learned %1!
+
+@db:¡%1 usa %2!
+%1 uses %2!
+
+@db:¡Un golpe impresionante!
+An excellent hit!
+
+@db:¡Un golpe doloroso!
+A painful blow!
+
+@db:¡%1 ha recibido un daño de %2!
+%1 took %2 damage!
+
+@db:¡%1 ha recuperado %3 %2!
+%1 recovered %3 %2!
+
+@db:¡%1 ha obtenido %3 %2!
+%1 gained %3 %2!
+
+@db:¡%1 ha perdido %3 %2!
+%1 lost %3 %2!
+
+@db:¡A %1 le han drenado %3 %2!
+%1 was drained of %3 %2!
+
+@db:¡%1 no ha recibido ningún daño!
+%1 took no damage!
+
+@db:¡Fallo! ¡%1 no ha recibido ningún daño!
+Miss! %1 took no damage!
+
+@db:¡%1 ha esquivado el ataque!
+%1 dodged the attack!
+
+@db:¡%1 ha anulado la magia!
+%1 nullified the magic!
+
+@db:¡%1 ha reflejado la magia!
+%1 reflected the magic!
+
+@db:¡%1 ha contraatacado!
+%1 counterattacked!
+
+@db:¡%1 ha protegido a %2!
+%1 protected %2!
+
+@db:¡Ha subido %2 de %1!
+%1's %2 went up!
+
+@db:¡Ha bajado %2 de %1!
+%1's %2 went down!
+
+@db:¡%2 de %1 ha vuelto a la normalidad!
+%1's %2 is back to normal!
+
+@db:¡No ha tenido efecto en %1!
+It had no effect on %1!
+
+@db:Bethany of Transjordan (Betania de Transjordania)
+Bethany beyond the Jordan
+
+@db:Jericho Desert (Desierto de Jericó)
+Jericho Desert
+
+@db:Synagogue (Sinagoga)
+Synagogue
+
+@db:Inn (Posada)
+Inn
+
+@db:Town (Pueblo)
+Town
+
+@db:Shop (Tienda)
+Shop
+
+@db:Gerash (Gerasa)
+Gerasa
+
+@db:Home (Hogar)
+Home
+
+@db:Jericho (Jericó)
+Jericho
+
+@db:Heaven (Cielo)
+Heaven
+
+@db:Cana (Caná)
+Cana
+
+@db:Inside the Temple (Interior del Templo)
+Inside the Temple
+
+@db:Nazareth (Nazaret)
+Nazareth
+
+@db:Bethlehem (Belén)
+Bethlehem
+
+@db:Herod's Palace (Palacio de Herodes)
+Herod's Palace
+
+@db:Outside of the Temple (Exterior del Templo)
+Outside the Temple
+
+@db:Jerusalem (upper city) / Jerusalén (ciudad alta)
+Jerusalem (Upper City)
+
+@db:Capernaum (Cafarnaún)
+Capernaum
+
+@db:Jerusalem (Lower City) / Jerusalén (Ciudad Baja)
+Jerusalem (Lower City)
+
+@db:Egypt (Egipto)
+Egypt
+
+@db:Jordan river (Río Jordan)
+Jordan River
+
+@db:Aenon (Enón)
+Aenon
+
+@db:Sychar (Samaria)
+Sychar
+
+@db:Gennesaret (Genesaret)
+Gennesaret
+
+@db:Betzata Pool (Piscina de Betzatá)
+Pool of Bethesda
+
+@db:Beatitudes (Bienaventuranzas)
+Beatitudes
+
+@db:Gergesea
+Gergesa
+
+@db:Mount Ginosar (Monte Ginosar)
+Mount Ginosar
+
+@db:Tiberias (Tiberíades)
+Tiberias
+
+@db:School (Escuela)
+School
+
+@db:Tyre (Tiro)
+Tyre
+
+@db:Magdala (Magadán)
+Magdala
+
+@db:Caesarea Philippi (Cesarea de Filip)
+Caesarea Philippi
+
+@db:Mount Tabor (Monte Tabor)
+Mount Tabor
+
+@db:Creepy house (Casa espeluznante)
+Creepy house
+
+@db:Church (Iglesia)
+Church
+
+@db:Prison (Prisión)
+Prison
+
+@db:Mount of Olives (Monte de los Olivos)
+Mount of Olives
+
+@db:Bethany (Betania)
+Bethany
+
+@db:House of the pharisee (Casa del fariseo)
+House of the Pharisee
+
+@db:House of Caiaphas (Casa de Caifás)
+House of Caiaphas
+
+@db:Ephraim (Efraín)
+Ephraim
+
+@db:Casa Simón el Fariseo
+House of Simon the Pharisee
+
+@db:Bethfague (Betfagué) 
+Bethphage
+
+@db:Cenacle (Cenáculo)
+Upper Room
+
+@db:Jerusalem (New City) / Jerusalén (Ciudad Nueva)
+Jerusalem (New City)
+
+@db:Antonia Fortress (Fortaleza Antonia)
+Antonia Fortress
+
+@db:Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)
+Golgotha (Place of the Skull)
+
+@db:Emmaus (Emmaús)
+Emmaus
+
+@ui:Denarii (Denarios)
+Denarii
+
+@ui:Arma
+Weapon
+
+@ui:Escudo
+Shield
+
+@ui:Casco
+Helmet
+
+@ui:Coraza
+Breastplate
+
+@ui:Accesorio
+Accessory

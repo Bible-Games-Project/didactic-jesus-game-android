@@ -1,0 +1,1046 @@
+# Català: the database texts (written "English (Español)" in the editor) and the interface
+# labels, in this language only. Packed by scripts/i18n/pack-base.mjs into data/i18n/base-ca.json.
+
+@db:Jesus (Jesús)
+Jesús
+
+@db:Young Jesus (Jesús Joven)
+Jesús jove
+
+@db:Simon (Simón)
+Simó
+
+@db:Peter (Pedro)
+Pere
+
+@db:Andrew (Andrés)
+Andreu
+
+@db:James (Santiago)
+Jaume
+
+@db:John (Juan)
+Joan
+
+@db:Matthew (Mateo)
+Mateu
+
+@db:Levi
+Leví
+
+@db:Zacharias (Zacarías)
+Zacaries
+
+@db:Mary (María)
+Maria
+
+@db:Joseph (José)
+Josep
+
+@db:Baby Jesus (Jesús Bebé)
+Nen Jesús
+
+@db:Melchior (Melchor)
+Melcior
+
+@db:Balthazar (Baltasar)
+Baltasar
+
+@db:Philip (Felipe)
+Felip
+
+@db:Nathanael (Natanael)
+Natanael
+
+@db:Bartholomew (Bartolomé)
+Bartomeu
+
+@db:Bird (Ave)
+Ocell
+
+@db:Thief (Ladrón)
+Lladre
+
+@db:Sheep (Oveja)
+Ovella
+
+@db:Farmer (Granjero)
+Pagès
+
+@db:Teacher (Maestra)
+Mestra
+
+@db:Student
+Alumne
+
+@db:Salt (Sal)
+Sal
+
+@db:Thomas (Tomás)
+Tomàs
+
+@db:James son of Alphaeus (Santiago hijo de Alfeo)
+Jaume fill d'Alfeu
+
+@db:Thaddeus (Tadeo)
+Tadeu
+
+@db:Simon the Canaanite (Simón el Cananeo)
+Simó el Cananeu
+
+@db:Judas Iscariot (Judas Iscariote)
+Judes Iscariot
+
+@db:Light (Luz)
+Llum
+
+@db:Car (Coche)
+Cotxe
+
+@db:Sister (Hermana)
+Germana
+
+@db:Glorious Jesus (Jesús Glorioso)
+Jesús gloriós
+
+@db:Herod Antipas (Herodes Antipas)
+Herodes Antipas
+
+@db:The tetrarch (El Tetrarca)
+El tetrarca
+
+@db:Donkey (Burro)
+Ruc
+
+@db:Ball (Pelota)
+Pilota
+
+@db:Mary Magdalene (María Magdalena)
+Maria Magdalena
+
+@db:King (Rey)
+Rei
+
+@db:Joan (Juana)
+Joana
+
+@db:Cuza's wife
+Esposa de Cuza
+
+@db:Cuza, her husband, is Herod's steward\n(Cuza, su marido, es el administrador de Herodes)
+Cuza, el seu marit, és l'administrador d'Herodes
+
+@db:Suzanne (Susana)
+Susanna
+
+@db:Soldier (Soldado)
+Soldat
+
+@db:Horse soldier (Soldado a cavallo)
+Soldat a cavall
+
+@db:Simon of Cyrene (Simón de Cirene)
+Simó de Cirene
+
+@db:Cross (Cruz)
+Creu
+
+@db:Anne
+Anna
+
+@db:Wise Man (Reyes Magos)
+Rei d'Orient
+
+@db:Player (Jugador)
+Jugador
+
+@db:Son of God (Hijo de Dios)
+Fill de Déu
+
+@db:Family of Jesus (Família de Jesús)
+Família de Jesús
+
+@db:Apostle (Apóstol)
+Apòstol
+
+@db:Heavenly (Celestial)
+Celestial
+
+@db:Storyteller (Narrador)
+Narrador
+
+@db:Random
+Aleatori
+
+@db:Students (Alumnos)
+Alumnes
+
+@db:Coke (Coca-cola)
+Coca-cola
+
+@db:This has no effect\n(No tiene ningún efecto)
+No té cap efecte
+
+@db:Chicken (Pollo)
+Pollastre
+
+@db:Bread (Pan)
+Pa
+
+@db:Treasure / Tesoro
+Tresor
+
+@db:Wood (Madera)
+Fusta
+
+@db:This is used to repair bridges\n(Se utiliza para reparar puentes)
+Serveix per reparar ponts
+
+@db:Cat food (Comida para gato)
+Menjar per a gats
+
+@db:Seafood / Marisco
+Marisc
+
+@db:Heaven Shards (Fragmento del Cielo)
+Fragment del Cel
+
+@db:If you collect 10 Heaven Shards, you'll get a hefty prize.\n(Si consigues 10 fragmentos del Cielo, tendrás un suculento premio)
+Si aconsegueixes 10 fragments del Cel, tindràs un bon premi.
+
+@db:There is written evidence of the crime\n(Hay escritas pruebas del delito)
+Conté proves escrites del delicte
+
+@db:Chandelier (Candelabro)
+Canelobre
+
+@db:This is necessary to see in the dark\n(Esto es necesario para ver en la oscuridad)
+Cal per veure-hi a les fosques
+
+@db:Map of Israel (Mapa de Israel)
+Mapa d'Israel
+
+@db:Map of Israel at the time of Jesus\n(Mapa de Israel en tiempos de Jesús)
+Mapa d'Israel en temps de Jesús
+
+@db:Boat Driving License (Carné de conducir bote)
+Llicència de barca
+
+@db:This is necessary for boat fishing\n(Necesario para pescar con bote)
+Cal per pescar amb barca
+
+@db:Fish (Pescado)
+Peix
+
+@db:It can be exchanged for money\n(Se puede cambiar por dinero)
+Es pot canviar per diners
+
+@db:Fruit (Fruta)
+Fruita
+
+@db:Vegetables (Hortalizas)
+Hortalisses
+
+@db:Milk (Leche)
+Llet
+
+@db:Botella de agua
+Ampolla d'aigua
+
+@db:Wine bottle (Botella de vino)
+Ampolla de vi
+
+@db:Dove (Pichón)
+Colomí
+
+@db:(Animal used for sacrifice and offerings to God)\nAnimal utilizado para el sacrificio y las ofrendas a Dios
+Animal que es feia servir per als sacrificis i les ofrenes a Déu
+
+@db:Pigeon (Tórtola)
+Tórtora
+
+@db:Cerdo
+Porc
+
+@db:Oveja
+Ovella
+
+@db:Egypt Prison Key (Llave Prisión Egipto)
+Clau de la presó d'Egipte
+
+@db:This is used to open the prison cells\n(Esto sirve para abrir las celdas de la prisión)
+Serveix per obrir les cel·les de la presó
+
+@db:Drachm (Dracma)
+Dracma
+
+@db:Currency. Every year, each person had to pay a didrachma (= 2 drachmas) for the Temple.\n(Moneda. Cada año, cada persona tenía que pagar un didracma (= 2 dracmas) para el Templo.)
+Moneda.\nCada any, cada persona havia de pagar un didracma (= 2 dracmes) per al Temple.
+
+@db:Sickle (Hoz)
+Falç
+
+@db:This is necessary to collect vegetables\n(Esto es necesario para recoger las hortalizas)
+Cal per collir les hortalisses
+
+@db:Breast pump (Saca leches)
+Galleda de munyir
+
+@db:This is used to get milk from animals\n(Esto se utiliza para sacar la leche de los animales)
+Serveix per munyir els animals
+
+@db:Net (Red)
+Xarxa
+
+@db:This is for catching fish\n(Sirve para pescar peces)
+Serveix per pescar peixos
+
+@db:Ax (Hacha)
+Destral
+
+@db:It is used to cut wood\n(Sirve para cortar madera)
+Serveix per tallar fusta
+
+@db:Hammer (Martillo)
+Martell
+
+@db:It is used to repair things: bridges, houses...\n(Sirve para reparar cosas: puentes, casas...
+Serveix per reparar coses: ponts, cases...
+
+@db:Belt (Cinturón)
+Cinturó
+
+@db:Good for preventing robberies from thieves\n(Bueno para evitar robos de ladrones)
+Bo per evitar que els lladres et robin
+
+@db:Holy water (Agua bendita)
+Aigua beneita
+
+@db:Repellent against spirits\n(Repelente contra espíritus)
+Repel·lent contra esperits
+
+@db:Shoes (Zapatos)
+Sabates
+
+@db:Perfect for not pricking your feet\n(Perfecto para no pinchar tus pies)
+Perfectes per no punxar-te els peus
+
+@db:Wolf Breastplate (Coraza de lobos)
+Cuirassa contra llops
+
+@db:Good for repelling wolf attacks\n(Bueno para repelar ataques de lobos)
+Bona per rebutjar atacs de llops
+
+@db:Shield (Escudo)
+Escut
+
+@db:Good against snakes\n(Bueno contra serpientes)
+Bo contra les serps
+
+@db:Face mask (Mascarilla)
+Mascareta
+
+@db:Repellent against leprosy: the Covid of the time\n(Repelente contra la lepra: el Covid de la época)
+Protegeix de la lepra: la Covid de l'època
+
+@db:Lobo
+Llop
+
+@db:Posesión
+Possessió
+
+@db:Fariseo
+Fariseu
+
+@db:Fiera desierto
+Fera del desert
+
+@db:Niña ocupa casa María
+Nena que ocupa la casa de Maria
+
+@db:Maestro de la ley
+Mestre de la Llei
+
+@db:Demonio
+Dimoni
+
+@db:Judío 1
+Jueu 1
+
+@db:Judío 2
+Jueu 2
+
+@db:Judía 1
+Jueva 1
+
+@db:Judía 2
+Jueva 2
+
+@db:Level (Nivel)
+Nivell
+
+@db:Lv.
+Nv.
+
+@db:Life (Vida)
+Vida
+
+@db:Lf.
+Vida
+
+@db:Mark (Nota)
+Nota
+
+@db:Mrk.
+Nota
+
+@db:Object (Objeto)
+Objectes
+
+@db:Formation (Formación)
+Formació
+
+@db:Save (Guardar)
+Desar
+
+@db:Quit (Salir)
+Sortir
+
+@db:Options (Opciones)
+Configuració
+
+@db:Weapon (Arma)
+Arma
+
+@db:Armor (Armadura)
+Armadura
+
+@db:Key object (Objeto clave)
+Objectes clau
+
+@db:Equip
+Equipar
+
+@db:New Game (Partida Nueva)
+Partida nova
+
+@db:Continue (Continuar)
+Continuar
+
+@db:Go to Title (Ir al Título)
+Tornar al títol
+
+@db:Cancel (Cancelar)
+Cancel·lar
+
+@db:Buy (Comprar)
+Comprar
+
+@db:Sell (Vender)
+Vendre
+
+@db:Max. Life (Vida)
+Vida màx.
+
+@db:Max. Mark (Nota)
+Nota màx.
+
+@db:Always run (Correr siempre)
+Córrer sempre
+
+@db:Recordar comando
+Recordar l'ordre
+
+@db:IU táctil
+IU tàctil
+
+@db:(Music volume) Volumen de música 
+Volum de música
+
+@db:Environment volume (Volumen de ambiente)
+Volum d'ambient
+
+@db:Melody volume (Volumen de melodía)
+Volum de melodia
+
+@db:Effects volume (Volumen de efectos)
+Volum d'efectes
+
+@db:Have (Tienes)
+Tens
+
+@db:Where do you want to save? (¿Dónde quieres guardar?)
+On vols desar la partida?
+
+@db:Select which file to upload (Seleccione qué archivo cargar)
+Quin fitxer vols carregar?
+
+@db:File (Archivo)
+Fitxer
+
+@db:Autosave (Autoguardado)
+Desament automàtic
+
+@db:%1 ha perdido.
+%1 ha perdut.
+
+@db:¡Recibes %1 %2!
+Reps %1 %2!
+
+@db:¡Obtienes %1\G!
+Obtens %1\G!
+
+@db:¡Obtienes %1!
+Obtens %1!
+
+@db:¡%1 está ahora a %2 %3!
+%1 ara és a %2 %3!
+
+@db:¡Ha aprendido %1!
+Ha après %1!
+
+@db:¡%1 usa %2!
+%1 fa servir %2!
+
+@db:¡Un golpe impresionante!
+Un cop impressionant!
+
+@db:¡Un golpe doloroso!
+Un cop dolorós!
+
+@db:¡%1 ha recibido un daño de %2!
+%1 ha rebut %2 de dany!
+
+@db:¡%1 ha recuperado %3 %2!
+%1 ha recuperat %3 %2!
+
+@db:¡%1 ha obtenido %3 %2!
+%1 ha obtingut %3 %2!
+
+@db:¡%1 ha perdido %3 %2!
+%1 ha perdut %3 %2!
+
+@db:¡A %1 le han drenado %3 %2!
+A %1 li han drenat %3 %2!
+
+@db:¡%1 no ha recibido ningún daño!
+%1 no ha rebut cap dany!
+
+@db:¡Fallo! ¡%1 no ha recibido ningún daño!
+Fallada! %1 no ha rebut cap dany!
+
+@db:¡%1 ha esquivado el ataque!
+%1 ha esquivat l'atac!
+
+@db:¡%1 ha anulado la magia!
+%1 ha anul·lat la màgia!
+
+@db:¡%1 ha reflejado la magia!
+%1 ha reflectit la màgia!
+
+@db:¡%1 ha contraatacado!
+%1 ha contraatacat!
+
+@db:¡%1 ha protegido a %2!
+%1 ha protegit %2!
+
+@db:¡Ha subido %2 de %1!
+Ha pujat %2 de %1!
+
+@db:¡Ha bajado %2 de %1!
+Ha baixat %2 de %1!
+
+@db:¡%2 de %1 ha vuelto a la normalidad!
+%2 de %1 ha tornat a la normalitat!
+
+@db:¡No ha tenido efecto en %1!
+No ha tingut efecte en %1!
+
+@db:Bethany of Transjordan (Betania de Transjordania)
+Betània de Transjordània
+
+@db:Jericho Desert (Desierto de Jericó)
+Desert de Jericó
+
+@db:Nain
+Naïm
+
+@db:Synagogue (Sinagoga)
+Sinagoga
+
+@db:Inn (Posada)
+Hostal
+
+@db:Town (Pueblo)
+Poble
+
+@db:Shop (Tienda)
+Botiga
+
+@db:Gerash (Gerasa)
+Gerasa
+
+@db:Home (Hogar)
+Casa
+
+@db:Bethsaida
+Betsaida
+
+@db:Jericho (Jericó)
+Jericó
+
+@db:Heaven (Cielo)
+Cel
+
+@db:Cana (Caná)
+Canà
+
+@db:Inside the Temple (Interior del Templo)
+Interior del Temple
+
+@db:Nazareth (Nazaret)
+Natzaret
+
+@db:Bethlehem (Belén)
+Betlem
+
+@db:Herod's Palace (Palacio de Herodes)
+Palau d'Herodes
+
+@db:Outside of the Temple (Exterior del Templo)
+Exterior del Temple
+
+@db:Jerusalem (upper city) / Jerusalén (ciudad alta)
+Jerusalem (ciutat alta)
+
+@db:Capernaum (Cafarnaún)
+Cafarnaüm
+
+@db:Jerusalem (Lower City) / Jerusalén (Ciudad Baja)
+Jerusalem (ciutat baixa)
+
+@db:Egypt (Egipto)
+Egipte
+
+@db:Jordan river (Río Jordan)
+Riu Jordà
+
+@db:Aenon (Enón)
+Ennon
+
+@db:Sychar (Samaria)
+Sicar
+
+@db:Gennesaret (Genesaret)
+Genesaret
+
+@db:Betzata Pool (Piscina de Betzatá)
+Piscina de Betzatà
+
+@db:Beatitudes (Bienaventuranzas)
+Benaurances
+
+@db:Gergesea
+Gergesa
+
+@db:Mount Ginosar (Monte Ginosar)
+Mont Ginosar
+
+@db:Tiberias (Tiberíades)
+Tiberíades
+
+@db:School (Escuela)
+Escola
+
+@db:Tyre (Tiro)
+Tir
+
+@db:Sidon
+Sidó
+
+@db:Magdala (Magadán)
+Magdala
+
+@db:Caesarea Philippi (Cesarea de Filip)
+Cesarea de Filip
+
+@db:Mount Tabor (Monte Tabor)
+Mont Tabor
+
+@db:Creepy house (Casa espeluznante)
+Casa esgarrifosa
+
+@db:Church (Iglesia)
+Església
+
+@db:Prison (Prisión)
+Presó
+
+@db:Mount of Olives (Monte de los Olivos)
+Mont de les Oliveres
+
+@db:Bethany (Betania)
+Betània
+
+@db:House of the pharisee (Casa del fariseo)
+Casa del fariseu
+
+@db:House of Caiaphas (Casa de Caifás)
+Casa de Caifàs
+
+@db:Ephraim (Efraín)
+Efraïm
+
+@db:Casa Simón el Fariseo
+Casa de Simó el fariseu
+
+@db:Bethfague (Betfagué) 
+Betfagé
+
+@db:Cenacle (Cenáculo)
+Cenacle
+
+@db:Jerusalem (New City) / Jerusalén (Ciudad Nueva)
+Jerusalem (ciutat nova)
+
+@db:Antonia Fortress (Fortaleza Antonia)
+Fortalesa Antònia
+
+@db:Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)
+Gòlgota (Lloc de la Calavera)
+
+@db:Sheol
+Xeol
+
+@db:Emmaus (Emmaús)
+Emmaús
+
+@ui:Denarii (Denarios)
+Denaris
+
+@ui:Escudo
+Escut
+
+@ui:Casco
+Casc
+
+@ui:Coraza
+Cuirassa
+
+@ui:Accesorio
+Accessori
+
+@ui:Time
+Temps
+
+@ui:Biography
+Biografia
+
+@ui:Parameters
+Paràmetres
+
+@ui:Properties
+Propietats
+
+@ui:Field
+Camp
+
+@ui:Battle
+Batalla
+
+@ui:Consumable
+Consumible
+
+@ui:Nonconsumable
+No consumible
+
+@ui:Usable
+Utilitzable
+
+@ui:Special Items
+Objectes especials
+
+@ui:Unique Items
+Objectes únics
+
+@ui:Switch Category
+Canviar categoria
+
+@ui:Remove
+Treure
+
+@ui:Unequip
+Desequipar
+
+@ui:NEW!
+NOU!
+
+@ui:Type
+Tipus
+
+@ui:Accuracy
+Precisió
+
+@ui:Applies
+Aplica
+
+@ui:Removes
+Elimina
+
+@ui:No Element
+Sense element
+
+@ui:Hits
+Cops
+
+@ui:Speed
+Velocitat
+
+@ui:Fastest
+Rapidíssima
+
+@ui:Faster
+Molt ràpida
+
+@ui:Fast
+Ràpida
+
+@ui:Slow
+Lenta
+
+@ui:Slower
+Molt lenta
+
+@ui:Slowest
+Lentíssima
+
+@ui:Neutral
+Neutre
+
+@ui:Physical
+Físic
+
+@ui:Magical
+Màgic
+
+@ui:Anytime Use
+Ús en qualsevol moment
+
+@ui:Battle-Only
+Només en batalla
+
+@ui:Field-Only
+Només fora de batalla
+
+@ui:No Target
+Sense objectiu
+
+@ui:User
+Usuari
+
+@ui:1 Ally
+1 aliat
+
+@ui:1 Foe
+1 enemic
+
+@ui:Random Foe
+Enemic a l'atzar
+
+@ui:%1 Random Foes
+%1 enemics a l'atzar
+
+@ui:%1 Random Allies
+%1 aliats a l'atzar
+
+@ui:%1 Random Units
+%1 a l'atzar
+
+@ui:All Allies
+Tots els aliats
+
+@ui:All Foes
+Tots els enemics
+
+@ui:Alive Allies
+Aliats vius
+
+@ui:Dead Ally
+Aliat caigut
+
+@ui:Dead Allies
+Aliats caiguts
+
+@ui:Any Ally
+Qualsevol aliat
+
+@ui:Other Allies
+Altres aliats
+
+@ui:Everybody
+Tothom
+
+@ui:%1 Damage
+Dany a %1
+
+@ui:%1 Recovery
+Recupera %1
+
+@ui:%1 Damage Multiplier
+Multiplicador de dany a %1
+
+@ui:%1 Recovery Multiplier
+Multiplicador de recuperació de %1
+
+@ui:%1 Drain Multiplier
+Multiplicador de drenatge de %1
+
+@ui:User %1
+%1 de l'usuari
+
+@ui:Save Successful!
+Partida desada!
+
+@ui:Could not save!
+No s'ha pogut desar!
+
+@ui:Could not load save file!
+No s'ha pogut carregar la partida!
+
+@ui:Autosaved!
+Desat automàticament!
+
+@ui:Autosave failed!
+Error en desar automàticament!
+
+@ui:Pick a file to start a new game.
+Tria un fitxer per començar una partida nova.
+
+@ui:Exploration
+Exploració
+
+@ui:Screen
+Pantalla
+
+@ui:Display FPS
+Mostrar FPS
+
+@ui:Full Screen
+Pantalla completa
+
+@ui:Stretch Screen
+Estirar la pantalla
+
+@ui:Special Effects
+Efectes especials
+
+@ui:Audio
+Àudio
+
+@ui:Volume
+Volum
+
+@ui:Master Volume
+Volum general
+
+@ui:Advanced Sound Options
+Opcions de so avançades
+
+@ui:Sound Effects
+Efectes de so
+
+@ui:Letter Sounds
+So de les lletres
+
+@ui:Cursor SFX
+So del cursor
+
+@ui:Confirm SFX
+So de confirmar
+
+@ui:Cancel SFX
+So de cancel·lar
+
+@ui:Buzzer SFX
+So d'error
+
+@ui:Confirm %1
+Confirmar %1
+
+@ui:Cancel %1
+Cancel·lar %1
+
+@ui:Buzzer %1
+Error %1
+
+@ui:UI
+Interfície
+
+@ui:Windows
+Finestres
+
+@ui:Window Tone: Red
+To de finestra: vermell
+
+@ui:Window Tone: Green
+To de finestra: verd
+
+@ui:Window Tone: Blue
+To de finestra: blau
+
+@ui:Text Font
+Tipus de lletra
+
+@ui:Default
+Predeterminat
+
+@ui:Recommended
+Recomanat
+
+@ui:Custom
+Personalitzat
+
+@ui:Text Speed
+Velocitat del text
+
+@ui:Instant
+Instantani
+
+@ui:Touch Input
+Control tàctil
+
+@ui:Button Position
+Posició dels botons
+
+@ui:Hover Select
+Seleccionar en passar
+
+@ui:Menu Arrangement
+Disposició del menú
+
+@ui:Menu Style
+Estil del menú
+
+@ui:Help Window Position
+Posició de l'ajuda
+
+@ui:Input Window Position
+Posició de l'entrada
+
+@ui:Battle UI
+Interfície de batalla
+
+@ui:Autosave
+Desament automàtic
+
+@ui:ON
+SÍ
+
+@ui:OFF
+NO
+
+@ui:Continue
+Continuar
+
+@ui:To Title
+Tornar al títol

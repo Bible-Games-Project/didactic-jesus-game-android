@@ -19,7 +19,9 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   each language must redo. Interface labels from plugin settings:
   `i18n/ui.txt`. The map of Israel has one picture per language (`Mapa Israel Png_<code>.png`,
   drawn by `scripts/i18n/map-labels/make.mjs`, chosen by the plugin; es/ca by switch). Game Over
-  is drawn as text by the plugin (`img/system/GameOver.png` is no longer used).
+  is drawn as text by the plugin (`img/system/GameOver.png` is no longer used). The database
+  is bilingual ("English (Español)"): en/es/ca show one language through `i18n/base/` packs
+  (`scripts/i18n/pack-base.mjs`).
 - `js/plugins/BGP_Frontend.js` (Dec 2026): first-start language screen (device language
   preselected, saved as `ConfigManager.bgpLanguage`; a new game then skips the Map069 menu),
   title menu New game / Continue / Settings / Credits, own settings scene replacing
