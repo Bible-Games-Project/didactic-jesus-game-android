@@ -1,8 +1,13 @@
-// Prints Bible verses from the Berean Standard Bible (public domain, i18n/sources/bsb.txt).
-//   node scripts/i18n/bible.mjs "Matthew 5:3-12" "John 3:16"
+// Prints Bible verses from the public-domain sources in i18n/sources/:
+//   node scripts/i18n/bible.mjs "Matthew 5:3-12" "John 3:16"        Berean Standard Bible (English)
+//   node scripts/i18n/bible.mjs --es "Matthew 5:3-12"               Santa Biblia libre para el mundo (Spanish)
+// Book names are always in English, as in bsb.txt.
 import { readFileSync } from "node:fs";
-const lines = readFileSync(new URL("../../i18n/sources/bsb.txt", import.meta.url), "utf8").split(/\r?\n/);
-for (const ref of process.argv.slice(2)) {
+let args = process.argv.slice(2);
+const src = args[0] === "--es" ? "blm-es.txt" : "bsb.txt";
+if (args[0] === "--es") args = args.slice(1);
+const lines = readFileSync(new URL(`../../i18n/sources/${src}`, import.meta.url), "utf8").split(/\r?\n/);
+for (const ref of args) {
   const m = ref.match(/^(.+?) (\d+):(\d+)(?:-(?:(\d+):)?(\d+))?$/);
   if (!m) { console.log(`? ${ref}`); continue; }
   const [, book, c1, v1, c2, v2] = m;

@@ -7,6 +7,10 @@
 // The score is the share of the run's meaningful words found in the passage (by rarity).
 // Only the Gospels and Acts are searched (ALL=1: the whole Bible); MIN=0.3 lowers the threshold.
 // It is a helper: check each match, and quotations from the Old Testament by hand.
+// es / ca: the passage is found from the English run in the same place of the event (the
+// English quotations are already BSB); it prints the es/ca run with the reference, and for es
+// the text of the Santa Biblia libre para el mundo (i18n/sources/blm-es.txt). A "#" line means
+// the event has a different number of runs in English and the other language: pair them by eye.
 import { readFileSync } from "node:fs";
 import { eventFiles, readData, lists, runs, runText, idOf } from "./lib.mjs";
 
@@ -56,14 +60,42 @@ function match(text) {
 }
 
 const seen = new Set();
+const blm = new Map();
+if (lang === "es") for (const line of readFileSync(new URL("../../i18n/sources/blm-es.txt", import.meta.url), "utf8").split(/\r?\n/)) {
+  const m = line.match(/^(.+? \d+:\d+)\t(.+)$/);
+  if (m) blm.set(m[1], m[2].trim());
+}
+const blmText = ref => {
+  const m = ref.match(/^(.+?) (\d+):(\d+)(?:-(?:(\d+):)?(\d+))?$/);
+  if (!m) return "";
+  const out = [];
+  let [c, v] = [+m[2], +m[3]];
+  const [c2, v2] = [+(m[4] ?? m[2]), +(m[5] ?? m[3])];
+  for (let n = 0; n < 40 && (c < c2 || c === c2 && v <= v2); n++) {
+    const t = blm.get(`${m[1]} ${c}:${v}`);
+    if (t) { out.push(t); v++; } else { c++; v = 1; }
+  }
+  return out.join(" ");
+};
 for (const f of files.length ? files : eventFiles()) {
   let header = false;
-  for (const { list } of lists(f, readData(f))) for (const r of runs(list, lang)) {
-    const t = runText(r.boxes);
-    if (seen.has(t)) continue; seen.add(t);
-    const m = match(t);
-    if (!m || m.score < MIN) continue;
-    if (!header) { console.log(`===== ${f}`); header = true; }
-    console.log(`@${idOf(t)} [${r.params[0] ? "F" : "-"} ${r.params[4] ?? ""}] ${t}\n   ${m.score.toFixed(2)} ${m.ref}  ${m.text}`);
+  const head = () => { if (!header) { console.log(`===== ${f}`); header = true; } };
+  for (const { where, list } of lists(f, readData(f))) {
+    const en = runs(list, "en"), tr = lang === "en" ? en : runs(list, lang);
+    if (lang !== "en" && en.length !== tr.length && tr.length) {
+      const anyMatch = en.some(r => { const m = match(runText(r.boxes)); return m && m.score >= MIN; });
+      if (anyMatch) { head(); console.log(`# ${where}: ${en.length} English runs, ${tr.length} ${lang} runs`); }
+    }
+    en.forEach((r, k) => {
+      const t = runText(r.boxes);
+      const m = match(t);
+      if (!m || m.score < MIN) return;
+      const o = lang === "en" ? r : (en.length === tr.length ? tr[k] : null);
+      if (!o) return;
+      const ot = runText(o.boxes);
+      if (seen.has(ot)) return; seen.add(ot);
+      head();
+      console.log(`@${idOf(ot)} [${o.params[0] ? "F" : "-"} ${o.params[4] ?? ""}] ${ot}\n   ${m.score.toFixed(2)} ${m.ref}  ${lang === "es" ? blmText(m.ref) : m.text}`);
+    });
   }
 }
