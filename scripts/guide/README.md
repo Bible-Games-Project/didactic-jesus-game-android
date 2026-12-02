@@ -8,8 +8,24 @@ screen. It only reads switches; it never changes them. Settings → "Guide arrow
 
 - `exits`: every door, stair and road between maps, read from the events (each page with its
   conditions, so a door that a switch closes is not used). Automatic.
-- `steps`: the objectives, from `steps.mjs`, written by hand in story order. Run the build again
+- `steps`: the objectives, from `steps/s1.mjs` … `steps/s7b.mjs` (one per session, joined in
+  `steps.mjs`), written by hand in story order. Run the build again
   after editing them (and after changing doors in the editor).
+
+## Sessions
+
+Session starts (Map069, chosen at a new game): 1 = chapters 0–10, 2 = 11–20 (S202, back from
+Egypt), 3 = 21–25 (S203), 4 = 26–39 (S204), 5 = 40–53 (S205), 6 = 54–68 (S206),
+7 = 69–93 (S207). A session can be reached by playing on or by starting it from Map069, which
+sets its own switches: an objective must work in both cases.
+
+## Tools (`scripts/guide/tools/`)
+
+- `dump.mjs <map> [ev,ev]`: the events of a map, page by page (English text only).
+- `story.mjs <map>`: only the story parts (switches, transfers, party), no dialogue.
+- `sw.mjs <id> …`: where switches are conditions, set ON/OFF or tested.
+- `check.mjs`: checks all the objectives (see below).
+- `try.mjs '<json>'`: tries situations in the game (after `bun run build` once).
 
 ## Writing objectives
 
