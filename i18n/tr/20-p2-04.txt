@@ -1,0 +1,359 @@
+@697d4d68
+\C[6]Fena değil... ama içimde bir boşluk var.
+
+@7e64bf52
+\C[6]Sağında. Karşına çıkan ilk kapı.
+
+@00a1818b
+\C[6]İkinci katta.
+
+@0fa2324f
+\C[6]Ne heyecanlı! Umarım derslerin iyi geçer.
+
+@23d39348
+\C[6]Evet, çok heyecanlı...
+
+@4f139528
+\C[6]Neden derste olmadığını sorabilir miyim? Senin yaşında İsa vaktini boşa harcamıyordu...
+
+@9b8dc8f7
+\C[6]Özür dilerim... Geç kaldım.
+
+@060a6f70
+Ders çalışmayı çok seviyorum. Harika bir şey. Sence de öyle değil mi?
+
+@45770aaa
+\C[6]Yemekler pek iyi değil...
+
+@610d755b
+\C[6]Çok açım!
+
+@8c14f9bb
+\C[6]Benimle oturmak ister misin?
+
+@55ff4cce
+\C[6]Gidip oturacak bir yer bulayım.
+
+@a05c37f7
+\C[6]Selam Anne! Yanına oturabilir miyim?
+
+@dc3e1718
+\C[6]Tabii ki!
+
+@cbea3446
+\C[6]Alex'in yaptığı doğru değil. Bana Tapınak'ta zina ederken yakalanan kadını hatırlatıyor. İsa olsa ne yapardı?
+
+@78984853
+\C[6]Sanırım biliyorum...
+
+@af24955a
+\C[6]Ne istiyorsun, \N[23]?
+
+@fb3fafee
+\C[6]Sıranın önüne geçtin. Bu doğru değil. Birinin bunu sana söylemesi lazım.
+
+@6b2798a5
+\C[6]Bu acıttı... ve hiçbir şey kazanamadım.
+
+@617d9c10
+\C[6]Ama aynı zamanda mutluyum. Sanırım İsa gibi yaşamayı öğreniyorum!
+
+@383acdcf
+\C[6]Öğle arası bitti.
+
+@8a174cb3
+\C[29]TEBRİKLER! OYUNUN 5. BÖLÜMÜNÜN SONUNA ULAŞTIN.
+
+@ee1d0b9a
+\N[23], şimdi seni bu oturumda gördüklerimiz üzerine düşünmeye davet ediyorum. Şu soruları defterine yaz:
+
+@ffec1b58
+1. İsa'nın görünümünün değiştiğini gördüğünü hayal et. Ne hissederdin? 2. İsa seni aramak için 99 koyunu bırakıyor. Bu konuda ne düşünüyorsun? 3. Bu oturumda en çok neyi sevdin? 4. İsa'ya dua ediyor musun? || Daha çok dua etmen gerektiğini düşünüyor musun?
+
+@1b496b2d
+\C[6]Şimdi evi süsleyeceğim.
+
+@00612b7a
+Sizi teslim ettiklerinde, nasıl ya da ne cevap vereceğiz diye kaygılanmayın. Söyleyeceğiniz söz o saatte size verilecek. || Çünkü konuşan siz olmayacaksınız, sizin aracılığınızla konuşan Babanız'ın Ruhu olacak.
+
+@c2fae4e0
+İnsanlardan sakının. Çünkü sizi mahkemelere teslim edecek, havralarında kırbaçlayacaklar.
+
+@0fc2c8c7
+Benim yüzümden, onlara ve uluslara tanıklık etmek üzere valilerin ve kralların önüne çıkarılacaksınız.
+
+@c7222dd2
+Kardeş kardeşi, baba çocuğunu ölüme teslim edecek; çocuklar anne babalarına karşı ayaklanıp onları öldürtecek.
+
+@e9ca90ec
+Benim adımdan ötürü herkes sizden nefret edecek. Ama sonuna dek dayanan kurtulacak. || Sizi bir kentte zulme uğrattıklarında ötekine kaçın.
+
+@64f1d846
+Size doğrusunu söyleyeyim, siz İsrail'in bütün kentlerini dolaşmadan İnsanoğlu gelecek.
+
+@238488ec
+\C[6]Çabuk, başka bir kente kaç!
+
+@d7c63fb1
+Geçemezsin.
+
+@b0b60855
+Öğrenci öğretmeninden, köle efendisinden üstün değildir. Öğrencinin öğretmeni gibi, kölenin de efendisi gibi olması yeter.
+
+@30267d7a
+Ev sahibine Baalzebul dediklerine göre, ev halkına neler demezler!
+
+@3322e1bd
+\C[6]Tebrikler, İsa'nın öğretisinin ikinci bölümünü tamamladın.
+
+@e39e6868
+Yardıma ihtiyacımız var! Burada geceleri kötü ruhlar ortaya çıkıyor. Bize yardım edebilir misiniz?
+
+@57e3ccc4
+Elbette. Kuyudaki suyu kutsayacağız ve duayla onları yeneceğiz. Oruç tutmalısınız.
+
+@63644cbd
+İki serçe bir meteliğe satılmıyor mu? Yine de Babanız'ın isteği dışında bunlardan biri bile yere düşmez.
+
+@e1a1ada7
+Hatta başınızdaki saçların hepsi bile sayılıdır. Korkmayın; siz birçok serçeden daha değerlisiniz.
+
+@ff835315
+Ya Rab, bedenlerin iyileşmesi ve kötü ruhların kovulması için kullanacağımız bu suyu kutsa.
+
+@2874641f
+Şeytan geliyor... Hiç olmadığı kadar dua etmeye hazırlanalım.
+
+@fa8f9a4d
+Kızım, nereye gidiyorsun? İsa'nın o izleyicilerinin peşinden gitmiyorsun, değil mi? Çok kızacağım...
+
+@d005d654
+Dünyaya barış getirmeye geldiğimi sanmayın. Ben barış değil, kılıç getirmeye geldim.
+
+@ca68c9ca
+Çünkü ben ‘oğulla babasının, kızla annesinin, gelinle kaynanasının arasına ayrılık koymaya’ geldim. || ‘İnsanın düşmanları kendi ev halkı olacak.’
+
+@9a728bcc
+Siz Mesih'in öğrencilerisiniz, değil mi?
+
+@a8e75745
+Ben de onun ardından gitmek istiyorum, ama babam bana kızacak. Ne yapmalıyım?
+
+@7db78388
+İsa şöyle dedi: "Annesini ya da babasını benden çok seven bana layık değildir; || oğlunu ya da kızını benden çok seven bana layık değildir."
+
+@3b5fb289
+Şunu da söyledi: "Çarmıhını yüklenip ardımdan gelmeyen bana layık değildir. || Canını kurtaran onu yitirecek, benim uğruma canını yitiren ise onu kurtaracak."
+
+@d742f8f4
+Sizinle geleceğim!
+
+@2af54b1d
+Siz de mi hâlâ anlamıyorsunuz? Anlamıyor musunuz? Dışarıdan insanın içine giren hiçbir şey onu kirletemez...
+
+@590abcd2
+...çünkü onun yüreğine değil, midesine girer, sonra da dışarı atılır.
+
+@0de3448c
+Taday, uyumam gerek. Yatağını kullanabilir miyim?
+
+@cd251bc9
+Elbette, Öğretmenim!
+
+@1d4731b2
+\C[18]Sur'un batısındaki gizli bir eve gir.
+
+@1b231826
+\C[6]Orada olduğunu kimsenin bilmesini istemediği için bir eve girdi, ama gizli kalamadı.
+
+@bc3c99eb
+\C[6]Sonra İsa Sur bölgesinden ayrıldı, Sayda üzerinden Celile Gölü'ne ve Dekapolis bölgesine gitti.
+
+@0f57dc52
+\C[6]Küçük kızında kötü ruh bulunan bir kadın İsa'yı çok geçmeden duydu; gelip ayaklarına kapandı. || \C[6]Kadın, Suriye Fenikeli bir Grek'ti.
+
+@62120387
+\C[6]İsa'dan, kızından cini kovmasını yalvarıp duruyordu. Ama İsa şöyle dedi:
+
+@107f1910
+Önce çocuklar doysun. Çünkü çocukların ekmeğini alıp köpeklere atmak doğru değildir.
+
+@7b8a6e9c
+Evet, Rab, ama sofranın altındaki köpekler de çocukların kırıntılarını yer.
+
+@ab2ca011
+Bu cevabından ötürü gidebilirsin. Cin kızından çıktı.
+
+@184eb63a
+Teşekkürler!
+
+@c996ed6a
+Beni neden kızın bedeninden kovdun? Şimdi benimle dövüş!
+
+@a86807e7
+\C[6]Kurtlara dikkat et! Burada çok kurt var. Bir göğüslük alsan iyi olur, yoksa seni parçalarlar...
+
+@09fc9a66
+\C[6]Sonra göğe bakarak derin bir iç geçirdi ve adama şöyle dedi:
+
+@f6e6dc63
+Effata! (yani, "Açıl!")
+
+@36ad027b
+\C[6]Adamın kulakları hemen açıldı, dilinin bağı çözüldü ve düzgün konuşmaya başladı. || \C[6]İsa onlara kimseye bir şey söylememelerini buyurdu. Ama ne kadar buyurduysa, onlar o kadar çok duyurdular. || \C[6]Halk son derece şaşkındı ve "Her şeyi iyi yaptı!" diyordu.
+
+@46f18fa2
+\C[6]İsa bir dağa çıkıp oturdu.
+
+@5cb221a3
+\C[6]İsa adamı kalabalıktan ayırıp bir kenara götürdü ve parmaklarını adamın kulaklarına soktu. Sonra tükürüp adamın diline dokundu.
+
+@1ef1e29c
+\C[6]Büyük kalabalıklar ona topalları, körleri, sakatları, dilsizleri ve daha birçoklarını getirip ayaklarının dibine bıraktılar. O da onları iyileştirdi.
+
+@9e0afdf8
+\C[6]Dilsizlerin konuştuğunu, sakatların sağlığına kavuştuğunu, topalların yürüdüğünü, körlerin gördüğünü gören halk şaşkına döndü. İsrail'in Tanrısı'nı yücelttiler.
+
+@d99b60dd
+Bu halka acıyorum, çünkü üç gündür yanımdalar ve yiyecekleri hiçbir şey yok. || Onları aç göndermek istemiyorum, yoksa yolda bayılabilirler.
+
+@b0822eea
+Bu ıssız yerde bu kadar büyük bir kalabalığı doyuracak ekmeği nereden bulabiliriz?
+
+@18f918da
+Kaç ekmeğiniz var?
+
+@a95f6a08
+Yedi ekmek ve birkaç küçük balık.
+
+@d3552d41
+\C[6]İsa kalabalığa yere oturmalarını buyurdu. Sonra yedi ekmekle balıkları aldı.
+
+@1aadcc27
+\C[6]Şükredip onları böldü. Sonra öğrencilere verdi, öğrenciler de halka dağıttı.
+
+@cefff7de
+\C[6]Hepsi yiyip doydu. Öğrenciler artan parçalardan yedi küfe dolusu topladılar. || \C[6]Kadınlarla çocuklar dışında, yemek yiyenlerin sayısı dört bin erkekti.
+
+@1e7cd91f
+\C[6]İsa kalabalıkları gönderdikten sonra tekneye binip \C[18]Magadan bölgesine gitti. Orada Ferisilerle din bilginlerini bulacaksın.
+
+@ff64f5fe
+\C[6]Sonra din bilginleriyle Ferisilerden bazıları ona şöyle dedi:
+
+@bff9fc90
+Öğretmenim, senden bir belirti görmek istiyoruz.
+
+@2877ed39
+Kötü ve vefasız kuşak bir belirti istiyor! Ama ona Yunus Peygamber'in belirtisinden başka belirti verilmeyecek.
+
+@203a17cd
+Çünkü Yunus nasıl büyük balığın karnında üç gün üç gece kaldıysa, İnsanoğlu da yerin bağrında öyle üç gün üç gece kalacak.
+
+@8d79b21f
+\C[6]Artık Beytsayda'ya gidebilirsin. Orada, yolda kör bir adam ara.
+
+@b19b6943
+\C[6]Göl dalgalı. Tekneyle gitmesen iyi olur.
+
+@8b87a434
+Hirodes'in askerlerinin bizi neden bu kadar yakından izlediğini anlamıyorum... Hiç değilse bugün Romalı askerler ortalıkta yok.
+
+@fdc39d70
+\C[6]Natanael'in evine git.
+
+@7224a39a
+\C[6]Sonra İsa öğrencilerine, İnsanoğlu'nun çok acı çekmesi gerektiğini, || \C[6]ileri gelenler, başkâhinler ve din bilginleri tarafından reddedilip öldürülmesi gerektiğini öğretmeye başladı...
+
+@d95c3757
+\C[6]...ve üç gün sonra dirileceğini. Bunu açıkça söylüyordu.
+
+@50215945
+\C[6]Petrus onu bir kenara çekip azarlamaya başladı.
+
+@65ef0991
+Çekil önümden, Şeytan! Sen Tanrı'nın işlerini değil, insanların işlerini düşünüyorsun.
+
+@60bea9e7
+Ardımdan gelmek isteyen kendini inkâr etsin, çarmıhını yüklensin ve beni izlesin.
+
+@b5507b7c
+Çünkü canını kurtarmak isteyen onu yitirecek, ama benim ve Müjde uğruna canını yitiren onu kurtaracak.
+
+@f731788d
+\C[6]Altı gün sonra İsa yüksek bir dağa gitti.
+
+@3ad48d62
+\C[6]Tırmanırken kuşlara dikkat et.
+
+@0e7fa2e8
+\C[6]Altı gün sonra İsa, Petrus'u, Yakup'u ve Yuhanna'yı yanına alıp onları ayrıca yüksek bir dağa çıkardı.
+
+@4aae2015
+\C[6]Orada onların önünde İsa'nın görünümü değişti.
+
+@766d0149
+\C[6]Giysileri ışıl ışıl bembeyaz oldu; yeryüzündeki hiçbir çamaşırcının ağartamayacağı kadar parlak.
+
+@1269f4b4
+\C[6]İlyas ile Musa onlara göründü; İsa'yla konuşuyorlardı.
+
+@59c9f912
+Rabbi, burada bulunmamız ne iyi! Üç çardak kuralım: biri sana, biri Musa'ya, biri de İlyas'a.
+
+@b63c9a0c
+\C[6]Hepsi öyle korkmuştu ki Petrus başka ne diyeceğini bilemedi. Sonra bir bulut çıkıp onları kapladı ve buluttan bir ses geldi:
+
+@161d5813
+Bu benim sevgili Oğlum. O'nu dinleyin!
+
+@a00cff69
+\C[6]Birden çevrelerine bakındıklarında, yanlarında İsa'dan başka kimseyi görmediler.
+
+@59c3ff90
+\C[6]Dağdan inerlerken İsa, İnsanoğlu ölümden dirilinceye kadar gördüklerini kimseye anlatmamalarını onlara sıkıca tembihledi.
+
+@d4987100
+Din bilginleri neden önce İlyas'ın gelmesi gerektiğini söylüyorlar?
+
+@fd90d82e
+Gerçekten önce İlyas gelir ve her şeyi yeniden düzene koyar. Öyleyse İnsanoğlu'nun çok acı çekeceği ve reddedileceği neden yazılmıştır?
+
+@877c3854
+Ama size diyorum ki, İlyas gerçekten geldi ve onun hakkında yazıldığı gibi, ona istediklerini yaptılar.
+
+@b4c3b7b6
+\C[6]Öbür öğrencilerin yanına döndüklerinde, çevrelerinde büyük bir kalabalık ve onlarla tartışan din bilginleri gördüler.
+
+@78a52983
+\C[6]Bütün halk İsa'yı görür görmez hayranlıkla doldu ve onu selamlamaya koştu.
+
+@466a6297
+Onlarla ne tartışıyorsunuz?
+
+@bc087a81
+\C[6]Kalabalığın içinden biri cevap verdi:
+
+@57579258
+Öğretmenim, oğlumu sana getirdim; onu dilsiz yapan bir ruh var içinde. || Ruh onu ne zaman yakalasa yere çarpıyor. Ağzı köpürüyor...
+
+@65fbb313
+...dişlerini gıcırdatıyor ve kaskatı kesiliyor. Öğrencilerinden ruhu kovmalarını istedim, ama yapamadılar.
+
+@b6135228
+Ey imansız kuşak! Ne zamana dek sizinle kalacağım? Ne zamana dek size katlanacağım? Çocuğu bana getirin.
+
+@d506fbc2
+\C[6]Çocuğu getirdiler. Ruh İsa'yı görünce çocuğu hemen kasılmalar içinde sarstı. Çocuk yere düştü, ağzı köpürerek yuvarlanmaya başladı.
+
+@4862b2be
+\C[6]İsa çocuğun babasına sordu:
+
+@dfc0e04f
+Bu durum ne zamandır onda var?
+
+@0184fd8c
+Çocukluğundan beri. Onu öldürmek için çoğu kez ateşe ya da suya atıyor. || Ama bir şey yapabilirsen, bize acı ve yardım et.
+
+@82d215d2
+Yapabilirsen mi? İman eden için her şey mümkündür!

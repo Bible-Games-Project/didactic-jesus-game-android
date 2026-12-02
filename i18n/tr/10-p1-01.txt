@@ -1,0 +1,360 @@
+# Speaker names, choices and database texts
+@speaker:\C[6]Teacher
+\C[6]Öğretmen
+
+@speaker:John the Baptist
+Vaftizci Yahya
+
+@speaker:Jesus
+İsa
+
+@speaker:God the Father
+Baba Tanrı
+
+@speaker:Priest of Jerusalem
+Kudüslü kâhin
+
+@speaker:Devil
+İblis
+
+@speaker:Simon
+Simun
+
+@speaker:Andrew
+Andreas
+
+@speaker:John
+Yuhanna
+
+@speaker:Evil
+Kötülük
+
+@speaker:Simon's mother-in-law
+Simun'un kayınvalidesi
+
+@speaker:Teacher of the Law
+Din bilgini
+
+@speaker:Nathanael
+Natanael
+
+@speaker:Peter
+Petrus
+
+@speaker:Joan Sabé
+Joan Sabé
+
+@speaker:Mary
+Meryem
+
+@speaker:James
+Yakup
+
+@speaker:Thaddeus
+Taday
+
+@speaker:\C[6]Mother
+\C[6]Anne
+
+@speaker:\C[6]Older Sister
+\C[6]Abla
+
+@speaker:\C[6]Father
+\C[6]Baba
+
+@speaker:\C[6]Police
+\C[6]Polis
+
+@speaker:\C[6]Alex
+\C[6]Alex
+
+@speaker:Oriol Sabé
+Oriol Sabé
+
+@speaker:\C[6]\N[23]
+\C[6]\N[23]
+
+@speaker:Man with Evil Spirits
+Kötü ruhlu adam
+
+@speaker:Mob
+Kalabalık
+
+@speaker:Alex
+Alex
+
+@speaker:\C[6]Kate
+\C[6]Kate
+
+@speaker:\C[6]Mom
+\C[6]Annem
+
+@speaker:\C[6]Dad
+\C[6]Babam
+
+@speaker:Thaddeus, apostle
+Havari Taday
+
+@speaker:Bartimaeus
+Bartimay
+
+@speaker:Philip
+Filipus
+
+@speaker:Holy Spirit
+Kutsal Ruh
+
+@speaker:Angel Gabriel
+Melek Cebrail
+
+@speaker:Groom
+Damat
+
+@speaker:Bride
+Gelin
+
+@speaker:Priest
+Kâhin
+
+@speaker:Government official
+Saray görevlisi
+
+@speaker:Zechariah
+Zekeriya
+
+@speaker:Archangel Gabriel
+Başmelek Cebrail
+
+@speaker:Joseph
+Yusuf
+
+@speaker:Anne
+Anna
+
+@speaker:Joachim
+Yoakim
+
+@speaker:Squatter
+Evsiz adam
+
+@speaker:Elizabeth
+Elizabet
+
+@speaker:Neighbor
+Komşu
+
+@speaker:Angel
+Melek
+
+@speaker:Angels
+Melekler
+
+@speaker:Roman Soldier
+Romalı asker
+
+@speaker:Herod I, the Great
+Büyük Hirodes
+
+@speaker:Balthazar
+Baltazar
+
+@speaker:Melchior
+Melkior
+
+@speaker:Herod Antipas
+Hirodes Antipas
+
+@speaker:Herod's daughter
+Hirodes'in kızı
+
+@speaker:Herod's wife
+Hirodes'in karısı
+
+@speaker:Jew
+Yahudi
+
+@speaker:Zechariah (priest)
+Kâhin Zekeriya
+
+@speaker:Simeon
+Simeon
+
+@speaker:Anna (daughter of Phanuel)
+Fenuel'in kızı Anna
+
+@speaker:Pharisee
+Ferisi
+
+@speaker:Mary of Magdala
+Mecdelli Meryem
+
+@speaker:Roman Centurion
+Romalı yüzbaşı
+
+@speaker:Matthew
+Matta
+
+@speaker:Thomas
+Tomas
+
+@speaker:Levi
+Levi
+
+@speaker:Disciple
+Öğrenci
+
+@speaker:Tax collector
+Vergi görevlisi
+
+@speaker:Slave
+Köle
+
+@speaker:Samaritan
+Samiriyeli
+
+@speaker:Leper
+Cüzamlı
+
+@speaker:Possessed
+Cine tutulmuş adam
+
+@speaker:\C[6]Adam
+\C[6]Adam
+
+@speaker:\C[6]Nancy
+\C[6]Nancy
+
+@speaker:\C[6]Oscar
+\C[6]Oscar
+
+@speaker:\C[29]GOD
+\C[29]TANRI
+
+@speaker:\C[6]Rodrigo
+\C[6]Rodrigo
+
+@speaker:\C[6]God
+\C[6]Tanrı
+
+@speaker:Judas Iscariot
+Yahuda İskariot
+
+@speaker:Young Jesus
+Genç İsa
+
+@speaker:Rich man
+Zengin adam
+
+@speaker:Jairus
+Yair
+
+@speaker:\C[6]Sister
+\C[6]Kız kardeş
+
+@speaker:God
+Tanrı
+
+@speaker:\C[6]Receptionist
+\C[6]Resepsiyonist
+
+@speaker:Diamond
+Elmas
+
+@speaker:\C[6]Anne
+\C[6]Anne
+
+@speaker:Evil Spirit
+Kötü ruh
+
+@speaker:Police
+Polis
+
+@speaker:Nurse
+Hemşire
+
+@speaker:Zacchaeus
+Zakkay
+
+@speaker:King
+Kral
+
+@speaker:Martha
+Marta
+
+@speaker:Nicodemus
+Nikodim
+
+@speaker:Servant
+Hizmetkâr
+
+@speaker:Caiaphas
+Kayafa
+
+@speaker:Judge
+Yargıç
+
+@speaker:Simon (Pharisee)
+Ferisi Simun
+
+@speaker:Prodigal son
+Savurgan oğul
+
+@speaker:Father
+Baba
+
+@speaker:Older brother
+Ağabey
+
+@speaker:Pilate
+Pilatus
+
+@speaker:Joan
+Yuhanna
+
+@speaker:Criminal
+Suçlu
+
+@speaker:Dimas
+Dimas
+
+@speaker:Roman centurion
+Romalı yüzbaşı
+
+@speaker:...
+...
+
+@speaker:Pontius Pilate
+Pontius Pilatus
+
+@speaker:Cleopas
+Kleopas
+
+@speaker:\C[6]Faith educator
+\C[6]İman eğitmeni
+
+@choice:Yes
+Evet
+
+@choice:No
+Hayır
+
+@choice:\C[18]Go to the desert of Jericho
+\C[18]Eriha çölüne git
+
+@choice:Turn them into bread
+Onları ekmeğe dönüştür
+
+@choice:Don't turn them into bread
+Ekmeğe dönüştürme
+
+@choice:Jump
+Atla
+
+@choice:Don't jump
+Atlama
+
+@choice:Kneel
+Diz çök
+
+@choice:Stay standing
+Ayakta kal

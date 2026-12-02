@@ -1,0 +1,359 @@
+@db:Melchior (Melchor)
+Melkior
+
+@db:Gaspar
+Gaspar
+
+@db:Balthazar (Baltasar)
+Baltazar
+
+@db:Philip (Felipe)
+Filipus
+
+@db:Nathanael (Natanael)
+Natanael
+
+@db:Bartholomew (Bartolomé)
+Bartolomeus
+
+@db:Bird (Ave)
+Kuş
+
+@db:Thief (Ladrón)
+Hırsız
+
+@db:Sheep (Oveja)
+Koyun
+
+@db:Farmer (Granjero)
+Çiftçi
+
+@db:Teacher (Maestra)
+Öğretmen
+
+@db:Student
+Öğrenci
+
+@db:Salt (Sal)
+Tuz
+
+@db:Thomas (Tomás)
+Tomas
+
+@db:James son of Alphaeus (Santiago hijo de Alfeo)
+Alfay oğlu Yakup
+
+@db:Thaddeus (Tadeo)
+Taday
+
+@db:Simon the Canaanite (Simón el Cananeo)
+Kenanlı Simun
+
+@db:Judas Iscariot (Judas Iscariote)
+Yahuda İskariot
+
+@db:Light (Luz)
+Işık
+
+@db:Car (Coche)
+Araba
+
+@db:Sister (Hermana)
+Kız kardeş
+
+@db:Glorious Jesus (Jesús Glorioso)
+Yüceltilmiş İsa
+
+@db:Herod Antipas (Herodes Antipas)
+Hirodes Antipas
+
+@db:The tetrarch (El Tetrarca)
+Bölge kralı
+
+@db:Donkey (Burro)
+Eşek
+
+@db:Ball (Pelota)
+Top
+
+@db:Alex
+Alex
+
+@db:Kate
+Kate
+
+@db:Adam
+Adam
+
+@db:Mary Magdalene (María Magdalena)
+Mecdelli Meryem
+
+@db:King (Rey)
+Kral
+
+@db:Joan (Juana)
+Yohanna
+
+@db:Cuza's wife
+Kuza'nın karısı
+
+@db:Cuza, her husband, is Herod's steward\n(Cuza, su marido, es el administrador de Herodes)
+Kocası Kuza, Hirodes'in kâhyasıdır
+
+@db:Suzanne (Susana)
+Suzanna
+
+@db:Soldier (Soldado)
+Asker
+
+@db:Horse soldier (Soldado a cavallo)
+Atlı asker
+
+@db:Simon of Cyrene (Simón de Cirene)
+Kireneli Simun
+
+@db:Cross (Cruz)
+Haç
+
+@db:Anne
+Anna
+
+@db:Wise Man (Reyes Magos)
+Bilge adam
+
+@db:Player (Jugador)
+Oyuncu
+
+@db:Son of God (Hijo de Dios)
+Tanrı'nın Oğlu
+
+@db:Family of Jesus (Família de Jesús)
+İsa'nın ailesi
+
+@db:Apostle (Apóstol)
+Havari
+
+@db:Heavenly (Celestial)
+Göksel
+
+@db:Storyteller (Narrador)
+Anlatıcı
+
+@db:Random
+Rastgele
+
+@db:Students (Alumnos)
+Öğrenciler
+
+@db:Coke (Coca-cola)
+Kola
+
+@db:This has no effect\n(No tiene ningún efecto)
+Hiçbir etkisi yok
+
+@db:Chicken (Pollo)
+Tavuk
+
+@db:Bread (Pan)
+Ekmek
+
+@db:Treasure / Tesoro
+Hazine
+
+@db:Wood (Madera)
+Odun
+
+@db:This is used to repair bridges\n(Se utiliza para reparar puentes)
+Köprüleri onarmaya yarar
+
+@db:Cat food (Comida para gato)
+Kedi maması
+
+@db:Seafood / Marisco
+Deniz ürünleri
+
+@db:Heaven Shards (Fragmento del Cielo)
+Cennet Parçası
+
+@db:If you collect 10 Heaven Shards, you'll get a hefty prize.\n(Si consigues 10 fragmentos del Cielo, tendrás un suculento premio)
+10 Cennet Parçası toplarsan\nbüyük bir ödül kazanırsın.
+
+@db:Death Note
+Ölüm Defteri
+
+@db:There is written evidence of the crime\n(Hay escritas pruebas del delito)
+Suçun yazılı kanıtı burada
+
+@db:Chandelier (Candelabro)
+Şamdan
+
+@db:This is necessary to see in the dark\n(Esto es necesario para ver en la oscuridad)
+Karanlıkta görmek için gerekli
+
+@db:Map of Israel (Mapa de Israel)
+İsrail Haritası
+
+@db:Map of Israel at the time of Jesus\n(Mapa de Israel en tiempos de Jesús)
+İsa zamanında İsrail'in haritası
+
+@db:Boat Driving License (Carné de conducir bote)
+Tekne Ehliyeti
+
+@db:This is necessary for boat fishing\n(Necesario para pescar con bote)
+Tekneyle balık tutmak için gerekli
+
+@db:Fish (Pescado)
+Balık
+
+@db:It can be exchanged for money\n(Se puede cambiar por dinero)
+Parayla değiştirilebilir
+
+@db:Fruit (Fruta)
+Meyve
+
+@db:Vegetables (Hortalizas)
+Sebze
+
+@db:Milk (Leche)
+Süt
+
+@db:Botella de agua
+Su şişesi
+
+@db:Wine bottle (Botella de vino)
+Şarap şişesi
+
+@db:Dove (Pichón)
+Güvercin
+
+@db:(Animal used for sacrifice and offerings to God)\nAnimal utilizado para el sacrificio y las ofrendas a Dios
+Tanrı'ya kurban ve sunu için\nkullanılan hayvan
+
+@db:Pigeon (Tórtola)
+Kumru
+
+@db:Cerdo
+Domuz
+
+@db:Oveja
+Koyun
+
+@db:Egypt Prison Key (Llave Prisión Egipto)
+Mısır Zindanı Anahtarı
+
+@db:This is used to open the prison cells\n(Esto sirve para abrir las celdas de la prisión)
+Zindan hücrelerini açmaya yarar
+
+@db:Drachm (Dracma)
+Drahmi
+
+@db:Currency. Every year, each person had to pay a didrachma (= 2 drachmas) for the Temple.\n(Moneda. Cada año, cada persona tenía que pagar un didracma (= 2 dracmas) para el Templo.)
+Para. Her yıl herkes Tapınak için bir\ndidrahmi (= 2 drahmi) ödemek zorundaydı.
+
+@db:Sickle (Hoz)
+Orak
+
+@db:This is necessary to collect vegetables\n(Esto es necesario para recoger las hortalizas)
+Sebze toplamak için gerekli
+
+@db:Breast pump (Saca leches)
+Süt sağma aleti
+
+@db:This is used to get milk from animals\n(Esto se utiliza para sacar la leche de los animales)
+Hayvanlardan süt sağmaya yarar
+
+@db:Net (Red)
+Ağ
+
+@db:This is for catching fish\n(Sirve para pescar peces)
+Balık tutmaya yarar
+
+@db:Ax (Hacha)
+Balta
+
+@db:It is used to cut wood\n(Sirve para cortar madera)
+Odun kesmeye yarar
+
+@db:Hammer (Martillo)
+Çekiç
+
+@db:It is used to repair things: bridges, houses...\n(Sirve para reparar cosas: puentes, casas...
+Bir şeyleri onarmaya yarar: köprüler, evler...
+
+@db:Belt (Cinturón)
+Kemer
+
+@db:Good for preventing robberies from thieves\n(Bueno para evitar robos de ladrones)
+Hırsızlara karşı soyulmayı önler
+
+@db:Holy water (Agua bendita)
+Kutsal su
+
+@db:Repellent against spirits\n(Repelente contra espíritus)
+Kötü ruhlara karşı kovucu
+
+@db:Shoes (Zapatos)
+Ayakkabı
+
+@db:Perfect for not pricking your feet\n(Perfecto para no pinchar tus pies)
+Ayaklarına diken batmasın diye ideal
+
+@db:Wolf Breastplate (Coraza de lobos)
+Kurt Zırhı
+
+@db:Good for repelling wolf attacks\n(Bueno para repelar ataques de lobos)
+Kurt saldırılarını püskürtmeye yarar
+
+@db:Shield (Escudo)
+Kalkan
+
+@db:Good against snakes\n(Bueno contra serpientes)
+Yılanlara karşı iyidir
+
+@db:Face mask (Mascarilla)
+Maske
+
+@db:Repellent against leprosy: the Covid of the time\n(Repelente contra la lepra: el Covid de la época)
+Cüzama karşı koruyucu: dönemin Covid'i
+
+@db:Lobo
+Kurt
+
+@db:Posesión
+Cin tutması
+
+@db:Leví
+Levi
+
+@db:Fariseo
+Ferisi
+
+@db:Fiera desierto
+Çöl canavarı
+
+@db:Niña ocupa casa María
+Meryem'in evine yerleşen kız
+
+@db:Maestro de la ley
+Din bilgini
+
+@db:Demonio
+Cin
+
+@db:Judío 1
+Yahudi 1
+
+@db:Judío 2
+Yahudi 2
+
+@db:Judía 1
+Yahudi kadın 1
+
+@db:Judía 2
+Yahudi kadın 2
+
+@db:Level (Nivel)
+Seviye
+
+@db:Lv.
+Sv.

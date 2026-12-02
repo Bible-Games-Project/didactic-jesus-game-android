@@ -1,0 +1,359 @@
+@6bdd7043
+\C[3]3. OTURUMLA BAŞLA:
+
+@79bb198d
+\C[6]Oyuna 3. oturumdan başlarsan başlangıç notun 10 puan olur. Eski notunu korumayı tercih edersen geri dön ve kayıtlı oyununa devam et.
+
+@6daa5e70
+\C[3]1. OTURUMLA BAŞLA:
+
+@574755b7
+\C[6]Merhaba, ben Tanrı'yım. En baştan başlamak ister misin?
+
+@d5b717e4
+\C[6]O zaman hangi oturumla başlamak istersin?
+
+@0af1cf63
+\C[3]4. OTURUMLA BAŞLA:
+
+@86dba066
+\C[6]Oyuna 4. oturumdan başlarsan başlangıç notun 10 puan olur. Eski notunu korumayı tercih edersen geri dön ve kayıtlı oyununa devam et.
+
+@e42fef40
+\C[3]5. OTURUMLA BAŞLA:
+
+@bc868231
+\C[6]Oyuna 5. oturumdan başlarsan başlangıç notun 10 puan olur. Eski notunu korumayı tercih edersen geri dön ve kayıtlı oyununa devam et.
+
+@449bb480
+\C[3]6. OTURUMLA BAŞLA:
+
+@003c9589
+\C[6]Oyuna 6. oturumdan başlarsan başlangıç notun 10 puan olur. Eski notunu korumayı tercih edersen geri dön ve kayıtlı oyununa devam et.
+
+@64b40ccc
+\C[3]7. OTURUMLA BAŞLA:
+
+@7dba0bc0
+\C[6]Oyuna 7. oturumdan başlarsan başlangıç notun 10 puan olur. Eski notunu korumayı tercih edersen geri dön ve kayıtlı oyununa devam et.
+
+@cf236ca3
+Siz dünyanın ışığısınız. Tepe üzerine kurulan bir kent gizlenemez. || İnsanlar da bir kandil yakıp onu sepet altına koymazlar. Tersine, kandilliğe koyarlar ve kandil evdeki herkese ışık verir.
+
+@50691920
+Aynı şekilde sizin ışığınız da insanların önünde parlasın; öyle ki, iyi işlerinizi görsünler ve göklerdeki Babanız'ı yüceltsinler.
+
+@3920e5b0
+Siz dünyanın tuzusunuz.
+
+@689678f0
+Ama tuz tadını yitirirse, yeniden nasıl tuzlu yapılabilir? Artık hiçbir işe yaramaz; dışarı atılır ve insanlar tarafından çiğnenir.
+
+@866624cf
+\C[18]Seni çiğnemelerine izin verme, yoksa tadını yitirirsin. Bu dünyanın iyi Hristiyanlara ihtiyacı var.
+
+@6eb17a75
+\C[6]Çiğnendin. Görünüşe göre tuzla ilgili kısmı anlamadın. İsa, kötü insanların bizi yoldan çıkarmasına izin vermememiz gerektiğini anlatmak istiyordu.
+
+@46c2d7c5
+Size şunu söyleyeyim: Doğruluğunuz din bilginlerinin ve Ferisilerin doğruluğunu aşmazsa, Göklerin Egemenliği'ne asla giremezsiniz.
+
+@bfbc3b54
+Atalarımıza, ‘Adam öldürmeyeceksin’ ve ‘Adam öldüren yargılanacak’ dendiğini duydunuz. || Ama ben size diyorum ki, kardeşine öfkelenen herkes yargılanacak. || Yine kardeşine ‘Budala’ diyen Yüksek Kurul'a hesap verecek. ‘Ahmak!’ diyen ise cehennem ateşini hak edecek.
+
+@884f0afb
+Bu nedenle, sunağa adağını sunarken kardeşinin sana karşı bir şikâyeti olduğunu orada hatırlarsan, adağını sunağın önünde bırak. || Önce git, kardeşinle barış; sonra gel, adağını sun.
+
+@3d28e20d
+Rab'bin gününü kutsal tutmayı unutma.
+
+@f2060ad2
+\C[11]\N[23]\C[6], sence sıradaki buyruk bu mu?
+
+@193400e0
+\C[6]Yanlış cevap... 10 dinar kaybettin.
+
+@b5e67fed
+\C[6]Çok iyi! Doğrusunu aramaya devam et.
+
+@bd5470de
+\C[6]Çok iyi! Şimdi tomarları topla.
+
+@8e88595b
+\C[6]Yanlış cevap. 10 dinar kaybettin. Ama cevabı zaten söylediğim için yine de tomarları topla.
+
+@4b487497
+Tanrın RAB'bin adını boş yere ağzına almayacaksın.
+
+@3373d510
+Benden başka tanrın olmayacak.
+
+@b3d1779c
+\C[11]\N[23]\C[6], sence birinci buyruk bu mu?
+
+@4e258add
+\C[6]Çok iyi! Şimdi tomarları topla ve sandığa götür.
+
+@d8a2893b
+Annene ve babana saygı göstereceksin.
+
+@aa46c81b
+Adam öldürmeyeceksin.
+
+@f2767861
+Zina etmeyeceksin.
+
+@2ba4ac1e
+Çalmayacaksın.
+
+@8369ccdb
+Komşuna karşı yalan yere tanıklık etmeyeceksin.
+
+@5880fec0
+Komşunun karısına göz dikmeyeceksin.
+
+@284aa42c
+Komşunun malına göz dikmeyeceksin.
+
+@e9a772a2
+\C[6]Etkinleşmedi, acele et.
+
+@9d953f9c
+Yasa'yı ya da peygamberlerin sözlerini geçersiz kılmaya geldiğimi sanmayın. Ben geçersiz kılmaya değil, tamamlamaya geldim. || Size doğrusunu söyleyeyim, yer ve gök ortadan kalkmadıkça, her şey gerçekleşmedikçe Yasa'dan ne en küçük bir harf ne de bir nokta yok olacak.
+
+@b35da496
+Bu nedenle, bu buyrukların en küçüğünden birini çiğneyen ve başkalarına da böyle yapmayı öğreten, Göklerin Egemenliği'nde en küçük sayılacak.
+
+@968096ff
+Ama bunları uygulayan ve öğreten, Göklerin Egemenliği'nde büyük sayılacak.
+
+@4b4752de
+\C[6]Göklerin Egemenliği'nde büyük sayılmak istiyorum. Bu yüzden size On Buyruk'u öğretiyorum.
+
+@50f368e8
+\C[6]Birincisinden başla. \C[18]Her hata için 10 dinar kaybedeceksin.
+
+@e60309cd
+Kardeşim... beni bağışla.
+
+@aa69b9e7
+Merak etme... biliyorsun, hepimiz hata yaparız. Seni bağışlıyorum.
+
+@49c699c8
+Emin misin?!
+
+@d9db0fa6
+Seni mahkemeye götüren hasımla daha yoldayken çabucak barış. || Yoksa o seni yargıca, yargıç da görevliye teslim eder ve zindana atılırsın. || Sana doğrusunu söyleyeyim, son kuruşu ödemedikçe oradan asla çıkamazsın.
+
+@34cc2a69
+‘Zina etmeyeceksin’ dendiğini duydunuz. || Ama ben size diyorum ki, bir kadına şehvetle bakan her erkek, yüreğinde onunla zina etmiş olur.
+
+@0072951b
+Sağ gözün günah işlemene neden oluyorsa, onu oyup at. Bütün bedeninin cehenneme atılmasındansa, bir organını yitirmen senin için daha iyidir.
+
+@9fec2502
+Sağ elin günah işlemene neden oluyorsa, onu kesip at. Bütün bedeninin cehenneme gitmesindense, bir organını yitirmen senin için daha iyidir.
+
+@2499384f
+\C[6]İnsanlara şehvetle bakmak, ister internette ister sokakta olsun, günahtır. İşte sana bir görev:
+
+@a131ad64
+Yine, ‘Karısını boşayan, ona boşanma belgesi versin’ denmiştir. || Ama ben size diyorum ki, karısını cinsel ahlaksızlık dışında bir nedenle boşayan herkes, onu zinaya itmiş olur.
+
+@4d55bd92
+Senden iğreniyorum. Ayrılmak istiyorum.
+
+@2b65e7b1
+Benimle evlenmek isteyen var mı?
+
+@b7281773
+Boşanmış bir kadınla evlenen de zina etmiş olur.
+
+@6d2c9388
+\C[6]Bir kadına şehvetle baktın. Günah işledin... Rab'bin yolu bu değil.
+
+@3cf5d9a0
+Benimle evlenir misin?
+
+@8522a957
+Zina ettin. İsa, boşanmış bir kadınla evlenenin zina etmiş olacağını söylüyor. Tanrı'nın Sözü'nü anlamadığın için 20 dinar öde.
+
+@36a39f30
+\C[6]Tebrikler! Sevginin ne kadar çaba gerektirdiğini anladın.
+
+@fd525558
+Doğruluk işlerinizi insanlara gösteriş olsun diye onların önünde yapmamaya dikkat edin. Yoksa göklerdeki Babanız'dan ödül alamazsınız.
+
+@fc272e08
+Bu nedenle, yoksullara yardım ettiğinde, ikiyüzlülerin havralarda ve sokaklarda yaptığı gibi önünde borazan çaldırma...
+
+@756b3c70
+...insanlar onları övsün diye.
+
+@eba6bd9f
+Bakın ne kadar iyiyim! Bu muhtaç kadına para vereceğim.
+
+@36586797
+Ama sen yoksullara yardım ettiğinde, sol elin sağ elinin ne yaptığını bilmesin; öyle ki, yardımın gizli kalsın. || Gizlide olanı gören Baban seni ödüllendirecektir.
+
+@9340e1d8
+‘Komşunu sev, düşmanından nefret et’ dendiğini duydunuz. || Ama ben size diyorum ki, düşmanlarınızı sevin ve size zulmedenler için dua edin; öyle ki, göklerdeki Babanız'ın oğulları olasınız. || Çünkü O, güneşini hem kötülerin hem iyilerin üzerine doğdurur ve yağmuru hem doğruların hem de doğru olmayanların üzerine yağdırır. || Sizi sevenleri severseniz, ne ödülünüz olur? Vergi görevlileri de aynısını yapmıyor mu? || Yalnız kardeşlerinizi selamlarsanız, başkalarından fazla ne yapmış olursunuz? Putperestler de aynısını yapmıyor mu?
+
+@3c49c541
+Bu nedenle, göksel Babanız yetkin olduğu gibi, siz de yetkin olun.
+
+@5783ed97
+Beni bağışlayın kardeşlerim... İsa bana şiddetin çözüm olmadığını anlattı.
+
+@fd70899d
+\C[18]Düşmanlar sana zarar vermeye geliyor... Sence nasıl karşılık vermelisin?
+
+@c655cb56
+Biri seni mahkemeye verip mintanını almak isterse, ona abanı da ver; || biri seni bir mil yürümeye zorlarsa, onunla iki mil yürü.
+
+@30a24ca5
+Senden bir şey isteyene ver, senden ödünç almak isteyeni geri çevirme.
+
+@7e92f852
+İsa yetkin olmamızı, bize zarar verenlere iyilik yapmamızı istiyor... Yapabilir miyim bilmiyorum.
+
+@95d1988c
+‘Göze göz, dişe diş’ dendiğini duydunuz.
+
+@45e4a119
+Ama ben size diyorum ki, kötü kişiye karşı direnmeyin. Biri sağ yanağına tokat atarsa, öbür yanağını da ona çevir.
+
+@8fab2737
+Sanırım İsa'nın istediğini yapmıyorum. Doğrusu, ne zaman birini incitsem yüreğimdeki huzuru kaybediyorum...
+
+@f7597d98
+Bana bir parça ekmek verebilir misin?
+
+@59884277
+Hımm... Tamam.
+
+@13e773d2
+Sana nasıl yardım edebilirim?
+
+@6007496c
+\C[6]Hedefe ulaşamadın.
+
+@878d697f
+Dua ettiğinizde ikiyüzlüler gibi olmayın. Çünkü onlar insanlara görünmek için havralarda ve sokak köşelerinde ayakta durup dua etmeyi severler.
+
+@39856f6f
+Size doğrusunu söyleyeyim, onlar ödüllerini zaten tam olarak almışlardır.
+
+@b9c8fd3b
+Ama sen dua ettiğinde iç odana gir, kapını kapa ve gizlide olan Babana dua et. Gizlide olanı gören Baban seni ödüllendirecektir.
+
+@10bdf56c
+Dua ederken putperestler gibi boş sözler yığmayın. Onlar çok söz söyleyerek dualarının işitileceğini sanırlar.
+
+@85f3d389
+Onlara benzemeyin. Çünkü Babanız, siz daha O'ndan istemeden neye ihtiyacınız olduğunu bilir.
+
+@87a690b1
+Bunun yerine kendinize gökte hazineler biriktirin. Orada ne güve ne pas onları yok eder, ne de hırsızlar girip çalar. || Çünkü hazineniz neredeyse, yüreğiniz de orada olacaktır.
+
+@49605b1f
+\C[18]Yeryüzünün zenginliklerini topla ve Cennet'e götür.
+
+@af2f57ef
+\C[18]Topladığın her sandık için sandığı bir kez aç.
+
+@3bb2a6bb
+Bedenin kandili gözdür. Gözün sağlamsa, bütün bedenin ışıkla dolu olur. || Ama gözün kötüyse, bütün bedenin karanlıkla dolu olur. İçindeki ışık karanlıksa, o karanlık ne büyüktür!
+
+@c7838c92
+Hiç kimse iki efendiye kulluk edemez. Ya birinden nefret edip öbürünü sever, ya da birine bağlanıp öbürünü hor görür. || Siz hem Tanrı'ya hem paraya kulluk edemezsiniz.
+
+@5e5ee22b
+\C[6]Paranın ayartmasına düşme. Şeytan sana dokunursa kaybedersin.
+
+@46428a4f
+Ben mutluluğun ve sevginin yoluyum. İyi bir seçim yaptın. Şimdi Oğlumun bir sonraki dersine geç.
+
+@75c2f399
+Paranın ayartmasına dikkat et.
+
+@a6ff6b32
+Paranın ayartmasına düştün. Kaybettin.
+
+@b6869026
+Bu nedenle size diyorum ki, ne yiyip ne içeceğiz diye canınız için, ne giyeceğiz diye bedeniniz için kaygılanmayın. || Can yiyecekten, beden de giysiden daha önemli değil mi?
+
+@dd5b54cd
+Gökteki kuşlara bakın: Ne eker ne biçer, ne de ambarlarda biriktirirler. Yine de göksel Babanız onları besler.
+
+@4a80e583
+\C[18]Baba Tanrı'nın kuşları beslemek için verdiği meyveleri topla. Ama baykuşlara yem olmamaya dikkat et.
+
+@c624369c
+Yargılamayın ki yargılanmayasınız. Çünkü nasıl yargılarsanız öyle yargılanacaksınız; hangi ölçüyle ölçerseniz, size de aynı ölçüyle ölçülecek. || Neden kardeşinin gözündeki çöpü görüyorsun da kendi gözündeki merteği fark etmiyorsun?
+
+@ae5f2a53
+Kendi gözünde mertek varken kardeşine nasıl, ‘İzin ver, gözündeki çöpü çıkarayım’ diyebilirsin? Seni ikiyüzlü!
+
+@468afe98
+Önce kendi gözündeki merteği çıkar, o zaman kardeşinin gözündeki çöpü çıkarmak için daha iyi görürsün.
+
+@34f4a38a
+Kardeşim, gözündeki çöpü gördün mü? İzin ver, onu senin için çıkarayım.
+
+@fb647d94
+Kendi gözündeki merteği fark etmezken neden beni rahatsız ediyorsun?
+
+@7b6edceb
+Seni ikiyüzlü! Önce kendi gözündeki merteği çıkar, o zaman kardeşinin gözündeki çöpü çıkarmak için daha iyi görürsün.
+
+@b30b4386
+Kutsal olanı köpeklere vermeyin; incilerinizi domuzların önüne atmayın. Yoksa onları ayaklarının altında çiğner, sonra da dönüp sizi parçalarlar.
+
+@cbb51e0b
+Anne, bir parça ekmek alabilir miyim lütfen?
+
+@7319647c
+Tabii, oğlum.
+
+@badf71fb
+Dileyin, size verilecek; arayın, bulacaksınız; kapıyı çalın, size açılacak. Çünkü her dileyen alır.
+
+@4dc7a33d
+Merhaba anne!
+
+@3758537e
+Anne, yemek için biraz deniz ürünü alabilir miyim?
+
+@6881b259
+x1:\I[260]Bir tabak deniz ürünü aldın.
+
+@6099787d
+Bu nedenle, insanların size nasıl davranmasını istiyorsanız, siz de onlara her konuda öyle davranın. Yasa'nın ve peygamberlerin özü budur.
+
+@816d788f
+Sahte peygamberlerden sakının. Size koyun postuna bürünmüş olarak gelirler, ama içten yırtıcı kurtlardır.
+
+@df3e2486
+Onları meyvelerinden tanıyacaksınız. Dikenlerden üzüm, devedikenlerinden incir toplanır mı? || Bunun gibi, her iyi ağaç iyi meyve verir, kötü ağaç ise kötü meyve verir.
+
+@b7a4e771
+İyi ağaç kötü meyve veremez, kötü ağaç da iyi meyve veremez.
+
+@ac741e46
+\C[18]İyi ağaçlardan iyi meyve topla. Ama sahte peygamberlerden sakın. Onlar aslında kurt.
+
+@62361d8d
+\C[18]Sıraya gir.
+
+@98dfb52a
+Sıradaki.
+
+@4a72b17c
+Ya Rab, ya Rab, senin adınla peygamberlik etmedik mi, senin adınla cinleri kovup birçok mucize yapmadık mı?
+
+@90c81c1f
+Sizi hiç tanımadım; çekilin önümden, ey kötülük yapanlar!
+
+@909f8309
+Bu nedenle, bu sözlerimi duyup onları uygulayan herkes, evini kaya üzerine kuran akıllı adama benzer.

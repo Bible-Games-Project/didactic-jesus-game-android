@@ -1,0 +1,359 @@
+@choice:\C[18]Yes.
+\C[18]Evet.
+
+@choice:\C[18]Go to the synagogue.
+\C[18]Havraya git.
+
+@choice:It means that you have to water the plants well.
+Bitkileri iyi sulamak gerekir demektir.
+
+@choice:It means that many hear the message but don't follow it, so they bear no fruit.
+Birçokları mesajı duyar ama uymaz, bu yüzden meyve vermez demektir.
+
+@choice:It means that you have to give your time and money for the cause of Christ.
+Mesih'in davası için zamanını ve paranı vermelisin demektir.
+
+@choice:It means that Jesus is the Savior, and that only in Him can we be truly happy.
+İsa Kurtarıcı'dır ve ancak O'nda gerçekten mutlu olabiliriz demektir.
+
+@choice:Read them again
+Yeniden oku
+
+@choice:Go to the next session
+Sonraki derse geç
+
+@choice:Because he had to be in his Father's house.
+Çünkü Babası'nın evinde bulunması gerekiyordu.
+
+@choice:Because he was afraid of being seen with his parents.
+Çünkü anne babasıyla görülmekten korkuyordu.
+
+@choice:Because he wanted to learn more about the Scriptures from the teachers.
+Çünkü öğretmenlerden Kutsal Yazılar'ı daha çok öğrenmek istiyordu.
+
+@choice:Because the teachers of the Law had kidnapped him.
+Çünkü din bilginleri onu kaçırmıştı.
+
+@choice:Turn stones into bread.
+Taşları ekmeğe dönüştürmek.
+
+@choice:Jump off a cliff.
+Uçurumdan atlamak.
+
+@choice:Swear an oath in God's name.
+Tanrı'nın adıyla ant içmek.
+
+@choice:Kneel before Satan.
+Şeytan'ın önünde diz çökmek.
+
+@choice:Peter, Philip, John, James.
+Petrus, Filipus, Yuhanna, Yakup.
+
+@choice:Simon, Andrew, Bartholomew, John.
+Simun, Andreas, Bartolomeus, Yuhanna.
+
+@choice:Peter, Philip, Bartholomew, Andrew.
+Petrus, Filipus, Bartolomeus, Andreas.
+
+@choice:Simon, John, Andrew, James.
+Simun, Yuhanna, Andreas, Yakup.
+
+@choice:Because he already had it planned.
+Çünkü bunu zaten planlamıştı.
+
+@choice:Because his mother asked him to.
+Çünkü annesi ondan istedi.
+
+@choice:Because he really likes wine.
+Çünkü şarabı çok seviyor.
+
+@choice:Because the servants asked him to.
+Çünkü hizmetkârlar ondan istedi.
+
+@choice:The Samaritans.
+Samiriyeliler.
+
+@choice:The Hebrews.
+İbraniler.
+
+@choice:The Greeks.
+Grekler.
+
+@choice:The Americans.
+Amerikalılar.
+
+@choice:Great!
+Süper!
+
+@choice:What a drag... Can I do something else?
+Ne sıkıcı... Başka bir şey yapabilir miyim?
+
+@choice:To save us from our sins.
+Bizi günahlarımızdan kurtarmak için.
+
+@choice:Because he missed us.
+Bizi özlediği için.
+
+@choice:To become famous.
+Ünlü olmak için.
+
+@choice:To judge us.
+Bizi yargılamak için.
+
+@choice:Jesus will be born of the Virgin Mary + his cousin will have a son named Zechariah.
+İsa Bakire Meryem'den doğacak + kuzeninin Zekeriya adında bir oğlu olacak.
+
+@choice:Jesus will be conceived by the Holy Spirit + Elizabeth will have a son in her old age.
+İsa Kutsal Ruh'tan ana rahmine düşecek + Elizabet yaşlılığında bir oğul doğuracak.
+
+@choice:Jesus will be born in Nazareth + Elizabeth will have a son named Zechariah.
+İsa Nasıra'da doğacak + Elizabet'in Zekeriya adında bir oğlu olacak.
+
+@choice:Jesus will be born in Bethlehem + Zechariah will have a son named Zechariah.
+İsa Beytlehem'de doğacak + Zekeriya'nın Zekeriya adında bir oğlu olacak.
+
+@choice:Jesus: Nazareth. John: Capernaum.
+İsa: Nasıra. Yahya: Kefarnahum.
+
+@choice:Jesus: Nazareth. John: Hebron.
+İsa: Nasıra. Yahya: Hevron.
+
+@choice:Jesus: Bethlehem. John: Capernaum.
+İsa: Beytlehem. Yahya: Kefarnahum.
+
+@choice:Jesus: Bethlehem. John: Hebron.
+İsa: Beytlehem. Yahya: Hevron.
+
+@choice:Herod wanted to meet Jesus, but his family didn't want to mix with royalty.
+Hirodes İsa'yı tanımak istedi, ama ailesi krallarla karışmak istemedi.
+
+@choice:The wise men told Herod where Jesus was so he could kill him, in exchange for a reward.
+Bilge adamlar ödül karşılığında, öldürsün diye İsa'nın yerini Hirodes'e söyledi.
+
+@choice:Herod ordered all the boys under two in and around Bethlehem to be killed.
+Hirodes, Beytlehem ve çevresindeki iki yaşından küçük tüm erkek çocukları öldürttü.
+
+@choice:They didn't flee. They just wanted to see Egypt.
+Kaçmadılar. Sadece Mısır'ı görmek istediler.
+
+@choice:\C[18]Go home
+\C[18]Eve git
+
+@choice:Methuselah (son of Noah) / Mattathias (son of Abraham) / Isaac (son of David)
+Metuşelah (Nuh'un oğlu) / Mattitya (İbrahim'in oğlu) / İshak (Davut'un oğlu)
+
+@choice:Nahor (son of Noah) / Isaac (son of Abraham) / Terah (son of David)
+Nahor (Nuh'un oğlu) / İshak (İbrahim'in oğlu) / Terah (Davut'un oğlu)
+
+@choice:Shem (son of Noah) / Isaac (son of Abraham) / Nathan (son of David)
+Sam (Nuh'un oğlu) / İshak (İbrahim'in oğlu) / Natan (Davut'un oğlu)
+
+@choice:Do not be afraid. From now on you will catch men.
+Korkma. Bundan böyle insan tutacaksın.
+
+@choice:Don't be afraid. With love, everything is possible.
+Korkma. Sevgiyle her şey mümkündür.
+
+@choice:Whoever follows me will be happy forever.
+Beni izleyen sonsuza dek mutlu olacak.
+
+@choice:The boat sinks.
+Tekne batar.
+
+@choice:Be silent! Come out of him!
+Sus! Çık o adamdan!
+
+@choice:Let us go on to the neighboring towns so I can preach there as well.
+Yakındaki kasabalara gidelim, orada da duyurayım.
+
+@choice:See that you don't tell anyone.
+Sakın kimseye bir şey söyleme.
+
+@choice:Your sins are forgiven.
+Günahların bağışlandı.
+
+@choice:If one of you has a sheep and it falls into a pit on the Sabbath, will he not lift it out?
+Birinizin koyunu Şabat günü çukura düşse, onu tutup çıkarmaz mı?
+
+@choice:Here is my servant, whom I have chosen, my beloved, in whom my soul delights.
+İşte seçtiğim kulum, canımın hoşnut olduğu sevgilim.
+
+@choice:It is not the healthy who need a doctor, but the sick.
+Hekime sağlamlar değil, hastalar muhtaçtır.
+
+@choice:He who is not with me is against me, and he who does not gather with me scatters.
+Benden yana olmayan bana karşıdır; benimle toplamayan dağıtır.
+
+@choice:To a mustard seed.
+Bir hardal tanesine.
+
+@choice:To a hidden treasure.
+Saklı bir hazineye.
+
+@choice:To a pearl of great value.
+Çok değerli bir inciye.
+
+@choice:All the answers are correct.
+Bütün cevaplar doğru.
+
+@choice:Legion.
+Tümen.
+
+@choice:Bastion.
+Burç.
+
+@choice:Beelzebul.
+Baalzevul.
+
+@choice:Lucifer.
+Lusifer.
+
+@choice:The salt of the earth and the light of the world
+Yeryüzünün tuzu ve dünyanın ışığı
+
+@choice:The mustard and the light of the world
+Hardal ve dünyanın ışığı
+
+@choice:The salt and the seed of the world
+Dünyanın tuzu ve tohumu
+
+@choice:None of the above
+Hiçbiri
+
+@choice:An eye for an eye and a tooth for a tooth
+Göze göz, dişe diş
+
+@choice:If someone slaps you on your right cheek, turn to him the other also
+Biri sağ yanağına tokat atarsa, öbür yanağını da ona çevir
+
+@choice:Everything is yet to come
+Her şey henüz gelecek
+
+@choice:Take revenge only for sins against the Holy Spirit
+Yalnızca Kutsal Ruh'a karşı günahların öcünü al
+
+@choice:He is not welcomed
+Kabul görmez
+
+@choice:They stone him
+Onu taşlarlar
+
+@choice:Everyone is amazed and learns from him
+Herkes şaşırır ve ondan öğrenir
+
+@choice:None of these is correct
+Hiçbiri doğru değil
+
+@choice:I am sending you out like sheep in a pen
+Sizi ağıldaki koyunlar gibi gönderiyorum
+
+@choice:I am sending you out like angels in a world of darkness
+Sizi karanlık bir dünyaya melekler gibi gönderiyorum
+
+@choice:I am sending you out like a light in a dark place
+Sizi karanlık bir yerde ışık gibi gönderiyorum
+
+@choice:I am sending you out like sheep among wolves
+Sizi kurtların arasına koyunlar gibi gönderiyorum
+
+@choice:Herod didn't like John
+Hirodes Yahya'yı sevmiyordu
+
+@choice:Herod's wife had fallen in love with John
+Hirodes'in karısı Yahya'ya âşık olmuştu
+
+@choice:To keep a promise he had made to his wife's daughter
+Karısının kızına verdiği sözü tutmak için
+
+@choice:I'll go there
+Oraya gideceğim
+
+@choice:Zipporah and Rameses
+Sippora ile Ramses
+
+@choice:Abraham and Jacob
+İbrahim ile Yakup
+
+@choice:Joseph and Isaac
+Yusuf ile İshak
+
+@choice:Moses and Elijah
+Musa ile İlyas
+
+@choice:He bent down and began to write on the ground with his finger.
+Eğildi ve parmağıyla yere yazmaya başladı.
+
+@choice:He told them: “Let him who is without sin among you be the first to cast a stone at her.”
+Onlara: “Aranızda günahsız olan, ona ilk taşı atsın” dedi.
+
+@choice:He told the woman: “Now go and sin no more.”
+Kadına: “Şimdi git, artık günah işleme” dedi.
+
+@choice:All of these are correct.
+Hepsi doğru.
+
+@choice:Hidden in his room
+Odasında saklı
+
+@choice:In the mouth of a fish
+Bir balığın ağzında
+
+@choice:In Judas' pocket
+Yahuda'nın cebinde
+
+@choice:He didn't pay the tax
+Vergiyi ödemedi
+
+@choice:He leaves the 99 sheep and goes looking for the lost one.
+99 koyunu bırakır ve kaybolanı aramaya gider.
+
+@choice:He stays with the rest of the flock and mourns the lost one.
+Sürünün geri kalanıyla kalır ve kaybolana yas tutar.
+
+@choice:He complains about the wolves that are killing his flock.
+Sürüsünü öldüren kurtlardan yakınır.
+
+@choice:None of the above.
+Hiçbiri.
+
+@choice:Take only a purse, a bag and sandals.
+Yalnızca kese, torba ve çarık alın.
+
+@choice:I am sending you out like lambs among wolves.
+Sizi kurtların arasına kuzular gibi gönderiyorum.
+
+@choice:Whatever house you enter, begin by saying: “God bless you.”
+Hangi eve girerseniz, önce “Tanrı sizi kutsasın” deyin.
+
+@choice:Go and eat in the cafeteria.
+Gidin, kantinde yemek yiyin.
+
+@choice:Mary has chosen the worst portion, and it will not be taken away from her.
+Meryem en kötü payı seçmiştir ve bu ondan alınmayacaktır.
+
+@choice:Martha, Martha, you are worried and upset about many things. Only one thing is necessary.
+Marta, Marta, birçok şey için kaygılanıp telaşlanıyorsun. Gerekli olan tek şey var.
+
+@choice:Let him who is without sin be the first to cast a stone.
+Günahsız olan ilk taşı atsın.
+
+@choice:Jesus heals them all, but only one comes back to thank him.
+İsa hepsini iyileştirir, ama yalnızca biri teşekkür etmeye döner.
+
+@choice:Jesus doesn't heal them because their hearts are hard.
+İsa onları iyileştirmez, çünkü yürekleri katıdır.
+
+@choice:Jesus looks at them sadly and takes pity on some of them.
+İsa onlara üzgün bakar ve bazılarına acır.
+
+@choice:Jesus heals them, and they throw a party for him.
+İsa onları iyileştirir, onlar da ona bir şölen verir.
+
+@choice:Because he was a tax collector, and Jesus knew it.
+Çünkü vergi görevlisiydi ve İsa bunu biliyordu.
+
+@choice:Because the Pharisee had been harsh with him.
+Çünkü Ferisi ona sert davranmıştı.
+
+@choice:Because he beat his breast and said: “God, have mercy on me, a sinner!”
+Çünkü göğsünü dövüp: “Tanrım, ben günahkâra merhamet et!” dedi.

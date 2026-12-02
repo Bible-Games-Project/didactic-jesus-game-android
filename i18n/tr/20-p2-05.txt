@@ -1,0 +1,359 @@
+@b45f12cc
+İman ediyorum; imansızlığımı yenmeme yardım et!
+
+@a57cbdc5
+\C[6]İsa kalabalığın koşarak toplandığını görünce kötü ruhu azarladı.
+
+@b8f86e1a
+Ey sağır ve dilsiz ruh, sana buyuruyorum, çocuktan çık ve bir daha ona girme!
+
+@a1e48d11
+\C[6]Ruh bağırarak ve çocuğu şiddetle sarsarak çıktı. Çocuk ölü gibi oldu; öyle ki, birçokları "Öldü" dedi.
+
+@f8c97f0b
+\C[6]Ama İsa onu elinden tutup kaldırdı, çocuk da ayağa kalktı.
+
+@70434352
+\C[6]Olamaz! Kovduğun ruh senin peşine düştü!
+
+@1fffb6db
+\C[6]Aferin! Artık dağdan ayrılabilirsin.
+
+@dbf3b34e
+\C[6]Bundan sonra İsa Celile'de dolaştı. Yahudiye'de dolaşmak istemiyordu, çünkü oradaki Yahudiler onu öldürmeye çalışıyordu.
+
+@b268e325
+\C[6]Yahudiler'in Çardak Bayramı yaklaşmıştı. Bu yüzden İsa'nın kardeşleri ona şöyle dediler:
+
+@c3da5e59
+Buradan yalnızca izinle geçebilirsin. Hastane danışmasına sor.
+
+@9d8dd35f
+\C[6]Doktora mı ihtiyacın var?
+
+@ec5e34c4
+Günaydın. Sana nasıl yardım edebilirim?
+
+@072f756c
+Evet. Ama ses yapmamaya dikkat et.
+
+@690ca371
+Sanırım öyle. Ya sen? Sence doğru mu?
+
+@2b3d2fe6
+Lütfen saçmalama.
+
+@5ed6bd54
+\C[6]Babam iyileşecek mi?
+
+@303f951e
+\C[6]Benim için dua eder misin? Cennet'e gitmek istiyorum.
+
+@bf0a79d7
+\C[6]Buradan sağ çıkamayacağım...
+
+@eade64ea
+\C[6]Bu hastanede bir kumarhane var, ne tuhaf. İçeride bir kasa var ve şifresini Adam biliyor. Babası polis.
+
+@0ed3ab8f
+\C[6]Evet, babam en iyisidir. Umarım kızmaz...
+
+@47940d2a
+\C[6]Hadi, kumarhaneye gidelim!
+
+@a8242ece
+Bu binaya giremezsin. Burası küçük çocuklar için.
+
+@053e6c85
+\C[6]Şşt! Ses yapma. Derse girmek istemiyorum. Beni görmesinler!
+
+@b6455f66
+\C[6]Kimse bana pas vermiyor...
+
+@8f6f90b0
+\C[6]Bu maçı kazanacağız!
+
+@facce2bb
+\C[6]Sınıfımız çok kötü... iyi ki ben takımdayım.
+
+@ec28265f
+\C[6]En iyi sınıf biziz.
+
+@8e2ce62f
+\C[6]Goooooool!!!
+
+@589a267c
+\C[6]En iyi sınıf biziz. Siz çok kötüsünüz...
+
+@df0645b7
+\C[6](Ne tuhaf... Kazandım ama kendimi daha iyi hissetmiyorum. İsa ile Samiriyeli kadının öyküsü yüzünden mi? Düşmanın olmaması daha mı iyi?)
+
+@75433e90
+\C[6]Herkes sınıfa!
+
+@bbd0906b
+\C[6]Burada ne yapıyorsun? Derste olman gerekiyor.
+
+@80342574
+\C[11]\N[23],\C[6] A sınıfıyla B sınıfı maç yapıyoruz. Maçın son atağı ve sana ihtiyacımız var! Topu soldaki kaleye sok, kazanalım.
+
+@3514b3be
+\C[6]Kayboldun mu?
+
+@2ca8b9ad
+Belli ki... hayır.
+
+@0d7e68f7
+Dünya gezegenindesin.
+
+@6fb3222e
+\C[6]Benimle oynamak ister misin?
+
+@4ca4fffe
+\C[6]Bugün şanslı günüm.
+
+@0488fc28
+\C[6]Çok acıkmıştım!
+
+@47bdc2c5
+\C[6]Merhaba, sana yardım edebileceğimiz bir şey var mı?
+
+@89769b52
+\C[6]Kendimi pek iyi hissetmiyorum... ama beni ziyaret ettiğiniz için teşekkürler.
+
+@a77e3a3c
+\C[6]Hayır. Ama bu sözleri duymak bile beni iyi hissettirdi. Teşekkürler.
+
+@92bcc8b2
+\C[6]Oğlum iyileşecek, görürsün! Bana güç veren Tanrı'ya güveniyorum.
+
+@2d255552
+\C[6]Burada ne yapıyorsun? Bu bölüm hastalar için. Lütfen çık.
+
+@93e1c978
+\C[6]Merhaba, nasılsın?
+
+@7c740556
+\C[6]Daha iyi günlerim olmuştu. Ama sorduğun için teşekkürler. Çok naziksin!
+
+@ef1de734
+Bir sürü para buldun!
+
+@0d0b1149
+\C[6]O Anne değil miydi?
+
+@d8b3bb76
+\C[6]Arkadaşlar, yarın görüşürüz. Yapmam gereken bir şey var.
+
+@6746f1df
+\C[6]Hiç arkadaşının olmamasına şaşmamalı. Çok tuhaf davranıyorsun...
+
+@0218568c
+\C[6]Yarın görüşürüz.
+
+@c33e48d9
+\C[6]Anne'in burada ne işi var?
+
+@21b82552
+\C[6]Selam Anne! Burada ne yapıyorsun?
+
+@bc22ccb1
+\C[6]Beni korkuttun! Selam \N[23]. İsa'nın yaptığı gibi hastaları ziyaret ediyorum. O, insanların ihtiyaçlarıyla, özellikle de hastalarla hep ilgilenirdi. Ya sen?
+
+@8b69b308
+\C[6](Buraya çalmaya geldim... ve hiç mutlu değilim. Ama Anne çok mutlu görünüyor...)
+
+@a5298766
+\C[6]Buraya kaybolduğum için geldim. Hastaları ziyaret etmene yardım edebilir miyim?
+
+@1ef89c16
+\C[6]Tabii!
+
+@9f2ef7c2
+\C[6]\N[23], çok güzel vakit geçirdim. İnsanlara yardım etmek, Yol budur. Artık gitmem gerek. Yarın görüşürüz.
+
+@b9ca2553
+\C[6]Ne garip bir duygu... Çok mutluyum. Acaba neden?
+
+@547cf3a7
+\C[6]Çok geç olmuş! \C[18]Eve gidip uyumam lazım. \C[6]Yarın okul var.
+
+@dab86c68
+\C[6]Bu hastanede hiçbir akraban yok gibi görünüyor...
+
+@028aa7f7
+\C[6]İnsanları rahatsız etme. Okula git.
+
+@219e3806
+Bir hasta raporu yazıyorum. Beni rahatsız etme.
+
+@77c881b4
+\C[6]Hepimiz öleceğiz...
+
+@6346737a
+\C[6]Dirseğim çok ağrıyor...
+
+@e123322d
+\C[6]Çık buradan! Burası özel alan.
+
+@b89ce524
+\C[6]Çok geç kaldım! Bu zavallı köpeğe yaptıkları korkunç!
+
+@5b28d64a
+\C[6]Her şeyi darmadağın etmişler...
+
+@40ba35eb
+\C[6]Merhaba. Oturmak ister misin? Karım henüz gelmedi.
+
+@560522bd
+Dikkat et! Yanabilirsin...
+
+@1c44e277
+Benim evimde ne yapıyorsun?!
+
+@ecd957b1
+Kedi maması aldın!
+
+@06c7bb83
+\C[6]Merhaba pisicik... acıktın mı? Bunu ye.
+
+@f8a51fbc
+Bu kedi vaazıma odaklanmama izin vermiyor. Onu sakinleştirirsen sana bir ödül vereceğim, \C[11]\N[23]\C[0]. Sanırım aç.
+
+@6d5016ef
+\C[6]Çok teşekkür ederim, \N[23]! Ödülün, topluluğumuzdan büyük bir alkış!
+
+@ebbb9570
+\C[6]Bu ayak izleri... ürkütücü evdekilere benziyor. O evde gördüğüm şüpheli kişi buralarda olabilir mi...?
+
+@e840736a
+\C[6]Sanırım artık beni takip etmiyorlar... İsa'nın ardından gitmek gerçekten zor.
+
+@0cc5fc75
+\C[6]Yine mi Anne? Burada ne yaptığını soracağım.
+
+@9c800140
+\C[6]Selam \N[23]! Seni kilisede görmek ne güzel. Dua etmeye mi geldin?
+
+@cd9a14d6
+\C[6]Şimdi kilisenin gençlik grubuna gidiyorum. Gelmek istersen, üst kattaki odada olacağız.
+
+@9c7b5e64
+\C[6]Bir Hristiyan gençlik grubuna gitmek mi?
+
+@6be0c12f
+\I[189]Bir Ölüm Defteri aldın!
+
+@a2991cfc
+\C[6]Bu bir Ölüm Defteri! Ürkütücü evi darmadağın eden kişinin adı içinde yazıyor. Bu, suçun kanıtı.
+
+@64b8fc5c
+\C[6]Selam \C[11]\N[23]\C[6], burası senin sınıfın değil.
+
+@891ecdae
+\C[6]Okumayı çok seviyorum. Ya sen?
+
+@7e40dbcd
+\C[6]Bir gün buluşup birlikte okuyabiliriz.
+
+@c594e149
+\C[6]Neden hep beni cezalandırıyorlar?
+
+@19e5a35d
+\C[6]Selam \N[23]. Burada ne yapıyorsun?
+
+@962388ae
+İçinde hiçbir şey yok...
+
+@930d53ae
+Benim evimde ne yapıyorsun? Beni soymak mı istiyorsun?
+
+@36f30b02
+Aman Tanrım...
+
+@1cad7a31
+Lütfen bizi rahatsız etme. Karım uyuyor.
+
+@a94b910a
+"Kral Hirodes'in buyruğuyla, vergilerini defalarca ödemeyen bu evin sahipleri ölüme mahkûm edilmiştir. Herkes bunu bilsin. Kral Hirodes"
+
+@b570bb15
+Benim evimde ne yapıyorsun? Seni öldürmeleri için Hirodes'in muhafızlarını çağırmamı mı istiyorsun?
+
+@2d1368c6
+Şşşt, benimle konuşma. Kocam yabancılarla konuşmama izin vermiyor... Kendimi onun hizmetçisi gibi hissediyorum. Kadınlarla erkekler bir gün eşit olacak mı?
+
+@8bbfaac5
+Kilitli.
+
+@f372f105
+Tavan çöküyor. Kaç!
+
+@c7568a54
+\C[6]Bunu gören herkes, "Günahkâr bir adama konuk olmaya gitti!" diye söylenmeye başladı. Ama Zakkay ayağa kalkıp Rab'be şöyle dedi:
+
+@cbd245f1
+Bak, ya Rab, malımın yarısını yoksullara veriyorum. Birinden haksızlıkla bir şey aldıysam, dört katını geri ödeyeceğim.
+
+@78918380
+Bugün bu eve kurtuluş geldi, çünkü bu adam da İbrahim'in oğludur. İnsanoğlu kaybolanı arayıp kurtarmaya geldi.
+
+@3535abb8
+\C[6]Halk bunları dinlerken İsa onlara bir benzetme daha anlattı, || \C[6]çünkü Yeruşalim'e yaklaşmıştı ve onlar Tanrı Egemenliği'nin hemen ortaya çıkacağını sanıyorlardı.
+
+@1a3e8fe5
+\C[6]Bu yüzden şöyle dedi:
+
+@d450974f
+Bir hırsız kaçtı!
+
+@38fa120e
+\I[314] 17 dinar buldun!
+
+@2eb413d5
+Kusura bakma, hiçbir şey kalmadı. İnsanlar çok fazla içiyor, sence de öyle değil mi?
+
+@772d8484
+İşte kazandıran işaret feneri! Tebrikler, sınavı geçtin.
+
+@104e32f6
+15 işaret feneri var. Kazandıran feneri bulmak için bir dakikan var.
+
+@5b186b7c
+\C[6]İsa Zeytin Dağı'na gitti.
+
+@9508d419
+Teşekkür ederim, Baba...
+
+@038b2cab
+Ben şuraya gidip dua ederken siz burada oturun.
+
+@eb1714f5
+Ölesiye kederliyim. Burada kalın ve benimle birlikte uyanık durun.
+
+@6dc2c8d9
+Benimle birlikte bir saat bile uyanık kalamadınız mı? Ayartılmamak için uyanık durun ve dua edin. || Ruh isteklidir, ama beden güçsüzdür. Hâlâ uyuyup dinleniyor musunuz? || İşte, saat yaklaştı; İnsanoğlu günahkârların eline teslim ediliyor. Kalkın, gidelim! Bakın, bana ihanet eden yaklaşıyor!
+
+@84d8ee14
+\C[6]İsa daha konuşurken Onikiler'den biri olan Yahuda geldi. Yanında, kılıçlı sopalı büyük bir kalabalık vardı. || \C[6]Bunları başkâhinlerle halkın ileri gelenleri göndermişti. İhanet eden, onlarla bir işaret üzerinde anlaşmıştı:
+
+@a25c1be7
+Kimi öpersem, odur; onu tutuklayın.
+
+@0a845dec
+Selam, Rabbi!
+
+@40298b94
+Dostum, ne için geldiysen onu yap.
+
+@20b0bb80
+\C[6]Bunun üzerine adamlar ilerleyip İsa'yı yakaladılar ve tutukladılar. || \C[6]O anda İsa'yla birlikte olanlardan biri kılıcını çekip başkâhinin kölesine vurdu ve kulağını kesti.
+
+@acb645c8
+Babam'a yalvarabileceğimi ve O'nun hemen emrime on iki tümenden fazla melek vereceğini bilmiyor musun?
+
+@d3b47076
+Ama o zaman bunların böyle olması gerektiğini söyleyen Kutsal Yazılar nasıl yerine gelir?
+
+@8a876467
+Bir haydudu yakalar gibi kılıçlarla, sopalarla mı beni tutuklamaya geldiniz? Her gün tapınak avlusunda oturup öğretiyordum, beni tutuklamadınız. || Ama bütün bunlar peygamberlerin yazdıkları yerine gelsin diye oldu.

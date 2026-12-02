@@ -1,0 +1,359 @@
+@e95d7f1c
+Görevin tamamını henüz bitirmedin. Geçemezsin.
+
+@6abae7cb
+Defol evimden!
+
+@107a9ab6
+Bu oyun, yeni bir eve ve yeni bir okula taşınmış ve bütün bu soruları sormaya başlayacak olan kahramanımızın hikâyesini anlatıyor.
+
+@9af7ca2f
+Öyleyse bu macerada bana katıl ve kahramanımızın hangi yolu seçeceğini, onu hangi zorlukların ve maceraların beklediğini keşfet.
+
+@9215b5f1
+\C[6]Çocuklar, okuldaki ilk gününüzde iyi eğlenceler.
+
+@c4355adb
+\C[6]Tamam anne!
+
+@eacc5684
+\C[6]Biz yeni evimize yerleşeceğiz. Öğleden sonra görüşürüz.
+
+@ffc27118
+\C[6]Tamam baba!
+
+@0f91af52
+\C[6]Hoşça kal anne! Hoşça kal baba!
+
+@5b10a9ec
+\C[6]Okula gitmek istemiyorum...
+
+@e249d3c5
+\C[6]Haydi, girelim, geç kaldık.
+
+@a3ca9576
+\C[6]Biraz molaya ihtiyacım var.
+
+@9085469e
+\C[6]Yakında domatesleri ekmem gerekecek. Bana yardım etmek ister misin?
+
+@c4a40036
+\C[6]Çok naziksin, ama yardıma ihtiyacım yok.
+
+@87408fc8
+\C[6]Büyükannemi kiliseye götürmekten bıktım... Büyüyünce artık gitmeyeceğim. Ya sen?
+
+@91a0a54d
+\C[6]Neden okula gitmek zorundayız?
+
+@3e1bef6f
+\C[6]Biri bu evi darmadağın etmiş. Sen değildin, değil mi? İşe yarayacak bir şey bulursan bana haber ver.
+
+@1e492ccb
+\C[6]Kanıtın var mı? Bakalım adı neymiş...
+
+@27a4ba1c
+\C[6]Okulun öğrencilerinden biri! Hiç tahmin etmezdim... Onu tutuklayacağım.
+
+@339a4d7c
+\C[6]Burada ne yapıyorsunuz?
+
+@5e1fd884
+\C[6]Ya o bıçaklar...?
+
+@c6604e31
+\C[6]İsa'yla ilgili şeylere çok meraklı olduğunu fark ettik, ve bu hoşumuza gitmiyor. O yüzden seni dövmeye geldik!
+
+@c04c8053
+\C[6]Eyvah! Beni yakalarlarsa işim biter. Saklanmam lazım... ama nereye gidebilirim? Bir fikrim var!
+
+@7e4b6dd3
+Flüt çalmayı seviyorum. Ya sen?
+
+@5efd2f86
+\C[6]Bir polis var... Acaba ne oldu?
+
+@1a333755
+\C[6]Burada ayak izleri var. Sanırım içeride kim varsa onundur.
+
+@e17ba75d
+\C[6]Memur bey, özür dilerim, bilerek yapmadım. Köpeği hırsız sandığım için öldürdüm.
+
+@16c2bf3b
+x1:\I[163] Cennet parçası
+
+@1ac19416
+\C[6]Terk edilmiş evi darmadağın edenin oğlunuz olduğuna dair kanıtım var.
+
+@32756626
+\C[6]\N[23], sence merhamet gösterip onu bağışlamalı mıyım?
+
+@b26e1901
+\C[6]Din dersinde yetmiş yedi kez, yani her zaman bağışlamamız gerektiğini öğreniyorum! O halde... onu bağışlayalım!
+
+@daf25648
+\C[6]Bu sefer ceza yok. Ama bir daha olmasın.
+
+@21f769e7
+\C[6]Size din dersinde hiçbir şey öğretmiyorlar mı? İsa'nın bizden yetmiş yedi kez, yani her zaman bağışlamamızı istediğini bilmiyor musun? O halde... onu bağışlıyoruz!
+
+@c5dc194c
+\C[6]Sanırım haklısın! O kadar çok şey öğreniyorum ki.
+
+@e14cc315
+\C[6]Eve gidip biraz uyuma zamanı.
+
+@9a83f73f
+\C[6]Yakında görüşürüz.
+
+@41bf1a1e
+\C[6]Hoşça kal!
+
+@8fd5f9f7
+Bu oyunu kimlerin mümkün kıldığını bilmek ister misin? || Her şeyden önce, beni bu kadar çok sevdiği için Tanrı'ya şükrediyorum. O olmasaydı hiçbir şey yapamazdım ve yaptığım hiçbir şeyin anlamı olmazdı. || İkinci olarak, desteği ve oyun üzerinde çalışmam için bana verdiği bütün zaman için eşime ve çocuklarıma teşekkür ediyorum (oyuna 600 saatten fazla harcadığımı tahmin ediyorum). || Din dersinde bana Hristiyan bir video oyunu yapma fikrini veren öğrencim M.O.'ya teşekkürler. Çok teşekkür ederim. || Geniş aileme, arkadaşlarıma ve öğrencilerime teşekkürler. Hepsi beni bugünkü ben yaptı, onlar olmadan hiçbir şey aynı olmazdı. || Bana maddi destek veren kişilere teşekkürler: Yorse ve Diamond Kelley. Hepsinden önemlisi, bana ve bu projeye inandığınız için teşekkürler. Hayal kurmama yardım ettiniz. || Son olarak, Kutsal Kitap'ın bu çevirisini mümkün kılan kişilere teşekkür etmek istiyorum:
+
+@cc2cb4f4
+Merhaba, bir şey almak ister misin?
+
+@4d6941ef
+Benden ne istiyorsun, ey İsa, yüce Tanrı'nın Oğlu? Tanrı adına sana yalvarırım, bana işkence etme!
+
+@44b9d1da
+Çık bu adamdan, ey kötü ruh!
+
+@e814d029
+Çıkarabilirsen çıkar!
+
+@55c24ac2
+\C[6]Domuzları güdenler kaçıp olanları kasabada ve kırlarda anlattılar. Halk da ne olduğunu görmek için dışarı çıktı.
+
+@3c5db5d4
+\C[6]İsa'nın yanına geldiklerinde, cin ordusuna tutulmuş olan adamın giyinmiş, aklı başında oturduğunu gördüler ve korktular. || \C[6]Olayı görenler, cinlinin ve domuzların başına gelenleri anlattılar. \C[18]Dikkat, sana zarar vermek istiyorlar! Gerasa'dan çık.
+
+@e44ae7ac
+\C[6]İsa tekneden iner inmez, mezarlardan çıkan kötü ruhlu bir adam onu karşıladı.
+
+@af9e264e
+\C[6]Bu adam mezarlarda yaşıyordu ve artık zincirle bile zapt edilemiyordu. || \C[6]Sık sık zincir ve prangalarla bağlandığı halde zincirleri koparmış, prangaları kırmıştı. Artık onu zapt edecek gücü olan kimse yoktu. || \C[6]Gece gündüz mezarlarda ve dağlarda bağırıp duruyor, kendini taşlarla yaralıyordu.
+
+@8f7b23fb
+Lanet olsun...
+
+@21eb497b
+Adın ne?
+
+@7e1f4991
+Adım Tümen, çünkü sayımız çok.
+
+@04bcf7c2
+Bizi domuzlara gönder, onlara girelim.
+
+@0e2e83a3
+Gidin.
+
+@0449f219
+\I[81]Seni soyamadı: koruyucu kemer takıyorsun!
+
+@8966518a
+\I[74] 25 dinarın çalındı!
+
+@62c6dd0a
+\I[314] 80 dinar buldun!
+
+@20fa1e5a
+Birçok insan, iki bin yıldan uzun zaman önce Oğlum İsa'nın hayatında olanların gerçek mi olduğunu... yoksa bugün hiçbir önemi olmayan, bir kereye mahsus bir olay mı olduğunu merak eder.
+
+@f1e103f9
+Hayat hızla geçer ve sorular kalır: İsa kimdir? Gerçekten ölümden dirildi mi? Sonsuz yaşam var mı?
+
+@0f3309b3
+Ve bütün bunlar doğruysa... İsa'yı izlemeye değer mi? Bu sorulara kendin yanıt vermen gerekecek.
+
+@8f274098
+Karakterini seç:
+
+@afb92772
+\C[6]Hey! Buraya!
+
+@3527dfb7
+\C[6]\N[23], bir fikrim var. Arkadaşımız olmak istiyorsan... hastaneden bir şeyler çalabiliriz. Oradakiler çok hasta, fark etmezler. || \C[6]Var mısın?
+
+@e2606730
+\C[6]Hastane kasabanın güneyinde. Senin peşinden geleceğiz, \N[23].
+
+@545f1aa4
+\C[6](Gitmek istemiyorum... ama arkadaş edinmenin tek yolu bu.)
+
+@39145f3f
+\C[6]Seni tanımıyorum... arkadaşın olabilir miyim?
+
+@1e191587
+\C[6]Anne, okul hoşuma gitti, özellikle de din dersi.
+
+@85b661c3
+\C[6]Bu beni ne kadar mutlu ediyor bilemezsin.
+
+@ef02dbcb
+\C[6]Bizden evlerimizi süslememizi istediler, Noel'de İsa'nın doğum gününü kutladığımızı hatırlamak için.
+
+@15f7a13d
+\C[6]Harika bir fikir. \C[18]Süsler yukarıda, depo odasında. Tamam mı?
+
+@3788e51e
+\C[18]Süsler yukarıda, depo odasında.
+
+@2a38a500
+\C[6]Merhaba, canım.
+
+@6df57c95
+Bu çelenkte 4 mum var, dört hafta boyunca İsa'nın doğumuna hazırlanmak için.
+
+@42974039
+\C[6]Teşekkürler, canım. Böylece Noel'in gerçek anlamını hatırlamamız daha kolay olacak: İsa. \C[18]Şimdi odana git ve biraz uyu.
+
+@9f78a454
+\C[11]\N[23], \C[18]yatma zamanı. Odana git ve dinlen.
+
+@20770835
+\C[6]Kim alkışlıyor...?
+
+@aea9fb8d
+\C[6]Ne kadar güzel vakit geçirdim!
+
+@3e031444
+\I[314] 17 dinar buldun!
+
+@0f6f9bf3
+\C[6]Kudüs'ten gelmiş olan Ferisiler ve bazı din bilginleri İsa'nın çevresine toplandılar.
+
+@d1cd4e60
+\C[6]Öğrencilerinden bazılarının murdar, yani yıkanmamış ellerle yemek yediklerini gördüler.
+
+@6eef3fa4
+Merhaba Öğretmenim, burası benim evim. Herkes içeri buyursun.
+
+@a9b51653
+Hepiniz beni dinleyin ve anlayın: İnsanı dışarıdan giren hiçbir şey kirletemez; || insanı kirleten, insanın içinden çıkan şeylerdir.
+
+@761a25c2
+\C[6]İsa oradan ayrılıp Sur bölgesine gitti.
+
+@13823548
+\C[6]Beytsayda'ya vardıklarında bazıları kör bir adam getirdi ve İsa'ya ona dokunması için yalvardılar.
+
+@4b79e74e
+\C[6]İsa kör adamı elinden tutup köyün dışına götürdü.
+
+@85caf634
+\C[6]Sonra adamın gözlerine tükürdü ve ellerini onun üzerine koydu. “Bir şey görebiliyor musun?” diye sordu.
+
+@7d7c2c7e
+İnsanları görüyorum, ama dolaşan ağaçlara benziyorlar.
+
+@15eba7d9
+\C[6]İsa ellerini yine adamın gözleri üzerine koydu. Adam gözlerini açınca gözleri iyileşti, her şeyi açıkça görebiliyordu. || \C[6]İsa onu evine gönderdi ve şöyle dedi:
+
+@1cb3ca81
+Köye geri dönme.
+
+@1242469f
+\C[6]Sonra İsa ve öğrencileri \C[18]Filipus Sezariyesi'nin çevresindeki köylere gittiler.
+
+@5138e5f3
+Kapalı gibi görünüyor...
+
+@00788e80
+Çöl Eriha'nın doğusunda. Dikkatli ol, tehlikeli.
+
+@5c366113
+Bir tabut... bir gün hepimiz öleceğiz. \C[11]\N[23]\C[0], ölmekten korkuyor musun?
+
+@5298f026
+Bu normal... ama merak etme. Dünyadaki ölüm, sonsuz yaşamın başlangıcıdır.
+
+@6f7bac7c
+\C[11]\N[23]\C[0], hayatında birini kaybettiysen, seni şimdi onun ruhu için dua etmeye davet ediyorum.
+
+@ecca398e
+Harika! Sanırım sonsuz yaşama inandığın için korkmuyorsun.
+
+@e53bfafd
+Bu yol Eriha çölüne gidiyor. Dikkatli ol, kötü ruhlar var.
+
+@731e9f6a
+\C[6]Zakkay adında, vergi görevlilerinin başı olan çok zengin bir adam vardı. || \C[6]İsa'nın kim olduğunu görmeye çalışıyordu, ama kısa boylu olduğu için kalabalıktan göremiyordu.
+
+@ab60d1a6
+\C[6]Bu yüzden önden koşup onu görmek için bir yabanıl incir ağacına tırmandı, çünkü İsa oradan geçecekti.
+
+@81b5b4bb
+Senin için ne yapmamı istiyorsun?
+
+@86cdd3ad
+Rabbuni, yeniden göreyim.
+
+@5b5317c3
+\C[6]Adam hemen gözlerine kavuştu ve yolda İsa'nın ardından gitti.
+
+@2372ffad
+\C[6]Şöyle dedi:
+
+@86b92613
+Zakkay, çabuk aşağı in, çünkü bugün senin evinde kalmam gerek.
+
+@0ed31e55
+\C[6]Zakkay da hemen aşağı indi ve onu sevinçle karşıladı.
+
+@4d1c236c
+\C[18]Zakkay'ın evine git. \C[6]Burada, Eriha kasabasında.
+
+@90d1209a
+\C[6]Sonra Eriha'ya geldiler. || \C[6]İsa, öğrencileri ve büyük bir kalabalıkla Eriha'dan çıkarken, Timay oğlu Bartimay adında kör bir dilenci yol kenarında oturuyordu.
+
+@21c42326
+\C[6]Gelenin Nasıralı İsa olduğunu duyunca bağırmaya başladı:
+
+@6c1927d9
+Davut Oğlu İsa, bana merhamet et!
+
+@f8c2f13d
+\C[6]Birçokları onu susması için azarladı, ama o daha da yüksek sesle bağırdı:
+
+@708eb362
+Davut Oğlu, bana merhamet et!
+
+@74508a17
+Onu çağırın.
+
+@a1322f9b
+Cesur ol! Kalk! Seni çağırıyor.
+
+@437fe78a
+\C[6]Bartimay üstlüğünü atıp ayağa fırladı ve İsa'nın yanına geldi.
+
+@a2b77761
+Filipus, ardımdan gel.
+
+@9588f632
+\C[6]Filipus, Andreas ile Petrus'un kenti olan Beytsayda'dandı. Filipus, Natanael'i (Bartolomeus'u) buldu.
+
+@5dbfaa7d
+Natanael, gel! Musa'nın Kutsal Yasa'da hakkında yazdığı, peygamberlerin önceden bildirdiği kişiyi bulduk: Yusuf oğlu Nasıralı İsa.
+
+@bb8c951c
+Nasıra'dan iyi bir şey çıkabilir mi?
+
+@806e0636
+Gel ve gör.
+
+@db912fb4
+İşte, içinde hile olmayan gerçek bir İsrailli.
+
+@d6efcbd0
+Beni nereden tanıyorsun?
+
+@0a185458
+Filipus seni çağırmadan önce, seni incir ağacının altında gördüm.
+
+@d0c678b2
+Rabbi, sen Tanrı'nın Oğlu'sun! Sen İsrail'in Kralı'sın!

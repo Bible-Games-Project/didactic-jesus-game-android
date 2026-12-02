@@ -1,0 +1,359 @@
+@choice:Because God would rather forgive a tax collector than a Pharisee.
+Çünkü Tanrı bir Ferisi yerine vergi görevlisini bağışlamayı yeğler.
+
+@choice:Give your body and soul to God. That way, no one can blame you for anything.
+Bedenini ve canını Tanrı'ya ver. Böylece kimse seni hiçbir şeyle suçlayamaz.
+
+@choice:Give money to your neighbors and bury your dead, and you will have treasure in heaven.
+Komşularına para ver, ölülerini göm, gökte hazinen olacak.
+
+@choice:Sell everything you own and give to the poor... Then come, follow me.
+Neyin varsa sat, yoksullara ver... Sonra gel, beni izle.
+
+@choice:Zacchaeus, hurry down, for I must stay at your house today.
+Zakkay, çabuk aşağı in, çünkü bugün senin evinde kalmam gerek.
+
+@choice:Today salvation has come to this house... The Son of Man came to seek and to save the lost.
+Bugün bu eve kurtuluş geldi... İnsanoğlu kaybolanı arayıp kurtarmaya geldi.
+
+@choice:He told him and the crowd the parable of the gold coins.
+Ona ve kalabalığa altın paralar benzetmesini anlattı.
+
+@choice:\C[6]Go home
+\C[6]Eve git
+
+@choice:Sit here while I go over there and pray.
+Ben şuraya gidip dua ederken siz burada oturun.
+
+@choice:My soul is consumed with sorrow to the point of death.
+Canım ölesiye kederle dolu.
+
+@choice:My Father, if it is possible, let this cup pass from me.
+Babam, mümkünse bu kâse benden uzaklaştırılsın.
+
+@choice:I came to testify to the truth. Everyone who belongs to the truth listens to my voice.
+Gerçeğe tanıklık etmeye geldim. Gerçekten yana olan herkes sesimi dinler.
+
+@choice:My kingdom is in this world, and I will send an army of angels to defend me.
+Krallığım bu dünyadadır, beni korumak için bir melek ordusu göndereceğim.
+
+@choice:You Romans have no authority to crucify me.
+Siz Romalıların beni çarmıha germeye yetkiniz yok.
+
+@choice:None of these is correct.
+Hiçbiri doğru değil.
+
+@choice:My God, my God, why have you forsaken me?
+Tanrım, Tanrım, beni neden terk ettin?
+
+@choice:I am thirsty.
+Susadım.
+
+@choice:Father, forgive them, for they do not know what they are doing.
+Baba, onları bağışla, çünkü ne yaptıklarını bilmiyorlar.
+
+@choice:What are you discussing so intently as you walk along?
+Yolda yürürken neyi böyle hararetle konuşuyorsunuz?
+
+@choice:Peace be with you.
+Size esenlik olsun.
+
+@choice:O foolish ones, and slow of heart to believe all that the prophets have spoken!
+Ey anlayışsızlar, peygamberlerin bütün söylediklerine inanmakta yavaş yürekler!
+
+@choice:All authority in heaven and on earth has been given to me.
+Gökte ve yeryüzünde bütün yetki bana verildi.
+
+@choice:Therefore go and make disciples of all nations.
+Bu nedenle gidin, bütün ulusları öğrencilerim yapın.
+
+@choice:And surely I am with you always, even to the end of the age.
+Ve işte ben, çağın sonuna dek her zaman sizinle birlikteyim.
+
+@choice:\C[18]Take a screenshot
+\C[18]Ekran görüntüsü al
+
+@choice:\C[18]Go to the Temple and talk to the man who was healed
+\C[18]Tapınak'a git ve iyileşen adamla konuş
+
+@choice:Session 2: (1st year) Baptism, temptations, first miracle, disciples
+Ders 2: (1. yıl) Vaftiz, ayartılmalar, ilk mucize, öğrenciler
+
+@choice:Session 3: Stay in Capernaum, miracles, parables, exorcisms
+Ders 3: Kefarnahum'da kalış, mucizeler, benzetmeler, cin çıkarma
+
+@choice:Session 4: (2nd year) Jerusalem, the Twelve, Beatitudes, miracles, John the Baptist dies
+Ders 4: (2. yıl) Kudüs, Onikiler, Mutluluk Bildirileri, mucizeler, Yahya'nın ölümü
+
+@choice:Session 5: (3rd year) Healings, Transfiguration, Feast of Tabernacles, parables, prayer
+Ders 5: (3. yıl) İyileştirmeler, Görünüm değişimi, Çardak Bayramı, benzetmeler, dua
+
+@choice:Session 6: Bethany, Feast of Dedication, healings, parables, Lazarus, Zacchaeus, Bartimaeus
+Ders 6: Beytanya, Adanma Bayramı, iyileştirmeler, benzetmeler, Lazar, Zakkay, Bartimay
+
+@choice:Session 7: Holy Thursday, Passion, Resurrection, Ascension
+Ders 7: Kutsal Perşembe, Çile, Diriliş, Göğe Yükseliş
+
+@choice:\C[18]Light all the lamps. You have 25 seconds.
+\C[18]Bütün kandilleri yak. 25 saniyen var.
+
+@choice:\C[18]Put the 10 commandments in order
+\C[18]10 buyruğu sıraya koy
+
+@choice:\C[18]Don't look at any woman in the pool. Run!
+\C[18]Havuzdaki hiçbir kadına bakma. Koş!
+
+@choice:\C[18]Buy some bread for someone in need.
+\C[18]Muhtaç biri için ekmek al.
+
+@choice:\C[18]Pick up the sword.
+\C[18]Kılıcı al.
+
+@choice:\C[18]I'll try!
+\C[18]Deneyeceğim!
+
+@choice:\C[18]Head to Capernaum
+\C[18]Kefarnahum'a doğru git
+
+@choice:\C[18]Pick some heads of wheat.
+\C[18]Birkaç başak kopar.
+
+@choice:\C[18]Talk to the people between Gennesaret and Magdala
+\C[18]Ginneseret ile Mecdel arasındaki insanlarla konuş
+
+@choice:\C[18]Head to Gergesea.
+\C[18]Gergesa'ya doğru git.
+
+@choice:\C[18]The mountain is north of Gergesea.
+\C[18]Dağ, Gergesa'nın kuzeyinde.
+
+@choice:\C[18]Go to the house east of Gergesea.
+\C[18]Gergesa'nın doğusundaki eve git.
+
+@choice:\C[18]Go to eat.
+\C[18]Yemeğe git.
+
+@choice:\C[18]Go to Mount Ginosar
+\C[18]Ginosar Dağı'na git
+
+@choice:\C[18]Find him.
+\C[18]Onu bul.
+
+@choice:\C[18]Go back up Mount Ginosar.
+\C[18]Ginosar Dağı'na yeniden çık.
+
+@choice:\C[18]Go to the house of the synagogue official.
+\C[18]Havra yöneticisinin evine git.
+
+@choice:\C[18]Head to Capernaum.
+\C[18]Kefarnahum'a doğru git.
+
+@choice:\C[18]Go to Nain.
+\C[18]Nain'e git.
+
+@choice:Go to school
+Okula git
+
+@choice:Back to bed
+Yatağa dön
+
+@choice:Back to sleep
+Yeniden uyu
+
+@choice:\C[6]Where's my classroom?
+\C[6]Sınıfım nerede?
+
+@choice:\C[6]Can I go home?
+\C[6]Eve gidebilir miyim?
+
+@choice:\C[6]Are you happy?
+\C[6]Mutlu musun?
+
+@choice:\C[6]Where's the playground?
+\C[6]Oyun alanı nerede?
+
+@choice:\C[6]Where's the cafeteria?
+\C[6]Kantin nerede?
+
+@choice:\C[18]I think I'll sit next to Anne!
+\C[18]Sanırım Anne'nin yanına oturacağım!
+
+@choice:\C[18]Go talk to Alex.
+\C[18]Git Alex ile konuş.
+
+@choice:Go to class.
+Derse git.
+
+@choice:\C[18]Go to sleep.
+\C[18]Uyumaya git.
+
+@choice:\C[18]Go through Sidon, and follow the road.
+\C[18]Sayda'dan geç ve yolu izle.
+
+@choice:\C[18]Go to Magadan and talk to the Pharisees.
+\C[18]Magadan'a git ve Ferisilerle konuş.
+
+@choice:\C[18]Go to Bethsaida and look for a blind man.
+\C[18]Beytsayda'ya git ve kör bir adam ara.
+
+@choice:\C[18]It's late. Sleep in the guest bed.
+\C[18]Geç oldu. Misafir yatağında uyu.
+
+@choice:\C[18]Go to Mount Tabor.
+\C[18]Tabor Dağı'na git.
+
+@choice:\C[18]Enter the cave.
+\C[18]Mağaraya gir.
+
+@choice:Can I visit my sick grandmother?
+Hasta büyükannemi ziyaret edebilir miyim?
+
+@choice:Is Jesus alive?
+İsa yaşıyor mu?
+
+@choice:Can I steal something?
+Bir şey çalabilir miyim?
+
+@choice:\C[18]Go to the casino
+\C[18]Kumarhaneye git
+
+@choice:\C[18]OK
+\C[18]Tamam
+
+@choice:Can you give me some money?
+Bana biraz para verir misin?
+
+@choice:Where are we?
+Neredeyiz?
+
+@choice:\C[18]Go to see her
+\C[18]Onu görmeye git
+
+@choice:\C[18]Visit as many patients as you can
+\C[18]Olabildiğince çok hastayı ziyaret et
+
+@choice:\C[18]Go to my room and sleep
+\C[18]Odama gidip uyu
+
+@choice:\C[18]Go out partying
+\C[18]Eğlenmeye çık
+
+@choice:\C[6]Follow Anne.
+\C[6]Anne'yi takip et.
+
+@choice:\C[18]I'm going to talk to the police!
+\C[18]Polisle konuşacağım!
+
+@choice:Me too
+Ben de
+
+@choice:I don't like it
+Hoşuma gitmiyor
+
+@choice:Read something
+Bir şey oku
+
+@choice:Play Didactic Jesus Game
+Didactic Jesus Game oyna
+
+@choice:\C[18]Find a comfortable place and pray a little.
+\C[18]Rahat bir yer bul ve biraz dua et.
+
+@choice:\C[6]And in the morning \C[18]he returned to the Temple.
+\C[6]Ve sabah erkenden \C[18]yine Tapınak'a geldi.
+
+@choice:\C[18]Talk to Peter.
+\C[18]Petrus ile konuş.
+
+@choice:\C[18]Go to Peter's house.
+\C[18]Petrus'un evine git.
+
+@choice:\C[18]Go to the Temple.
+\C[18]Tapınak'a git.
+
+@choice:\C[18]Let's go.
+\C[18]Gidelim.
+
+@choice:\C[6]Okay.
+\C[6]Peki.
+
+@choice:\C[18]Get out of the house.
+\C[18]Evden çık.
+
+@choice:\C[18]Head to Jericho.
+\C[18]Eriha'ya doğru git.
+
+@choice:\C[18]Look for the tomb of Lazarus.
+\C[18]Lazar'ın mezarını ara.
+
+@choice:\C[18]Go to Ephraim's inn, north of Jerusalem
+\C[18]Kudüs'ün kuzeyindeki Efrayim hanına git
+
+@choice:\C[18]Go to the Antonia Fortress (new city of Jerusalem)
+\C[18]Antonia Kalesi'ne git (Kudüs'ün yeni şehri)
+
+@choice:\C[6]Understood.
+\C[6]Anlaşıldı.
+
+@choice:\C[18]Go to Perea.
+\C[18]Perea'ya git.
+
+@choice:\C[18]Go to Jericho.
+\C[18]Eriha'ya git.
+
+@choice:\C[18]Leave Jericho by the north road.
+\C[18]Eriha'dan kuzey yolundan çık.
+
+@choice:\C[18]Go to Bethany
+\C[18]Beytanya'ya git
+
+@choice:\C[18]Go to the Mount of Olives
+\C[18]Zeytin Dağı'na git
+
+@choice:\C[18]Go to Herod's palace (Upper City of Jerusalem).
+\C[18]Hirodes'in sarayına git (Kudüs'ün Yukarı Şehri).
+
+@choice:\C[18]Take Jesus and have him whipped.
+\C[18]İsa'yı al ve kamçılat.
+
+@choice:Yeeeeeeees
+Eveeeeeeet
+
+@db:Jesus (Jesús)
+İsa
+
+@db:Young Jesus (Jesús Joven)
+Genç İsa
+
+@db:Simon (Simón)
+Simun
+
+@db:Peter (Pedro)
+Petrus
+
+@db:Andrew (Andrés)
+Andreas
+
+@db:James (Santiago)
+Yakup
+
+@db:John (Juan)
+Yuhanna
+
+@db:Matthew (Mateo)
+Matta
+
+@db:Levi
+Levi
+
+@db:Zacharias (Zacarías)
+Zekeriya
+
+@db:Mary (María)
+Meryem
+
+@db:Joseph (José)
+Yusuf
+
+@db:Baby Jesus (Jesús Bebé)
+Bebek İsa
