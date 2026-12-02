@@ -12,3 +12,9 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   then add 11 languages (fr, de, it, pt-BR, pl, ru, ja, ko, tr, ar, zh-Hans) with a plugin
   that swaps the English text at display time, without touching events or switches.
   Translations are done by Claude in the chat (no paid APIs).
+- Done (Dec 2026): all 11 extra languages, in `i18n/<code>/*.txt`, packed by
+  `scripts/i18n/pack.mjs` into `data/i18n/` and shown by `js/plugins/BGP_Translate.js`
+  (adds them to the Map069 language menu, runs the English branch, remembers the choice for
+  the title screen). After changing English text, `scripts/i18n/todo.mjs <code>` lists what
+  each language must redo. Not translated yet: Options/save labels from VisuMZ plugin
+  settings and text inside images.
