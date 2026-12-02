@@ -1,10 +1,11 @@
 // Checks the game data against a git revision: apart from the dialogue of one language
 // (message boxes and choice texts inside its language branches), every command must be
-// identical. node scripts/i18n/verify.mjs en [HEAD]
+// identical. node scripts/i18n/verify.mjs en [HEAD]   (several languages: es,ca)
 import { execSync } from "node:child_process";
 import { eventFiles, readData, lists, langOf } from "./lib.mjs";
 const [lang, rev = "HEAD"] = process.argv.slice(2);
-const strip = list => { const L = langOf(list); return JSON.stringify(list.map((c, i) => L[i] === lang && [101, 401, 102, 402].includes(c.code) ? (c.code === 102 ? [102, c.parameters[0].length, c.parameters.slice(1)] : c.code === 402 ? [402, c.parameters[0]] : null) : c).filter(Boolean)); };
+const langs = lang.split(",");
+const strip = list => { const L = langOf(list); return JSON.stringify(list.map((c, i) => langs.includes(L[i]) && [101, 401, 102, 402].includes(c.code) ? (c.code === 102 ? [102, c.parameters[0].length, c.parameters.slice(1)] : c.code === 402 ? [402, c.parameters[0]] : null) : c).filter(Boolean)); };
 let bad = 0, files = 0;
 for (const f of eventFiles()) {
   const now = readData(f), old = JSON.parse(execSync(`git show ${rev}:data/${f}`, { maxBuffer: 1e9 }));

@@ -1,0 +1,744 @@
+# Català, Map092-Map165: les cites bíbliques i la narració de l'Evangeli es tradueixen de nou de la Berean Standard Bible (domini públic), en català actual, contrastades amb la Santa Biblia libre para el mundo; ja no es fa servir el text de la BCI.
+
+# Map093: Mc 7,33-36; Mt 15,29-39
+@ad172a41
+\C[6]Llavors va mirar al cel, va sospirar profundament i li va dir:
+
+@d2215366
+Efatà! (que significa «Obre't!»)
+
+@ef2e785a
+\C[6]A l'instant se li van obrir les orelles, se li va deslligar la llengua i va començar a parlar amb claredat. || \C[6]Jesús els va ordenar que no ho diguessin a ningú. Però com més els ho ordenava, més ho anaven proclamant.
+
+@08dec7f1
+\C[6]Jesús se'n va anar d'allà, va pujar a una muntanya i s'hi va asseure.
+
+@39e5f90c
+\C[6]Jesús se'l va endur a part, lluny de la gent, i li va posar els dits a les orelles. Després va escopir i li va tocar la llengua.
+
+@cf8dc3ee
+\C[6]Molta gent se li va acostar portant coixos, cecs, esguerrats, muts i molts altres. Els van posar als seus peus, i ell els va curar.
+
+@1d6df927
+\C[6]La gent quedava meravellada en veure que els muts parlaven, els esguerrats quedaven sans, els coixos caminaven i els cecs hi veien. I glorificaven el Déu d'Israel.
+
+@c32ecc48
+Tinc compassió d'aquesta gent, perquè ja fa tres dies que són amb mi i no tenen res per menjar. || No els vull fer marxar amb gana, que podrien desmaiar-se pel camí.
+
+@4227adaf
+On trobarem, en aquest lloc despoblat, prou pa per alimentar tanta gent?
+
+@e90a2a6f
+Set, i uns quants peixets.
+
+@fd499c2a
+\C[6]Llavors Jesús va dir a la gent que s'assegués a terra.
+
+@421c508d
+\C[6]Va prendre els set pans i els peixos, va donar gràcies, els va partir i els donava als deixebles, i els deixebles els donaven a la gent. || \C[6]Tots van menjar i van quedar tips.
+
+@d0851f44
+\C[6]Els deixebles van recollir set cistelles plenes dels trossos que havien sobrat. En total, van menjar quatre mil homes, sense comptar les dones i els nens.
+
+@a28c04ce
+\C[6]Quan Jesús va haver acomiadat la gent, va pujar a la barca i va anar a la regió de \C[18]Magadan. \C[6]Allà trobaràs fariseus i mestres de la Llei.
+
+# Map094: Mt 12,38-40
+@15ec53a0
+\C[6]Llavors alguns mestres de la Llei i alguns fariseus van dir a Jesús:
+
+@21c61f88
+Mestre, volem que ens mostris un senyal.
+
+@8b4c9658
+Una generació dolenta i adúltera reclama un senyal, però no se li'n donarà cap altre que el senyal del profeta Jonàs.
+
+@6d7e571e
+Perquè, així com Jonàs va passar tres dies i tres nits dins el ventre del gran peix, el Fill de l'home passarà tres dies i tres nits dins el cor de la terra.
+
+# Map096: Mc 8,31-37
+@8cb2680f
+\C[6]Llavors Jesús va començar a ensenyar-los que el Fill de l'home havia de patir molt...
+
+@b28f45b3
+\C[6]...i ser rebutjat pels ancians, els grans sacerdots i els mestres de la Llei; que l'havien de matar i que, al cap de tres dies, ressuscitaria.
+
+@1f6f6359
+\C[6]Pere se'l va endur a part i el va començar a renyar.
+
+@557df70d
+Aparta't de davant meu, Satanàs! No penses en les coses de Déu, sinó en les dels homes.
+
+@7f6e8456
+Si algú vol venir darrere meu, ha de renunciar a si mateix, carregar la seva creu i seguir-me.
+
+@9926ecbf
+Perquè qui vulgui salvar la seva vida, la perdrà; però qui perdi la seva vida per mi i per l'evangeli, la salvarà. || De què li serveix a un home guanyar el món sencer, si perd la seva ànima? O què pot donar un home a canvi de la seva ànima?
+
+# Map097: Mc 9,2-27; Jn 7,1-3
+@34953e9c
+\C[6]Al cap de sis dies, Jesús es va endur Pere, Jaume i Joan, i els va fer pujar, ells sols, a una muntanya alta.
+
+@72d945ff
+\C[6]Allà es va transfigurar davant d'ells.
+
+@f5fa9c05
+\C[6]La seva roba es va tornar resplendent, tan blanca com cap bugader del món no la podria deixar.
+
+@886f72b7
+\C[6]I se'ls van aparèixer Elies i Moisès.
+
+@2174e596
+Rabí, és bo que siguem aquí. Fem tres tendes: una per a tu, una per a Moisès i una per a Elies.
+
+@803848ea
+\C[6]És que tots estaven tan espantats que Pere no sabia què més dir. Llavors va aparèixer un núvol que els va cobrir, i del núvol va sortir una veu:
+
+@3a05e55e
+Aquest és el meu Fill estimat. Escolteu-lo!
+
+@1a7d8241
+\C[6]De sobte, quan van mirar al seu voltant, ja no van veure ningú amb ells, sinó només Jesús.
+
+@5ab970b4
+\C[6]Mentre baixaven de la muntanya, Jesús els va advertir que no expliquessin a ningú el que havien vist fins que el Fill de l'home no hagués ressuscitat d'entre els morts.
+
+@c9e34f6f
+Per què diuen els mestres de la Llei que primer ha de venir Elies?
+
+@e77e873f
+És cert que Elies ve primer i ho restableix tot. Però llavors, com és que està escrit que el Fill de l'home ha de patir molt i ser rebutjat?
+
+@d6f6ef3f
+Però jo us dic que Elies ja ha vingut, i li han fet tot el que han volgut, tal com està escrit d'ell.
+
+@9c09b967
+\C[6]Quan van tornar on eren els altres deixebles, van veure molta gent al seu voltant i uns mestres de la Llei que discutien amb ells.
+
+@27321c90
+\C[6]Tan bon punt la gent va veure Jesús, tots es van quedar admirats i van córrer a saludar-lo. Jesús els va preguntar:
+
+@b5218274
+De què discutiu amb ells?
+
+@0dc8ef2b
+\C[6]Un home d'entre la gent li va respondre:
+
+@ed79b064
+Mestre, t'he portat el meu fill, que té un esperit que el fa mut. || Sempre que se n'apodera, el tira a terra, i ell treu escuma per la boca, fa cruixir les dents i es queda rígid.
+
+@2decef1d
+He demanat als teus deixebles que el traguessin, però no han pogut.
+
+@1e673809
+Generació sense fe! Fins quan hauré d'estar amb vosaltres? Fins quan us hauré d'aguantar? Porteu-me aquí el noi.
+
+@7fda4baf
+\C[6]L'hi van portar. Quan l'esperit va veure Jesús, de seguida va sacsejar el noi amb convulsions. El noi va caure a terra i s'hi rebolcava traient escuma per la boca.
+
+@9c540f40
+\C[6]Jesús va preguntar al pare del noi:
+
+@0f665b5f
+Quant de temps fa que li passa això?
+
+@481dcf47
+Des que era petit. Sovint l'ha llançat al foc o a l'aigua per matar-lo. Però, si pots fer alguna cosa, tingues compassió de nosaltres i ajuda'ns.
+
+@0a0630d5
+Que si puc? Tot és possible per al qui creu!
+
+@07995628
+Sí que crec! Ajuda'm en la meva falta de fe!
+
+@330968f6
+\C[6]Quan Jesús va veure que hi acudia molta gent corrents, va increpar l'esperit impur:
+
+@17a8c198
+Esperit sord i mut, t'ordeno que surtis d'ell i que no hi tornis a entrar mai més.
+
+@ab496d61
+\C[6]L'esperit va sortir cridant i sacsejant-lo amb violència. El noi va quedar com un cadàver, de manera que molts deien: «És mort.»
+
+@118efb7b
+\C[6]Però Jesús el va agafar de la mà i el va ajudar a aixecar-se, i el noi es va posar dret.
+
+@fc553372
+\C[6]Després d'això, Jesús recorria Galilea. No volia anar per Judea, perquè allà els jueus intentaven matar-lo.
+
+@3ebfb335
+\C[6]Però s'acostava la festa jueva dels Tabernacles, i per això els germans de Jesús li van dir:
+
+# Map132: Lc 19,7-12
+@bfca05e5
+\C[6]Tots els qui ho van veure es van posar a murmurar i deien: «Ha anat a hostatjar-se a casa d'un pecador!» Però Zaqueu es va aixecar i va dir al Senyor:
+
+@f676d808
+Mira, Senyor, dono als pobres la meitat dels meus béns, i si he estafat algú, li ho tornaré quatre vegades.
+
+@0b16dfef
+Avui ha arribat la salvació a aquesta casa, ja que aquest home també és fill d'Abraham. Perquè el Fill de l'home ha vingut a buscar i a salvar el que estava perdut.
+
+@fb0c021a
+\C[6]Mentre la gent escoltava això, Jesús els va explicar una paràbola, perquè era a prop de Jerusalem i es pensaven que el Regne de Déu es manifestaria de seguida.
+
+@a2c4b627
+\C[6]Així doncs, va dir:
+
+# Map147: Jn 8,1; Mt 26,36-57
+@98158a30
+\C[6]Jesús va anar a la muntanya de les Oliveres.
+
+@b862ad50
+Asseieu-vos aquí mentre jo vaig allà a pregar.
+
+@be5f9fb6
+La meva ànima està aclaparada de tristesa fins a la mort. Quedeu-vos aquí i vetlleu amb mi.
+
+@ad0dce88
+No heu pogut vetllar ni una hora amb mi? Vetlleu i pregueu per no caure en la temptació. || L'esperit està ben disposat, però el cos és feble. || Mireu, l'hora és a prop, i el Fill de l'home és lliurat en mans dels pecadors. Aixequeu-vos, anem! Ja s'acosta el qui em traeix.
+
+@32282caa
+\C[6]Jesús encara parlava quan va arribar Judes, un dels Dotze, acompanyat d'una gran colla armada amb espases i garrots, || \C[6]enviada pels grans sacerdots i els ancians del poble. El traïdor havia acordat amb ells un senyal:
+
+@e1079bbb
+Al qui jo besi, aquell és: deteniu-lo.
+
+@940f9ee2
+Salut, Rabí!
+
+@fd42514f
+Amic, fes allò a què has vingut.
+
+@b3d49e64
+\C[6]Llavors se li van acostar, van agafar Jesús i el van detenir. || \C[6]Un dels qui anaven amb Jesús va treure l'espasa, va ferir el criat del gran sacerdot i li va tallar l'orella.
+
+@04eab7c9
+No saps que puc cridar el meu Pare, i que ell em posaria de seguida al costat més de dotze legions d'àngels? || Però llavors, com es complirien les Escriptures, que diuen que ha de passar així?
+
+@816fa4f9
+Heu sortit amb espases i garrots a detenir-me com si fos un bandit? Cada dia m'asseia al temple a ensenyar, i no em vau detenir. || Però tot això ha passat perquè es complissin els escrits dels profetes.
+
+@07636539
+\C[6]Llavors tots els deixebles el van abandonar i van fugir.
+
+@06763704
+Pare meu, si és possible, aparta de mi aquesta copa. Però no com jo vull, sinó com vols tu.
+
+@f8159234
+\C[6]Després va tornar on eren els deixebles i els va trobar dormint.
+
+@d21440fb
+\C[6]Els qui havien arrestat Jesús el van portar a casa de Caifàs, el gran sacerdot, on s'havien reunit els mestres de la Llei i els ancians.
+
+# Map148: Jn 10,1-6
+@cc0ff952
+En veritat, en veritat us dic: qui no entra al corral de les ovelles per la porta, sinó que s'hi enfila per un altre lloc, és un lladre i un bandit.
+
+@51b59717
+Però el qui entra per la porta és el pastor de les ovelles.
+
+@92c9ba0a
+El porter li obre la porta.
+
+@66ea8f70
+Les ovelles escolten la seva veu. Ell crida les seves ovelles pel seu nom i les porta a fora. \C[18]Objectiu: treu-les empenyent-les.
+
+@fab3bc9f
+Quan les ha tret totes, va davant d'elles, i les ovelles el segueixen perquè coneixen la seva veu.
+
+@4b29f61c
+Però mai no seguiran un estrany; al contrari, en fugiran, perquè no coneixen la veu dels estranys.
+
+@b38fdb88
+\C[6]Jesús els va explicar aquesta comparació, però ells no van entendre què els volia dir.
+
+# Map149: Mt 18,12-14
+@4934a2ba
+De la mateixa manera, el vostre Pare del cel no vol que cap d'aquests petits es perdi.
+
+@700ca3f8
+Què en penseu? Si un home té cent ovelles i una se li extravia, no deixarà les noranta-nou a les muntanyes per anar a buscar la que s'ha perdut?
+
+@0ea8630c
+I si la troba, en veritat us dic que s'alegra més per aquella ovella que per les noranta-nou que no s'havien extraviat.
+
+# Map150: Mt 18,23-35
+@9d480c45
+Per això, el Regne del cel és com un rei que va voler ajustar comptes amb els seus servents.
+
+@60926fe9
+Quan començava a fer-ho, li van portar un deutor que li devia deu mil talents.
+
+@b23ca3de
+Com que aquell home no podia pagar, el seu senyor va manar que el venguessin per pagar el deute, || a ell, la seva dona, els seus fills i tot el que tenia.
+
+@0dae81a0
+Llavors el servent es va agenollar davant d'ell i li suplicava:
+
+@ef44b2f6
+Tingues paciència amb mi, i t'ho tornaré tot.
+
+@5e8e1d9c
+El seu senyor se'n va compadir, li va perdonar el deute i el va deixar anar.
+
+@aa66afdb
+Servent dolent! Et vaig perdonar tot aquell deute perquè m'ho vas suplicar. No t'havies de compadir tu també del teu company, com jo em vaig compadir de tu?
+
+@6b4ad479
+I el seu senyor, enfadat, el va lliurar als carcellers perquè el torturessin fins que hagués pagat tot el que devia.
+
+@08cc5abb
+Així és com us tractarà el meu Pare celestial si cadascun de vosaltres no perdona de tot cor el seu germà.
+
+@2991372d
+Però quan aquell servent va sortir, va trobar un dels seus companys que li devia cent denaris.
+
+@a47cc18c
+El va agafar i va començar a escanyar-lo, tot dient:
+
+@a66eb0f6
+Torna'm el que em deus!
+
+@4cd5a83d
+Llavors el seu company es va agenollar i li va suplicar:
+
+@eff597b4
+Tingues paciència amb mi, i t'ho tornaré.
+
+@0997727b
+Però ell no va voler. Al contrari, el va fer tancar a la presó fins que pagués el deute.
+
+@7bc03894
+Quan els altres servents van veure el que havia passat, es van entristir molt i van anar a explicar-ho tot al seu senyor.
+
+@b2cea7c9
+Llavors el senyor el va fer cridar.
+
+# Map151-152: Lc 10,30-37
+@59dafaae
+Un home baixava de Jerusalem cap a Jericó...
+
+@607b7eb2
+...quan va caure en mans d'uns lladres.
+
+@2c5105c4
+El van despullar, el van apallissar i se'n van anar deixant-lo mig mort.
+
+@23bfb08d
+Per casualitat, un sacerdot baixava per aquell mateix camí.
+
+@b28b8916
+Però, quan el va veure, va passar de llarg per l'altre costat.
+
+@39024d01
+Igualment, un levita que va arribar en aquell lloc el va veure i va passar de llarg per l'altre costat.
+
+@c51ea512
+Però un samarità que feia camí va arribar on era ell i, quan el va veure, se'n va compadir.
+
+@29b83119
+Se li va acostar i li va embenar les ferides, i hi va abocar oli i vi.
+
+@18f6a832
+Després el va pujar a la seva pròpia muntura, el va portar a un hostal i el va cuidar.
+
+@2cd7cbf8
+L'endemà va treure dos denaris i els va donar a l'hostaler, dient-li:
+
+@d92f2e52
+Cuida'l, i quan jo torni et pagaré el que hagis gastat de més.
+
+@59e89f90
+Quin d'aquests tres et sembla que va ser el proïsme de l'home que va caure en mans dels lladres?
+
+@043af526
+El qui va tenir misericòrdia d'ell.
+
+@a0a7b306
+Ves, i fes tu el mateix.
+
+# Map153: Lc 13,1-6; Jn 10,22; Jn 11,17-35.47; Lc 8,1-3; Lc 14,26-27; Jn 12,1
+@a2944fc4
+\C[6]En aquell moment, alguns dels presents van parlar a Jesús dels galileus la sang dels quals Pilat havia barrejat amb els seus sacrificis.
+
+@f26b5b05
+Us penseu que aquests galileus eren més pecadors que tots els altres galileus, perquè van patir això? Us dic que no. I si no us penediu, també morireu tots igual.
+
+@06fd23cf
+O aquells divuit que van morir quan la torre de Siloè els va caure a sobre: us penseu que eren més culpables que tots els altres que vivien a Jerusalem?
+
+@348b428a
+Us dic que no. I si no us penediu, tots vosaltres també morireu igualment.
+
+@644a2485
+\C[6]En aquell temps, a Jerusalem se celebrava la festa de la Dedicació. Era hivern.
+
+@41b0cb98
+\C[6]Quan Jesús va arribar, va trobar que Llàtzer ja feia quatre dies que era al sepulcre.
+
+@c0ff9098
+\C[6]Betània era a prop de Jerusalem, a poc menys de tres quilòmetres, i molts jueus havien anat a casa de Marta i Maria per consolar-les per la mort del seu germà.
+
+@a5785486
+Senyor, si haguessis estat aquí, el meu germà no s'hauria mort. Però fins i tot ara sé que Déu et donarà tot el que li demanis.
+
+@59b6ef85
+Ja sé que ressuscitarà en la resurrecció, l'últim dia.
+
+@3983b9f6
+Jo soc la resurrecció i la vida. Qui creu en mi viurà, encara que mori. I tothom qui viu i creu en mi no morirà mai. Ho creus, això?
+
+@7125d3c3
+Sí, Senyor. Jo crec que tu ets el Messies, el Fill de Déu, el qui havia de venir al món.
+
+@6f4d8a7f
+\C[6]Després de dir això, Marta va anar a cridar a part la seva germana Maria.
+
+@6acebb3d
+\C[6]Els jueus que eren a casa amb Maria consolant-la, en veure que s'aixecava de pressa i sortia, la van seguir pensant que anava al sepulcre a plorar.
+
+@f43ae861
+Senyor, si haguessis estat aquí, el meu germà no s'hauria mort.
+
+@7778089d
+Senyor, vine a veure-ho.
+
+@6e969ec2
+\C[6]Jesús va plorar.
+
+@02e7e476
+Llavors els grans sacerdots i els fariseus van convocar el Sanedrí i deien:
+
+@4c3142d0
+\C[6]Poc després, Jesús anava de ciutat en ciutat i de poble en poble, predicant i anunciant la bona notícia del Regne de Déu.
+
+@04bffc9a
+\C[6]Amb ell hi havia els Dotze, i també algunes dones que havien estat curades d'esperits malignes i de malalties: || \C[6]Maria, anomenada Magdalena, de qui havien sortit set dimonis;
+
+@616a4321
+\C[6]Joana, la dona de Cuses, l'administrador d'Herodes; Susanna, i moltes altres. Aquestes dones els servien amb els seus propis béns.
+
+@f32e95b3
+Si algú ve a mi i no odia el pare i la mare, la dona i els fills, els germans i les germanes, i fins i tot la seva pròpia vida, no pot ser deixeble meu.
+
+@b6a0c064
+I qui no porta la seva creu i no em segueix, no pot ser deixeble meu.
+
+@0dc27cb5
+\C[6]Sis dies abans de la Pasqua, Jesús va arribar a Betània, on vivia Llàtzer, el qui ell havia ressuscitat d'entre els morts.
+
+# Map154: Lc 10,38-42; Jn 11,28-30; Lc 11,11-13; Jn 3,1-8; Jn 12,2-11; Mc 14,12-15
+@cd53497f
+\C[6]Mentre anaven de camí, Jesús va entrar en un poble, i una dona que es deia Marta el va acollir a casa seva.
+
+@09ebd997
+\C[6]Marta tenia una germana que es deia Maria. Maria es va asseure als peus del Senyor i escoltava les seves paraules.
+
+@13ca5d3a
+\C[6]Però Marta estava enfeinada amb tots els preparatius. Es va acostar a Jesús i li va dir:
+
+@7ca33f91
+Senyor, no t'importa que la meva germana m'hagi deixat sola servint? Digues-li que m'ajudi!
+
+@ff8a97eb
+Marta, Marta, estàs inquieta i preocupada per moltes coses. Però només una cosa és necessària. Maria ha escollit la bona part, i no li serà presa.
+
+@d6b3bc44
+El Mestre és aquí i pregunta per tu.
+
+@5960185f
+Quan Maria ho va sentir, es va aixecar de pressa i va anar a trobar-lo.
+
+@297320fc
+\C[6]Jesús encara no havia entrat al poble; seguia al lloc on Marta l'havia trobat.
+
+@d6014ccb
+Quin pare d'entre vosaltres, si el seu fill li demana un peix, li donarà una serp en lloc del peix?
+
+@b492972c
+O si li demana un ou, li donarà un escorpí?
+
+@aae4539a
+Doncs, si vosaltres, que sou dolents, sabeu donar coses bones als vostres fills, quant més el vostre Pare del cel donarà l'Esperit Sant als qui li ho demanen!
+
+@2b1b7ddc
+\C[6]Hi havia un fariseu que es deia Nicodem, un dels dirigents dels jueus. Una nit va anar a trobar Jesús i li va dir:
+
+@4f5653b3
+Rabí, sabem que ets un mestre vingut de Déu, perquè ningú no podria fer els senyals que tu fas si Déu no fos amb ell.
+
+@f3e3632d
+En veritat, en veritat et dic que ningú no pot veure el Regne de Déu si no neix de nou.
+
+@5dd7c948
+Com pot néixer un home quan ja és vell? Pot tornar a entrar al ventre de la seva mare per néixer una segona vegada?
+
+@c4ff56bd
+En veritat, en veritat et dic que ningú no pot entrar al Regne de Déu si no neix de l'aigua i de l'Esperit. La carn neix de la carn, però l'esperit neix de l'Esperit. || No t'estranyis que t'hagi dit: «Heu de néixer de nou.» El vent bufa on vol. En sents el so, però no saps d'on ve ni on va. Així passa amb tothom qui neix de l'Esperit.
+
+@6f92e7ae
+\C[6]Allà li van fer un sopar. Marta servia, i Llàtzer era un dels qui eren a taula amb ell.
+
+@11cbbe72
+\C[6]Llavors Maria va agafar mig litre d'un perfum car, de nard pur, va ungir els peus de Jesús i els hi va eixugar amb els cabells. || \C[6]I la casa es va omplir de la fragància del perfum.
+
+@08e38170
+\C[6]Però un dels seus deixebles, Judes Iscariot, el qui l'havia de trair, va dir:
+
+@55b62dc2
+Per què no s'ha venut aquest perfum per tres-cents denaris i no s'han donat els diners als pobres?
+
+@64c4e154
+\C[6]Judes no ho deia perquè es preocupés pels pobres, sinó perquè era un lladre: com que portava la bossa dels diners, se'n quedava el que hi posaven.
+
+@28f6119b
+Deixa-la tranquil·la! Ha guardat aquest perfum per al dia del meu enterrament. Pobres, en tindreu sempre amb vosaltres, però a mi no sempre em tindreu.
+
+@8f160e0c
+\C[6]Mentrestant, una gran multitud de jueus es va assabentar que Jesús era allà, i hi van anar, || \C[6]no només per ell, sinó també per veure Llàtzer, que ell havia ressuscitat d'entre els morts.
+
+@90e6abc9
+\C[6]Per això els grans sacerdots van decidir matar també Llàtzer, perquè, per causa d'ell, molts jueus els deixaven i creien en Jesús.
+
+@a285feea
+\C[6]El primer dia de la festa dels Pans sense Llevat, quan se sacrificava l'anyell de Pasqua, els deixebles van preguntar a Jesús:
+
+@f77a4101
+On vols que anem a preparar-te el sopar de Pasqua?
+
+@c75cd0d9
+\C[6]Llavors va enviar dos dels seus deixebles i els va dir:
+
+@97a74c3b
+Aneu a la ciutat i us trobareu un home que porta una gerra d'aigua. Seguiu-lo, || i a la casa on entri, digueu a l'amo: «El Mestre pregunta: On és la meva sala de convidats, on puc menjar el sopar de Pasqua amb els meus deixebles?»
+
+@87198d28
+Ell us ensenyarà al pis de dalt una sala gran, moblada i a punt. Feu-hi els preparatius per a nosaltres.
+
+# Map155: Lc 11,5-10
+@3d8a11af
+Suposem que un de vosaltres...
+
+@67df4225
+...va a casa d'un amic a mitjanit i li diu:
+
+@63a067b6
+Amic, deixa'm tres pans, que un amic meu ha vingut de viatge a casa meva i no tinc res per oferir-li.
+
+@a3716139
+I suposem que el de dins li respon:
+
+@b7457162
+No em molestis. La porta ja està tancada, i els meus fills i jo ja som al llit. No em puc aixecar a donar-te res.
+
+@8a4df9e3
+Us dic que, encara que no s'aixequi a donar-li res perquè és el seu amic, || per la seva insistència s'aixecarà i li donarà tot el que necessiti.
+
+@338a4850
+Per això jo us dic: Demaneu, i se us donarà; busqueu, i trobareu; truqueu, i se us obrirà la porta.
+
+@49627bc3
+Perquè tothom qui demana, rep; qui busca, troba; i a qui truca, se li obrirà la porta.
+
+# Map156: Lc 13,6-9
+@5e099533
+Un home tenia una figuera plantada a la seva vinya. Hi va anar a buscar fruit...
+
+@d5093d23
+...però no n'hi va trobar.
+
+@5ad8165c
+Llavors va dir al vinyater:
+
+@1bb183ac
+Mira, fa tres anys que vinc a buscar fruit en aquesta figuera i no en trobo. Talla-la! Per què ha d'esgotar la terra?
+
+@fe4b076c
+Senyor, deixa-la encara aquest any, fins que hi cavi al voltant i l'adobi. Si l'any que ve fa fruit, bé; si no, la pots tallar.
+
+# Map158: Mc 10,1-6; Mt 19,5-6; Mc 10,28-31
+@794ad268
+\C[6]Un altre cop la gent es va aplegar al seu voltant, i ell els ensenyava, com tenia per costum.
+
+@a0c81636
+\C[6]Llavors uns fariseus se li van acostar per posar-lo a prova i li van preguntar si la Llei permet que un home es divorciï de la seva dona.
+
+@d5f39b85
+Què us va manar Moisès?
+
+@39ce9ceb
+Moisès va permetre que l'home escrivís a la seva dona un certificat de divorci i la fes marxar.
+
+@1f26ee0f
+Moisès us va escriure aquest manament per la duresa del vostre cor. Però, des del principi de la creació, Déu els va fer home i dona.
+
+@00c63310
+Per això l'home deixarà el seu pare i la seva mare i s'unirà a la seva dona, i tots dos seran una sola carn. || Així doncs, ja no són dos, sinó una sola carn. Per tant, allò que Déu ha unit, que l'home no ho separi.
+
+@eabf7b4b
+Mira, nosaltres ho hem deixat tot per seguir-te.
+
+@9d8f6677
+En veritat us dic que tothom qui hagi deixat casa, germans, germanes, mare, pare, fills o camps per mi i per l'evangeli, || rebrà cent vegades més ja en aquest temps: cases, germans, germanes, mares, fills i camps, juntament amb persecucions; i en el món que ha de venir, la vida eterna.
+
+@0fcefa48
+Però molts dels primers seran els últims, i els últims seran els primers.
+
+# Map159: Lc 13,11-17
+@14d36313
+\C[6]Hi havia allà una dona que feia divuit anys que un esperit la tenia malalta. Anava encorbada i no es podia redreçar del tot.
+
+@c0923c6f
+\C[6]Quan Jesús la va veure, la va cridar i li va dir:
+
+@c020d6e5
+Dona, has quedat alliberada de la teva malaltia.
+
+@8cb11e70
+\C[6]Llavors li va imposar les mans, i a l'instant ella es va redreçar i va començar a glorificar Déu.
+
+@546299f5
+\C[6]Però el cap de la sinagoga, indignat perquè Jesús havia curat en dissabte, va dir a la gent:
+
+@44fba67c
+Hi ha sis dies per treballar. Veniu a fer-vos curar aquests dies, i no en dissabte.
+
+@df35c81f
+Hipòcrites! No és veritat que cadascun de vosaltres, en dissabte, deslliga el seu bou o el seu ase de l'estable i el porta a beure?
+
+@4023bed9
+I aquesta filla d'Abraham, que Satanàs ha tingut lligada durant divuit llargs anys, no havia de ser alliberada d'aquest lligam en dissabte?
+
+@0a8c3de5
+\C[6]Quan Jesús va dir això, tots els seus adversaris van quedar avergonyits. I tota la gent s'alegrava de les coses meravelloses que feia.
+
+# Map160-161: Lc 13,18-22
+@5300a6e8
+A què s'assembla el Regne de Déu? Amb què el puc comparar?
+
+@6f32708a
+És com una llavor de mostassa que un home va llançar al seu hort.
+
+@ec5736bf
+Va créixer i es va convertir en un arbre, i els ocells del cel van niar a les seves branques.
+
+@a05314cd
+Amb què puc comparar el Regne de Déu?
+
+@c67c1685
+És com el llevat que una dona va agafar i va barrejar amb tres mesures de farina...
+
+@849aaaea
+...fins que tota la massa va fermentar.
+
+@d41bf42d
+\C[6]Jesús anava per ciutats i pobles ensenyant, mentre feia camí cap a Jerusalem.
+
+# Map162: Lc 13,25-28
+@c6b132e1
+Quan el senyor de la casa s'aixequi i tanqui la porta...
+
+@08bafc63
+...vosaltres us quedareu fora, trucant a la porta i dient:
+
+@844abe93
+Senyor, obre'ns la porta.
+
+@865e6c73
+Hem menjat i begut amb tu, i has ensenyat pels nostres carrers!
+
+@4ecc258d
+Us dic que no sé d'on sou. Aparteu-vos de mi, tots els qui feu el mal!
+
+@f93adced
+Allà hi haurà plors i cruixir de dents, quan veureu Abraham, Isaac, Jacob i tots els profetes al Regne de Déu, i vosaltres en sereu llançats fora.
+
+# Map163-164: Lc 14,2-11.15
+@ea13a9ac
+Feliç el qui menjarà al banquet del Regne de Déu!
+
+@233b8578
+\C[6]Allà mateix, davant d'ell, hi havia un home malalt d'hidropesia. Jesús va preguntar als mestres de la Llei i als fariseus:
+
+@2d036bc7
+La Llei permet curar en dissabte, o no?
+
+@5dfc1691
+\C[6]Però ells es van quedar callats. Llavors Jesús va agafar l'home, el va curar i el va deixar anar.
+
+@66b7ffe9
+Qui de vosaltres, si el seu fill o el seu bou cau en un pou en dissabte, no el traurà de seguida?
+
+@431cfff4
+\C[6]I no li van poder respondre res.
+
+@ba93d368
+\C[6]Quan Jesús es va adonar de com els convidats triaven els llocs d'honor, els va explicar una paràbola:
+
+@1bd1a3a6
+Quan algú et convidi a un banquet de noces, no t'asseguis al lloc d'honor.
+
+@f8af3f06
+Potser hi ha convidat algú més important que tu.
+
+@1026b388
+Llavors vindrà el qui us va convidar a tots dos i et dirà:
+
+@46b9ed94
+Deixa el lloc a aquest home.
+
+@ad5676a8
+I tu, avergonyit, hauràs d'anar a ocupar l'últim lloc.
+
+@ac8d4c09
+Més aviat, quan et convidin, ves a seure a l'últim lloc.
+
+@97245c7e
+Així, quan vingui el qui t'ha convidat, et dirà:
+
+@06d53829
+Amic, puja a un lloc millor.
+
+@97b0c453
+Llavors seràs honrat davant de tots els qui seuen a taula amb tu.
+
+@1daed28d
+Perquè qui s'enalteix serà humiliat, i qui s'humilia serà enaltit.
+
+# Map165: Lc 14,16-24
+@f820ce47
+Un home va preparar un gran banquet i hi va convidar molta gent.
+
+@572cbdb7
+Quan va ser l'hora del banquet, va enviar el seu servent a dir als convidats:
+
+@67a4794a
+Veniu, que ja està tot a punt.
+
+@9d71e224
+Però tots, un darrere l'altre, van començar a excusar-se. El primer li va dir:
+
+@552693d0
+He comprat un camp i he d'anar-lo a veure. Et prego que m'excusis.
+
+@dfac687e
+He comprat cinc parelles de bous i vaig a provar-les. Et prego que m'excusis.
+
+@744ea304
+M'he casat, i per això no puc venir.
+
+@c1f5b7d5
+El servent va tornar i ho va explicar tot al seu amo.
+
+@faf77a5a
+Llavors l'amo de la casa es va enfadar i va dir al seu servent:
+
+@8e37fc2a
+Surt de pressa als carrers i carrerons de la ciutat, i porta aquí els pobres, els invàlids, els cecs i els coixos.
+
+@f8a224e8
+Senyor, ja s'ha fet el que vas manar, i encara hi ha lloc.
+
+@d5f6c93f
+Surt als camins i a les tanques i obliga la gent a entrar, de manera que la meva casa s'ompli. Perquè us dic que cap d'aquells que estaven convidats no tastarà el meu banquet.

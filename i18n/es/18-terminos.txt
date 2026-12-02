@@ -1,0 +1,14 @@
+# Spanish Bible quotations: the same terms everywhere (Sanedrín, maestros de la ley)
+
+@95da4962
+\C[6]Los jefes de los sacerdotes y todo el Sanedrín buscaban algún testimonio falso contra Jesús para condenarlo a muerte, || \C[6]pero no lo encontraron, aunque se presentaron muchos testigos falsos. Al final se presentaron dos que declararon:
+
+@2e3c703b
+\C[6]Entonces se levantó todo el Sanedrín y llevaron a Jesús ante Pilato.
+
+@3df6760f
+\C[6]Al caer la tarde de la víspera del sábado, José de Arimatea, miembro respetado del Sanedrín, se presentó ante Pilato y le pidió el cuerpo de Jesús. Y Pilato se lo entregó.
+
+@1ec2165d
+Mirad, subimos a Jerusalén, y el Hijo del Hombre será entregado a los jefes de los sacerdotes y a los maestros de la ley. || Lo condenarán a muerte y lo entregarán a los gentiles.
+

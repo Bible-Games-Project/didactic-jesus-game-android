@@ -1,0 +1,864 @@
+# Español, lote 15 (Map092-Map165, CommonEvents, Troops): citas bíblicas y narración del Evangelio reescritas a partir de la Santa Biblia libre para el mundo (dominio público), contrastada con la Berean Standard Bible y adaptada al español actual.
+
+# Map093: Marcos 7,33-37; Mateo 15,29-39 (Marcos 8,6)
+@201921e4
+\C[6]Luego, mirando al cielo, suspiró hondo y le dijo:
+
+@44ea1498
+\C[6]Al instante se le abrieron los oídos, se le soltó la lengua y empezó a hablar con claridad. || \C[6]Jesús les ordenó que no se lo dijeran a nadie; pero cuanto más se lo ordenaba, más lo proclamaban ellos. || \C[6]Asombrados en extremo, decían: «Todo lo ha hecho bien. ¡Hace oír a los sordos y hablar a los mudos!»
+
+@5d75aa1a
+\C[6]Jesús se fue de allí, subió a un monte y se sentó.
+
+@5c38380c
+\C[6]Jesús lo apartó de la multitud, a solas, le metió los dedos en los oídos y, después de escupir, le tocó la lengua.
+
+@01f75cda
+\C[6]Se le acercó mucha gente que traía cojos, ciegos, mancos, mudos y muchos otros enfermos; los pusieron a sus pies, y él los curó.
+
+@5e156aad
+\C[6]La multitud se maravillaba al ver que los mudos hablaban, los mancos quedaban sanos, los cojos andaban y los ciegos veían. Y glorificaban al Dios de Israel.
+
+@95982a5d
+Tengo compasión de esta gente, porque ya llevan tres días conmigo y no tienen qué comer. || No quiero despedirlos en ayunas, no sea que se desmayen por el camino.
+
+@a975fa5f
+¿De dónde vamos a sacar, en este lugar desierto, pan suficiente para dar de comer a tanta gente?
+
+@344eb3e3
+Siete, y unos pocos pececillos.
+
+@78f721b4
+\C[6]Jesús mandó a la gente que se sentara en el suelo. Luego tomó los siete panes y los peces.
+
+@9b115f76
+\C[6]Dio gracias, los partió y se los dio a los discípulos, y los discípulos a la gente.
+
+@12c76cd5
+\C[6]Todos comieron hasta saciarse, y con los trozos que sobraron llenaron siete cestas. || \C[6]Los que comieron fueron cuatro mil hombres, sin contar mujeres y niños.
+
+@170e88b4
+\C[6]Después de despedir a la gente, Jesús subió a la barca y se fue a la región de \C[18]Magadán. Allí encontrarás a fariseos y maestros de la Ley.
+
+# Map094: Mateo 12,38-45
+@cf3be4a0
+\C[6]Entonces algunos de los maestros de la ley y de los fariseos le dijeron:
+
+@fbf72eca
+Maestro, queremos ver una señal tuya.
+
+@467df5d0
+Una generación malvada y adúltera pide una señal, pero no se le dará más señal que la del profeta Jonás.
+
+@a9266df6
+Porque, así como Jonás estuvo tres días y tres noches en el vientre del gran pez, así estará el Hijo del Hombre tres días y tres noches en el corazón de la tierra.
+
+@6eadd7d2
+Los hombres de Nínive se levantarán en el juicio contra esta generación y la condenarán,
+
+@93994009
+porque ellos se arrepintieron al oír la predicación de Jonás, y aquí hay alguien más grande que Jonás.
+
+@90ee13cc
+La reina del Sur se levantará en el juicio contra esta generación y la condenará,
+
+@871544e5
+porque ella vino desde los confines de la tierra para escuchar la sabiduría de Salomón, y aquí hay alguien más grande que Salomón.
+
+@fa7cba08
+Cuando un espíritu impuro sale de un hombre, recorre lugares áridos buscando descanso, y no lo encuentra. Entonces dice: «Volveré a la casa de donde salí».
+
+@7fa556a6
+Y, al volver, la encuentra vacía, barrida y ordenada.
+
+@caf48385
+Entonces va y se trae consigo otros siete espíritus peores que él, y entran y se quedan a vivir allí. Y la situación final de aquel hombre es peor que la del principio. || Así le pasará también a esta generación malvada.
+
+# Map096: Marcos 8,31-38
+@244ee745
+\C[6]Entonces Jesús comenzó a enseñar a sus discípulos que el Hijo del Hombre tenía que sufrir mucho || \C[6]y ser rechazado por los ancianos, los sumos sacerdotes y los maestros de la ley, y que lo matarían...
+
+@95e722bc
+\C[6]...y que a los tres días resucitaría. Les hablaba de esto con toda claridad.
+
+@dd4dbaab
+\C[6]Pedro lo llevó aparte y comenzó a reprenderlo.
+
+@6ae8565b
+¡Ponte detrás de mí, Satanás! Porque no piensas en las cosas de Dios, sino en las de los hombres.
+
+@0f0caa1e
+Si alguno quiere venir detrás de mí, que se niegue a sí mismo, que cargue con su cruz y que me siga.
+
+@ca26b7c1
+Porque el que quiera salvar su vida, la perderá; pero el que pierda su vida por mí y por el evangelio, la salvará.
+
+@04e6f485
+¿De qué le sirve a uno ganar el mundo entero si pierde su alma? ¿O qué podrá dar uno a cambio de su alma?
+
+@aab8b73f
+Si alguno se avergüenza de mí y de mis palabras en esta generación adúltera y pecadora,
+
+@adb902f6
+también el Hijo del Hombre se avergonzará de él cuando venga en la gloria de su Padre con los santos ángeles.
+
+# Map097: Marcos 9,2-29; Mateo 17,1; Juan 7,1-3
+@6f924970
+\C[6]Jesús tomó consigo a Pedro, a Santiago y a Juan, y los llevó a ellos solos a un monte alto.
+
+@a9962773
+\C[6]Allí se transfiguró delante de ellos.
+
+@0ee4e8d7
+\C[6]Sus vestidos se volvieron resplandecientes, tan blancos como ningún lavandero de la tierra podría dejarlos.
+
+@054ba6c5
+\C[6]Y se les aparecieron Elías y Moisés, que hablaban con Jesús.
+
+@fe3cf29b
+Rabí, ¡qué bueno es que estemos aquí! Hagamos tres tiendas: una para ti, otra para Moisés y otra para Elías.
+
+@e6c0995a
+\C[6]Pedro no sabía qué decir, porque todos estaban aterrados. Entonces apareció una nube que los cubrió, y de la nube salió una voz:
+
+@bdf357dc
+Este es mi Hijo amado. ¡Escuchadlo!
+
+@aa1bb415
+\C[6]De repente, al mirar a su alrededor, ya no vieron a nadie con ellos, sino solo a Jesús.
+
+@961f49a8
+\C[6]Mientras bajaban del monte, Jesús les ordenó que no contaran a nadie lo que habían visto hasta que el Hijo del Hombre resucitara de entre los muertos.
+
+@32843ca9
+¿Por qué dicen los maestros de la ley que primero tiene que venir Elías?
+
+@d36a3e46
+Es verdad que Elías viene primero y lo restaura todo. Entonces, ¿por qué está escrito que el Hijo del Hombre tiene que sufrir mucho y ser rechazado?
+
+@94a8c3d7
+Pero yo os digo que Elías ya ha venido, y han hecho con él lo que han querido, tal como está escrito de él.
+
+@bb1454f5
+\C[6]Cuando llegaron adonde estaban los otros discípulos, vieron mucha gente a su alrededor y a unos maestros de la ley que discutían con ellos.
+
+@a84a0f93
+\C[6]En cuanto la gente vio a Jesús, se llenó de asombro y corrió a saludarlo. Y Jesús preguntó a los maestros de la ley:
+
+@6845a2e5
+\C[6]Uno de la multitud le respondió:
+
+@5cb0595e
+Maestro, te he traído a mi hijo, que tiene un espíritu que lo ha dejado mudo. || Cada vez que se apodera de él, lo tira al suelo; el muchacho echa espuma por la boca, rechina los dientes y se queda rígido.
+
+@8cc5d7c1
+...Les he pedido a tus discípulos que lo expulsaran, pero no han podido.
+
+@de2cf1ec
+¡Generación incrédula! ¿Hasta cuándo tendré que estar con vosotros? ¿Hasta cuándo tendré que soportaros? Traédmelo.
+
+@ec90e5d2
+\C[6]Se lo llevaron, y en cuanto el espíritu vio a Jesús, sacudió al muchacho con convulsiones. Este cayó al suelo y se revolcaba echando espuma por la boca.
+
+@439c5c0d
+\C[6]Jesús preguntó al padre del muchacho:
+
+@748c70e6
+¿Cuánto tiempo hace que le pasa esto?
+
+@8e9d5d05
+Desde niño. Muchas veces lo ha tirado al fuego o al agua para matarlo. || Pero, si puedes hacer algo, ten compasión de nosotros y ayúdanos.
+
+@3ec066a0
+¿«Si puedes»? ¡Todo es posible para el que cree!
+
+@c06ec326
+¡Sí que creo! ¡Ayúdame en mi falta de fe!
+
+@4d742e6c
+\C[6]Al ver Jesús que la gente acudía corriendo, reprendió al espíritu impuro, diciéndole:
+
+@bba10e79
+¡Espíritu sordo y mudo, yo te ordeno que salgas de él y no vuelvas a entrar en él nunca más!
+
+@3e0662c6
+\C[6]El espíritu salió gritando y sacudiéndolo con violencia. El muchacho quedó como muerto, tanto que muchos decían: «Está muerto».
+
+@78d06267
+\C[6]Pero Jesús lo tomó de la mano y lo ayudó a ponerse en pie, y el muchacho se levantó.
+
+@1d325133
+¿Por qué no pudimos expulsarlo nosotros?
+
+@468b6fea
+Esta clase de demonios no puede salir más que con oración.
+
+@bf3f33a7
+\C[6]Después de esto, Jesús recorría Galilea. No quería andar por Judea, porque allí los judíos intentaban matarlo.
+
+@2330c1b7
+\C[6]Se acercaba la fiesta judía de las Enramadas, así que sus hermanos le dijeron:
+
+# Map132: Lucas 19,7-11
+@53c4b07f
+\C[6]Al ver esto, todos comenzaron a murmurar: «Ha ido a hospedarse en casa de un pecador». Pero Zaqueo se puso en pie y dijo al Señor:
+
+@4150c306
+Mira, Señor, la mitad de mis bienes se la doy a los pobres; y si he defraudado a alguien en algo, le devuelvo cuatro veces más.
+
+@423be2c7
+Hoy ha llegado la salvación a esta casa, porque este hombre también es hijo de Abraham. || Porque el Hijo del Hombre vino a buscar y a salvar lo que estaba perdido.
+
+@7ed66c5b
+\C[6]Mientras la gente escuchaba esto, Jesús les contó una parábola, || \C[6]porque estaba cerca de Jerusalén y ellos pensaban que el Reino de Dios iba a aparecer de un momento a otro.
+
+@d5a9e592
+\C[6]Dijo:
+
+# Map147: Juan 8,1; Mateo 26,36-57
+@de152fbd
+\C[6]Jesús se fue al monte de los Olivos.
+
+@0c30a167
+Sentaos aquí mientras voy allí a orar.
+
+@c2b5cb12
+Mi alma está abrumada de tristeza, hasta el punto de morir. Quedaos aquí y vigilad conmigo.
+
+@57e2916e
+Padre mío, si es posible, que pase de mí esta copa. Pero que no sea como yo quiero, sino como quieres tú.
+
+@08ed8cd6
+\C[6]Luego volvió adonde estaban los discípulos y los encontró durmiendo.
+
+@4d59e5a7
+¿No habéis podido vigilar conmigo ni una hora? Vigilad y orad para no caer en tentación. || El espíritu está dispuesto, pero el cuerpo es débil. Mirad, se acerca la hora, y el Hijo del Hombre va a ser entregado en manos de pecadores. || ¡Levantaos, vamos! ¡Ya se acerca el que me traiciona!
+
+@f44a0efe
+\C[6]Todavía estaba hablando Jesús cuando llegó Judas, uno de los Doce, y con él una gran multitud armada con espadas y palos, || \C[6]enviada por los sumos sacerdotes y los ancianos del pueblo. El traidor les había dado una señal:
+
+@8b764951
+Al que yo bese, ese es. ¡Arrestadlo!
+
+@f18ebb50
+¡Te saludo, Rabí!
+
+@4feac6e0
+Amigo, haz lo que has venido a hacer.
+
+@18d9b6b9
+\C[6]Entonces uno de los que estaban con Jesús echó mano a la espada, hirió al siervo del sumo sacerdote y le cortó la oreja. Jesús le dijo:
+
+@5d5bcd53
+¿No sabes que puedo invocar a mi Padre, y que él pondría ahora mismo a mi disposición más de doce legiones de ángeles?
+
+@66c561a6
+Pero entonces, ¿cómo se cumplirían las Escrituras, que dicen que así tiene que suceder?
+
+@ed5a1248
+¿Habéis salido con espadas y palos a arrestarme, como si fuera un bandido? Cada día me sentaba en el templo a enseñar, y no me arrestasteis. || Pero todo esto ha sucedido para que se cumplan los escritos de los profetas.
+
+@2c906ff6
+\C[6]Entonces todos los discípulos lo abandonaron y huyeron.
+
+@9a7d934b
+\C[6]Los que habían arrestado a Jesús lo llevaron a \C[18]casa de Caifás, \C[6]el sumo sacerdote, donde se habían reunido los maestros de la ley y los ancianos.
+
+
+# Map148: Juan 10,1-6
+@5eeee24c
+El que no entra por la puerta en el redil de las ovejas, sino que trepa por otro lado, es un ladrón.
+
+@dc58871e
+Pero el que entra por la puerta es el pastor de las ovejas.
+
+@988f452c
+El guardián le abre la puerta, y las ovejas escuchan su voz.
+
+@e77946a0
+Él llama a sus ovejas por su nombre y las saca. \C[18]Objetivo: sácalas empujándolas.
+
+@4f8df486
+Cuando ha sacado a todas las suyas, va delante de ellas, y las ovejas lo siguen porque conocen su voz.
+
+@fd6bf670
+Pero a un extraño nunca lo seguirán, sino que huirán de él, porque no conocen la voz de los extraños.
+
+@2cbc469e
+\C[6]Jesús les puso esta comparación, pero ellos no entendieron lo que les quería decir.
+
+# Map149: Mateo 18,12-14
+@aea0eb68
+Del mismo modo, vuestro Padre que está en el cielo no quiere que se pierda ni uno solo de estos pequeños.
+
+@4a9bde5a
+Si un hombre tiene cien ovejas y una de ellas se extravía, ¿no dejará las noventa y nueve en los montes para ir a buscar la que se ha perdido?
+
+@211d2cff
+Y si llega a encontrarla, os aseguro que se alegra más por ella que por las noventa y nueve que no se habían extraviado.
+
+# Map150: Mateo 18,23-35
+@7c865001
+El Reino de los cielos es como un rey que quiso ajustar cuentas con sus siervos.
+
+@87826b82
+Al comenzar a ajustarlas, le trajeron a uno que le debía diez mil talentos (una fortuna enorme).
+
+@86935091
+Como no tenía con qué pagar, su señor mandó que lo vendieran a él, a su mujer, a sus hijos y todo lo que tenía, para saldar la deuda.
+
+@9a903ae1
+Entonces el siervo cayó de rodillas delante de él, suplicándole:
+
+@0d32e0e8
+Su señor tuvo compasión de él, le perdonó la deuda y lo dejó libre.
+
+@19c74840
+¡Siervo malvado! Te perdoné toda aquella deuda porque me lo suplicaste. ¿No debías tú también tener compasión de tu compañero, como yo la tuve de ti?
+
+@9f104408
+Y su señor, enfurecido, lo entregó a los carceleros para que lo torturaran hasta que pagara todo lo que debía.
+
+@c8d9a703
+Así os tratará también mi Padre celestial si cada uno de vosotros no perdona de corazón a su hermano.
+
+@014ba571
+Pero, al salir, aquel siervo se encontró con uno de sus compañeros, que le debía cien denarios.
+
+@1eb12009
+Lo agarró y empezó a estrangularlo, diciendo:
+
+@845af474
+Su compañero se echó a sus pies y le suplicó:
+
+@e98abab3
+Ten paciencia conmigo y te lo devolveré.
+
+@3045ba21
+Pero él no quiso, sino que fue y lo hizo meter en la cárcel hasta que pagara la deuda.
+
+@5bf004fb
+Al ver lo ocurrido, los demás compañeros se entristecieron mucho y fueron a contarle a su señor todo lo que había pasado.
+
+@e2a64ba6
+Entonces su señor lo mandó llamar.
+
+# Map151-152: Lucas 10,30-37
+@b35e5557
+Un hombre bajaba de Jerusalén a Jericó...
+
+@dfcb4441
+...y cayó en manos de unos bandidos.
+
+@2d45fbb2
+Le quitaron todo, lo golpearon y se fueron, dejándolo medio muerto.
+
+@44b2b29c
+Por casualidad, un sacerdote bajaba por aquel mismo camino,
+
+@493c42cf
+pero, al verlo, pasó por el otro lado.
+
+@3328754c
+Lo mismo hizo un levita: llegó a aquel lugar, lo vio y pasó por el otro lado.
+
+@73ba90d4
+Pero un samaritano que iba de viaje llegó adonde estaba él y, al verlo, sintió compasión.
+
+@29c03d94
+Se acercó a él y le vendó las heridas, echándoles aceite y vino.
+
+@414ad47a
+Luego lo subió a su propia montura, lo llevó a una posada y cuidó de él.
+
+@0fc7319f
+Al día siguiente sacó dos denarios, se los dio al posadero y le dijo:
+
+@af401715
+Cuida de él, y lo que gastes de más te lo pagaré a mi vuelta.
+
+@4999213e
+¿Cuál de estos tres te parece que fue el prójimo del que cayó en manos de los bandidos?
+
+@39d2d8bd
+El que tuvo misericordia de él.
+
+# Map153: Lucas 13,1-5; Juan 10,22; Juan 11,17-47; Lucas 8,1-3; Lucas 14,26-33; Juan 12,1
+@4eb57695
+\C[6]En aquel momento, algunos de los presentes le contaron a Jesús lo de los galileos
+
+@cd828eab
+\C[6]cuya sangre había mezclado Pilato con la de sus sacrificios. Jesús les respondió:
+
+@793b9617
+¿Pensáis que esos galileos eran más pecadores que todos los demás galileos porque sufrieron así? || Os digo que no. Y si no os arrepentís, todos pereceréis igualmente.
+
+@8efa9cf4
+¿O pensáis que aquellos dieciocho que murieron cuando les cayó encima la torre de Siloé eran más culpables que todos los demás habitantes de Jerusalén?
+
+@cafe39d2
+Os digo que no. Y si no os arrepentís, todos pereceréis igualmente.
+
+@5e26bc12
+\C[6]Por entonces se celebraba en Jerusalén la fiesta de la Dedicación. Era invierno.
+
+@ae94af08
+\C[6]Al llegar, Jesús se encontró con que Lázaro ya llevaba cuatro días en el sepulcro.
+
+@2f8e1370
+\C[6]Betania estaba cerca de Jerusalén, a menos de tres kilómetros, y muchos judíos habían ido a ver a Marta y a María para consolarlas por la muerte de su hermano.
+
+@789394da
+Señor, si hubieras estado aquí, mi hermano no habría muerto. Pero aun ahora sé que Dios te dará todo lo que le pidas.
+
+@8bbe3b5b
+Tu hermano resucitará.
+
+@49c9a969
+Ya sé que resucitará en la resurrección, en el último día.
+
+@bb93668e
+Yo soy la resurrección y la vida. El que cree en mí vivirá, aunque muera; y todo el que vive y cree en mí no morirá jamás. ¿Crees esto?
+
+@1373847d
+Sí, Señor. Yo creo que tú eres el Cristo, el Hijo de Dios, el que tenía que venir al mundo.
+
+@0ce9161a
+\C[6]Dicho esto, Marta fue a llamar a su hermana María y le dijo en privado:
+
+@bc0401d8
+\C[6]Los judíos que estaban en la casa consolando a María, al ver que se levantaba deprisa y salía, la siguieron, pensando que iba al sepulcro a llorar allí.
+
+@819a296f
+¿Dónde lo habéis puesto?
+
+@faec9f61
+Ven a verlo, Señor.
+
+@1ef0d452
+\C[6]Jesús lloró.
+
+@74bc2cd1
+¡Mirad cuánto lo quería!
+
+@8f94d508
+Este, que abrió los ojos del ciego, ¿no podía haber hecho también que Lázaro no muriera?
+
+@85b4f68a
+Señor, ya huele mal, porque lleva cuatro días muerto.
+
+@9b3f676d
+¿No te dije que, si crees, verás la gloria de Dios?
+
+@e8e119af
+Entonces los sumos sacerdotes y los fariseos reunieron al Sanedrín y dijeron:
+
+@4fd0c212
+\C[6]Poco después, Jesús recorría ciudades y aldeas predicando y anunciando la buena noticia del Reino de Dios.
+
+@26020397
+\C[6]Lo acompañaban los Doce y algunas mujeres que habían sido curadas de espíritus malignos y de enfermedades.
+
+@6fab0b11
+\C[6]Entre ellas estaba María, llamada Magdalena, de la que habían salido siete demonios; || \C[6]Juana, mujer de Cuza, el administrador de Herodes; Susana, y muchas otras que los servían con sus propios bienes.
+
+@012b5679
+Si alguno viene a mí y no odia a su padre y a su madre, a su mujer y a sus hijos, a sus hermanos y a sus hermanas, e incluso su propia vida, no puede ser mi discípulo.
+
+@d60cdfeb
+Y el que no carga con su cruz y me sigue no puede ser mi discípulo.
+
+@870ba8c1
+¿Quién de vosotros, si quiere construir una torre, no se sienta primero a calcular los gastos, para ver si tiene con qué terminarla?
+
+@55f7383c
+No sea que, después de poner los cimientos, no pueda acabarla, y todos los que lo vean empiecen a burlarse de él, || diciendo: «Este hombre empezó a construir y no pudo terminar».
+
+@74a2ff34
+¿O qué rey, si va a la guerra contra otro rey, no se sienta primero a pensar si con diez mil hombres puede hacer frente al que viene contra él con veinte mil? || Y si no puede, cuando el otro todavía está lejos, le envía una delegación para pedirle condiciones de paz.
+
+@62424dc4
+Del mismo modo, cualquiera de vosotros que no renuncia a todo lo que tiene no puede ser mi discípulo.
+
+@bd0657f3
+\C[6]Seis días antes de la Pascua, Jesús llegó a Betania, donde vivía Lázaro, a quien había resucitado de entre los muertos.
+
+# Map154: Lucas 10,38-42; Juan 11,28-30; Lucas 11,11-13; Juan 3,1-21; Juan 12,2-11; Marcos 14,12-15
+@3779ec1d
+\C[6]Mientras iban de camino, Jesús entró en una aldea, y una mujer llamada Marta lo recibió en su casa.
+
+@70233170
+\C[6]Tenía una hermana llamada María, que, sentada a los pies del Señor, escuchaba su palabra.
+
+@6e0d7ed0
+\C[6]Pero Marta andaba distraída con muchos quehaceres. Se acercó a Jesús y le dijo:
+
+@7284f8c2
+Señor, ¿no te importa que mi hermana me haya dejado sola para servir? ¡Dile que me ayude!
+
+@d5309194
+Marta, Marta, te preocupas y te inquietas por muchas cosas, pero solo una es necesaria. María ha escogido la parte buena, y no se le quitará.
+
+@34fa901e
+Al oír esto, María se levantó enseguida y fue hacia él.
+
+@40db0946
+\C[6]Jesús todavía no había entrado en la aldea, sino que seguía en el lugar donde Marta lo había encontrado.
+
+@5c3db416
+¿Qué padre de entre vosotros, si su hijo le pide un pescado, le dará una serpiente en lugar del pescado?
+
+@d98785e6
+¿O si le pide un huevo, le dará un escorpión?
+
+@9dcbe188
+Pues si vosotros, que sois malos, sabéis dar cosas buenas a vuestros hijos, ¡cuánto más vuestro Padre del cielo dará el Espíritu Santo a los que se lo pidan!
+
+@b379cbb0
+\C[6]Había un fariseo llamado Nicodemo, un dirigente de los judíos. Fue a ver a Jesús de noche y le dijo:
+
+@e75c156b
+Rabí, sabemos que eres un maestro venido de Dios, porque nadie puede hacer las señales que tú haces si Dios no está con él.
+
+@e95ab50d
+Te lo aseguro: nadie puede ver el Reino de Dios si no nace de nuevo.
+
+@4dd9c5fb
+¿Cómo puede un hombre nacer siendo ya viejo? ¿Acaso puede entrar por segunda vez en el vientre de su madre y nacer?
+
+@dab7680e
+Te lo aseguro: nadie puede entrar en el Reino de Dios si no nace del agua y del Espíritu. || Lo que nace de la carne es carne, y lo que nace del Espíritu es espíritu. No te extrañes de que te haya dicho: «Tenéis que nacer de nuevo». || El viento sopla donde quiere; oyes su sonido, pero no sabes de dónde viene ni adónde va. Así es todo el que nace del Espíritu.
+
+@28d5ba87
+¿Tú eres el maestro de Israel y no entiendes estas cosas? || Te lo aseguro: hablamos de lo que sabemos y damos testimonio de lo que hemos visto, pero vosotros no aceptáis nuestro testimonio.
+
+@308e672d
+Si os he hablado de cosas de la tierra y no creéis, ¿cómo vais a creer si os hablo de cosas del cielo?
+
+@e5379d3e
+Nadie ha subido al cielo, sino el que bajó del cielo: el Hijo del Hombre.
+
+@0c603209
+Y así como Moisés levantó la serpiente en el desierto, así tiene que ser levantado el Hijo del Hombre, para que todo el que crea en él tenga vida eterna.
+
+@ce1f7a6d
+Porque tanto amó Dios al mundo que dio a su Hijo único, para que todo el que crea en él no perezca, sino que tenga vida eterna.
+
+@cd2f939f
+Porque Dios no envió a su Hijo al mundo para condenar al mundo, sino para que el mundo se salve por medio de él.
+
+@cc49be44
+El que cree en él no es condenado; pero el que no cree ya está condenado, por no haber creído en el nombre del Hijo único de Dios.
+
+@53c88dc1
+Y esta es la condena: la luz vino al mundo, pero los hombres prefirieron la oscuridad a la luz, porque sus obras eran malas.
+
+@e63f4f88
+Todo el que hace el mal odia la luz y no se acerca a la luz, por miedo a que sus obras queden al descubierto.
+
+@ed1202aa
+Pero el que practica la verdad se acerca a la luz, para que se vea claramente que sus obras están hechas en Dios.
+
+@10c35696
+\C[6]Allí le ofrecieron una cena. Marta servía, y Lázaro era uno de los que estaban a la mesa con él.
+
+@3dee5cf8
+\C[6]Entonces María tomó medio litro de un perfume muy caro, de nardo puro, ungió los pies de Jesús y se los secó con sus cabellos. || \C[6]Y la casa se llenó de la fragancia del perfume.
+
+@be6d4c63
+\C[6]Pero uno de sus discípulos, Judas Iscariote, el que lo iba a traicionar, dijo:
+
+@5e7f1c38
+¿Por qué no se vendió este perfume por trescientos denarios y se dio el dinero a los pobres?
+
+@eabfd047
+\C[6]Judas no dijo esto porque le importaran los pobres, sino porque era un ladrón: como llevaba la bolsa del dinero, robaba de lo que echaban en ella. Jesús le dijo:
+
+@7fcccea6
+Déjala. Ha guardado este perfume para el día de mi sepultura. A los pobres siempre los tendréis con vosotros, pero a mí no siempre me tendréis.
+
+@d5976c46
+\C[6]Mientras tanto, una gran multitud de judíos se enteró de que Jesús estaba allí, y fueron no solo por él, sino también para ver a Lázaro, a quien había resucitado de entre los muertos.
+
+@10664db6
+\C[6]Entonces los sumos sacerdotes decidieron matar también a Lázaro, porque por causa de él muchos judíos se apartaban de ellos y creían en Jesús.
+
+@4c8f5459
+\C[6]El primer día de la fiesta de los Panes sin Levadura, cuando se sacrificaba el cordero de Pascua, los discípulos de Jesús le preguntaron:
+
+@2c47f35b
+¿Dónde quieres que te preparemos la cena de Pascua?
+
+@e7e3ca97
+\C[6]Entonces envió a dos de sus discípulos y les dijo:
+
+@08c5a970
+Id a la ciudad, y os saldrá al encuentro un hombre que lleva un cántaro de agua. Seguidlo, || y allí donde entre, decid al dueño de la casa: «El Maestro pregunta: ¿Dónde está la sala de huéspedes en la que voy a comer la Pascua con mis discípulos?».
+
+@e67f6a01
+Él os enseñará en el piso de arriba una sala grande, amueblada y preparada. Preparadnos allí la cena.
+
+# Map155: Lucas 11,5-10
+@e474d615
+Supongamos que uno de vosotros va a casa de un amigo...
+
+@71354ed9
+...a medianoche y le dice:
+
+@36c36f93
+Amigo, préstame tres panes, porque un amigo mío ha llegado de viaje a mi casa y no tengo nada que ofrecerle.
+
+@8e1f796b
+Y supongamos que el de dentro le responde:
+
+@2a0ab790
+No me molestes. La puerta ya está cerrada, y mis hijos y yo estamos en la cama. No puedo levantarme a dártelos.
+
+@4f727d44
+Os digo que, aunque no se levante a dárselos por ser su amigo, || se levantará por su insistencia y le dará todo lo que necesite.
+
+@03467d6e
+Por eso os digo: pedid, y se os dará; buscad, y encontraréis; llamad, y se os abrirá.
+
+@bc541f3e
+Porque todo el que pide recibe; el que busca encuentra; y al que llama se le abrirá.
+
+# Map156: Lucas 13,6-9
+@fd9f570a
+Un hombre tenía una higuera plantada en su viña, y fue a buscar fruto en ella...
+
+@80bcf270
+...pero no encontró ninguno.
+
+@8adfa52d
+Entonces dijo al viñador:
+
+@199baa91
+Mira, hace tres años que vengo a buscar fruto en esta higuera y no lo encuentro. ¡Córtala! ¿Para qué va a ocupar la tierra inútilmente?
+
+@e8de79f4
+Señor, déjala todavía este año, hasta que cave a su alrededor y le eche abono. || Si da fruto el año que viene, bien; y si no, la cortarás.
+
+# Map158: Marcos 10,1-31
+@879c869b
+\C[6]De nuevo la gente se reunió a su alrededor, y él, como era su costumbre, se puso a enseñarles.
+
+@6ec1eea1
+\C[6]Unos fariseos se acercaron para ponerlo a prueba y le preguntaron: «¿Le está permitido a un hombre divorciarse de su mujer?». Él les respondió:
+
+@7f776295
+Moisés permitió escribir un certificado de divorcio y despedirla.
+
+@1440ce70
+Moisés os escribió este mandamiento por la dureza de vuestro corazón. Pero desde el principio de la creación, «Dios los hizo hombre y mujer».
+
+@b8da3514
+«Por eso el hombre dejará a su padre y a su madre, se unirá a su mujer, y los dos serán una sola carne». Así que ya no son dos, sino una sola carne. || Por tanto, lo que Dios ha unido, que no lo separe el hombre.
+
+@828224d3
+El que se divorcia de su mujer y se casa con otra comete adulterio contra ella; y si la mujer se divorcia de su marido y se casa con otro, comete adulterio.
+
+@9e9c5b67
+\C[6]Le llevaban niños para que les impusiera las manos, pero los discípulos reprendían a los que los llevaban.
+
+@29601519
+Dejad que los niños vengan a mí, y no se lo impidáis, porque el Reino de Dios es de los que son como ellos.
+
+@a91b7a09
+\C[6]«Os aseguro que el que no reciba el Reino de Dios como un niño no entrará en él». Y tomó a los niños en brazos, les impuso las manos y los bendijo.
+
+@2455ec6b
+Maestro bueno, ¿qué tengo que hacer para heredar la vida eterna?
+
+@389f3569
+¿Por qué me llamas bueno? Nadie es bueno, sino solo Dios.
+
+@3d745ae9
+Ya conoces los mandamientos: «No mates, no cometas adulterio, no robes, no des falso testimonio, no defraudes a nadie, honra a tu padre y a tu madre».
+
+@ed34e29f
+Maestro, todo eso lo he cumplido desde mi juventud.
+
+@f4cf09ac
+Una cosa te falta: ve, vende todo lo que tienes y dáselo a los pobres, y tendrás un tesoro en el cielo. Después ven y sígueme.
+
+@589384a9
+\C[6]Pero él, al oír estas palabras, se puso triste y se fue apenado, porque tenía muchos bienes.
+
+@cb570dc3
+¡Qué difícil es para los ricos entrar en el Reino de Dios!
+
+@36328a61
+Hijos, ¡qué difícil es entrar en el Reino de Dios! || Es más fácil que un camello pase por el ojo de una aguja que un rico entre en el Reino de Dios.
+
+@ff068596
+Entonces, ¿quién podrá salvarse?
+
+@a790c7a0
+Para los hombres es imposible, pero no para Dios, porque para Dios todo es posible.
+
+@46ceb081
+Mira, nosotros lo hemos dejado todo y te hemos seguido.
+
+@a48fb5ed
+Os aseguro que no hay nadie que haya dejado casa, o hermanos, o hermanas, o madre, o padre, o hijos, o tierras por mí y por el evangelio
+
+@e2b5d4e8
+que no reciba cien veces más ya en este tiempo: casas, hermanos, hermanas, madres, hijos y tierras, junto con persecuciones; || y en el mundo venidero, la vida eterna.
+
+@faba5189
+Pero muchos que ahora son primeros serán últimos, y los últimos serán primeros.
+
+# Map159: Lucas 13,10-17
+@b710a6bf
+\C[6]Un sábado, Jesús estaba enseñando en una de las sinagogas.
+
+@9b908a80
+\C[6]Había allí una mujer a la que un espíritu tenía enferma desde hacía dieciocho años. Andaba encorvada y no podía enderezarse de ninguna manera.
+
+@cad93192
+\C[6]Al verla, Jesús la llamó y le dijo:
+
+@2954320a
+Mujer, quedas libre de tu enfermedad.
+
+@2e71e952
+\C[6]Le impuso las manos, y al instante ella se enderezó y empezó a glorificar a Dios.
+
+@71210a6d
+\C[6]Pero el jefe de la sinagoga, indignado porque Jesús había curado en sábado, dijo a la gente:
+
+@9d8ea495
+Hay seis días para trabajar. Venid, pues, en esos días a que os curen, y no en sábado.
+
+@ae058b4a
+¡Hipócritas! ¿No desata cada uno de vosotros en sábado su buey o su asno del establo para llevarlo a beber?
+
+@b5c29139
+Y a esta hija de Abraham, a la que Satanás ha tenido atada durante dieciocho largos años, || ¿no se la debía liberar de esa atadura en sábado?
+
+@24b1ef8d
+\C[6]Al decir esto, todos sus adversarios quedaron avergonzados, y toda la gente se alegraba por todas las maravillas que él hacía. Jesús decía:
+
+# Map160-161: Lucas 13,18-22
+@afdaff6b
+¿A qué se parece el Reino de Dios? ¿Con qué lo compararé?
+
+@3f76e94a
+Es como un grano de mostaza que un hombre tomó y sembró en su huerto...
+
+@1d6e3d74
+...y creció hasta hacerse un árbol, y las aves del cielo anidaron en sus ramas.
+
+@d9223c58
+¿Con qué compararé el Reino de Dios?
+
+@fbe90bae
+Es como la levadura que una mujer tomó y mezcló con tres medidas de harina...
+
+@29e9ffc2
+...hasta que toda la masa fermentó.
+
+@ca8ed812
+\C[6]Jesús recorría ciudades y aldeas enseñando, mientras se dirigía a Jerusalén.
+
+# Map162: Lucas 13,25-28
+@954e73db
+Cuando el dueño de la casa se levante y cierre la puerta...
+
+@5a21a80b
+...vosotros os quedaréis fuera llamando a la puerta y diciendo:
+
+@7cc4ea16
+Comimos y bebimos contigo, y tú enseñaste en nuestras calles.
+
+@4ea76bb3
+Os repito que no sé de dónde sois. ¡Apartaos de mí, todos los que hacéis el mal!
+
+@26d3f901
+Allí habrá llanto y rechinar de dientes, cuando veáis a Abraham, a Isaac, a Jacob y a todos los profetas en el Reino de Dios, y a vosotros echados fuera.
+
+# Map163-165: Lucas 14,1-24
+@21514998
+¡Dichoso el que coma en el banquete del Reino de Dios!
+
+@5160dd0b
+\C[6]Allí, delante de él, había un hombre que sufría de hidropesía. Jesús preguntó a los maestros de la ley y a los fariseos:
+
+@066ec0ce
+¿Está permitido curar en sábado, o no?
+
+@a0f999e5
+\C[6]Pero ellos se quedaron callados. Entonces Jesús tomó al enfermo, lo curó y lo despidió.
+
+@c48d07d2
+¿Quién de vosotros, si se le cae un hijo o un buey a un pozo en sábado, no lo saca enseguida?
+
+@22457d15
+\C[6]Y no pudieron responderle a esto.
+
+@daee99ca
+\C[6]Al ver cómo los invitados escogían los primeros puestos, les contó una parábola:
+
+@d28a0bb8
+Cuando alguien te invite a una boda, no te sientes en el primer puesto...
+
+@c3cfdd11
+...no sea que haya invitado a alguien más importante que tú...
+
+@fc920e59
+...y el que os invitó a los dos venga a decirte:
+
+@c9c487b2
+Déjale el sitio a este.
+
+@51248772
+Y entonces, avergonzado, tendrás que ir a ocupar el último puesto.
+
+@1c5f5c76
+Al contrario, cuando te inviten, ve a sentarte en el último puesto...
+
+@e00f809f
+...para que, cuando venga el que te invitó, te diga:
+
+@010121c4
+Amigo, sube a un puesto mejor.
+
+@9e82ab89
+Así quedarás honrado delante de todos los que están sentados a la mesa contigo.
+
+@c999d5d9
+Un hombre preparó una gran cena e invitó a mucha gente.
+
+@79988ecf
+A la hora de la cena, envió a su criado a decir a los invitados:
+
+@81c27db6
+Entonces el dueño de la casa, enfadado, dijo a su criado:
+
+@b1df364e
+Sal enseguida a las calles y callejones de la ciudad, y trae aquí a los pobres, a los lisiados, a los ciegos y a los cojos.
+
+@b8776b39
+Señor, ya se ha hecho lo que mandaste, y todavía queda sitio.
+
+@44b675ff
+Sal a los caminos y a los cercados y obliga a la gente a entrar, para que se llene mi casa. Porque os digo que ninguno de aquellos invitados probará mi cena.
+
+@8bcf55fb
+Pero todos, uno tras otro, empezaron a excusarse. El primero dijo:
+
+@ec51c6ff
+He comprado un campo y tengo que ir a verlo. Te ruego que me disculpes.
+
+@7e725dab
+He comprado cinco yuntas de bueyes y voy a probarlas. Te ruego que me disculpes.
+
+@4a0a01db
+Me acabo de casar, así que no puedo ir.
+
+@9033b426
+El criado volvió y le contó todo esto a su amo.
+
+@f384a31c
+El criado le dijo:

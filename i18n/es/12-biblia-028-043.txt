@@ -1,0 +1,931 @@
+# Español, lote 12: citas bíblicas y narración evangélica de Map028-Map043, ahora basadas en la
+# Santa Biblia libre para el mundo (dominio público), adaptadas al español actual y fieles al texto griego (BSB).
+
+# --- Map029: el funcionario real (Jn 4,46-54)
+
+@3f7cc9c2
+\C[6]Había un funcionario del rey que tenía un hijo enfermo en Cafarnaún. Cuando se enteró de que Jesús había llegado de Judea a Galilea, fue a verlo.
+
+@d20c122a
+Mi hijo está enfermo. Te ruego que bajes a mi casa, en Cafarnaún, a curarlo, porque está a punto de morir.
+
+@d84ec34d
+Si no veis señales y prodigios, nunca creeréis.
+
+@879ea05b
+Señor, baja antes de que muera mi hijo.
+
+@1f70ba19
+Vete. Tu hijo vivirá.
+
+@030a2562
+\C[6]El hombre creyó en la palabra de Jesús y se puso en camino. Cuando todavía iba de camino, sus criados le salieron al encuentro con la noticia.
+
+@f1d85cde
+¡Tu hijo vive!
+
+@29d40479
+¿A qué hora empezó a mejorar mi hijo?
+
+@9d65924d
+Ayer, a la una de la tarde, le dejó la fiebre.
+
+@ceccebe3
+\C[6]Entonces el padre se dio cuenta de que había sido a la misma hora en que Jesús le había dicho: «Tu hijo vivirá». Y creyó él con toda su familia.
+
+@87c6e9ba
+\C[6]Esta fue la segunda señal que hizo Jesús después de volver de Judea a Galilea.
+
+# --- Map030: el anuncio a Zacarías (Lc 1,13-20)
+
+@e2a32691
+Zacarías, no tengas miedo, porque tu oración ha sido escuchada. Tu mujer, Isabel, te dará un hijo, y le pondrás por nombre Juan. || Será para ti motivo de alegría y de gozo, y muchos se alegrarán de su nacimiento, porque será grande a los ojos del Señor. || Nunca beberá vino ni licor, y estará lleno del Espíritu Santo ya desde el vientre de su madre. || Hará que muchos de los hijos de Israel vuelvan al Señor, su Dios. Irá delante del Señor con el espíritu y el poder de Elías, || para hacer volver el corazón de los padres hacia sus hijos, y a los desobedientes a la sabiduría de los justos, y así preparar para el Señor un pueblo bien dispuesto.
+
+@e5011492
+¿Cómo puedo estar seguro de esto? Yo soy anciano, y mi mujer es de edad avanzada.
+
+@b7a4955a
+Yo soy Gabriel, y estoy en la presencia de Dios. He sido enviado para hablarte y darte esta buena noticia.
+
+@0429f436
+Pues bien, te quedarás mudo y no podrás hablar hasta el día en que esto suceda, porque no has creído mis palabras, que se cumplirán a su debido tiempo.
+
+# --- Map031: Nazaret (Lc 4,29-30; Mc 6,5-6) y la anunciación (Lc 1,28-40)
+
+@4d597d17
+\C[6]Se levantaron, lo echaron fuera del pueblo y lo llevaron hasta la cima del monte sobre el que estaba construido el pueblo, para despeñarlo. || \C[6]Pero Jesús pasó por en medio de ellos y siguió su camino.
+
+@67508167
+\C[6]No pudo hacer allí ningún milagro, salvo imponer las manos a unos pocos enfermos y curarlos. Y se asombraba de su incredulidad.
+
+@192caf42
+¡Alégrate, muy favorecida! El Señor está contigo.
+
+@3948f89f
+No tengas miedo, María, porque has hallado el favor de Dios. Concebirás y darás a luz un hijo, y le pondrás por nombre Jesús. || Será grande y lo llamarán Hijo del Altísimo. El Señor Dios le dará el trono de su padre David, || y reinará sobre la casa de Jacob para siempre. ¡Su Reino no tendrá fin!
+
+@652c6b39
+¿Cómo podrá ser esto, si soy virgen?
+
+@0117bb3c
+El Espíritu Santo vendrá sobre ti, y el poder del Altísimo te cubrirá con su sombra. Por eso, el Santo que va a nacer será llamado Hijo de Dios. || Mira, también tu pariente Isabel ha concebido un hijo en su vejez, y la que llamaban estéril ya está en el sexto mes. || Porque ninguna palabra de Dios dejará de cumplirse.
+
+@0c076204
+Soy la sierva del Señor. Que se haga en mí según tu palabra.
+
+@49a8b922
+\C[6]En aquellos días, María se puso en camino y fue de prisa a un pueblo de la región montañosa de Judá, donde entró en casa de Zacarías y saludó a Isabel. || \C[6]Ve a Hebrón (un pueblo del sur).
+
+# --- Map032 y Map037: la infancia (Lc 2,40-42)
+
+@dfa527eb
+\C[6]El niño crecía y se hacía fuerte; estaba lleno de sabiduría, y la gracia de Dios estaba sobre él.
+
+@955406c0
+\C[6]Los padres de Jesús iban cada año a Jerusalén para la fiesta de la Pascua (en el Templo). || \C[6]Y cuando él tenía doce años, subieron allí, según la costumbre de la fiesta.
+
+@c5f7962b
+\C[6]Los padres de Jesús iban cada año a Jerusalén para la fiesta de la Pascua \C[18](en el Templo)\C[6]. || \C[6]Y cuando él tenía doce años, subieron allí, según la costumbre de la fiesta.
+
+# --- Map035: la visitación y el Magníficat (Lc 1,41-59)
+
+@5b252c76
+\C[6]Cuando Isabel oyó el saludo de María, el niño saltó en su vientre, e Isabel quedó llena del Espíritu Santo.
+
+@413e385e
+¡Bendita tú entre las mujeres, y bendito el fruto de tu vientre! ¿Y por qué se me concede este honor, que la madre de mi Señor venga a verme? || Porque en cuanto la voz de tu saludo llegó a mis oídos, el niño saltó de alegría en mi vientre. || ¡Dichosa la que ha creído que se cumplirá lo que el Señor le ha dicho!
+
+@ec168049
+Mi alma engrandece al Señor, y mi espíritu se alegra en Dios, mi Salvador, porque ha mirado la humildad de su sierva. || Desde ahora todas las generaciones me llamarán dichosa, porque el Poderoso ha hecho grandes cosas por mí. ¡Santo es su nombre!
+
+@d521b34c
+Su misericordia llega de generación en generación a los que lo temen. Ha hecho proezas con su brazo: ha dispersado a los soberbios de corazón. || Ha derribado de sus tronos a los poderosos y ha enaltecido a los humildes. Ha colmado de bienes a los hambrientos y ha despedido a los ricos con las manos vacías.
+
+@7bc85bd5
+Ha socorrido a Israel, su siervo, acordándose de su misericordia, como lo había prometido a nuestros padres, a Abraham y a su descendencia para siempre.
+
+@3092b7a1
+\C[6]María se quedó con Isabel unos tres meses y después volvió a su casa. || \C[6]Cuando a Isabel le llegó el tiempo de dar a luz, tuvo un hijo.
+
+@0ff4b0cf
+\C[6]Sus vecinos y parientes oyeron que el Señor le había mostrado su gran misericordia, y se alegraban con ella. || \C[6]Al octavo día fueron a circuncidar al niño, e iban a ponerle el nombre de su padre, Zacarías.
+
+# --- Map036: el nacimiento de Juan y el Benedictus (Lc 1,60-80)
+
+@99bd7c15
+Entonces, ¿qué llegará a ser este niño?
+
+@af25f8b8
+¡No! Se llamará Juan.
+
+@ac0f6bb5
+¡Pero si no hay nadie en tu familia que se llame así! || Zacarías, ¿tú qué piensas?
+
+@c264036d
+Ha escrito: «Se llama Juan».
+
+@82bf7fb5
+\C[6]Al instante, a Zacarías se le abrió la boca y se le soltó la lengua, y empezó a hablar bendiciendo a Dios.
+
+@3747e43e
+\C[6]Entonces Zacarías, el padre de Juan, quedó lleno del Espíritu Santo y profetizó:
+
+@adfc064b
+¡Bendito sea el Señor, Dios de Israel, porque ha visitado y redimido a su pueblo! || Ha hecho surgir para nosotros un poderoso Salvador en la casa de David, su siervo, como lo había anunciado desde antiguo por boca de sus santos profetas: || salvación de nuestros enemigos y de la mano de todos los que nos odian, para mostrar su misericordia a nuestros padres y acordarse de su santa alianza, || del juramento que hizo a nuestro padre Abraham: concedernos que, librados de manos enemigas, le sirvamos sin temor, || con santidad y justicia en su presencia, todos los días de nuestra vida. Y tú, niño, serás llamado profeta del Altísimo, || porque irás delante del Señor a preparar sus caminos, para dar a su pueblo el conocimiento de la salvación por el perdón de sus pecados, || gracias a la entrañable misericordia de nuestro Dios, por la que nos visitará desde lo alto el Sol que nace, || para iluminar a los que viven en tinieblas y en sombra de muerte, y para guiar nuestros pasos por el camino de la paz.
+
+@cd09367b
+\C[6]María se quedó con Isabel unos tres meses y después volvió a su casa, en Nazaret. \C[18]Se fue a ver a José.
+
+# --- Map037: el sueño de José y el censo (Mt 1,20-24; Lc 2,1-5)
+
+@7a22fe8b
+José, hijo de David, no tengas miedo de recibir a María como esposa, porque lo que ha sido concebido en ella viene del Espíritu Santo. || Ella dará a luz un hijo, y le pondrás por nombre Jesús, porque él salvará a su pueblo de sus pecados.
+
+@94cdd9e7
+\C[6]Todo esto sucedió para que se cumpliera lo que el Señor había dicho por medio del profeta: || \C[6]«La virgen concebirá y dará a luz un hijo, y lo llamarán Emanuel» (que significa «Dios con nosotros»).
+
+@c6ea4b73
+\C[6]Cuando José se despertó, hizo lo que el ángel del Señor le había mandado y recibió a María como esposa.
+
+@fb02f35c
+\C[6]Por aquellos días salió un decreto del emperador Augusto que ordenaba hacer un censo de todo el Imperio. Este primer censo se hizo siendo Quirinio gobernador de Siria. || \C[6]Todos iban a inscribirse, cada uno a su propio pueblo.
+
+@b1181e82
+\C[6]También José subió desde Nazaret, en Galilea, a Judea, a la ciudad de David llamada Belén, porque era de la casa y de la familia de David. || \C[6]Fue a inscribirse con María, que estaba comprometida con él y esperaba un hijo.
+
+# --- Map038: el nacimiento de Jesús, los pastores, los sabios y la presentación (Lc 2; Mt 2)
+
+@d4557d2f
+\C[6]Mientras estaban en Belén, a María le llegó el momento de dar a luz.
+
+@b85793e7
+\C[6]Y dio a luz a su hijo primogénito. Lo envolvió en pañales y lo acostó en un pesebre, porque no había sitio para ellos en la posada.
+
+@0ec25e16
+\C[6]De repente, un ángel del Señor se presentó ante ellos, la gloria del Señor los envolvió con su luz y se llenaron de miedo.
+
+@d509204f
+¡No tengáis miedo! Os traigo una buena noticia, que será motivo de gran alegría para todo el pueblo: || hoy os ha nacido en la ciudad de David un Salvador, que es Cristo, el Señor. || Esta será la señal para vosotros: encontraréis a un niño envuelto en pañales y acostado en un pesebre.
+
+@41deb776
+¡Gloria a Dios en las alturas, y en la tierra paz a los hombres en quienes él se complace!
+
+@76a0472d
+Vamos a Belén a ver esto que ha sucedido y que el Señor nos ha dado a conocer.
+
+@a9470c6f
+\C[6]Fueron a toda prisa y encontraron a María, a José y al niño acostado en el pesebre. || \C[6]Al verlo, contaron lo que se les había dicho acerca de este niño, y todos los que lo oían se asombraban de lo que les decían los pastores. || \C[6]Pero María guardaba todas estas cosas y las meditaba en su corazón.
+
+@ee9db818
+\C[6]Los pastores volvieron glorificando y alabando a Dios por todo lo que habían oído y visto, tal como se les había dicho.
+
+@1de883f7
+\C[6]Por aquel tiempo llegaron a Jerusalén unos sabios de Oriente.
+
+@2e8a6792
+\C[6]Al entrar en la casa, vieron al niño con María, su madre, y postrándose lo adoraron.
+
+@30a69286
+\C[6]Luego abrieron sus tesoros y le ofrecieron regalos: oro, incienso y mirra. || \C[6]Y advertidos en sueños de que no volvieran a Herodes, regresaron a su tierra por otro camino.
+
+@f9430679
+\C[6]Cuando se cumplieron los ocho días y había que circuncidar al niño, le pusieron por nombre Jesús, el nombre que el ángel le había dado antes de que fuera concebido. || \C[6]Y cuando se cumplió el tiempo de la purificación (40 días) según la Ley de Moisés, sus padres lo llevaron a Jerusalén para presentarlo al Señor, || \C[6]como está escrito en la Ley del Señor: «Todo primogénito varón será consagrado al Señor». || \C[6]Fueron, pues, a ofrecer el sacrificio que manda la Ley del Señor: «un par de tórtolas o dos pichones».
+
+# --- Map039: las bodas de Caná (Jn 2,3-12)
+
+@10135d5f
+Se han quedado sin vino.
+
+@d8e8a716
+Mujer, ¿qué tiene que ver eso contigo y conmigo? Todavía no ha llegado mi hora.
+
+@e9af6bf7
+\C[6]Había allí seis tinajas de piedra, puestas para los ritos de purificación de los judíos. En cada una cabían entre ochenta y ciento veinte litros.
+
+@1643fb90
+Llenad de agua las tinajas.
+
+@4f136e52
+Sacad ahora un poco y llevádselo al encargado del banquete.
+
+@02e379cb
+\C[6]Así lo hicieron, y el encargado del banquete probó el agua convertida en vino. || \C[6]Él no sabía de dónde venía, aunque sí lo sabían los sirvientes que habían sacado el agua. Entonces llamó aparte al novio.
+
+@eb121c5d
+Todo el mundo sirve primero el buen vino, y cuando los invitados ya han bebido mucho, el más corriente. ¡Pero tú has guardado el buen vino hasta ahora!
+
+@39a2a5c7
+\C[6]Esta fue la primera de las señales de Jesús, y la hizo en Caná de Galilea. Así manifestó su gloria, y sus discípulos creyeron en él.
+
+@43da7872
+\C[6]Después de esto, Jesús bajó a Cafarnaún con su madre, sus hermanos y sus discípulos, y se quedaron allí unos días.
+
+# --- Map040: los sabios ante Herodes (Mt 2,2-10), la muerte de Juan (Mc 6,19-30), Jesús ante Herodes (Lc 23,8-12)
+
+@450581be
+¿Dónde está el que ha nacido Rey de los judíos? Vimos su estrella en el oriente y hemos venido a adorarlo.
+
+@0009d9ea
+\C[6]Al oír esto, el rey Herodes se turbó, y toda Jerusalén con él. || \C[6]Reunió a todos los jefes de los sacerdotes y a los maestros de la ley del pueblo.
+
+@a1763ee0
+En Belén de Judea, porque así lo escribió el profeta: || «Y tú, Belén, en la tierra de Judá, de ninguna manera eres la menor entre los príncipes de Judá, porque de ti saldrá un gobernante».
+
+@14200768
+\C[6]Entonces Herodes llamó en secreto a los sabios de Oriente y averiguó por ellos el momento exacto en que había aparecido la estrella. || \C[6]Luego los envió a Belén y les dijo:
+
+@35264d69
+Id y buscad con cuidado al niño, y cuando lo encontréis, venid a decírmelo, para que yo también vaya a adorarlo.
+
+@8c241556
+\C[6]Después de oír al rey, los sabios se pusieron en camino. || \C[6]Y la estrella que habían visto en el oriente iba delante de ellos, hasta que se detuvo encima del lugar donde estaba el niño. || \C[6]Al ver la estrella, se llenaron de una inmensa alegría.
+
+@4bc4fe0b
+\C[6]Herodías le guardaba rencor a Juan y quería matarlo, pero no podía, porque Herodes temía a Juan y lo protegía, || \C[6]sabiendo que era un hombre justo y santo. Cuando lo escuchaba, se quedaba muy perplejo; y aun así, lo escuchaba con gusto. || \C[6]Pero a Herodías le llegó la ocasión el día del cumpleaños de Herodes, cuando este dio un banquete a sus nobles, a sus comandantes y a los principales de Galilea.
+
+@f789e4eb
+\C[6]Cuando la hija de Herodías entró y bailó, agradó a Herodes y a sus invitados, y el rey le dijo a la muchacha:
+
+@91343c91
+Pídeme lo que quieras, y te lo daré.
+
+@832d629d
+\C[6]Y le juró: «Todo lo que me pidas te lo daré, hasta la mitad de mi reino». Ella salió y preguntó a su madre:
+
+@92b7176d
+¿Qué debo pedir?
+
+@fe5201bd
+La cabeza de Juan el Bautista.
+
+@dc761ebe
+\C[6]Enseguida la muchacha volvió deprisa adonde estaba el rey y le hizo esta petición:
+
+@a69417b7
+Quiero que me des ahora mismo, en una bandeja, la cabeza de Juan el Bautista.
+
+@eed657a6
+\C[6]El rey se entristeció mucho, pero por sus juramentos y por sus invitados no quiso negárselo.
+
+@b58ecedf
+\C[6]Así que, sin perder tiempo, el rey mandó que le trajeran la cabeza de Juan.
+
+@7ae2b910
+\C[6]Envió a un verdugo, que fue a la cárcel y lo decapitó. Trajo la cabeza de Juan en una bandeja y se la dio a la muchacha, y ella se la dio a su madre. || \C[6]Cuando los discípulos de Juan se enteraron, fueron a recoger su cuerpo y lo pusieron en un sepulcro.
+
+@8bb53e06
+\C[6]Mientras tanto, los apóstoles se reunieron con Jesús y le contaron todo lo que habían hecho y enseñado.
+
+@275de480
+\C[6]Al ver a Jesús, Herodes se alegró mucho. Hacía tiempo que quería verlo, porque había oído hablar de él y esperaba verlo hacer alguna señal.
+
+@4fa4aedd
+\C[6]Le hizo muchas preguntas, pero Jesús no le respondió nada. Mientras tanto, los jefes de los sacerdotes y los maestros de la ley estaban allí, acusándolo con vehemencia.
+
+@f688320b
+\C[6]Entonces Herodes y sus soldados lo trataron con desprecio y se burlaron de él, y lo vistieron con un manto espléndido.
+
+@c66af15a
+\C[6]Luego Herodes lo devolvió a Pilato. Aquel día Herodes y Pilato se hicieron amigos; hasta entonces habían sido enemigos.
+
+# Map041
+
+@bfeae122
+\C[6]Cuando terminaron los días de su servicio, Zacarías volvió a su casa. || \C[6]Después de esto, su mujer, Isabel, quedó encinta, y durante cinco meses se mantuvo retirada, diciendo:
+
+@c2dad0a5
+El Señor ha hecho esto por mí. En estos días me ha mostrado su favor y ha quitado mi vergüenza ante la gente.
+
+@ea19ed02
+\C[6]...en el sexto mes, Dios envió al ángel Gabriel a un pueblo de Galilea llamado Nazaret, || \C[6]a una virgen comprometida con un hombre llamado José, de la casa de David. La virgen se llamaba María...
+
+@5956f71a
+\C[6]En tiempos de Herodes, rey de Judea, había un sacerdote llamado Zacarías, del turno de Abías. Su mujer, Isabel, era descendiente de Aarón.
+
+@f817f800
+\C[6]Los dos eran justos a los ojos de Dios y vivían de forma irreprochable según todos los mandamientos y preceptos del Señor. || \C[6]Pero no tenían hijos, porque Isabel era estéril, y los dos eran ya de edad avanzada.
+
+@c5eaf4d1
+Mira, has quedado sano. No peques más, para que no te suceda algo peor.
+
+@037af77f
+\C[6]El hombre se fue y contó a los judíos que era Jesús quien lo había sanado. || \C[6]Y como Jesús hacía estas cosas en sábado, los judíos comenzaron a perseguirlo.
+
+@47eb8c5a
+\C[6]Pero Jesús les respondió:
+
+@3efc24ea
+Mi Padre sigue trabajando hasta ahora, y yo también trabajo.
+
+@9209e5bf
+\C[6]Por eso los judíos intentaban con más empeño matarlo, || \C[6]porque no solo quebrantaba el sábado, sino que además llamaba a Dios su propio Padre, haciéndose igual a Dios.
+
+@6d8ba5dd
+Todo primogénito varón será consagrado al Señor. Según manda la Ley del Señor, tenéis que ofrecer en sacrificio un par de tórtolas o dos pichones. || Id a comprarlos.
+
+@59e891ec
+\C[6]Había en Jerusalén un hombre llamado Simeón, justo y piadoso, que esperaba el consuelo de Israel.
+
+@5e5a93a1
+\C[6]El Espíritu Santo estaba sobre él, y le había revelado que no moriría sin antes ver al Mesías del Señor.
+
+@c97f0d84
+\C[6]Movido por el Espíritu, Simeón fue al templo. Y cuando los padres entraban con el niño Jesús para cumplir con él lo que mandaba la Ley...
+
+@12b24e8f
+\C[6]Simeón tomó al niño en brazos y bendijo a Dios, diciendo:
+
+@881aeba1
+Señor, ahora, tal como lo prometiste, despides a tu siervo en paz. Porque mis ojos han visto tu salvación, || que has preparado a la vista de todos los pueblos: luz para alumbrar a las naciones y gloria de tu pueblo Israel.
+
+@ab38b639
+María, este niño está destinado a ser causa de caída y de levantamiento para muchos en Israel, y a ser una señal que encontrará oposición, || para que queden al descubierto los pensamientos de muchos corazones. Y a ti misma una espada te atravesará el alma.
+
+@c2e6f380
+\C[6]Había también una profetisa llamada Ana, hija de Penuel, de la tribu de Aser, que era de edad muy avanzada.
+
+@48cd9e32
+\C[6]Había estado casada siete años y luego había vivido viuda hasta los ochenta y cuatro. || \C[6]Nunca se apartaba del templo, sino que adoraba a Dios noche y día con ayunos y oraciones. Llegando en aquel mismo momento, se puso a dar gracias a Dios:
+
+@5ad61660
+\C[6]Al terminar aquellos días, cuando volvían a casa, el niño Jesús se quedó en Jerusalén sin que sus padres se dieran cuenta. || \C[6]Creyendo que iba en la caravana, hicieron un día de camino, y luego lo buscaron entre los parientes y conocidos. || \C[6]Como no lo encontraron, volvieron a Jerusalén para buscarlo.
+
+@02393d4b
+Hola, maestros. ¿Sabéis qué? Las Sagradas Escrituras nos hablan de un Mesías, y ese tiempo ha llegado. || En Oseas 11,1 está escrito: «Cuando Israel era niño, yo lo amé, y de Egipto llamé a mi hijo». || Cuando yo nací, Dios guio a mi familia a Egipto. ¿Qué opináis?
+
+@8844a03d
+\C[6]Al cabo de tres días lo encontraron en el templo, sentado en medio de los maestros de la ley, escuchándolos y haciéndoles preguntas. || \C[6]Y todos los que lo oían estaban asombrados de su inteligencia y de sus respuestas.
+
+@d8c29d4f
+\C[6]Al verlo, sus padres se quedaron asombrados, y su madre le dijo:
+
+@18737552
+Hijo, ¿por qué nos has hecho esto? Tu padre y yo te hemos estado buscando angustiados.
+
+@eb592af4
+¿Por qué me buscabais? ¿No sabíais que yo tenía que estar en la casa de mi Padre?
+
+@e2c30d9e
+\C[6]Pero ellos no entendieron lo que les decía. Luego bajó con ellos a Nazaret y vivía obedeciéndolos. || \C[6]Su madre guardaba todas estas cosas en su corazón. Y Jesús crecía en sabiduría y en estatura, y en gracia ante Dios y ante los hombres.
+
+@2e593bd4
+Hola, maestro de la ley. ¿Me dejas que te explique las Sagradas Escrituras? || En Isaías 7,14 está escrito: «Por eso el Señor mismo os dará una señal: la virgen concebirá y dará a luz un hijo, y le pondrá por nombre Emanuel». || Mi madre me concibió por obra del Espíritu Santo.
+
+@ce17efba
+Hola, maestro de la ley. ¿Conoces Jeremías 31,15? Dice así: «Así dice el Señor: Se oye una voz en Ramá, lamentos y llanto amargo: || es Raquel, que llora por sus hijos y no quiere ser consolada, porque ya no existen». || Se refiere a cuando Herodes mandó matar a todos los niños menores de dos años, en Belén.
+
+@d8c00e36
+Hola, maestro de la ley. ¿Sabes interpretar el libro de Miqueas? En Miqueas 5,1 está escrito: || «Pero tú, Belén Efratá, aunque eres pequeña entre los clanes de Judá, de ti me saldrá el que ha de gobernar Israel, || cuyos orígenes vienen de antiguo, de los días de la eternidad». || Yo nací en Belén...
+
+@259b2c08
+Yo no recibo gloria de los hombres. Pero a vosotros os conozco: sé que no tenéis el amor de Dios dentro de vosotros. || Yo he venido en nombre de mi Padre, y no me recibís; si otro viene en su propio nombre, a ese lo recibiréis. || ¿Cómo podéis creer, si recibís gloria unos de otros y no buscáis la gloria que viene del único Dios?
+
+@39f04da6
+¿Por qué no lo habéis traído?
+
+@0a790405
+¡Nunca nadie ha hablado como este hombre!
+
+@d70caa9f
+¿También vosotros os habéis dejado engañar? ¿Acaso ha creído en él alguno de los jefes o de los fariseos? Pero esta gente, que no conoce la ley, está maldita.
+
+@394f7be6
+¿Acaso nuestra ley condena a un hombre sin antes escucharlo y saber lo que ha hecho?
+
+@2a8ca3b8
+¿También tú eres de Galilea? Investiga y verás que de Galilea no surge ningún profeta.
+
+@08b089de
+\C[6]A mitad de la fiesta, Jesús subió al templo y se puso a enseñar.
+
+@4d04abc3
+¿De dónde le viene a este tanto saber, si no ha estudiado?
+
+@581791ee
+Mi enseñanza no es mía, sino del que me ha enviado.
+
+@50c42ca9
+¿No es este al que quieren matar? Pues ahí está, hablando abiertamente, y no le dicen nada.
+
+@4c9a6dac
+¿Será que las autoridades han reconocido de verdad que este es el Mesías? || Pero nosotros sabemos de dónde es este; en cambio, cuando venga el Mesías, nadie sabrá de dónde es.
+
+@5522c478
+Vosotros me conocéis y sabéis de dónde vengo. || Yo no he venido por mi cuenta, sino que el que me ha enviado es veraz, y vosotros no lo conocéis.
+
+@834aeed3
+Yo sí lo conozco, porque vengo de él y él me ha enviado.
+
+@2b5eea93
+\C[6]Los fariseos oyeron que la gente comentaba en voz baja estas cosas acerca de Jesús, || \C[6]y ellos y los jefes de los sacerdotes enviaron guardias para arrestarlo. Entonces Jesús dijo:
+
+@0badbf05
+Estaré con vosotros todavía un poco de tiempo, y luego me iré al que me ha enviado. || Me buscaréis, pero no me encontraréis; y adonde yo estoy, vosotros no podéis venir.
+
+@50c6b40d
+\C[6]El último día de la fiesta, el más importante, Jesús se puso en pie y exclamó en voz alta:
+
+@1cf42bca
+Si alguien tiene sed, que venga a mí y beba. El que cree en mí, como dice la Escritura: «De su interior brotarán ríos de agua viva».
+
+@434e9d4f
+\C[6]Esto lo dijo del Espíritu, que iban a recibir los que creyeran en él. Porque todavía no se había dado el Espíritu, ya que Jesús aún no había sido glorificado.
+
+@97d09874
+¿No os dio Moisés la ley? Y, sin embargo, ninguno de vosotros la cumple. ¿Por qué queréis matarme?
+
+@d9f7761c
+¡Tienes un demonio! ¿Quién quiere matarte?
+
+@8bafdd73
+\C[6]Todo el pueblo acudía a él, y él se sentó y se puso a enseñarles.
+
+@83f88bf8
+\C[6]Entonces los maestros de la ley y los fariseos le trajeron a una mujer sorprendida en adulterio.
+
+@77d99adc
+Maestro, esta mujer ha sido sorprendida en el mismo acto de adulterio. En la ley, Moisés nos mandó apedrear a esta clase de mujeres.
+
+@b5cc7485
+\C[6]Decían esto para ponerlo a prueba y tener de qué acusarlo. Pero Jesús se inclinó y se puso a escribir en el suelo con el dedo.
+
+@1199045f
+\C[6]Como seguían preguntándole, se incorporó y les dijo:
+
+@2d3bea19
+Aquel de vosotros que esté libre de pecado, que le tire la primera piedra.
+
+@edf319ba
+\C[6]Y volvió a inclinarse y siguió escribiendo en el suelo. Al oír esto, se fueron marchando uno tras otro, empezando por los más viejos.
+
+@2fe4e3a2
+\C[6]Jesús se quedó solo, con la mujer allí en medio. Entonces se incorporó y le preguntó:
+
+@714dbf6a
+Mujer, ¿dónde están tus acusadores? ¿Ninguno te ha condenado?
+
+@b4d6809f
+Ninguno, Señor.
+
+@24d608cd
+Tampoco yo te condeno. Vete, y desde ahora no peques más.
+
+@c2e016e9
+Yo soy la luz del mundo. El que me sigue no andará en tinieblas, sino que tendrá la luz de la vida.
+
+@1c9b29fb
+Tú das testimonio de ti mismo; tu testimonio no es válido.
+
+@62de9833
+Aunque yo doy testimonio de mí mismo, mi testimonio es válido, porque sé de dónde vengo y adónde voy; pero vosotros no sabéis de dónde vengo ni adónde voy. || Vosotros juzgáis según la carne; yo no juzgo a nadie. Y si juzgo, mi juicio es verdadero, porque no estoy solo: estoy yo con el Padre, que me ha enviado.
+
+@a7041381
+En vuestra ley está escrito que el testimonio de dos personas es válido. Yo doy testimonio de mí mismo, y también da testimonio de mí el Padre, que me ha enviado.
+
+@505d8e49
+No me conocéis ni a mí ni a mi Padre. Si me conocierais a mí, conoceríais también a mi Padre.
+
+@fff61eb4
+\C[6]Jesús dijo estas palabras mientras enseñaba en el templo, junto al lugar de las ofrendas. Pero nadie lo arrestó, porque aún no había llegado su hora.
+
+@f8ea116d
+Por eso os he dicho que moriréis en vuestros pecados; porque si no creéis que YO SOY, moriréis en vuestros pecados.
+
+@a98c84e5
+Lo que os vengo diciendo desde el principio. || Tengo muchas cosas que decir y que juzgar de vosotros. Pero el que me ha enviado es veraz, y lo que he oído de él es lo que digo al mundo.
+
+@80048aaa
+Cuando hayáis levantado al Hijo del Hombre, entonces sabréis que YO SOY, y que no hago nada por mi cuenta, sino que hablo de estas cosas tal como el Padre me ha enseñado.
+
+@bbf05286
+El que me ha enviado está conmigo; no me ha dejado solo, porque yo hago siempre lo que le agrada.
+
+@87ca51a6
+\C[6]Mientras decía estas cosas, muchos creyeron en él.
+
+@23ac78f0
+Vosotros sois de vuestro padre, el diablo, y queréis cumplir los deseos de vuestro padre. Él ha sido un asesino desde el principio.
+
+@515e7a60
+No se ha mantenido en la verdad, porque en él no hay verdad. Cuando miente, habla de lo suyo, porque es mentiroso y padre de la mentira.
+
+@addf4792
+Vosotros no lo conocéis, pero yo sí lo conozco. Si dijera que no lo conozco, sería un mentiroso como vosotros. Pero lo conozco y cumplo su palabra.
+
+@6338c62f
+Vuestro padre Abraham se alegró pensando que vería mi día; lo vio y se llenó de gozo.
+
+@b00e0410
+¡Todavía no tienes cincuenta años! ¿Y has visto a Abraham?
+
+@bd2cab07
+En verdad, en verdad os digo: antes de que Abraham naciera, YO SOY.
+
+@a91e32f5
+\C[6]Entonces tomaron piedras para tirárselas, pero Jesús se escondió y salió del templo. \C[18]Sobrevive 30 segundos.
+
+@08879976
+\C[6]Jesús paseaba por el templo, en el pórtico de Salomón. Los judíos lo rodearon y le preguntaron:
+
+@8d36d7b8
+¿Hasta cuándo nos vas a tener en suspenso? Si tú eres el Mesías, dínoslo claramente.
+
+@dc7ba25e
+Ya os lo he dicho, y no me creéis. || Las obras que hago en nombre de mi Padre dan testimonio de mí; pero vosotros no creéis, porque no sois de mis ovejas.
+
+@81b3fe29
+\C[6]Los judíos volvieron a tomar piedras para apedrearlo.
+
+@a2d6959a
+Mi Padre, que me las ha dado, es más grande que todos, y nadie puede arrebatarlas de la mano de mi Padre. El Padre y yo somos uno.
+
+@c6144499
+Mis ovejas oyen mi voz; yo las conozco, y ellas me siguen. Yo les doy vida eterna, y jamás perecerán; nadie las arrebatará de mi mano.
+
+@ec4be2b7
+\C[6]Jesús volvió al otro lado del Jordán, al lugar donde Juan había estado bautizando al principio, y se quedó allí. || \C[6]Repara el puente situado al sur del río Jordán, donde te bautizaron. Luego, cruza la cueva, y así llegarás a la sinagoga en la región de Perea.
+
+@1d59f02d
+Os he mostrado muchas obras buenas que vienen del Padre. ¿Por cuál de ellas me apedreáis?
+
+@9624d456
+No te apedreamos por ninguna obra buena, sino por blasfemia, porque tú, siendo hombre, te haces Dios.
+
+@8629045a
+¿No está escrito en vuestra ley: «Yo dije: sois dioses»? Si llamó dioses a aquellos a quienes se dirigió la palabra de Dios (y la Escritura no puede ser anulada),
+
+@f80a5737
+¿por qué decís que blasfemo yo, a quien el Padre consagró y envió al mundo, porque he dicho: «Soy el Hijo de Dios»? Si no hago las obras de mi Padre, no me creáis.
+
+@db7001f6
+Pero si las hago, aunque no me creáis a mí, creed a las obras, para que sepáis y entendáis que el Padre está en mí, y yo en el Padre.
+
+@85edb94b
+\C[6]Jesús entró en Jerusalén y fue al templo. Después de mirarlo todo, como ya era tarde, se fue a Betania con los Doce.
+
+@76c3a421
+\C[6](Más tarde) Jesús entró en el templo y comenzó a echar a los que vendían y compraban allí. || \C[6]Volcó las mesas de los cambistas y los puestos de los que vendían palomas.
+
+@1ed14589
+\C[6]Entre los que habían subido a adorar a Dios en la fiesta había algunos griegos. || \C[6]Estos se acercaron a Felipe, que era de Betsaida de Galilea, y le pidieron:
+
+@cf422c2b
+\C[6]Felipe fue a decírselo a Andrés, y Andrés y Felipe fueron a decírselo a Jesús. Jesús les respondió:
+
+@2eb5d058
+Ha llegado la hora de que el Hijo del Hombre sea glorificado.
+
+@b51d9724
+En verdad, en verdad os digo que, si el grano de trigo no cae en tierra y muere, se queda solo; pero si muere, da mucho fruto.
+
+@c9cb813a
+El que ama su vida la perderá, pero el que odia su vida en este mundo la conservará para la vida eterna.
+
+@5b956578
+Si alguien me sirve, que me siga; y donde yo esté, allí estará también mi servidor. Si alguien me sirve, el Padre lo honrará.
+
+@5f23a54e
+Ahora mi alma está turbada, ¿y qué voy a decir? ¿«Padre, sálvame de esta hora»? ¡Pero si precisamente para esto he llegado a esta hora! || ¡Padre, glorifica tu nombre!
+
+@7d741cb5
+\C[6]Entonces vino una voz del cielo: «Ya lo he glorificado, y volveré a glorificarlo».
+
+@54d6a0ce
+\C[6]La gente que estaba allí y lo oyó decía que había sido un trueno; otros decían:
+
+@d1ede484
+Le ha hablado un ángel.
+
+@8e616330
+Esta voz no ha venido por mí, sino por vosotros. Ahora es el juicio de este mundo.
+
+@222534c4
+¡Ahora el príncipe de este mundo será echado fuera! Y yo, cuando sea levantado de la tierra, atraeré a todos hacia mí.
+
+@72db8b5c
+Hemos oído en la Ley que el Mesías permanecerá para siempre. ¿Cómo dices tú que el Hijo del Hombre tiene que ser levantado? ¿Quién es ese Hijo del Hombre?
+
+@7bba214d
+La luz estará con vosotros todavía un poco de tiempo. || Caminad mientras tenéis la luz, para que no os sorprendan las tinieblas; el que camina en tinieblas no sabe adónde va.
+
+@0297141c
+Mientras tenéis la luz, creed en la luz, para que seáis hijos de la luz.
+
+@e452299e
+Está escrito: «Mi casa será llamada casa de oración», pero vosotros la habéis convertido en una cueva de ladrones.
+
+@7c13e398
+\C[6]Y los dejó, salió de la ciudad y se fue a Betania, donde pasó la noche.
+
+@46b7fc6f
+\C[6]Todos los recaudadores de impuestos y los pecadores se acercaban a Jesús para escucharlo. Y los fariseos y los maestros de la ley murmuraban, diciendo:
+
+@575b9254
+Había un hombre rico que se vestía de púrpura y de lino finísimo, y todos los días celebraba espléndidos banquetes.
+
+@6e0c81a1
+Y un mendigo llamado Lázaro, cubierto de llagas, estaba tendido a su puerta. || Deseaba saciarse con lo que caía de la mesa del rico, y hasta los perros venían a lamerle las llagas.
+
+@3c5ea5d9
+Un día murió el mendigo, y los ángeles lo llevaron junto a Abraham. También murió el rico, y lo enterraron.
+
+@e1dbf20d
+En el Hades, el lugar de los muertos, donde sufría tormentos, el rico levantó los ojos y vio de lejos a Abraham, y a Lázaro a su lado. Entonces gritó: «¡Padre Abraham, ten compasión de mí!
+
+@0cc66e5f
+Envía a Lázaro para que moje en agua la punta del dedo y me refresque la lengua, porque sufro terriblemente en este fuego». || Pero Abraham le respondió: «Hijo, recuerda que tú recibiste tus bienes durante tu vida, y Lázaro, en cambio, males. || Ahora él recibe consuelo aquí, y tú estás sufriendo.
+
+@b2ef6cc6
+Y además, entre nosotros y vosotros hay un gran abismo, de modo que los que quieran pasar de aquí hasta vosotros no puedan, ni tampoco puedan pasar de ahí hasta nosotros».
+
+@ea404d2b
+Si tu hermano peca, repréndelo; y si se arrepiente, perdónalo.
+
+@31e0264f
+Y aunque peque contra ti siete veces en un día, si siete veces vuelve a ti diciendo: «Me arrepiento», tienes que perdonarlo.
+
+@e3885d39
+El primero es: «Escucha, Israel: el Señor, nuestro Dios, es el único Señor. || Amarás al Señor tu Dios con todo tu corazón, con toda tu alma, con toda tu mente y con todas tus fuerzas».
+
+@a813a9a7
+El segundo es este: «Amarás a tu prójimo como a ti mismo». No hay ningún mandamiento más importante que estos.
+
+@2c0e3293
+Muy bien, Maestro. Tienes razón al decir que Dios es uno solo y que no hay otro fuera de él; || y que amarlo con todo el corazón, con todo el entendimiento y con todas las fuerzas, || y amar al prójimo como a uno mismo, es más importante que todos los holocaustos y sacrificios.
+
+@37e92fd2
+No estás lejos del Reino de Dios.
+
+@949d1fde
+\C[6]Jesús se sentó frente al arca de las ofrendas y observaba cómo la gente echaba dinero en ella. Muchos ricos echaban mucho.
+
+@e3889887
+\C[6]Pero llegó una viuda pobre y echó dos moneditas de cobre, de muy poco valor.
+
+@0a867e4c
+En verdad os digo que esta viuda pobre ha echado en el arca más que todos los demás. || Porque todos han dado de lo que les sobra, pero ella, de su pobreza, ha echado todo lo que tenía para vivir.
+
+@7a93e95a
+Tened cuidado, no sea que vuestro corazón se haga pesado por los excesos, las borracheras y las preocupaciones de esta vida,
+
+@86c8871c
+y aquel día caiga de repente sobre vosotros como una trampa; porque vendrá sobre todos los que habitan en toda la faz de la tierra.
+
+@7afb6334
+Estad siempre alerta y orad, para que tengáis fuerza para escapar de todo lo que va a suceder y para estar en pie delante del Hijo del Hombre.
+
+# Map042
+
+@d74a04c8
+El Maestro pregunta: ¿Dónde está la sala en la que voy a comer la Pascua con mis discípulos?
+
+@08e93350
+En esta casa, en el piso de arriba: una sala grande, amueblada y preparada. Preparad allí la cena.
+
+@070fdc7b
+\C[6]Un sábado, Jesús fue a comer a casa de uno de los jefes de los fariseos, y ellos lo estaban observando atentamente.
+
+@757be6ad
+\C[6]Había un hombre enfermo, Lázaro, que vivía en Betania, el pueblo de María y de su hermana Marta.
+
+@cebe59f7
+\C[6](María, cuyo hermano Lázaro estaba enfermo, era la misma que más tarde ungiría al Señor con perfume y le secaría los pies con sus cabellos). || \C[6]Así que las hermanas mandaron a decir a Jesús:
+
+@0865a548
+Señor, el que tú amas está enfermo.
+
+@9e21e308
+Esta enfermedad no terminará en muerte, sino que es para la gloria de Dios, para que por ella sea glorificado el Hijo de Dios.
+
+@308a9d32
+\C[6]Jesús amaba a Marta, a su hermana y a Lázaro. Así que, cuando oyó que Lázaro estaba enfermo, se quedó dos días más donde estaba.
+
+@f3cc5d04
+\C[6]Después de esto, dijo a sus discípulos:
+
+@74ee105a
+Volvamos a Judea.
+
+@59745d16
+Rabí, hace poco los judíos querían apedrearte, ¿y vuelves allí?
+
+@3e0bb07b
+¿No tiene el día doce horas de luz? El que camina de día no tropieza, porque ve la luz de este mundo. || Pero el que camina de noche tropieza, porque no tiene luz.
+
+@f1ee38b2
+Nuestro amigo Lázaro se ha dormido, pero voy allí a despertarlo.
+
+@36d30ef4
+Señor, si duerme, se pondrá bien.
+
+@253122dc
+\C[6]Jesús había hablado de la muerte de Lázaro, pero ellos pensaron que hablaba del sueño natural.
+
+@8dacba54
+Lázaro ha muerto, y por vosotros me alegro de no haber estado allí, para que creáis. Pero vamos a verlo.
+
+@a3220386
+Vamos también nosotros, para morir con él.
+
+# Map043
+
+@c8f570de
+\C[6]Al entrar Jesús en Cafarnaún, se le acercó un centurión romano y le suplicó:
+
+@6fcb70c0
+Señor, mi criado está postrado en casa, paralítico, y sufre terriblemente.
+
+@97a9260e
+Yo iré y lo sanaré.
+
+@9b2a8680
+Señor, no soy digno de que entres bajo mi techo. Basta con que digas una palabra, y mi criado quedará sano. || Porque yo también soy un hombre sometido a autoridad, y tengo soldados a mis órdenes. || Le digo a uno: «Ve», y va; a otro: «Ven», y viene; y a mi siervo: «Haz esto», y lo hace.
+
+@6de50a37
+En verdad os digo que ni siquiera en Israel he encontrado una fe tan grande.
+
+@6f86c0bc
+Y os digo que muchos vendrán de oriente y de occidente y se sentarán a la mesa con Abraham, Isaac y Jacob en el Reino de los Cielos. || Pero los hijos del Reino serán echados fuera, a las tinieblas, donde habrá llanto y rechinar de dientes.
+
+@7f8f6a99
+Vete. Que se haga tal como has creído.
+
+@a37bd085
+\C[6]Y en aquel mismo momento su criado quedó sano.
+
+@1cfda5e8
+\C[6]Al desembarcar, Jesús vio una gran multitud y sintió compasión de ellos, porque eran como ovejas sin pastor.
+
+@8beadd98
+\C[6]Y se puso a enseñarles muchas cosas.
+
+@3da5a1a9
+Este es un lugar desierto, y ya es muy tarde. Despídelos para que vayan a los campos y aldeas de los alrededores y se compren algo de comer.
+
+@33b08393
+¿Vamos a ir a comprar pan por doscientos denarios para darles de comer?
+
+@3f563abf
+¿Cuántos panes tenéis? Id a ver.
+
+@bd7b3430
+Cinco, y dos peces.
+
+@78fbffec
+\C[6]Jesús les mandó que hicieran sentar a todos en grupos sobre la hierba verde. Y se sentaron en grupos de cien y de cincuenta.
+
+@5fb98e00
+\C[6]Tomando los cinco panes y los dos peces, levantó los ojos al cielo, pronunció la bendición y partió los panes, || \C[6]y se los dio a sus discípulos para que los sirvieran a la gente.
+
+@02b2bae5
+\C[6]Repartió también los dos peces entre todos. Todos comieron y quedaron saciados, y recogieron doce cestas llenas de trozos de pan y de pescado.
+
+@30adc98f
+\C[6]Los que comieron los panes eran cinco mil hombres.
+
+@5de4c320
+\C[6]Enseguida Jesús hizo que sus discípulos subieran \C[18]a la barca, || \C[6]y que se le adelantaran a la otra orilla, \C[18]a Betsaida, \C[6]mientras él despedía a la multitud.
+
+@439d3211
+\C[6]Cuando lo encontraron al otro lado del lago, le preguntaron:
+
+@ce147252
+Rabí, ¿cuándo has llegado aquí?
+
+@6c172e35
+En verdad, en verdad os digo que no me buscáis por haber visto señales, sino porque comisteis los panes y os saciasteis.
+
+@48871553
+No trabajéis por el alimento que se pierde, sino por el alimento que permanece para la vida eterna.
+
+@71b9553d
+Ese alimento os lo dará el Hijo del Hombre, porque a él lo ha marcado Dios Padre con su sello.
+
+@7c888b7b
+¿Qué tenemos que hacer para realizar las obras de Dios?
+
+@fc44dd03
+La obra de Dios es esta: que creáis en el que él ha enviado.
+
+@5d1ec885
+\C[6]Desde entonces, muchos de sus discípulos se volvieron atrás y ya no andaban con él. Entonces Jesús preguntó a los Doce:
+
+@e95101df
+¿También vosotros queréis marcharos?
+
+@9313d23e
+Señor, ¿a quién vamos a ir? Tú tienes palabras de vida eterna. Nosotros hemos creído y sabemos que tú eres el Santo de Dios.
+
+@cd97e4e7
+¿No os he elegido yo a vosotros, los Doce? Y, sin embargo, uno de vosotros es un diablo.
+
+@1343234d
+\C[6]Hablaba de Judas, hijo de Simón Iscariote, porque él, siendo uno de los Doce, lo iba a traicionar.
+
+@48404f6c
+\C[6]De madrugada, cuando aún estaba oscuro, Jesús se levantó, salió y se fue a un lugar solitario, y allí se puso a orar.
+
+@a109d03d
+Todos te buscan.
+
+@de8140fb
+Vamos a otra parte, a los pueblos vecinos, para predicar también allí, porque para eso he salido.
+
+@3d93fba5
+\C[6]Cuando llegaron a Cafarnaún, los que cobraban el impuesto del templo (las dos dracmas) se acercaron a Pedro y le preguntaron:
+
+@02370bda
+¿Tu Maestro no paga las dos dracmas?
+
+@277a9a7e
+Sí.
+
+@ea900710
+\C[6]Cuando Pedro entró en casa, Jesús se le adelantó y le habló.
+
+@e09960b4
+\C[6]Después de esto, el Señor designó a otros setenta y dos. || \C[6]Los envió de dos en dos delante de él a todos los pueblos y lugares adonde él iba a ir, y les decía:
+
+@8a55b64a
+La mies es mucha, pero los obreros son pocos. Rogad, pues, al Señor de la mies que envíe obreros a su mies.
+
+@580b307a
+¡Id! Mirad que os envío como corderos en medio de lobos.
+
+@0a7bf888
+No llevéis bolsa, ni alforja, ni sandalias; y no os detengáis a saludar a nadie por el camino.
+
+@1a13e6ea
+En cualquier casa en que entréis, decid primero: «Paz a esta casa». || Si allí hay un hombre de paz, vuestra paz reposará sobre él; si no, volverá a vosotros.
+
+@b6b5a3ac
+Quedaos en esa misma casa, comiendo y bebiendo lo que os den, porque el obrero merece su salario. No andéis de casa en casa.
+
+@38a062d8
+Y tú, Cafarnaún, ¿acaso serás elevada hasta el cielo? ¡Hasta el Hades serás abatida! || Porque si en Sodoma se hubieran hecho los milagros que se han hecho en ti, habría permanecido hasta hoy.
+
+@49f22e5d
+Por eso os digo que en el día del juicio será más llevadero para la tierra de Sodoma que para ti.
+
+@1c60869b
+Cuidado con despreciar a uno de estos pequeños, porque os digo que sus ángeles en el cielo ven siempre el rostro de mi Padre que está en el cielo.
+
+@30f2e1db
+Si tu hermano peca contra ti, ve y repréndelo a solas, entre tú y él. Si te escucha, has ganado a tu hermano.
+
+@b0604632
+Pero si no te escucha, lleva contigo a una o dos personas más, para que «todo asunto quede establecido por el testimonio de dos o tres testigos».
+
+@aab97432
+Si no les hace caso a ellos, díselo a la comunidad; || y si tampoco hace caso a la comunidad, considéralo como un pagano o un recaudador de impuestos.
+
+@329ccd23
+\C[6]Entonces Pedro se acercó a Jesús y le preguntó:
+
+@d5077dcc
+Señor, ¿cuántas veces tengo que perdonar a mi hermano si peca contra mí? ¿Hasta siete veces?
+
+@4242ab67
+No te digo hasta siete veces, sino hasta setenta veces siete.
+
+@2278544b
+\C[6]Jesús les contó una parábola sobre la necesidad de orar siempre sin desanimarse.
+
+@f8ddab0c
+\C[6]Después de esto, Jesús se apareció otra vez a los discípulos junto al lago de Tiberias. Se apareció de esta manera:
+
+@3310c07c
+Muchachos, ¿tenéis algo de pescado?
+
+@f64dac1c
+No.
+
+@022ae690
+Echad la red a la derecha de la barca y encontraréis pesca.
+
+@b769c015
+\C[6]Cuando Simón Pedro oyó que era el Señor, se puso la túnica, porque se la había quitado, y se tiró al agua.
+
+@6d6a3154
+\C[6]Los demás discípulos llegaron en la barca, arrastrando la red llena de peces, porque no estaban lejos de tierra, solo a unos cien metros. || \C[6]Al bajar a tierra, vieron unas brasas con pescado encima, y pan. Jesús les dijo:
+
+@28de2dbe
+Traed algunos de los peces que acabáis de pescar. ¡Venid a desayunar!
+
+@ee741d48
+Apacienta mis ovejas. || En verdad, en verdad te digo que, cuando eras más joven, tú mismo te vestías e ibas adonde querías; || pero cuando seas viejo, extenderás las manos, y otro te vestirá y te llevará adonde no quieras.
+
+@af8aa9ab
+\C[6]Jesús dijo esto para indicar con qué muerte Pedro iba a glorificar a Dios.
+
+@61db1708
+Señor, ¿y qué pasará con este?
+
+@1b7338dc
+Si quiero que él se quede hasta que yo vuelva, ¿a ti qué te importa? Tú sígueme.
+
+@4db8ea48
+\C[6]Los once discípulos se fueron a Galilea, al monte adonde Jesús les había mandado ir. Cuando lo vieron, lo adoraron; pero algunos dudaban. || \C[6]Jesús se acercó y les habló así:
+
+@3eb41e4b
+\C[6]Unos días después, Jesús volvió a entrar en Cafarnaún, y se supo que estaba en casa. || \C[6]Se reunieron tantos que ya no cabían ni siquiera delante de la puerta, y él les anunciaba la palabra.
