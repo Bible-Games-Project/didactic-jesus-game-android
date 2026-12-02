@@ -1,0 +1,299 @@
+@b8f14f9b
+\C[6]Tinha vivido casada sete anos e depois ficou viúva até os oitenta e quatro. Nunca saía do Templo, mas servia a Deus noite e dia, com jejuns e orações. || \C[6]Chegando naquele momento, deu graças a Deus:
+
+@4d107606
+Graças a Deus por este menino!
+
+@60213d89
+Vejo que vocês já os compraram. Agora vou fazer o sacrifício. Podem ir.
+
+@0196f622
+\C[18]Maria, José e Jesus voltaram a Belém. Desta vez ficaram dentro da casa do homem que lhes tinha emprestado o estábulo. \C[6]Tá bom?
+
+@75025119
+Quer alguma coisa?
+
+@9b1d56bb
+Pai, mãe, vou dar uma volta pelo Templo.
+
+@859633b5
+Está bem, filho. Mas tome cuidado.
+
+@bf69365b
+\C[6]Terminados aqueles dias, quando voltavam para casa, o menino Jesus ficou em Jerusalém, sem que seus pais percebessem.
+
+@f12d4ffe
+\C[6]Pensando que ele estava na caravana, andaram um dia de viagem e começaram a procurá-lo entre os parentes e conhecidos. || \C[6]Como não o encontraram, voltaram a Jerusalém para procurá-lo.
+
+@cf60344a
+Vou anunciar a Boa-Nova aos mestres da Lei! \C[11]\N[23]\C[0], você pode me ajudar? Fale com todos que encontrar, mas tome cuidado...
+
+@0f5e72c3
+Olá, mestre da Lei. Posso explicar ao senhor o sentido das Escrituras?
+
+@f085d8e5
+Seu pirralho... está procurando encrenca?
+
+@8ad0828b
+Isso é para você aprender!
+
+@2bca3692
+Olá, mestres. Sabem de uma coisa? As Sagradas Escrituras falam de um Messias, e esse tempo chegou. || Em Oseias 11,1 está escrito: “Quando Israel era menino, eu o amei, e do Egito chamei o meu filho.” Quando eu nasci, Deus levou minha família para o Egito. O que acham?
+
+@9a95798d
+Continue, conte mais.
+
+@73ba79b8
+\C[6]Por fim, três dias depois, o encontraram no Templo, sentado no meio dos mestres, ouvindo-os e fazendo-lhes perguntas. || \C[6]E todos os que o ouviam ficavam maravilhados com a sua inteligência e as suas respostas.
+
+@fba68739
+\C[6]Quando seus pais o viram, ficaram admirados, e sua mãe lhe disse:
+
+@57c0a99d
+Filho, por que você fez isso conosco? Seu pai e eu estávamos aflitos procurando você.
+
+@a616526b
+Por que vocês me procuravam? Não sabiam que eu devia estar na casa de meu Pai?
+
+@5a1d3b2d
+\C[6]Mas eles não entenderam o que ele lhes dizia. Então desceu com eles para Nazaré e lhes era obediente. || \C[6]Sua mãe guardava todas essas coisas no coração. E Jesus crescia em sabedoria, em estatura e em graça diante de Deus e dos homens.
+
+@b41ba80b
+\C[6]Dezoito anos depois, no rio Jordão...
+
+@5efddd5f
+Olá, mestre da Lei. Posso explicar ao senhor as Sagradas Escrituras? || Em Isaías 7,14 está escrito: “Eis que a virgem ficará grávida e dará à luz um filho, e o chamará Emanuel” (que significa “Deus conosco”). || Minha mãe me concebeu por obra do Espírito.
+
+@33ebe815
+Blasfêmia!
+
+@972d715f
+Olá, mestre da Lei. Conhece Jeremias 31,15? Diz assim: “Ouve-se uma voz em Ramá, lamento e grande choro, || é Raquel chorando por seus filhos e recusando ser consolada, porque já não existem.” Refere-se a quando Herodes mandou matar todos os meninos de menos de dois anos em Belém.
+
+@09396fde
+Não me importa.
+
+@3b5149e7
+De onde vem tanta inteligência?
+
+@6f52a665
+Olá, mestre da Lei. Sabe interpretar o livro de Miqueias? || Em Miqueias 5,2 está escrito: “Mas você, Belém Efrata, pequena entre os clãs de Judá, || de você sairá para mim aquele que governará Israel, cujas origens são antigas, desde os dias da eternidade.” || Eu nasci em Belém...
+
+@431471dc
+Seu pirralho... está procurando encrenca? || Não vá mais longe. Não sabe que pode ser condenado por blasfêmia?
+
+@056c6c60
+\C[6]Então Jesus voltou para a Galileia, \C[18]pela estrada ao norte da Porta das Ovelhas.
+
+@3e5f1ee4
+Oi, precisa de alguma coisa?
+
+@801981f2
+Oi, precisa de algo?
+
+@a9e5aa3c
+Posso ajudar?
+
+@0cd60d0b
+Não vou te vender nada. Não dou nem água para gente de Nazaré.
+
+@6a54024b
+Oi, posso ajudar?
+
+@467631a4
+Oi, pode me comprar alguma coisa?
+
+@d2d425e7
+Tenho os melhores mapas da região! Tem interesse?
+
+@6b8999d8
+\C[6]Na metade da festa, Jesus subiu ao Templo e começou a ensinar.
+
+@1cba2492
+Como este homem sabe tanto sem ter estudado?
+
+@53937690
+O meu ensinamento não é meu, mas daquele que me enviou.
+
+@8acbb7e2
+Não é este o homem que estão querendo matar? E aqui está ele, falando em público, e ninguém lhe diz nada.
+
+@6b22692b
+Será que as autoridades reconheceram de fato que ele é o Cristo? Mas nós sabemos de onde ele é. Quando o Cristo vier, ninguém saberá de onde ele é.
+
+@99f16f61
+Vocês me conhecem e sabem de onde eu sou. Não vim por minha própria conta, mas aquele que me enviou é verdadeiro.
+
+@fe653704
+Vocês não o conhecem, mas eu o conheço, porque venho dele e ele me enviou.
+
+@c5047aae
+\C[6]Quando os fariseus ouviram a multidão comentando essas coisas sobre Jesus, eles e os chefes dos sacerdotes enviaram guardas para prendê-lo.
+
+@1048c9d7
+Ficarei com vocês só mais um pouco, e depois irei para aquele que me enviou. Vocês vão me procurar, mas não me encontrarão; e aonde eu estou, vocês não podem ir.
+
+@df9cd226
+\C[6]No último e mais importante dia da festa, Jesus se levantou e disse em alta voz:
+
+@143ef78e
+Se alguém tem sede, venha a mim e beba. Quem crê em mim, como diz a Escritura: ‘Rios de água viva correrão do seu interior.’
+
+@c1879071
+\C[6]Ele falava do Espírito, que os que nele cressem iriam receber. || \C[6]Pois o Espírito ainda não tinha sido dado, porque Jesus ainda não tinha sido glorificado. \C[11]\N[23], \C[6]siga para o Monte das Oliveiras (a leste de Jerusalém).
+
+@c65f3122
+\C[6]Todo o povo foi até ele, e ele se sentou para ensiná-los.
+
+@cef67d3d
+\C[6]Mas os escribas e os fariseus lhe trouxeram uma mulher apanhada em adultério. Colocaram-na no meio deles e disseram:
+
+@6a903191
+Mestre, esta mulher foi apanhada em flagrante adultério. Na Lei, Moisés nos mandou apedrejar mulheres assim.
+
+@7ccae52c
+E tu, o que dizes?
+
+@bedd6f0f
+\C[6]Diziam isso para pô-lo à prova e ter do que acusá-lo. Mas Jesus se inclinou e começou a escrever no chão com o dedo.
+
+@21e7440c
+\C[6]Como continuavam a interrogá-lo, ele se endireitou e lhes disse:
+
+@9dfabcca
+Quem de vocês estiver sem pecado, atire a primeira pedra.
+
+@a92742ee
+\C[6]E, inclinando-se de novo, escrevia no chão. Ao ouvirem isso, foram saindo um por um, a começar pelos mais velhos.
+
+@5ed3558b
+\C[6]Ficou só Jesus, com a mulher ali de pé. Então Jesus se endireitou e lhe perguntou:
+
+@0d01c68b
+Mulher, onde estão os que a acusavam? Ninguém a condenou?
+
+@477a972a
+Ninguém, Senhor.
+
+@d1e5a2b2
+Eu também não a condeno. Vá e não peque mais.
+
+@f3d764a6
+\C[6]Você precisa falar com uma mulher judia loira. Ela está no mercado do Templo, lá em cima.
+
+@a03ea9b3
+\C[6]Siga em frente. Você vai encontrar um sacerdote.
+
+@e37de57c
+Abraão, pai de vocês, alegrou-se por ver o meu dia. Ele o viu e ficou feliz.
+
+@fbb63b62
+Você ainda não tem cinquenta anos e viu Abraão?
+
+@9bdbedb7
+Em verdade, em verdade lhes digo: antes que Abraão existisse, Eu Sou!
+
+@d6c9aef1
+\C[6]Então pegaram pedras para atirar nele. Mas Jesus se escondeu e saiu do Templo. \C[18]Sobreviva 30 segundos.
+
+@2ac6bcae
+\C[6]Muito bem! \C[18]Agora siga para o tanque de Siloé, \C[6]que fica \C[18]ao sul da cidade baixa de Jerusalém.
+
+@31d6e606
+\C[6]Jesus andava no Templo, no Pórtico de Salomão. Os judeus o rodearam e lhe perguntaram:
+
+@bf5accdf
+Até quando vai nos deixar em suspense? Se você é o Cristo, diga-nos claramente.
+
+@e4ed2da9
+Eu já disse, mas vocês não creem. As obras que faço em nome de meu Pai dão testemunho de mim. Mas vocês não creem, porque não são minhas ovelhas.
+
+@ed817b6d
+\C[6]Então os judeus pegaram pedras de novo para apedrejá-lo.
+
+@0e1795e8
+\C[6]Depois Jesus voltou para o outro lado do Jordão, ao lugar onde João batizava no início, e ficou ali. || \C[6]Conserte a ponte ao sul do rio Jordão, onde você foi batizado. Depois atravesse a caverna para chegar à sinagoga da região da Pereia.
+
+@3c3686e2
+\C[6]Então Jesus entrou em Jerusalém e foi ao Templo. Olhou tudo ao redor, mas, como já era tarde, saiu para Betânia com os Doze.
+
+@311ef0cc
+\C[6]Quando chegaram a Jerusalém, Jesus entrou no Templo e começou a expulsar os que ali vendiam e compravam.
+
+@0691e263
+Não está escrito: ‘A minha casa será chamada casa de oração para todas as nações’? || Mas vocês fizeram dela ‘um covil de ladrões’.
+
+@db035496
+\C[6]E, ao cair da tarde, Jesus e seus discípulos saíram da cidade.
+
+@28ede91c
+\C[6]Todos os cobradores de impostos e pecadores se aproximavam para ouvir Jesus. Por isso, os fariseus e os escribas começaram a murmurar:
+
+@2e373955
+Este homem acolhe pecadores e come com eles.
+
+@7d14e594
+\C[6]Então Jesus lhes contou esta parábola:
+
+@eff1df4c
+Está perto.
+
+@ea23fce3
+Estou farto de vocês, judeus...
+
+@a043c567
+Nós mandamos aqui e em meio mundo.
+
+@baa41939
+Você é Jesus? Ouvi coisas maravilhosas sobre você!
+
+@85ec933e
+Adoro Jerusalém. Tem muita gente e comida boa.
+
+@6863c35d
+O Mestre pergunta: Onde fica a minha sala de hóspedes, onde vou comer a Páscoa com meus discípulos?
+
+@396fc748
+Nesta casa, no andar de cima: uma sala grande, mobiliada e pronta.
+
+@10d222ea
+Dizem que o Messias chegou. Se você o vir, me avise.
+
+@21fd4a9f
+Sou eu. Siga-me.
+
+@15b1fd3d
+Adoro brincar em Jerusalém!
+
+@87e90d49
+Que tédio... meus pais se amam demais.
+
+@dc72e5b2
+\C[6]Num sábado, Jesus foi comer na casa de um dos chefes dos fariseus, e eles o observavam atentamente.
+
+@095e610e
+\C[18]Vá ao norte da cidade alta de Jerusalém. Lá você encontrará a casa do fariseu. Entre e sente-se para comer com eles. Entendido?
+
+@307948f1
+\C[6]Havia um homem doente chamado Lázaro. Ele morava em Betânia, o povoado de Maria e de sua irmã Marta.
+
+@16eec38d
+\C[6](Maria, cujo irmão Lázaro estava doente, era a que haveria de ungir o Senhor com perfume e enxugar seus pés com os cabelos.) || \C[6]As irmãs mandaram dizer a Jesus:
+
+@dca23558
+Senhor, aquele que tu amas está doente.
+
+@6bb6728c
+Esta doença não terminará em morte. Ela é para a glória de Deus, para que o Filho de Deus seja glorificado por meio dela.
+
+@92218dad
+\C[6]Jesus amava Marta, sua irmã e Lázaro. Mesmo assim, ao saber que Lázaro estava doente, ficou mais dois dias onde estava.
+
+@fef63baa
+\C[6]Depois disse aos discípulos:
+
+@b4d944a1
+Vamos voltar para a Judeia.
+
+@7fc0fb3c
+Rabi, os judeus acabaram de tentar te apedrejar, e tu vais voltar para lá?

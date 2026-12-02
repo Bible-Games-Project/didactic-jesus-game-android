@@ -1,0 +1,359 @@
+@697d4d68
+\C[6]Plus ou moins... mais je me sens vide à l'intérieur.
+
+@7e64bf52
+\C[6]À ta droite. C'est la première porte que tu verras.
+
+@00a1818b
+\C[6]Au deuxième étage.
+
+@0fa2324f
+\C[6]Comme c'est excitant ! J'espère que tes cours se passeront bien.
+
+@23d39348
+\C[6]Oui, trop excitant...
+
+@4f139528
+\C[6]Je peux savoir pourquoi tu n'es pas en classe ? À ton âge, Jésus ne perdait pas son temps...
+
+@9b8dc8f7
+\C[6]{Désolé|Désolée}... je suis en retard.
+
+@060a6f70
+J'adore étudier. C'est génial. Tu ne trouves pas ?
+
+@45770aaa
+\C[6]La nourriture n'est pas terrible...
+
+@610d755b
+\C[6]J'ai trop faim !
+
+@8c14f9bb
+\C[6]Tu veux t'asseoir avec moi ?
+
+@55ff4cce
+\C[6]Je vais chercher une place pour m'asseoir.
+
+@a05c37f7
+\C[6]Salut, Anne ! Je peux m'asseoir avec toi ?
+
+@dc3e1718
+\C[6]Bien sûr !
+
+@cbea3446
+\C[6]Ce que fait Alex n'est pas bien. Ça me rappelle la femme adultère au Temple. Que ferait Jésus ?
+
+@78984853
+\C[6]Je crois que je sais...
+
+@af24955a
+\C[6]Qu'est-ce que tu veux, \N[23] ?
+
+@fb3fafee
+\C[6]Tu as doublé tout le monde dans la file. Ce n'est pas correct. Il faut bien que quelqu'un te le dise.
+
+@6b2798a5
+\C[6]Ça m'a fait mal... et je n'y ai rien gagné.
+
+@617d9c10
+\C[6]Mais en même temps, je me sens {heureux|heureuse}. Je crois que j'apprends à vivre comme Jésus !
+
+@383acdcf
+\C[6]La pause déjeuner est finie.
+
+@8a174cb3
+\C[29]FÉLICITATIONS ! TU AS TERMINÉ LE CHAPITRE 5 DU JEU.
+
+@ee1d0b9a
+\N[23], je t'invite maintenant à réfléchir à ce que nous avons vu dans cette séance. Écris les questions suivantes dans ton cahier :
+
+@ffec1b58
+1. Imagine que tu assistes à la Transfiguration. Que ressentirais-tu ? 2. Jésus laisse 99 brebis pour partir à ta recherche. Qu'en penses-tu ? 3. Qu'est-ce qui t'a le plus plu dans cette séance ? 4. Est-ce que tu pries Jésus ? || Penses-tu que tu devrais prier davantage ?
+
+@1b496b2d
+\C[6]Maintenant, je vais décorer la maison.
+
+@00612b7a
+Mais quand on vous livrera, ne vous inquiétez pas de la manière de répondre ni de ce que vous direz. Ce que vous aurez à dire vous sera donné à cette heure-là. || Car ce n'est pas vous qui parlerez, c'est l'Esprit de votre Père qui parlera en vous.
+
+@c2fae4e0
+Méfiez-vous des hommes : ils vous livreront aux tribunaux et vous flagelleront dans leurs synagogues.
+
+@0fc2c8c7
+À cause de moi, vous serez conduits devant des gouverneurs et des rois, pour rendre témoignage devant eux et devant les païens.
+
+@c7222dd2
+Le frère livrera son frère à la mort, et le père son enfant ; les enfants se dresseront contre leurs parents et les feront mourir.
+
+@e9ca90ec
+Vous serez haïs de tous à cause de mon nom ; mais celui qui persévérera jusqu'au bout sera sauvé. || Quand on vous persécutera dans une ville, fuyez dans une autre.
+
+@64f1d846
+Amen, je vous le dis : vous n'aurez pas fini de passer dans toutes les villes d'Israël quand le Fils de l'homme viendra.
+
+@238488ec
+\C[6]Vite, fuis dans une autre ville !
+
+@d7c63fb1
+Tu ne peux pas passer.
+
+@b0b60855
+Le disciple n'est pas au-dessus de son maître, ni le serviteur au-dessus de son seigneur. Il suffit au disciple d'être comme son maître, et au serviteur d'être comme son seigneur.
+
+@30267d7a
+Si le maître de maison a été traité de Béelzéboul, à combien plus forte raison les gens de sa maison !
+
+@3322e1bd
+\C[6]Félicitations, tu as terminé la deuxième partie de l'enseignement de Jésus.
+
+@e39e6868
+Nous avons besoin d'aide ! Des esprits mauvais apparaissent par ici la nuit. Vous pouvez nous aider ?
+
+@57e3ccc4
+Bien sûr. Nous allons bénir l'eau du puits, et par la prière nous les vaincrons. Il faut que tu jeûnes.
+
+@63644cbd
+Ne vend-on pas deux moineaux pour un sou ? Pourtant, pas un seul ne tombe à terre sans la volonté de votre Père.
+
+@e1a1ada7
+Et même les cheveux de votre tête sont tous comptés. Soyez donc sans crainte : vous valez plus qu'une multitude de moineaux.
+
+@ff835315
+Seigneur, bénis cette eau que nous allons utiliser pour guérir les corps et chasser les esprits mauvais.
+
+@2874641f
+Le diable arrive... Préparons-nous à prier comme jamais.
+
+@fa8f9a4d
+Ma fille, où vas-tu ? Tu ne vas pas rejoindre ces disciples de Jésus, au moins ? Je vais être très en colère...
+
+@d005d654
+Ne pensez pas que je sois venu apporter la paix sur la terre ; je ne suis pas venu apporter la paix, mais le glaive.
+
+@ca68c9ca
+Car je suis venu séparer « l'homme de son père, la fille de sa mère, la belle-fille de sa belle-mère. || On aura pour ennemis les gens de sa propre maison. »
+
+@9a728bcc
+Vous êtes des disciples du Christ, n'est-ce pas ?
+
+@a8e75745
+Moi aussi, je veux le suivre, mais mon père va se fâcher contre moi. Que dois-je faire ?
+
+@7db78388
+Jésus a dit : « Celui qui aime son père ou sa mère plus que moi n'est pas digne de moi ; || celui qui aime son fils ou sa fille plus que moi n'est pas digne de moi. »
+
+@3b5fb289
+Il a dit aussi : « Celui qui ne prend pas sa croix et ne me suit pas n'est pas digne de moi. || Qui aura trouvé sa vie la perdra, et qui aura perdu sa vie à cause de moi la trouvera. »
+
+@d742f8f4
+Je vous suis !
+
+@2af54b1d
+Êtes-vous encore sans intelligence ? Ne comprenez-vous pas ? Rien de ce qui entre dans l'homme depuis l'extérieur ne peut le rendre impur...
+
+@590abcd2
+...parce que cela n'entre pas dans son cœur, mais dans son ventre, puis est évacué.
+
+@0de3448c
+Thaddée, j'ai besoin de dormir. Je peux utiliser ton lit ?
+
+@cd251bc9
+Bien sûr, Maître !
+
+@1d4731b2
+\C[18]Entre dans une maison cachée à l'ouest de Tyr.
+
+@1b231826
+\C[6]Il ne voulait pas qu'on sache qu'il était là ; il entra dans une maison, mais il ne put rester inaperçu.
+
+@bc3c99eb
+\C[6]Puis Jésus quitta la région de Tyr et passa par Sidon pour aller vers la mer de Galilée, dans la région de la Décapole.
+
+@0f57dc52
+\C[6]Une femme, dont la petite fille avait un esprit impur, entendit aussitôt parler de Jésus ; elle vint se jeter à ses pieds. || \C[6]Cette femme était grecque, d'origine syro-phénicienne.
+
+@62120387
+\C[6]Elle suppliait Jésus de chasser le démon hors de sa fille. Mais Jésus lui dit :
+
+@107f1910
+Laisse d'abord les enfants se rassasier. Car il n'est pas bien de prendre le pain des enfants pour le jeter aux petits chiens.
+
+@7b8a6e9c
+Oui, Seigneur, mais les petits chiens, sous la table, mangent les miettes des enfants.
+
+@ab2ca011
+À cause de cette parole, tu peux t'en aller. Le démon est sorti de ta fille.
+
+@184eb63a
+Merci !
+
+@c996ed6a
+Pourquoi m'as-tu chassé du corps de la fillette ? Maintenant, bats-toi !
+
+@a86807e7
+\C[6]Attention aux loups ! Il y en a plein. Tu ferais mieux d'acheter une cuirasse, sinon ils vont te mettre en pièces...
+
+@09fc9a66
+\C[6]Puis, levant les yeux au ciel, il soupira profondément et lui dit :
+
+@f6e6dc63
+Effata ! (c'est-à-dire : « Ouvre-toi ! »)
+
+@36ad027b
+\C[6]Aussitôt, les oreilles de l'homme s'ouvrirent, sa langue se délia, et il se mit à parler correctement. || \C[6]Jésus leur ordonna de n'en parler à personne. Mais plus il le leur ordonnait, plus ils le proclamaient. || \C[6]Les gens étaient extrêmement frappés et disaient : « Il a bien fait toutes choses ! »
+
+@46f18fa2
+\C[6]Jésus gravit la montagne et s'assit.
+
+@5cb221a3
+\C[6]Jésus l'emmena alors à l'écart, loin de la foule, et lui mit les doigts dans les oreilles. Puis il cracha et lui toucha la langue.
+
+@1ef1e29c
+\C[6]De grandes foules s'approchèrent de lui, amenant des boiteux, des aveugles, des estropiés, des muets et beaucoup d'autres ; on les déposa à ses pieds, et il les guérit.
+
+@9e0afdf8
+\C[6]La foule était émerveillée en voyant des muets parler, des estropiés rétablis, des boiteux marcher et des aveugles voir. Et ils rendirent gloire au Dieu d'Israël.
+
+@d99b60dd
+J'ai de la compassion pour cette foule, car voilà trois jours qu'ils restent auprès de moi et ils n'ont rien à manger. || Je ne veux pas les renvoyer à jeun, ils pourraient défaillir en chemin.
+
+@b0822eea
+Où trouver, dans ce lieu désert, assez de pain pour nourrir une si grande foule ?
+
+@18f918da
+Combien de pains avez-vous ?
+
+@a95f6a08
+Sept, et quelques petits poissons.
+
+@d3552d41
+\C[6]Alors Jésus ordonna à la foule de s'asseoir par terre. Puis il prit les sept pains et les poissons.
+
+@1aadcc27
+\C[6]Il rendit grâce et les rompit. Puis il les donna aux disciples, et les disciples les donnèrent à la foule.
+
+@cefff7de
+\C[6]Tous mangèrent et furent rassasiés, et l'on ramassa les morceaux qui restaient : sept corbeilles pleines. || \C[6]Ceux qui avaient mangé étaient quatre mille hommes, sans compter les femmes et les enfants.
+
+@1e7cd91f
+\C[6]Après avoir renvoyé les foules, Jésus monta dans la barque et alla dans la région de \C[18]Magadane. Tu y trouveras des pharisiens et des scribes.
+
+@ff64f5fe
+\C[6]Alors quelques scribes et pharisiens lui dirent :
+
+@bff9fc90
+Maître, nous voudrions voir un signe venant de toi.
+
+@2877ed39
+Une génération mauvaise et adultère réclame un signe, mais il ne lui sera pas donné d'autre signe que celui du prophète Jonas.
+
+@203a17cd
+Car, comme Jonas resta trois jours et trois nuits dans le ventre du grand poisson, le Fils de l'homme restera trois jours et trois nuits au cœur de la terre.
+
+@8d79b21f
+\C[6]Tu peux maintenant aller à Bethsaïde. Là-bas, cherche un aveugle sur la route.
+
+@b19b6943
+\C[6]La mer est agitée. Mieux vaut ne pas y aller en barque.
+
+@8b87a434
+Je ne comprends pas pourquoi les soldats d'Hérode doivent nous surveiller de si près... Au moins, les soldats romains ne sont pas là aujourd'hui.
+
+@fdc39d70
+\C[6]Va chez Nathanaël.
+
+@7224a39a
+\C[6]Puis Jésus commença à enseigner à ses disciples qu'il fallait que le Fils de l'homme souffre beaucoup, || \C[6]qu'il soit rejeté par les anciens, les grands prêtres et les scribes, qu'il soit tué...
+
+@d95c3757
+\C[6]...et que, trois jours après, il ressuscite. Il disait cette parole ouvertement.
+
+@50215945
+\C[6]Pierre, le prenant à part, se mit à lui faire des reproches.
+
+@65ef0991
+Passe derrière moi, Satan ! Car tes pensées ne sont pas celles de Dieu, mais celles des hommes.
+
+@60bea9e7
+Si quelqu'un veut marcher à ma suite, qu'il renonce à lui-même, qu'il prenne sa croix et qu'il me suive.
+
+@b5507b7c
+Car celui qui veut sauver sa vie la perdra, mais celui qui perdra sa vie à cause de moi et de l'Évangile la sauvera.
+
+@f731788d
+\C[6]Six jours plus tard, Jésus alla sur une haute montagne.
+
+@3ad48d62
+\C[6]Pendant la montée, attention aux oiseaux.
+
+@0e7fa2e8
+\C[6]Six jours après, Jésus prit avec lui Pierre, Jacques et Jean, et les emmena, eux seuls, à l'écart sur une haute montagne.
+
+@4aae2015
+\C[6]Et il fut transfiguré devant eux.
+
+@766d0149
+\C[6]Ses vêtements devinrent resplendissants, d'une blancheur telle qu'aucun blanchisseur sur terre ne peut obtenir.
+
+@1269f4b4
+\C[6]Élie leur apparut avec Moïse, et ils s'entretenaient avec Jésus.
+
+@59c9f912
+Rabbi, il est bon que nous soyons ici. Dressons trois tentes : une pour toi, une pour Moïse et une pour Élie.
+
+@b63c9a0c
+\C[6]Ils étaient tous si effrayés que Pierre ne savait plus quoi dire. Alors une nuée survint et les couvrit de son ombre, et de la nuée une voix se fit entendre :
+
+@161d5813
+Celui-ci est mon Fils bien-aimé. Écoutez-le !
+
+@a00cff69
+\C[6]Soudain, regardant autour d'eux, ils ne virent plus que Jésus seul avec eux.
+
+@59c3ff90
+\C[6]En descendant de la montagne, Jésus leur ordonna de ne raconter à personne ce qu'ils avaient vu, avant que le Fils de l'homme soit ressuscité d'entre les morts.
+
+@d4987100
+Pourquoi les scribes disent-ils qu'Élie doit venir d'abord ?
+
+@fd90d82e
+Élie vient d'abord, en effet, et il rétablit toutes choses. Mais alors, pourquoi est-il écrit que le Fils de l'homme doit beaucoup souffrir et être rejeté ?
+
+@877c3854
+Eh bien, je vous le dis : Élie est déjà venu, et ils lui ont fait tout ce qu'ils ont voulu, comme il est écrit à son sujet.
+
+@b4c3b7b6
+\C[6]En rejoignant les autres disciples, ils virent une grande foule autour d'eux, et des scribes qui discutaient avec eux.
+
+@78a52983
+\C[6]Dès que la foule vit Jésus, elle fut saisie de stupeur, et les gens accoururent pour le saluer.
+
+@466a6297
+De quoi discutez-vous avec eux ?
+
+@bc087a81
+\C[6]Quelqu'un dans la foule lui répondit :
+
+@57579258
+Maître, je t'ai amené mon fils, qui a un esprit qui le rend muet. || Chaque fois qu'il s'empare de lui, il le jette par terre. Il écume...
+
+@65fbb313
+...grince des dents et devient tout raide. J'ai demandé à tes disciples de le chasser, mais ils n'en ont pas été capables.
+
+@b6135228
+Génération incroyante ! Combien de temps resterai-je encore avec vous ? Combien de temps devrai-je vous supporter ? Amenez-moi l'enfant.
+
+@d506fbc2
+\C[6]On le lui amena et, dès qu'il vit Jésus, l'esprit secoua violemment l'enfant. Il tomba par terre et se roulait en écumant.
+
+@4862b2be
+\C[6]Jésus demanda au père :
+
+@dfc0e04f
+Depuis combien de temps cela lui arrive-t-il ?
+
+@0184fd8c
+Depuis son enfance. Souvent, il l'a jeté dans le feu ou dans l'eau pour le faire périr. || Mais si tu peux quelque chose, aie pitié de nous et viens à notre aide.
+
+@82d215d2
+« Si tu peux » ? Tout est possible à celui qui croit !

@@ -1,0 +1,347 @@
+@db:Level (Nivel)
+Nível
+
+@db:Lv.
+Nv.
+
+@db:Life (Vida)
+Vida
+
+@db:Lf.
+Vd.
+
+@db:Mark (Nota)
+Nota
+
+@db:Mrk.
+Nt.
+
+@db:Object (Objeto)
+Objeto
+
+@db:Formation (Formación)
+Formação
+
+@db:Save (Guardar)
+Salvar
+
+@db:Quit (Salir)
+Sair
+
+@db:Options (Opciones)
+Opções
+
+@db:Weapon (Arma)
+Arma
+
+@db:Armor (Armadura)
+Armadura
+
+@db:Key object (Objeto clave)
+Objeto-chave
+
+@db:Equip
+Equipar
+
+@db:New Game (Partida Nueva)
+Novo jogo
+
+@db:Continue (Continuar)
+Continuar
+
+@db:Go to Title (Ir al Título)
+Ir ao título
+
+@db:Cancel (Cancelar)
+Cancelar
+
+@db:Buy (Comprar)
+Comprar
+
+@db:Sell (Vender)
+Vender
+
+@db:Max. Life (Vida)
+Vida máx.
+
+@db:Max. Mark (Nota)
+Nota máx.
+
+@db:Always run (Correr siempre)
+Sempre correr
+
+@db:Recordar comando
+Lembrar comando
+
+@db:IU táctil
+Interface de toque
+
+@db:(Music volume) Volumen de música 
+Volume da música
+
+@db:Environment volume (Volumen de ambiente)
+Volume do ambiente
+
+@db:Melody volume (Volumen de melodía)
+Volume da melodia
+
+@db:Effects volume (Volumen de efectos)
+Volume dos efeitos
+
+@db:Have (Tienes)
+Você tem
+
+@db:Where do you want to save? (¿Dónde quieres guardar?)
+Onde você quer salvar?
+
+@db:Select which file to upload (Seleccione qué archivo cargar)
+Escolha qual arquivo carregar
+
+@db:File (Archivo)
+Arquivo
+
+@db:Autosave (Autoguardado)
+Salvamento automático
+
+@db:%1 ha perdido.
+%1 perdeu.
+
+@db:¡Recibes %1 %2!
+Você recebe %1 %2!
+
+@db:¡Obtienes %1\G!
+Você ganha %1\G!
+
+@db:¡Obtienes %1!
+Você ganha %1!
+
+@db:¡%1 está ahora a %2 %3!
+%1 agora está no %2 %3!
+
+@db:¡Ha aprendido %1!
+Aprendeu %1!
+
+@db:¡%1 usa %2!
+%1 usa %2!
+
+@db:¡Un golpe impresionante!
+Um golpe impressionante!
+
+@db:¡Un golpe doloroso!
+Um golpe doloroso!
+
+@db:¡%1 ha recibido un daño de %2!
+%1 recebeu %2 de dano!
+
+@db:¡%1 ha recuperado %3 %2!
+%1 recuperou %3 de %2!
+
+@db:¡%1 ha obtenido %3 %2!
+%1 ganhou %3 de %2!
+
+@db:¡%1 ha perdido %3 %2!
+%1 perdeu %3 de %2!
+
+@db:¡A %1 le han drenado %3 %2!
+%1 teve %3 de %2 drenado!
+
+@db:¡%1 no ha recibido ningún daño!
+%1 não recebeu nenhum dano!
+
+@db:¡Fallo! ¡%1 no ha recibido ningún daño!
+Errou! %1 não recebeu nenhum dano!
+
+@db:¡%1 ha esquivado el ataque!
+%1 se esquivou do ataque!
+
+@db:¡%1 ha anulado la magia!
+%1 anulou a magia!
+
+@db:¡%1 ha reflejado la magia!
+%1 refletiu a magia!
+
+@db:¡%1 ha contraatacado!
+%1 contra-atacou!
+
+@db:¡%1 ha protegido a %2!
+%1 protegeu %2!
+
+@db:¡Ha subido %2 de %1!
+%2 de %1 aumentou!
+
+@db:¡Ha bajado %2 de %1!
+%2 de %1 diminuiu!
+
+@db:¡%2 de %1 ha vuelto a la normalidad!
+%2 de %1 voltou ao normal!
+
+@db:¡No ha tenido efecto en %1!
+Não teve efeito em %1!
+
+@db:Bethany of Transjordan (Betania de Transjordania)
+Betânia da Transjordânia
+
+@db:Jericho Desert (Desierto de Jericó)
+Deserto de Jericó
+
+@db:Nain
+Naim
+
+@db:Synagogue (Sinagoga)
+Sinagoga
+
+@db:Inn (Posada)
+Pousada
+
+@db:ISRAEL
+ISRAEL
+
+@db:Town (Pueblo)
+Povoado
+
+@db:Shop (Tienda)
+Loja
+
+@db:Gerash (Gerasa)
+Gerasa
+
+@db:Home (Hogar)
+Casa
+
+@db:Bethsaida
+Betsaida
+
+@db:Jericho (Jericó)
+Jericó
+
+@db:Heaven (Cielo)
+Céu
+
+@db:Cana (Caná)
+Caná
+
+@db:Inside the Temple (Interior del Templo)
+Dentro do Templo
+
+@db:Nazareth (Nazaret)
+Nazaré
+
+@db:Hebron
+Hebron
+
+@db:Bethlehem (Belén)
+Belém
+
+@db:Herod's Palace (Palacio de Herodes)
+Palácio de Herodes
+
+@db:Outside of the Temple (Exterior del Templo)
+Fora do Templo
+
+@db:Jerusalem (upper city) / Jerusalén (ciudad alta)
+Jerusalém (cidade alta)
+
+@db:Capernaum (Cafarnaún)
+Cafarnaum
+
+@db:Jerusalem (Lower City) / Jerusalén (Ciudad Baja)
+Jerusalém (cidade baixa)
+
+@db:Egypt (Egipto)
+Egito
+
+@db:Jordan river (Río Jordan)
+Rio Jordão
+
+@db:Aenon (Enón)
+Enon
+
+@db:Sychar (Samaria)
+Sicar (Samaria)
+
+@db:Gennesaret (Genesaret)
+Genesaré
+
+@db:Betzata Pool (Piscina de Betzatá)
+Tanque de Betesda
+
+@db:Beatitudes (Bienaventuranzas)
+Bem-aventuranças
+
+@db:Gergesea
+Gergesa
+
+@db:Mount Ginosar (Monte Ginosar)
+Monte Ginosar
+
+@db:Tiberias (Tiberíades)
+Tiberíades
+
+@db:School (Escuela)
+Escola
+
+@db:Tyre (Tiro)
+Tiro
+
+@db:Sidon
+Sidônia
+
+@db:Magdala (Magadán)
+Magdala
+
+@db:Caesarea Philippi (Cesarea de Filip)
+Cesareia de Filipe
+
+@db:Mount Tabor (Monte Tabor)
+Monte Tabor
+
+@db:Hospital
+Hospital
+
+@db:Creepy house (Casa espeluznante)
+Casa assustadora
+
+@db:Church (Iglesia)
+Igreja
+
+@db:Prison (Prisión)
+Prisão
+
+@db:Mount of Olives (Monte de los Olivos)
+Monte das Oliveiras
+
+@db:Bethany (Betania)
+Betânia
+
+@db:House of the pharisee (Casa del fariseo)
+Casa do fariseu
+
+@db:House of Caiaphas (Casa de Caifás)
+Casa de Caifás
+
+@db:Ephraim (Efraín)
+Efraim
+
+@db:Casa Simón el Fariseo
+Casa de Simão, o fariseu
+
+@db:Bethfague (Betfagué) 
+Betfagé
+
+@db:Cenacle (Cenáculo)
+Cenáculo
+
+@db:Jerusalem (New City) / Jerusalén (Ciudad Nueva)
+Jerusalém (cidade nova)
+
+@db:Antonia Fortress (Fortaleza Antonia)
+Fortaleza Antônia
+
+@db:Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)
+Monte da Caveira (Gólgota)
+
+@db:Sheol
+Xeol
+
+@db:Emmaus (Emmaús)
+Emaús

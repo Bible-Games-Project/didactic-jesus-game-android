@@ -1,0 +1,359 @@
+@db:Bird (Ave)
+Oiseau
+
+@db:Thief (Ladrón)
+Voleur
+
+@db:Sheep (Oveja)
+Brebis
+
+@db:Farmer (Granjero)
+Fermier
+
+@db:Teacher (Maestra)
+Professeure
+
+@db:Student
+Élève
+
+@db:Salt (Sal)
+Sel
+
+@db:Thomas (Tomás)
+Thomas
+
+@db:James son of Alphaeus (Santiago hijo de Alfeo)
+Jacques, fils d'Alphée
+
+@db:Thaddeus (Tadeo)
+Thaddée
+
+@db:Simon the Canaanite (Simón el Cananeo)
+Simon le Zélote
+
+@db:Judas Iscariot (Judas Iscariote)
+Judas Iscariote
+
+@db:Light (Luz)
+Lumière
+
+@db:Car (Coche)
+Voiture
+
+@db:Sister (Hermana)
+Sœur
+
+@db:Glorious Jesus (Jesús Glorioso)
+Jésus glorieux
+
+@db:Herod Antipas (Herodes Antipas)
+Hérode Antipas
+
+@db:The tetrarch (El Tetrarca)
+Le tétrarque
+
+@db:Donkey (Burro)
+Âne
+
+@db:Ball (Pelota)
+Ballon
+
+@db:Alex
+Alex
+
+@db:Kate
+Kate
+
+@db:Adam
+Adam
+
+@db:Mary Magdalene (María Magdalena)
+Marie-Madeleine
+
+@db:King (Rey)
+Roi
+
+@db:Joan (Juana)
+Jeanne
+
+@db:Cuza's wife
+Femme de Chouza
+
+@db:Cuza, her husband, is Herod's steward\n(Cuza, su marido, es el administrador de Herodes)
+Chouza, son mari, est l'intendant d'Hérode
+
+@db:Suzanne (Susana)
+Suzanne
+
+@db:Soldier (Soldado)
+Soldat
+
+@db:Horse soldier (Soldado a cavallo)
+Cavalier
+
+@db:Simon of Cyrene (Simón de Cirene)
+Simon de Cyrène
+
+@db:Cross (Cruz)
+Croix
+
+@db:Anne
+Anne
+
+@db:Wise Man (Reyes Magos)
+Roi mage
+
+@db:Player (Jugador)
+Joueur
+
+@db:Son of God (Hijo de Dios)
+Fils de Dieu
+
+@db:Family of Jesus (Família de Jesús)
+Famille de Jésus
+
+@db:Apostle (Apóstol)
+Apôtre
+
+@db:Heavenly (Celestial)
+Céleste
+
+@db:Storyteller (Narrador)
+Narrateur
+
+@db:Random
+Au hasard
+
+@db:Students (Alumnos)
+Élèves
+
+@db:Coke (Coca-cola)
+Coca-Cola
+
+@db:This has no effect\n(No tiene ningún efecto)
+Cela n'a aucun effet
+
+@db:Chicken (Pollo)
+Poulet
+
+@db:Bread (Pan)
+Pain
+
+@db:Treasure / Tesoro
+Trésor
+
+@db:Wood (Madera)
+Bois
+
+@db:This is used to repair bridges\n(Se utiliza para reparar puentes)
+Sert à réparer les ponts
+
+@db:Cat food (Comida para gato)
+Nourriture pour chat
+
+@db:Seafood / Marisco
+Fruits de mer
+
+@db:Heaven Shards (Fragmento del Cielo)
+Éclats du Ciel
+
+@db:If you collect 10 Heaven Shards, you'll get a hefty prize.\n(Si consigues 10 fragmentos del Cielo, tendrás un suculento premio)
+Si tu réunis 10 éclats du Ciel,\ntu gagneras un beau prix.
+
+@db:Death Note
+Death Note
+
+@db:There is written evidence of the crime\n(Hay escritas pruebas del delito)
+Preuve écrite du délit
+
+@db:Chandelier (Candelabro)
+Chandelier
+
+@db:This is necessary to see in the dark\n(Esto es necesario para ver en la oscuridad)
+Indispensable pour voir dans le noir
+
+@db:Map of Israel (Mapa de Israel)
+Carte d'Israël
+
+@db:Map of Israel at the time of Jesus\n(Mapa de Israel en tiempos de Jesús)
+Carte d'Israël au temps de Jésus
+
+@db:Boat Driving License (Carné de conducir bote)
+Permis bateau
+
+@db:This is necessary for boat fishing\n(Necesario para pescar con bote)
+Indispensable pour pêcher en bateau
+
+@db:Fish (Pescado)
+Poisson
+
+@db:It can be exchanged for money\n(Se puede cambiar por dinero)
+Peut s'échanger contre de l'argent
+
+@db:Fruit (Fruta)
+Fruits
+
+@db:Vegetables (Hortalizas)
+Légumes
+
+@db:Milk (Leche)
+Lait
+
+@db:Botella de agua
+Bouteille d'eau
+
+@db:Wine bottle (Botella de vino)
+Bouteille de vin
+
+@db:Dove (Pichón)
+Colombe
+
+@db:(Animal used for sacrifice and offerings to God)\nAnimal utilizado para el sacrificio y las ofrendas a Dios
+Animal offert en sacrifice et en offrande à Dieu
+
+@db:Pigeon (Tórtola)
+Pigeon
+
+@db:Cerdo
+Porc
+
+@db:Oveja
+Brebis
+
+@db:Egypt Prison Key (Llave Prisión Egipto)
+Clé de la prison d'Égypte
+
+@db:This is used to open the prison cells\n(Esto sirve para abrir las celdas de la prisión)
+Sert à ouvrir les cellules de la prison
+
+@db:Drachm (Dracma)
+Drachme
+
+@db:Currency. Every year, each person had to pay a didrachma (= 2 drachmas) for the Temple.\n(Moneda. Cada año, cada persona tenía que pagar un didracma (= 2 dracmas) para el Templo.)
+Monnaie. Chaque année, chacun devait payer une didrachme\n(= 2 drachmes) pour le Temple.
+
+@db:Sickle (Hoz)
+Faucille
+
+@db:This is necessary to collect vegetables\n(Esto es necesario para recoger las hortalizas)
+Indispensable pour récolter les légumes
+
+@db:Breast pump (Saca leches)
+Tire-lait
+
+@db:This is used to get milk from animals\n(Esto se utiliza para sacar la leche de los animales)
+Sert à traire les animaux
+
+@db:Net (Red)
+Filet
+
+@db:This is for catching fish\n(Sirve para pescar peces)
+Sert à attraper des poissons
+
+@db:Ax (Hacha)
+Hache
+
+@db:It is used to cut wood\n(Sirve para cortar madera)
+Sert à couper du bois
+
+@db:Hammer (Martillo)
+Marteau
+
+@db:It is used to repair things: bridges, houses...\n(Sirve para reparar cosas: puentes, casas...
+Sert à réparer : ponts, maisons...
+
+@db:Belt (Cinturón)
+Ceinture
+
+@db:Good for preventing robberies from thieves\n(Bueno para evitar robos de ladrones)
+Utile contre les voleurs
+
+@db:Holy water (Agua bendita)
+Eau bénite
+
+@db:Repellent against spirits\n(Repelente contra espíritus)
+Repousse les esprits
+
+@db:Shoes (Zapatos)
+Chaussures
+
+@db:Perfect for not pricking your feet\n(Perfecto para no pinchar tus pies)
+Parfaites pour ne pas se piquer les pieds
+
+@db:Wolf Breastplate (Coraza de lobos)
+Cuirasse anti-loups
+
+@db:Good for repelling wolf attacks\n(Bueno para repelar ataques de lobos)
+Utile pour repousser les loups
+
+@db:Shield (Escudo)
+Bouclier
+
+@db:Good against snakes\n(Bueno contra serpientes)
+Utile contre les serpents
+
+@db:Face mask (Mascarilla)
+Masque
+
+@db:Repellent against leprosy: the Covid of the time\n(Repelente contra la lepra: el Covid de la época)
+Protège de la lèpre : le Covid de l'époque
+
+@db:Lobo
+Loup
+
+@db:Posesión
+Possession
+
+@db:Leví
+Lévi
+
+@db:Fariseo
+Pharisien
+
+@db:Fiera desierto
+Fauve du désert
+
+@db:Niña ocupa casa María
+Fille qui squatte chez Marie
+
+@db:Maestro de la ley
+Docteur de la Loi
+
+@db:Demonio
+Démon
+
+@db:Judío 1
+Juif 1
+
+@db:Judío 2
+Juif 2
+
+@db:Judía 1
+Juive 1
+
+@db:Judía 2
+Juive 2
+
+@db:Level (Nivel)
+Niveau
+
+@db:Lv.
+Nv.
+
+@db:Life (Vida)
+Vie
+
+@db:Lf.
+Vie
+
+@db:Mark (Nota)
+Note
+
+@db:Mrk.
+Note
+
+@db:Object (Objeto)
+Objet
+
+@db:Formation (Formación)
+Formation

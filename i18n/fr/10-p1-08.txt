@@ -1,0 +1,479 @@
+# Map007 — Jesus
+@0a116b90
+Prends le premier poisson que tu attraperas \C[18]dans ce village, \C[0]ouvre-lui la bouche, et tu y trouveras une pièce de quatre drachmes. Compris ? \C[18]C'est un poisson rouge.
+
+# Map007 — Jesus
+@7e61006a
+Prends-la et donne-la-leur pour moi et pour toi. Puis reviens ici.
+
+# Map007 — Peter
+@79710624
+C'est fait, Maître.
+
+# Map007 — Jesus
+@54138b72
+Merci, Pierre.
+
+# Map007
+@ecf06483
+\I[260] Tu as trouvé un filet !
+
+# Map008 (Inn (Posada))
+@5e829df4
+C'est 35 deniers la nuit. Tu veux rester ?
+
+# Map008 (Inn (Posada))
+@031ed66a
+Tu n'as pas assez d'argent.
+
+# Map008 (Inn (Posada))
+@79341ef4
+\C[6]Les disciples de Jean lui rapportèrent (à Jean le Baptiste) tout cela. Alors Jean appela deux de ses disciples et les envoya vers le Seigneur.
+
+# Map009 (Synagogue (Sinagoga)) — \C[6]Teacher
+@5e8b2066
+\C[6]Il se leva pour faire la lecture, et on lui remit le livre du prophète Isaïe.
+
+# Map009 (Synagogue (Sinagoga))
+@39fb74d2
+\C[6]...Il déroula le livre et trouva le passage où il était écrit :
+
+# Map009 (Synagogue (Sinagoga)) — Jesus
+@e41242b6
+L'Esprit du Seigneur est sur moi, parce qu'il m'a consacré par l'onction pour annoncer la bonne nouvelle aux pauvres. || Il m'a envoyé proclamer aux captifs la libération et aux aveugles le retour à la vue,
+
+# Map009 (Synagogue (Sinagoga))
+@23606584
+renvoyer libres les opprimés, proclamer une année de grâce du Seigneur.
+
+# Map009 (Synagogue (Sinagoga))
+@53008199
+\C[6]Puis il roula le livre, le rendit au servant et s'assit.
+
+# Map009 (Synagogue (Sinagoga))
+@2b1d645d
+\C[6]Tous, dans la synagogue, avaient les yeux fixés sur lui, et il commença par leur dire :
+
+# Map009 (Synagogue (Sinagoga))
+@546b0ba8
+Aujourd'hui s'accomplit cette Écriture que vous venez d'entendre.
+
+# Map009 (Synagogue (Sinagoga))
+@e009ecac
+\C[6]Tous lui rendaient témoignage et s'étonnaient des paroles de grâce qui sortaient de sa bouche.
+
+# Map009 (Synagogue (Sinagoga))
+@a4243a1f
+N'est-ce pas le fils de Joseph ?
+
+# Map009 (Synagogue (Sinagoga))
+@e68ecfd2
+Sûrement, vous allez me citer ce proverbe : « Médecin, guéris-toi toi-même ! || Fais donc ici, dans ton pays, ce que nous avons appris que tu as fait à Capharnaüm. »
+
+# Map009 (Synagogue (Sinagoga))
+@714fbd81
+Amen, je vous le dis : aucun prophète n'est bien accueilli dans son pays.
+
+# Map009 (Synagogue (Sinagoga))
+@dd978f04
+\C[6]En entendant cela, tous dans la synagogue devinrent furieux. || \C[6]Ils se levèrent, le poussèrent hors de la ville et le menèrent jusqu'au sommet de la colline sur laquelle la ville était bâtie, pour le jeter dans le vide.
+
+# Map009 (Synagogue (Sinagoga))
+@1a8001ee
+\C[6]Mais lui, passant au milieu d'eux, alla son chemin.
+
+# Map009 (Synagogue (Sinagoga)) — \C[6]Teacher
+@f98d3567
+\C[6]Selon son habitude, il entra dans la synagogue le jour du sabbat. Il se leva pour faire la lecture.
+
+# Map010 — \C[6]Teacher
+@a06effd7
+\C[6]Puis Jésus parcourait les villages d'alentour en enseignant.
+
+# Map010
+@83923baa
+\C[6]Il appela les Douze et commença à les envoyer deux par deux, en leur donnant autorité sur les esprits impurs. || \C[6]Il les envoya avec ces instructions :
+
+# Map010 — Jesus
+@0c57b508
+N'allez pas sur les routes des païens et n'entrez dans aucune ville des Samaritains. Allez plutôt vers les brebis perdues d'Israël. || En chemin, proclamez : « Le royaume des cieux est tout proche. » Guérissez les malades, ressuscitez les morts, purifiez les lépreux, chassez les démons.
+
+# Map010 — Jesus
+@68d275f7
+Vous avez reçu gratuitement ; donnez gratuitement.
+
+# Map010 — \C[6]Teacher
+@6b88b79f
+\C[6]Va avec Thaddée et Judas, et mets en pratique la première partie des instructions de Jésus. \C[18]Choisis l'une des 6 routes vers le sud.
+
+# Map010 — Jesus
+@e735b434
+Voici que je vous envoie comme des brebis au milieu des loups ; soyez donc prudents comme les serpents et simples comme les colombes.
+
+# Map010 — \C[6]Teacher
+@2d6ef44a
+\C[6]Va avec Jacques, fils d'Alphée, et Matthieu, et mets en pratique la deuxième partie des instructions de Jésus. \C[18]Choisis une autre des 6 routes vers le sud.
+
+# Map010 — Jesus
+@cf07cb95
+Ah !
+
+# Map010 — Jesus
+@3d8b0095
+Ne prenez rien pour la route, sauf un bâton : ni pain, ni sac, ni argent dans la ceinture. Mettez des sandales, mais ne prenez pas de tunique de rechange.
+
+# Map010 — Jesus
+@d1e7bed9
+Quand vous entrez dans une maison, restez-y jusqu'à ce que vous quittiez la région.
+
+# Map010 — Jesus
+@17a2e156
+Si quelqu'un ne vous accueille pas ou n'écoute pas vos paroles, secouez la poussière de vos pieds en quittant cet endroit : ce sera un témoignage contre eux.
+
+# Map010 — Jesus
+@ef079709
+Ne craignez pas ceux qui tuent le corps mais ne peuvent pas tuer l'âme. Craignez plutôt celui qui peut faire périr l'âme et le corps dans la géhenne.
+
+# Map010 — Jesus
+@1e0b9e1f
+Ne les craignez donc pas. Car rien n'est voilé qui ne sera dévoilé, rien n'est caché qui ne sera connu. || Ce que je vous dis dans l'obscurité, dites-le en pleine lumière ; ce que vous entendez à l'oreille, proclamez-le sur les toits.
+
+# Map010
+@1aad3ab4
+\C[6]Va avec les frères Jean et Jacques, et mets en pratique la troisième partie des instructions de Jésus. \C[18]Choisis une autre des 6 routes vers le sud.
+
+# Map010 — Jesus
+@c37c1cea
+Quiconque se déclarera pour moi devant les hommes, moi aussi je me déclarerai pour lui devant mon Père qui est aux cieux. || Mais celui qui me reniera devant les hommes, moi aussi je le renierai devant mon Père qui est aux cieux.
+
+# Map010
+@a22961d0
+\C[6]Va avec Philippe et Nathanaël, et mets en pratique la quatrième partie des instructions de Jésus. \C[18]Choisis une autre des 6 routes vers le sud.
+
+# Map010 — Jesus
+@42d6ffe2
+Qui vous accueille m'accueille, et qui m'accueille accueille celui qui m'a envoyé. || Qui accueille un prophète parce qu'il est prophète recevra une récompense de prophète.
+
+# Map010 — Jesus
+@13b1c227
+Et qui accueille un juste parce qu'il est juste recevra une récompense de juste.
+
+# Map010 — Jesus
+@f5dc178f
+Et celui qui donnera ne serait-ce qu'un verre d'eau fraîche à l'un de ces petits parce qu'il est mon disciple, amen, je vous le dis, il ne perdra pas sa récompense.
+
+# Map010
+@51cca216
+\C[6]Quand Jésus eut fini de donner ses instructions à ses douze disciples, il partit de là pour enseigner et prêcher dans leurs villes.
+
+# Map010 — \C[6]Teacher
+@2627c73c
+\C[6]Le roi Hérode entendit parler de Jésus, car son nom était devenu célèbre.
+
+# Map010
+@8e61710f
+\C[6]On disait : « Jean le Baptiste est ressuscité d'entre les morts ! Voilà pourquoi des pouvoirs miraculeux agissent en lui. » || \C[6]D'autres disaient : « C'est Élie », et d'autres encore : « C'est un prophète comme ceux d'autrefois. » || \C[6]Mais Hérode, en entendant cela, disait : « Jean, que j'ai fait décapiter, est ressuscité ! »
+
+# Map010
+@8a791150
+\C[6]Car Hérode lui-même avait fait arrêter Jean et l'avait fait enchaîner en prison, à cause d'Hérodiade, la femme de son frère Philippe, qu'il avait épousée. || \C[6]En effet, Jean disait à Hérode : « Tu n'as pas le droit de prendre la femme de ton frère ! »
+
+# Map010
+@aba881ba
+\I[110] Tu as trouvé un marteau !
+
+# Map011 (Inn (Posada))
+@76e55d20
+\I[314] Tu as trouvé 43 deniers !
+
+# Map012 (ISRAEL)
+@d0c1ff70
+Seigneur, n'y a-t-il que peu de gens qui seront sauvés ?
+
+# Map012 (ISRAEL) — Jesus
+@489fbc8d
+Efforcez-vous d'entrer par la porte étroite. Car beaucoup, je vous le dis, chercheront à entrer et ne le pourront pas.
+
+# Map012 (ISRAEL) — Joan Sabé
+@41377752
+Bonjour ! Je m'appelle Joan Sabé, et je suis le créateur de Bible Games Project. Ravi de te rencontrer, et merci beaucoup de jouer au premier jeu chrétien que j'ai créé.
+
+# Map012 (ISRAEL) — Joan Sabé
+@7087ba6a
+Tu as des questions ?
+
+# Map012 (ISRAEL) — Joan Sabé
+@d4502e6d
+Mon but est d'aider les gens à découvrir combien Dieu nous aime. Dieu est vivant et il nous aime ! C'est pour ça que je crée des jeux vidéo chrétiens : pour faire connaître Jésus. || J'espère que ce jeu aidera les gens à lire l'Évangile. Je sais que c'est beaucoup de texte, mais... tu ne crois pas que ça vaut la peine de lire l'Évangile au moins une fois dans sa vie ?
+
+# Map012 (ISRAEL) — Joan Sabé
+@9220e8aa
+Tu peux m'aider de plusieurs façons. En voici quelques-unes :
+
+# Map012 (ISRAEL) — Joan Sabé
+@ea63134e
+Dis avec moi : « Jésus, nous te demandons que ce ne soit pas un jeu comme les autres, mais qu'il nous rapproche de Toi. Aide-nous à te connaître, à t'aimer et à te suivre. Nous te le demandons en ton nom. Amen. »
+
+# Map012 (ISRAEL) — Joan Sabé
+@9ba8988c
+Tu veux me suivre maintenant ?
+
+# Map012 (ISRAEL) — Joan Sabé
+@91bb2666
+Super !
+
+# Map012 (ISRAEL) — Joan Sabé
+@ed250db5
+Donne-moi ton e-mail et je te préviendrai quand je ferai de nouveaux jeux. Promis, pas de spam. Tu peux t'inscrire sur www.biblegamesproject.com. || Tu veux le faire maintenant ?
+
+# Map012 (ISRAEL) — Joan Sabé
+@ab23a776
+Il faudra ouvrir ta messagerie. Mon adresse est biblegamesproject@gmail.com.
+
+# Map012 (ISRAEL) — Joan Sabé
+@318fe50e
+J'ai dépensé plus de 800 $ et plus de 600 heures pour faire ce jeu. L'argent m'aide à acheter de meilleures ressources (musique, personnages, logiciels, collaborateurs...). || J'ai déjà commencé mon prochain jeu. Ne le rate pas ! || Toute aide est la bienvenue, et je te remercie d'avance. Tu peux donner sur deux plateformes (sur les deux, tu peux choisir un don unique ou mensuel) :
+
+# Map012 (ISRAEL) — Joan Sabé
+@b4888f21
+Tu veux savoir qui a rendu ce jeu possible ? || D'abord, je remercie Dieu de m'aimer autant. Sans Lui, je n'aurais rien pu faire, et rien de ce que j'ai fait n'aurait de sens. || Ensuite, je remercie ma femme et mes enfants pour leur soutien et pour tout le temps qu'ils m'ont laissé pour travailler sur le jeu (j'estime y avoir passé plus de 600 heures). || Merci à mon élève M.O., qui m'a donné l'idée de faire un jeu vidéo chrétien pendant un cours de religion. Merci beaucoup. || Merci à toute ma famille, à mes amis et à mes élèves. Ils ont tous fait de moi ce que je suis aujourd'hui, et rien ne serait pareil sans eux. || Merci aux personnes qui m'ont soutenu financièrement : Yorse, Diamond Kelley et Harknessgal. Merci d'avoir cru en moi et en ce projet. Vous m'avez aidé à rêver. || Enfin, je veux remercier les personnes qui ont rendu possible cette traduction de la Bible :
+
+# Map012 (ISRAEL)
+@623c22ee
+Les citations bibliques sont adaptées de la Berean Standard Bible (BSB), que ses traducteurs ont placée dans le domaine public. Plus d'infos sur BereanBible.com.
+
+# Map012 (ISRAEL)
+@aac730b9
+Il te faut 50 unités de bois pour réparer le pont.
+
+# Map012 (ISRAEL)
+@2690ffa8
+Il te faut 50 unités de bois et un marteau pour le réparer. Les meilleurs marteaux se vendent à Béthanie.
+
+# Map012 (ISRAEL) — Jesus
+@d80a2a16
+Au dire des gens, qui suis-je ?
+
+# Map012 (ISRAEL) — Nathanael
+@029ce2a1
+Pour les uns, Jean le Baptiste ; pour d'autres, Élie ; pour d'autres encore, l'un des prophètes.
+
+# Map012 (ISRAEL) — Jesus
+@0a71ca09
+Et vous, que dites-vous ? Pour vous, qui suis-je ?
+
+# Map012 (ISRAEL) — Peter
+@32380511
+Tu es le Christ.
+
+# Map012 (ISRAEL)
+@8a99cd52
+\C[6]Et Jésus leur défendit sévèrement de parler de lui à personne.
+
+# Map012 (ISRAEL)
+@3b6e14e1
+\I[314] Tu as trouvé 11 deniers !
+
+# Map012 (ISRAEL)
+@22914813
+\C[6]Tu ferais mieux d'acheter un chandelier. C'est dangereux d'avancer dans le noir.
+
+# Map012 (ISRAEL) — Mary
+@5b16bde6
+Joseph, aide-moi, à nous deux nous pourrons rouler la pierre.
+
+# Map012 (ISRAEL)
+@b8ced8e5
+Je veux être baptisé... où est Jésus ?
+
+# Map012 (ISRAEL) — Jesus
+@47608e07
+Avance au large, et jetez vos filets pour la pêche.
+
+# Map012 (ISRAEL) — Simon
+@296f164d
+Maître, nous avons peiné toute la nuit sans rien prendre. Mais sur ta parole, je vais jeter les filets.
+
+# Map012 (ISRAEL)
+@6dbea993
+Si tu veux pêcher dans la mer Rouge, je peux te prêter mon bateau de pêche. Mais il te faut d'abord un permis bateau, qu'on obtient au village de Génésareth.
+
+# Map012 (ISRAEL)
+@a8ff2bc8
+Si tu veux, je peux te louer mon bateau de pêche. Seulement 3 deniers.
+
+# Map012 (ISRAEL)
+@5ae63469
+Le port est plein. On ne peut pas entrer en bateau.
+
+# Map012 (ISRAEL) — Jesus
+@ab0e12ea
+Venez à l'écart, dans un endroit désert, et reposez-vous un peu.
+
+# Map012 (ISRAEL)
+@995ead42
+\C[6]Car il y avait tant de gens qui allaient et venaient qu'ils n'avaient même pas le temps de manger. Ils partirent donc en barque, à l'écart, vers un endroit désert.
+
+# Map012 (ISRAEL) — \C[6]Teacher
+@13102905
+\C[6]Bravo. Maintenant, va à Capharnaüm, à l'est du village.
+
+# Map012 (ISRAEL) — \C[6]Teacher
+@68d0715b
+\C[6]On lui amena un sourd qui avait du mal à parler, et on supplia Jésus de poser la main sur lui.
+
+# Map012 (ISRAEL)
+@a6e42e67
+\C[6]Quelque temps après, il y eut une fête juive, et Jésus monta à Jérusalem. || \C[6]Or il existe à Jérusalem, près de la porte des Brebis, une piscine entourée de cinq colonnades couvertes, qu'on appelle en hébreu Bethesda.
+
+# Map012 (ISRAEL) — Peter
+@ff00ba73
+Pars d'ici et va en Judée, pour que tes disciples là-bas voient aussi les œuvres que tu fais.
+
+# Map012 (ISRAEL) — John
+@afcb9ad7
+Car personne n'agit en secret quand il veut être connu. Puisque tu fais ces choses, montre-toi au monde.
+
+# Map012 (ISRAEL) — \C[6]Teacher
+@5394fb71
+\C[6]En effet, même ses frères ne croyaient pas en lui.
+
+# Map012 (ISRAEL) — Jesus
+@b1a11578
+Pour vous, le moment est toujours favorable, mais mon temps n'est pas encore venu. Le monde ne peut pas vous haïr, mais moi, il me hait, parce que je témoigne que ses œuvres sont mauvaises.
+
+# Map012 (ISRAEL) — Jesus
+@2d9edcf8
+Montez à la fête, vous. Moi, je ne monte pas à cette fête, car mon temps n'est pas encore venu.
+
+# Map012 (ISRAEL)
+@98118c25
+\C[6]Après avoir dit cela, Jésus resta en Galilée. Mais lorsque ses frères furent montés à la fête, il y monta lui aussi, non pas ouvertement, mais en secret.
+
+# Map012 (ISRAEL) — \C[6]Teacher
+@3aa3156a
+\C[6]Le lendemain, comme ils quittaient Béthanie, Jésus eut faim.
+
+# Map012 (ISRAEL)
+@7ed92f98
+\C[6]Voyant de loin un figuier couvert de feuilles, il alla voir s'il y trouverait des fruits. || \C[6]Mais en arrivant, il ne trouva que des feuilles, car ce n'était pas la saison des figues. Alors il dit à l'arbre :
+
+# Map012 (ISRAEL) — Jesus
+@b2dbd943
+Que plus jamais personne ne mange de ton fruit !
+
+# Map012 (ISRAEL)
+@d8f69483
+\C[6]Comme ils approchaient de Jérusalem, vers Bethphagé et Béthanie, près du mont des Oliviers, Jésus envoya deux de ses disciples en leur disant :
+
+# Map012 (ISRAEL) — Jesus
+@fe83809f
+Allez au village qui est en face de vous (\C[18]Bethphagé\C[0]) ; dès que vous y entrerez, || vous trouverez un ânon attaché, sur lequel personne ne s'est encore assis. Détachez-le et amenez-le.
+
+# Map012 (ISRAEL) — Jesus
+@9d5f34c6
+Si quelqu'un vous demande : « Pourquoi faites-vous cela ? », répondez : « Le Seigneur en a besoin, et il le renverra bientôt. »
+
+# Map012 (ISRAEL) — \C[6]Teacher
+@c39a2c2f
+\C[6]Ils amenèrent l'ânon à Jésus, jetèrent sur lui leurs manteaux, et Jésus s'assit dessus.
+
+# Map012 (ISRAEL)
+@a1677cef
+\C[6]Beaucoup étendirent leurs manteaux sur le chemin, d'autres des branches coupées dans les champs.
+
+# Map012 (ISRAEL)
+@aecabb57
+Hosanna ! Béni soit celui qui vient au nom du Seigneur ! Béni soit le règne qui vient, celui de notre père David ! Hosanna au plus haut des cieux !
+
+# Map012 (ISRAEL) — \C[6]Teacher
+@11a5cb8c
+\C[6]Le matin, en repassant, ils virent le figuier desséché jusqu'aux racines. Pierre se souvint et dit :
+
+# Map012 (ISRAEL) — Peter
+@401da110
+Rabbi, regarde ! Le figuier que tu as maudit est desséché.
+
+# Map012 (ISRAEL) — Jesus
+@c7b7178c
+Ayez foi en Dieu. Amen, je vous le dis : si quelqu'un dit à cette montagne : « Soulève-toi et jette-toi dans la mer », || et s'il ne doute pas dans son cœur, mais croit que ce qu'il dit arrivera, cela lui sera accordé.
+
+# Map012 (ISRAEL) — Jesus
+@7c1c81f9
+C'est pourquoi je vous dis : tout ce que vous demandez dans la prière, croyez que vous l'avez reçu, et cela vous sera accordé.
+
+# Map012 (ISRAEL) — Jesus
+@e4c8eba0
+Et quand vous êtes debout pour prier, si vous avez quelque chose contre quelqu'un, pardonnez-lui, afin que votre Père qui est aux cieux vous pardonne aussi vos fautes.
+
+# Map012 (ISRAEL)
+@d6d5bf88
+\C[6]Traverse la grotte, puis entre dans la synagogue et guéris la femme malade.
+
+# Map013 — \C[6]Teacher
+@b095a615
+\C[6]Entre trois et six heures du matin, Jésus vint vers eux en marchant sur la mer.
+
+# Map013
+@f5e3a0f1
+\C[6]En le voyant marcher sur la mer, les disciples furent terrifiés :
+
+# Map013 — James
+@02296b7f
+C'est un fantôme !
+
+# Map013 — Jesus
+@0748d055
+Confiance ! C'est moi. N'ayez pas peur.
+
+# Map013 — \C[6]Teacher
+@6b07c068
+\C[6]Quand ils furent remontés dans la barque, le vent tomba. Alors ceux qui étaient dans la barque se prosternèrent devant lui.
+
+# Map013
+@13004ee7
+\C[18]Récupère du bois pour réparer le pont de pierre cassé entre Capharnaüm et Bethsaïde.
+
+# Map014 — \C[6]Teacher
+@8de3da53
+\C[6]Bravo, tu as accompli la première partie des instructions de Jésus.
+
+# Map014 — Thaddeus
+@d595dde1
+Le royaume des cieux est tout proche !
+
+# Map014 — \C[6]Teacher
+@96019b64
+\C[6]\N[23], suis les instructions du Maître : va guérir et prêcher.
+
+# Map015
+@d14571b3
+Merci ! Accepte cet argent comme récompense, je t'en prie.
+
+# Map015 — \C[6]Teacher
+@7aaba23d
+\C[6]\N[23], tu n'as pas entendu ce qu'a dit Jésus ? « Vous avez reçu gratuitement ; donnez gratuitement. » Tu vas devoir recommencer.
+
+# Map015 — \C[6]Teacher
+@ccce25cb
+\C[6]Bravo, \N[23]. Jésus a dit : « Vous avez reçu gratuitement ; donnez gratuitement. » \C[18]Mission accomplie !
+
+# Map015
+@e95d7f1c
+Tu n'as pas encore fini toute la mission. Tu ne peux pas passer.
+
+# Map016 (Town (Pueblo))
+@6abae7cb
+Sors de ma maison !
+
+# Map016 (Town (Pueblo)) — God the Father
+@107a9ab6
+Ce jeu raconte l'histoire de notre {héros|héroïne}, qui vient d'emménager dans une nouvelle maison et d'arriver dans une nouvelle école, et qui va commencer à se poser toutes ces questions.
+
+# Map016 (Town (Pueblo)) — God the Father
+@9af7ca2f
+Alors rejoins-moi dans cette aventure pour découvrir quel chemin choisira notre {héros|héroïne}, et quels défis et aventures l'attendent.
+
+# Map016 (Town (Pueblo)) — \C[6]Mother
+@9215b5f1
+\C[6]Les enfants, amusez-vous bien pour votre premier jour d'école.

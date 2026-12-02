@@ -1,0 +1,359 @@
+@b8a84d2d
+\C[3]COMMENCER À LA SÉANCE 2 :
+
+@d2f942fa
+\C[6]Si tu commences le jeu à la séance 2, ta note de départ sera de 10 points. Si tu préfères garder la note que tu avais, reviens en arrière et continue ta partie sauvegardée.
+
+@6bdd7043
+\C[3]COMMENCER À LA SÉANCE 3 :
+
+@79bb198d
+\C[6]Si tu commences le jeu à la séance 3, ta note de départ sera de 10 points. Si tu préfères garder la note que tu avais, reviens en arrière et continue ta partie sauvegardée.
+
+@6daa5e70
+\C[3]COMMENCER À LA SÉANCE 1 :
+
+@0af1cf63
+\C[3]COMMENCER À LA SÉANCE 4 :
+
+@86dba066
+\C[6]Si tu commences le jeu à la séance 4, ta note de départ sera de 10 points. Si tu préfères garder la note que tu avais, reviens en arrière et continue ta partie sauvegardée.
+
+@e42fef40
+\C[3]COMMENCER À LA SÉANCE 5 :
+
+@bc868231
+\C[6]Si tu commences le jeu à la séance 5, ta note de départ sera de 10 points. Si tu préfères garder la note que tu avais, reviens en arrière et continue ta partie sauvegardée.
+
+@449bb480
+\C[3]COMMENCER À LA SÉANCE 6 :
+
+@003c9589
+\C[6]Si tu commences le jeu à la séance 6, ta note de départ sera de 10 points. Si tu préfères garder la note que tu avais, reviens en arrière et continue ta partie sauvegardée.
+
+@64b40ccc
+\C[3]COMMENCER À LA SÉANCE 7 :
+
+@7dba0bc0
+\C[6]Si tu commences le jeu à la séance 7, ta note de départ sera de 10 points. Si tu préfères garder la note que tu avais, reviens en arrière et continue ta partie sauvegardée.
+
+@cf236ca3
+Vous êtes la lumière du monde. Une ville située sur une montagne ne peut être cachée. || On n'allume pas non plus une lampe pour la mettre sous un boisseau, mais on la met sur le lampadaire, et elle éclaire tous ceux qui sont dans la maison.
+
+@50691920
+De même, que votre lumière brille devant les hommes, afin qu'ils voient vos bonnes œuvres et rendent gloire à votre Père qui est aux cieux.
+
+@3920e5b0
+Vous êtes le sel de la terre.
+
+@689678f0
+Mais si le sel perd sa saveur, comment lui rendra-t-on son goût ? Il n'est plus bon à rien, sinon à être jeté dehors et piétiné par les hommes.
+
+@866624cf
+\C[18]Ne te laisse pas piétiner, sinon tu perdras ta saveur. Ce monde a besoin de bons chrétiens.
+
+@6eb17a75
+\C[6]Tu t'es fait piétiner. On dirait que tu n'as pas compris le passage sur le sel. Jésus voulait dire qu'il ne faut pas laisser les gens mauvais nous égarer.
+
+@46c2d7c5
+Car je vous le dis : si votre justice ne dépasse pas celle des scribes et des pharisiens, vous n'entrerez jamais dans le Royaume des Cieux.
+
+@bfbc3b54
+Vous avez entendu qu'il a été dit aux anciens : « Tu ne commettras pas de meurtre » et « Celui qui commet un meurtre sera passible de jugement. » || Mais moi, je vous dis que quiconque se met en colère contre son frère sera passible de jugement. || Celui qui dit à son frère : « Bon à rien ! » sera passible du Sanhédrin. Et celui qui dit : « Fou ! » sera passible du feu de la géhenne.
+
+@884f0afb
+Si donc tu présentes ton offrande à l'autel et que là tu te souviens que ton frère a quelque chose contre toi, laisse ton offrande là, devant l'autel. || Va d'abord te réconcilier avec ton frère ; puis viens présenter ton offrande.
+
+@3d28e20d
+Souviens-toi du jour du Seigneur pour le sanctifier.
+
+@f2060ad2
+\C[11]\N[23]\C[6], penses-tu que c'est le commandement suivant ?
+
+@193400e0
+\C[6]Mauvaise réponse... Tu perds 10 deniers.
+
+@b5e67fed
+\C[6]Très bien ! Continue à chercher le bon.
+
+@bd5470de
+\C[6]Très bien ! Maintenant, ramasse les rouleaux.
+
+@8e88595b
+\C[6]Mauvaise réponse. Tu perds 10 deniers. Mais comme je t'ai déjà donné la réponse, ramasse quand même les rouleaux.
+
+@4b487497
+Tu ne prononceras pas en vain le nom du Seigneur ton Dieu.
+
+@3373d510
+Tu n'auras pas d'autres dieux que moi.
+
+@b3d1779c
+\C[11]\N[23]\C[6], penses-tu que c'est le premier commandement ?
+
+@4e258add
+\C[6]Très bien ! Maintenant, ramasse les rouleaux et apporte-les au coffre.
+
+@d8a2893b
+Honore ton père et ta mère.
+
+@aa46c81b
+Tu ne tueras pas.
+
+@f2767861
+Tu ne commettras pas d'adultère.
+
+@2ba4ac1e
+Tu ne voleras pas.
+
+@8369ccdb
+Tu ne porteras pas de faux témoignage contre ton prochain.
+
+@5880fec0
+Tu ne convoiteras pas la femme de ton prochain.
+
+@284aa42c
+Tu ne convoiteras pas les biens de ton prochain.
+
+@e9a772a2
+\C[6]Pas activé, dépêche-toi.
+
+@9d953f9c
+Ne pensez pas que je sois venu abolir la Loi ou les Prophètes. Je ne suis pas venu abolir, mais accomplir. || Car je vous le dis en vérité : jusqu'à ce que le ciel et la terre passent, pas la plus petite lettre, pas un seul trait de plume ne disparaîtra de la Loi, avant que tout soit accompli.
+
+@b35da496
+Celui donc qui enfreindra l'un de ces plus petits commandements, et qui enseignera aux autres à faire de même, sera appelé le plus petit dans le Royaume des Cieux.
+
+@968096ff
+Mais celui qui les mettra en pratique et les enseignera sera appelé grand dans le Royaume des Cieux.
+
+@4b4752de
+\C[6]Je veux être appelée grande dans le Royaume des Cieux. C'est pour ça que je vous enseigne les 10 commandements.
+
+@50f368e8
+\C[6]Commence par le premier. \C[18]Tu perdras 10 deniers à chaque erreur.
+
+@e60309cd
+Mon frère... pardonne-moi.
+
+@aa69b9e7
+Ne t'inquiète pas... tu sais bien qu'on fait tous des erreurs. Je te pardonne.
+
+@49c699c8
+C'est vrai ?!
+
+@d9db0fa6
+Mets-toi vite d'accord avec ton adversaire, pendant que tu es encore en chemin avec lui vers le tribunal. || Sinon, il pourrait te livrer au juge, le juge au garde, et tu serais jeté en prison. || Amen, je te le dis : tu n'en sortiras pas avant d'avoir payé jusqu'au dernier centime.
+
+@34cc2a69
+Vous avez entendu qu'il a été dit : « Tu ne commettras pas d'adultère. » || Mais moi, je vous dis que quiconque regarde une femme avec convoitise a déjà commis l'adultère avec elle dans son cœur.
+
+@0072951b
+Si ton œil droit te fait tomber dans le péché, arrache-le et jette-le loin de toi. Mieux vaut pour toi perdre un de tes membres que de voir ton corps tout entier jeté dans la géhenne.
+
+@9fec2502
+Et si ta main droite te fait tomber dans le péché, coupe-la et jette-la loin de toi. Mieux vaut pour toi perdre un de tes membres que de voir ton corps tout entier s'en aller dans la géhenne.
+
+@2499384f
+\C[6]Regarder les gens avec convoitise est un péché, que ce soit sur internet ou dans la rue. Voici un défi :
+
+@a131ad64
+Il a été dit aussi : « Celui qui renvoie sa femme doit lui donner un acte de divorce. » || Mais moi, je vous dis que quiconque renvoie sa femme, sauf en cas d'union illégitime, l'expose à l'adultère.
+
+@4d55bd92
+Tu me dégoûtes. Je veux qu'on se sépare.
+
+@2b65e7b1
+Quelqu'un veut m'épouser ?
+
+@b7281773
+Et celui qui épouse une femme renvoyée commet l'adultère.
+
+@6d2c9388
+\C[6]Tu as regardé une femme avec convoitise. Tu as péché... ce n'est pas le chemin du Seigneur.
+
+@3cf5d9a0
+Veux-tu m'épouser ?
+
+@8522a957
+Tu as commis l'adultère. Jésus dit que celui qui épouse une femme renvoyée commet l'adultère. Paie 20 deniers pour ne pas avoir compris la Parole de Dieu.
+
+@36a39f30
+\C[6]Félicitations ! Tu as compris l'effort que demande l'amour.
+
+@fd525558
+Gardez-vous d'accomplir vos actes de justice devant les hommes pour être vus d'eux. Sinon, vous n'aurez pas de récompense auprès de votre Père qui est aux cieux.
+
+@fc272e08
+Quand donc tu fais l'aumône, ne fais pas sonner la trompette devant toi, comme les hypocrites dans les synagogues et dans les rues...
+
+@756b3c70
+...pour être honorés par les hommes.
+
+@eba6bd9f
+Regardez comme je suis bon ! Je vais donner de l'argent à cette femme dans le besoin.
+
+@36586797
+Mais quand tu fais l'aumône, que ta main gauche ignore ce que fait ta main droite, afin que ton aumône reste dans le secret. || Et ton Père, qui voit dans le secret, te le rendra.
+
+@9340e1d8
+Vous avez entendu qu'il a été dit : « Tu aimeras ton prochain » et « Tu haïras ton ennemi. » || Mais moi, je vous dis : aimez vos ennemis et priez pour ceux qui vous persécutent, afin d'être les fils de votre Père qui est aux cieux. || Il fait lever son soleil sur les méchants et sur les bons, et il fait tomber la pluie sur les justes et sur les injustes. || Si vous aimez ceux qui vous aiment, quelle récompense aurez-vous ? Les collecteurs d'impôts n'en font-ils pas autant ? || Et si vous ne saluez que vos frères, que faites-vous d'extraordinaire ? Les païens n'en font-ils pas autant ?
+
+@3c49c541
+Soyez donc parfaits, comme votre Père céleste est parfait.
+
+@5783ed97
+Pardonnez-moi, mes frères... Jésus m'a fait comprendre que la violence n'est pas la solution.
+
+@fd70899d
+\C[18]Des ennemis arrivent pour te faire du mal... Comment penses-tu devoir réagir ?
+
+@c655cb56
+Si quelqu'un veut te faire un procès et prendre ta tunique, laisse-lui aussi ton manteau ; || et si quelqu'un te force à faire un mille, fais-en deux avec lui.
+
+@30a24ca5
+Donne à celui qui te demande, et ne te détourne pas de celui qui veut t'emprunter.
+
+@7e92f852
+Jésus veut que nous soyons parfaits, et que nous fassions du bien à ceux qui nous font du mal... Je ne sais pas si j'en suis capable.
+
+@95d1988c
+Vous avez entendu qu'il a été dit : « Œil pour œil et dent pour dent. »
+
+@45e4a119
+Mais moi, je vous dis de ne pas résister au méchant. Si quelqu'un te gifle sur la joue droite, tends-lui aussi l'autre.
+
+@8fab2737
+Je crois que je ne fais pas ce que Jésus veut. En vérité, chaque fois que je fais du mal à quelqu'un, je perds la paix du cœur...
+
+@f7597d98
+Tu peux me donner un morceau de pain ?
+
+@59884277
+Hum... d'accord.
+
+@13e773d2
+Comment puis-je t'aider ?
+
+@6007496c
+\C[6]Tu n'as pas atteint l'objectif.
+
+@878d697f
+Et quand vous priez, ne soyez pas comme les hypocrites. Ils aiment prier debout dans les synagogues et aux coins des rues pour être vus des hommes.
+
+@39856f6f
+Amen, je vous le dis : ils ont déjà reçu toute leur récompense.
+
+@b9c8fd3b
+Mais toi, quand tu pries, entre dans ta chambre, ferme la porte, et prie ton Père qui est présent dans le secret. Et ton Père, qui voit dans le secret, te le rendra.
+
+@10bdf56c
+Et quand vous priez, ne rabâchez pas comme les païens, car ils pensent qu'à force de paroles ils seront exaucés.
+
+@85f3d389
+Ne les imitez pas, car votre Père sait de quoi vous avez besoin avant que vous le lui demandiez.
+
+@87a690b1
+Mais amassez-vous des trésors dans le ciel, où ni la mite ni la rouille ne détruisent, et où les voleurs ne percent pas les murs pour voler. || Car là où est ton trésor, là aussi sera ton cœur.
+
+@49605b1f
+\C[18]Ramasse les richesses de la terre et apporte-les au Ciel.
+
+@af2f57ef
+\C[18]Ouvre le coffre une fois pour chaque coffre que tu as ramassé.
+
+@3bb2a6bb
+L'œil est la lampe du corps. Si ton œil est bon, ton corps tout entier sera plein de lumière. || Mais si ton œil est mauvais, ton corps tout entier sera plein de ténèbres. Si donc la lumière qui est en toi est ténèbres, quelles ténèbres ce sera !
+
+@c7838c92
+Nul ne peut servir deux maîtres : ou bien il haïra l'un et aimera l'autre, ou bien il s'attachera à l'un et méprisera l'autre. || Vous ne pouvez pas servir à la fois Dieu et l'Argent.
+
+@5e5ee22b
+\C[6]Ne tombe pas dans la tentation de l'argent. Si le diable te touche, tu perds.
+
+@46428a4f
+Je suis le chemin du bonheur et de l'amour. Tu as bien choisi. Passe maintenant à la leçon suivante de mon Fils.
+
+@75c2f399
+Méfie-toi de la tentation de l'argent.
+
+@a6ff6b32
+Tu es {tombé|tombée} dans la tentation de l'argent. Tu as perdu.
+
+@b6869026
+C'est pourquoi je vous dis : ne vous inquiétez pas pour votre vie, de ce que vous mangerez ou boirez, ni pour votre corps, de ce dont vous serez vêtus. || La vie n'est-elle pas plus que la nourriture, et le corps plus que le vêtement ?
+
+@dd5b54cd
+Regardez les oiseaux du ciel : ils ne sèment pas, ne moissonnent pas, n'amassent pas dans des greniers, et pourtant votre Père céleste les nourrit.
+
+@4a80e583
+\C[18]Cueille les fruits que Dieu le Père donne aux oiseaux pour les nourrir. Mais attention à ne pas te faire manger par les hiboux.
+
+@c624369c
+Ne jugez pas, afin de ne pas être jugés. Car on vous jugera du jugement dont vous jugez, et on vous mesurera avec la mesure dont vous mesurez. || Pourquoi regardes-tu la paille qui est dans l'œil de ton frère, alors que tu ne remarques pas la poutre qui est dans ton œil ?
+
+@ae5f2a53
+Comment peux-tu dire à ton frère : « Laisse-moi enlever la paille de ton œil », alors qu'il y a une poutre dans ton œil à toi ? Hypocrite !
+
+@468afe98
+Enlève d'abord la poutre de ton œil, et alors tu verras clair pour enlever la paille de l'œil de ton frère.
+
+@34f4a38a
+Ma sœur, as-tu vu la paille dans ton œil ? Laisse-moi te l'enlever.
+
+@fb647d94
+Pourquoi tu m'embêtes, alors que tu ne remarques pas la poutre dans ton œil à toi ?
+
+@7b6edceb
+Hypocrite ! Enlève d'abord la poutre de ton œil, et alors tu verras clair pour enlever la paille de l'œil de ton frère.
+
+@b30b4386
+Ne donnez pas aux chiens ce qui est saint ; ne jetez pas vos perles devant les porcs. Sinon, ils pourraient les piétiner, puis se retourner pour vous déchirer.
+
+@cbb51e0b
+Maman, je peux avoir un morceau de pain, s'il te plaît ?
+
+@7319647c
+Bien sûr, mon fils.
+
+@badf71fb
+Demandez, et l'on vous donnera ; cherchez, et vous trouverez ; frappez, et l'on vous ouvrira. Car quiconque demande reçoit.
+
+@4dc7a33d
+Coucou, maman !
+
+@3758537e
+Maman, je pourrais manger des fruits de mer ?
+
+@6881b259
+x1:\I[260]Tu as reçu un plateau de fruits de mer.
+
+@6099787d
+Ainsi, tout ce que vous voulez que les autres fassent pour vous, faites-le vous-mêmes pour eux. Car c'est là l'essentiel de la Loi et des Prophètes.
+
+@816d788f
+Méfiez-vous des faux prophètes. Ils viennent à vous déguisés en brebis, mais au-dedans ce sont des loups voraces.
+
+@df3e2486
+C'est à leurs fruits que vous les reconnaîtrez. Cueille-t-on des raisins sur des épines, ou des figues sur des chardons ? || De même, tout bon arbre donne de bons fruits, mais l'arbre mauvais donne de mauvais fruits.
+
+@b7a4e771
+Un bon arbre ne peut pas donner de mauvais fruits, ni un arbre mauvais donner de bons fruits.
+
+@ac741e46
+\C[18]Cueille les bons fruits sur les bons arbres. Mais méfie-toi des faux prophètes. Ce sont en réalité des loups.
+
+@62361d8d
+\C[18]Mets-toi dans la file.
+
+@98dfb52a
+Au suivant.
+
+@4a72b17c
+Seigneur, Seigneur, n'est-ce pas en ton nom que nous avons prophétisé, en ton nom que nous avons chassé les démons, et fait beaucoup de miracles ?
+
+@90c81c1f
+Je ne vous ai jamais connus ; écartez-vous de moi, vous qui pratiquez l'iniquité !
+
+@909f8309
+Ainsi, quiconque entend ces paroles que je dis et les met en pratique est comme un homme sage qui a bâti sa maison sur le roc.

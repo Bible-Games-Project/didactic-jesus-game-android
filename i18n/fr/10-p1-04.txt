@@ -1,0 +1,359 @@
+@choice:Today salvation has come to this house... The Son of Man came to seek and to save the lost.
+Le salut est venu pour cette maison... Le Fils de l'homme est venu sauver les perdus.
+
+@choice:He told him and the crowd the parable of the gold coins.
+Il leur raconta, à lui et à la foule, la parabole des pièces d'or.
+
+@choice:\C[6]Go home
+\C[6]Rentre à la maison
+
+@choice:Sit here while I go over there and pray.
+Asseyez-vous ici pendant que je vais là-bas pour prier.
+
+@choice:My soul is consumed with sorrow to the point of death.
+Mon âme est triste à en mourir.
+
+@choice:My Father, if it is possible, let this cup pass from me.
+Mon Père, s'il est possible, que cette coupe passe loin de moi.
+
+@choice:I came to testify to the truth. Everyone who belongs to the truth listens to my voice.
+Je suis venu rendre témoignage à la vérité. Quiconque est de la vérité écoute ma voix.
+
+@choice:My kingdom is in this world, and I will send an army of angels to defend me.
+Mon royaume est de ce monde, et j'enverrai une armée d'anges pour me défendre.
+
+@choice:You Romans have no authority to crucify me.
+Vous, les Romains, n'avez pas le pouvoir de me crucifier.
+
+@choice:None of these is correct.
+Aucune n'est correcte.
+
+@choice:My God, my God, why have you forsaken me?
+Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?
+
+@choice:I am thirsty.
+J'ai soif.
+
+@choice:Father, forgive them, for they do not know what they are doing.
+Père, pardonne-leur, car ils ne savent pas ce qu'ils font.
+
+@choice:What are you discussing so intently as you walk along?
+De quoi discutez-vous ainsi en marchant ?
+
+@choice:Peace be with you.
+La paix soit avec vous.
+
+@choice:O foolish ones, and slow of heart to believe all that the prophets have spoken!
+Esprits sans intelligence, cœurs lents à croire tout ce qu'ont dit les prophètes !
+
+@choice:All authority in heaven and on earth has been given to me.
+Tout pouvoir m'a été donné au ciel et sur la terre.
+
+@choice:Therefore go and make disciples of all nations.
+Allez donc, de toutes les nations faites des disciples.
+
+@choice:And surely I am with you always, even to the end of the age.
+Et moi, je suis avec vous tous les jours, jusqu'à la fin du monde.
+
+@choice:\C[18]Take a screenshot
+\C[18]Fais une capture d'écran
+
+@choice:\C[18]Go to the Temple and talk to the man who was healed
+\C[18]Va au Temple parler à l'homme qui a été guéri
+
+@choice:Session 2: (1st year) Baptism, temptations, first miracle, disciples
+Séance 2 : (1re année) Baptême, tentations, premier miracle, disciples
+
+@choice:Session 3: Stay in Capernaum, miracles, parables, exorcisms
+Séance 3 : Séjour à Capharnaüm, miracles, paraboles, exorcismes
+
+@choice:Session 4: (2nd year) Jerusalem, the Twelve, Beatitudes, miracles, John the Baptist dies
+Séance 4 : (2e année) Jérusalem, les Douze, Béatitudes, miracles, mort de Jean-Baptiste
+
+@choice:Session 5: (3rd year) Healings, Transfiguration, Feast of Tabernacles, parables, prayer
+Séance 5 : (3e année) Guérisons, Transfiguration, fête des Tentes, paraboles, prière
+
+@choice:Session 6: Bethany, Feast of Dedication, healings, parables, Lazarus, Zacchaeus, Bartimaeus
+Séance 6 : Béthanie, Dédicace, guérisons, paraboles, Lazare, Zachée, Bartimée
+
+@choice:Session 7: Holy Thursday, Passion, Resurrection, Ascension
+Séance 7 : Jeudi saint, Passion, Résurrection, Ascension
+
+@choice:\C[18]Light all the lamps. You have 25 seconds.
+\C[18]Allume toutes les lampes. Tu as 25 secondes.
+
+@choice:\C[18]Put the 10 commandments in order
+\C[18]Mets les 10 commandements dans l'ordre
+
+@choice:\C[18]Don't look at any woman in the pool. Run!
+\C[18]Ne regarde aucune femme à la piscine. Cours !
+
+@choice:\C[18]Buy some bread for someone in need.
+\C[18]Achète du pain pour quelqu'un dans le besoin.
+
+@choice:\C[18]Pick up the sword.
+\C[18]Ramasse l'épée.
+
+@choice:\C[18]I'll try!
+\C[18]Je vais essayer !
+
+@choice:\C[18]Head to Capernaum
+\C[18]Dirige-toi vers Capharnaüm
+
+@choice:\C[18]Pick some heads of wheat.
+\C[18]Cueille quelques épis de blé.
+
+@choice:\C[18]Talk to the people between Gennesaret and Magdala
+\C[18]Parle aux gens entre Génésareth et Magdala
+
+@choice:\C[18]Head to Gergesea.
+\C[18]Va vers Gergésa.
+
+@choice:\C[18]The mountain is north of Gergesea.
+\C[18]La montagne est au nord de Gergésa.
+
+@choice:\C[18]Go to the house east of Gergesea.
+\C[18]Va à la maison à l'est de Gergésa.
+
+@choice:\C[18]Go to eat.
+\C[18]Va manger.
+
+@choice:\C[18]Go to Mount Ginosar
+\C[18]Va au mont Ginosar
+
+@choice:\C[18]Find him.
+\C[18]Trouve-le.
+
+@choice:\C[18]Go back up Mount Ginosar.
+\C[18]Remonte sur le mont Ginosar.
+
+@choice:\C[18]Go to the house of the synagogue official.
+\C[18]Va chez le chef de la synagogue.
+
+@choice:\C[18]Head to Capernaum.
+\C[18]Dirige-toi vers Capharnaüm.
+
+@choice:\C[18]Go to Nain.
+\C[18]Va à Naïn.
+
+@choice:Go to school
+Aller à l'école
+
+@choice:Back to bed
+Retourner au lit
+
+@choice:Back to sleep
+Me rendormir
+
+@choice:\C[6]Where's my classroom?
+\C[6]Où est ma classe ?
+
+@choice:\C[6]Can I go home?
+\C[6]Je peux rentrer chez moi ?
+
+@choice:\C[6]Are you happy?
+\C[6]Vous êtes heureux ?
+
+@choice:\C[6]Where's the playground?
+\C[6]Où est la cour de récré ?
+
+@choice:\C[6]Where's the cafeteria?
+\C[6]Où est la cantine ?
+
+@choice:\C[18]I think I'll sit next to Anne!
+\C[18]Je crois que je vais m'asseoir à côté d'Anne !
+
+@choice:\C[18]Go talk to Alex.
+\C[18]Va parler à Alex.
+
+@choice:Go to class.
+Aller en classe.
+
+@choice:\C[18]Go to sleep.
+\C[18]Va dormir.
+
+@choice:\C[18]Go through Sidon, and follow the road.
+\C[18]Passe par Sidon, et suis la route.
+
+@choice:\C[18]Go to Magadan and talk to the Pharisees.
+\C[18]Va à Magadan et parle aux pharisiens.
+
+@choice:\C[18]Go to Bethsaida and look for a blind man.
+\C[18]Va à Bethsaïde et cherche un aveugle.
+
+@choice:\C[18]It's late. Sleep in the guest bed.
+\C[18]Il est tard. Dors dans le lit d'amis.
+
+@choice:\C[18]Go to Mount Tabor.
+\C[18]Va au mont Thabor.
+
+@choice:\C[18]Enter the cave.
+\C[18]Entre dans la grotte.
+
+@choice:Can I visit my sick grandmother?
+Je peux aller voir ma grand-mère malade ?
+
+@choice:Is Jesus alive?
+Jésus est-il vivant ?
+
+@choice:Can I steal something?
+Je peux voler quelque chose ?
+
+@choice:\C[18]Go to the casino
+\C[18]Va au casino
+
+@choice:\C[18]OK
+\C[18]OK
+
+@choice:Can you give me some money?
+Vous pouvez me donner de l'argent ?
+
+@choice:Where are we?
+Où sommes-nous ?
+
+@choice:\C[18]Go to see her
+\C[18]Va la voir
+
+@choice:\C[18]Visit as many patients as you can
+\C[18]Rends visite à autant de malades que possible
+
+@choice:\C[18]Go to my room and sleep
+\C[18]Va dans ma chambre et dors
+
+@choice:\C[18]Go out partying
+\C[18]Sortir faire la fête
+
+@choice:\C[6]Follow Anne.
+\C[6]Suis Anne.
+
+@choice:\C[18]I'm going to talk to the police!
+\C[18]Je vais parler à la police !
+
+@choice:Me too
+Moi aussi
+
+@choice:I don't like it
+Je n'aime pas ça
+
+@choice:Read something
+Lire quelque chose
+
+@choice:Play Didactic Jesus Game
+Jouer à Didactic Jesus Game
+
+@choice:\C[18]Find a comfortable place and pray a little.
+\C[18]Trouve un endroit confortable et prie un peu.
+
+@choice:\C[6]And in the morning \C[18]he returned to the Temple.
+\C[6]Et au matin, \C[18]il retourna au Temple.
+
+@choice:\C[18]Talk to Peter.
+\C[18]Parle à Pierre.
+
+@choice:\C[18]Go to Peter's house.
+\C[18]Va chez Pierre.
+
+@choice:\C[18]Go to the Temple.
+\C[18]Va au Temple.
+
+@choice:\C[18]Let's go.
+\C[18]Allons-y.
+
+@choice:\C[6]Okay.
+\C[6]D'accord.
+
+@choice:\C[18]Get out of the house.
+\C[18]Sors de la maison.
+
+@choice:\C[18]Head to Jericho.
+\C[18]Dirige-toi vers Jéricho.
+
+@choice:\C[18]Look for the tomb of Lazarus.
+\C[18]Cherche le tombeau de Lazare.
+
+@choice:\C[18]Go to Ephraim's inn, north of Jerusalem
+\C[18]Va à l'auberge d'Éphraïm, au nord de Jérusalem
+
+@choice:\C[18]Go to the Antonia Fortress (new city of Jerusalem)
+\C[18]Va à la forteresse Antonia (ville neuve de Jérusalem)
+
+@choice:\C[6]Understood.
+\C[6]Compris.
+
+@choice:\C[18]Go to Perea.
+\C[18]Va en Pérée.
+
+@choice:\C[18]Go to Jericho.
+\C[18]Va à Jéricho.
+
+@choice:\C[18]Leave Jericho by the north road.
+\C[18]Quitte Jéricho par la route du nord.
+
+@choice:\C[18]Go to Bethany
+\C[18]Va à Béthanie
+
+@choice:\C[18]Go to the Mount of Olives
+\C[18]Va au mont des Oliviers
+
+@choice:\C[18]Go to Herod's palace (Upper City of Jerusalem).
+\C[18]Va au palais d'Hérode (ville haute de Jérusalem).
+
+@choice:\C[18]Take Jesus and have him whipped.
+\C[18]Prends Jésus et fais-le flageller.
+
+@choice:Yeeeeeeees
+Ouiiiiiiiii
+
+@db:Young Jesus (Jesús Joven)
+Jésus jeune
+
+@db:Simon (Simón)
+Simon
+
+@db:Peter (Pedro)
+Pierre
+
+@db:Andrew (Andrés)
+André
+
+@db:James (Santiago)
+Jacques
+
+@db:John (Juan)
+Jean
+
+@db:Matthew (Mateo)
+Matthieu
+
+@db:Levi
+Lévi
+
+@db:Zacharias (Zacarías)
+Zacharie
+
+@db:Mary (María)
+Marie
+
+@db:Joseph (José)
+Joseph
+
+@db:Baby Jesus (Jesús Bebé)
+Jésus enfant
+
+@db:Melchior (Melchor)
+Melchior
+
+@db:Gaspar
+Gaspard
+
+@db:Balthazar (Baltasar)
+Balthazar
+
+@db:Philip (Felipe)
+Philippe
+
+@db:Nathanael (Natanael)
+Nathanaël
+
+@db:Bartholomew (Bartolomé)
+Barthélemy

@@ -1,0 +1,360 @@
+@b45f12cc
+Eu creio; ajuda a minha falta de fé!
+
+@a57cbdc5
+\C[6]Quando Jesus viu que uma multidão vinha correndo, repreendeu o espírito impuro.
+
+@b8f86e1a
+Espírito surdo e mudo, eu ordeno: saia dele e nunca mais entre nele.
+
+@a1e48d11
+\C[6]Depois de gritar e sacudi-lo violentamente, o espírito saiu. O menino ficou como morto, tanto que muitos diziam: “Ele morreu.”
+
+@f8c97f0b
+\C[6]Mas Jesus o tomou pela mão e o ajudou a se levantar, e ele ficou de pé.
+
+@70434352
+\C[6]Ah, não! O espírito que você expulsou está vindo atrás de você!
+
+@1fffb6db
+\C[6]Muito bem! Agora você pode sair do monte.
+
+@dbf3b34e
+\C[6]Depois disso, Jesus andava pela Galileia. Não queria andar pela Judeia, porque os judeus de lá procuravam matá-lo.
+
+@b268e325
+\C[6]Estava próxima a festa judaica das Tendas, por isso os irmãos de Jesus lhe disseram:
+
+@c3da5e59
+Só pode passar com autorização. Pergunte na recepção do hospital.
+
+@9d8dd35f
+\C[6]Você precisa de um médico?
+
+@ec5e34c4
+Bom dia. Em que posso ajudar?
+
+@072f756c
+Sim. Mas cuidado para não fazer barulho.
+
+@690ca371
+Acho que sim. E você? Acha que é verdade?
+
+@2b3d2fe6
+Por favor, não diga bobagens.
+
+@5ed6bd54
+\C[6]Meu pai vai se recuperar?
+
+@303f951e
+\C[6]Você reza por mim? Eu quero ir para o Céu.
+
+@bf0a79d7
+\C[6]Eu não vou sair vivo daqui...
+
+@eade64ea
+\C[6]Tem um cassino neste hospital, o que é estranho. Lá dentro tem um cofre, e o Adam sabe a combinação. O pai dele é policial.
+
+@0ed3ab8f
+\C[6]É, meu pai é o melhor. Espero que ele não fique bravo...
+
+@47940d2a
+\C[6]Vamos, vamos ao cassino!
+
+@a8242ece
+Você não pode entrar neste prédio. É para as crianças pequenas.
+
+@053e6c85
+\C[6]Psiu! Não faça barulho. Não quero ir para a aula. Não deixe que me vejam!
+
+@b6455f66
+\C[6]Ninguém me passa a bola...
+
+@8f6f90b0
+\C[6]Vamos ganhar este jogo!
+
+@facce2bb
+\C[6]Nossa turma é tão ruim... sorte de vocês que eu estou no time.
+
+@ec28265f
+\C[6]Somos a melhor turma.
+
+@8e2ce62f
+\C[6]Goooooooool!!!
+
+@589a267c
+\C[6]Somos a melhor turma. Vocês são muito ruins...
+
+@df0645b7
+\C[6](Que estranho... Eu ganhei, mas não me sinto melhor. Será por causa da história de Jesus e da samaritana? Será melhor não ter inimigos?)
+
+@75433e90
+\C[6]Todos para a sala!
+
+@bbd0906b
+\C[6]O que você está fazendo aqui? Você devia estar na aula.
+
+@80342574
+\C[11]\N[23],\C[6] estamos jogando turma A contra turma B. É a última jogada da partida e precisamos de você! Leve a bola até o gol da esquerda, e a gente ganha.
+
+@3514b3be
+\C[6]Você está {perdido|perdida}?
+
+@2ca8b9ad
+Obviamente... não.
+
+@0d7e68f7
+No planeta Terra.
+
+@6fb3222e
+\C[6]Quer brincar comigo?
+
+@4ca4fffe
+\C[6]Hoje é o meu dia de sorte.
+
+@0488fc28
+\C[6]Eu estava com tanta fome!
+
+@47bdc2c5
+\C[6]Olá, podemos ajudar em alguma coisa?
+
+@89769b52
+\C[6]Não me sinto muito bem... mas obrigado pela visita.
+
+@a77e3a3c
+\C[6]Não. Mas só de ouvir essas palavras já me sinto melhor. Obrigado.
+
+@92bcc8b2
+\C[6]Meu filho vai ficar bem, você vai ver! Confio em Deus, que me dá força.
+
+@2d255552
+\C[6]O que você está fazendo aqui? Esta área é para os pacientes. Saia, por favor.
+
+@93e1c978
+\C[6]Olá, como vai?
+
+@7c740556
+\C[6]Já estive melhor. Mas obrigado por perguntar. Você é muito gentil!
+
+@ef1de734
+Você encontrou muito dinheiro!
+
+@0d0b1149
+\C[6]Aquela não era a Ana?
+
+@d8b3bb76
+\C[6]Pessoal, até amanhã. Tenho uma coisa para fazer.
+
+@6746f1df
+\C[6]Não é à toa que você não tem amigos. Você é muito {esquisito|esquisita}...
+
+@0218568c
+\C[6]Até amanhã.
+
+@c33e48d9
+\C[6]O que a Ana está fazendo aqui?
+
+@21b82552
+\C[6]Oi, Ana! O que você está fazendo aqui?
+
+@bc22ccb1
+\C[6]Que susto! Oi, \N[23]. Estou visitando os doentes, como Jesus fazia. Ele sempre se importava com as necessidades das pessoas, principalmente dos doentes. E você?
+
+@8b69b308
+\C[6](Eu vim aqui para roubar... e não estou feliz. Mas a Ana parece tão feliz...)
+
+@a5298766
+\C[6]Vim aqui porque me perdi. Posso ajudar você a visitar os doentes?
+
+@1ef89c16
+\C[6]Claro!
+
+@9f2ef7c2
+\C[6]\N[23], foi muito bom. Ajudar as pessoas é o Caminho. Agora tenho que ir. Até amanhã.
+
+@b9ca2553
+\C[6]Que sensação estranha... Estou tão feliz. Por que será?
+
+@547cf3a7
+\C[6]Já é tarde! \C[18]Tenho que ir para casa dormir. \C[6]Amanhã tenho aula.
+
+@dab86c68
+\C[6]Acho que nenhum parente seu está neste hospital...
+
+@028aa7f7
+\C[6]Não incomode as pessoas. Vá para a escola.
+
+@219e3806
+Estou escrevendo um relatório. Não me incomode.
+
+@77c881b4
+\C[6]Todos nós vamos morrer...
+
+@6346737a
+\C[6]Meu cotovelo está doendo muito...
+
+@e123322d
+\C[6]Saia daqui! Esta é uma área restrita.
+
+@b89ce524
+\C[6]Cheguei tarde demais! O que fizeram com este pobre cachorro é horrível!
+
+@5b28d64a
+\C[6]Destruíram tudo...
+
+@40ba35eb
+\C[6]Olá. Quer se sentar? Minha esposa ainda não chegou.
+
+@560522bd
+Cuidado! Você pode se queimar...
+
+@1c44e277
+O que você está fazendo na minha casa?!
+
+@ecd957b1
+Você conseguiu ração de gato!
+
+@06c7bb83
+\C[6]Oi, gatinho... está com fome? Come isto.
+
+@f8a51fbc
+Este gato não me deixa concentrar no meu sermão. Se você o acalmar, eu lhe dou uma recompensa, \C[11]\N[23]\C[0]. Acho que ele está com fome.
+
+@6d5016ef
+\C[6]Muito obrigado, \N[23]! Sua recompensa é uma salva de palmas da nossa comunidade!
+
+@ebbb9570
+\C[6]Estas pegadas... parecem as da casa assustadora. Será que a pessoa suspeita que eu vi naquela casa está por aqui...?
+
+@e840736a
+\C[6]Acho que não estão mais me seguindo... Seguir Jesus é muito difícil.
+
+@0cc5fc75
+\C[6]A Ana de novo? Vou perguntar o que ela está fazendo aqui.
+
+@9c800140
+\C[6]Oi, \N[23]! Que bom ver você na igreja. Veio rezar?
+
+@cd9a14d6
+\C[6]Agora vou para o grupo de jovens da igreja. Se quiser vir, estaremos na sala lá de cima.
+
+@9c7b5e64
+\C[6]Ir a um grupo de jovens cristãos?
+
+@6be0c12f
+\I[189]Você conseguiu um Death Note!
+
+@a2991cfc
+\C[6]É um Death Note! Tem o nome de quem destruiu a casa assustadora. É uma prova do crime.
+
+@64b8fc5c
+\C[6]Oi, \C[11]\N[23]\C[6], esta não é a sua sala.
+
+@891ecdae
+\C[6]Eu adoro ler. E você?
+
+@7e40dbcd
+\C[6]A gente podia se encontrar para ler algum dia.
+
+@c594e149
+\C[6]Por que sempre me castigam?
+
+@19e5a35d
+\C[6]Oi, \N[23]. O que você está fazendo aqui?
+
+@962388ae
+Não há nada dentro...
+
+@930d53ae
+O que você está fazendo na minha casa? Quer me roubar?
+
+@36f30b02
+Nossa...
+
+@1cad7a31
+Por favor, não nos incomode. Minha esposa está dormindo.
+
+@a94b910a
+“Por ordem do rei Herodes, os donos desta casa estão condenados à morte por deixarem repetidamente de pagar os seus impostos. Que todos fiquem sabendo. Rei Herodes”
+
+@b570bb15
+O que você está fazendo na minha casa? Quer que eu chame a guarda de Herodes para matar você?
+
+@2d1368c6
+Psiu, não fale comigo. Meu marido não me deixa falar com estranhos... Eu me sinto como uma serva dele. Será que um dia homens e mulheres serão iguais?
+
+@8bbfaac5
+Está trancado.
+
+@f372f105
+O teto está desabando. Corra!
+
+@c7568a54
+\C[6]E todos os que viram isso começaram a murmurar, dizendo: “Ele foi se hospedar na casa de um pecador!” Mas Zaqueu se levantou e disse ao Senhor:
+
+@cbd245f1
+Olha, Senhor, a metade dos meus bens eu dou aos pobres, e, se enganei alguém, devolvo quatro vezes mais.
+
+@78918380
+Hoje a salvação entrou nesta casa, porque também este homem é filho de Abraão. Pois o Filho do Homem veio procurar e salvar o que estava perdido.
+
+@3535abb8
+\C[6]Enquanto o povo ouvia isso, Jesus continuou e contou-lhes uma parábola, || \C[6]porque estava perto de Jerusalém e eles pensavam que o Reino de Deus ia aparecer logo.
+
+@1a3e8fe5
+\C[6]Então ele disse:
+
+@d450974f
+Um ladrão fugiu!
+
+@38fa120e
+\I[314] Você encontrou 17 denários!
+
+@2eb413d5
+Desculpe, não sobrou nada. As pessoas bebem demais, não acha?
+
+@772d8484
+Esse é o farol vencedor! Parabéns, você passou na prova.
+
+@104e32f6
+Há 15 faróis. Você tem um minuto para encontrar o farol vencedor.
+
+@5b186b7c
+\C[6]Jesus foi para o monte das Oliveiras.
+
+@9508d419
+Obrigado, Pai...
+
+@038b2cab
+Sentem-se aqui enquanto eu vou ali rezar.
+
+@eb1714f5
+A minha alma está numa tristeza de morte. Fiquem aqui e vigiem comigo.
+
+@6dc2c8d9
+Vocês não conseguiram vigiar comigo nem uma hora? Vigiem e rezem para não caírem em tentação. || Pois o espírito está pronto, mas o corpo é fraco. Vocês ainda estão dormindo e descansando? || Vejam, a hora está próxima, e o Filho do Homem está sendo entregue nas mãos dos pecadores. Levantem-se, vamos! Vejam, aquele que me trai está chegando!
+
+@84d8ee14
+\C[6]Jesus ainda estava falando quando chegou Judas, um dos Doze, acompanhado de uma grande multidão armada de espadas e paus, || \C[6]enviada pelos chefes dos sacerdotes e pelos anciãos do povo. O traidor tinha combinado com eles um sinal:
+
+@a25c1be7
+Aquele que eu beijar, é ele; prendam-no.
+
+@0a845dec
+Salve, Rabi!
+
+@40298b94
+Amigo, faça o que você veio fazer.
+
+@20b0bb80
+\C[6]Então os homens avançaram, agarraram Jesus e o prenderam. || \C[6]Nisso, um dos companheiros de Jesus puxou a espada e feriu o servo do sumo sacerdote, cortando-lhe a orelha.
+
+@acb645c8
+Você não sabe que eu posso pedir ao meu Pai, e ele me mandaria agora mesmo mais de doze legiões de anjos?
+
+@d3b47076
+Mas, então, como se cumpririam as Escrituras, que dizem que assim deve acontecer?
+
+@8a876467
+Vocês vieram com espadas e paus para me prender como se eu fosse um bandido? Todos os dias eu me sentava no pátio do Templo ensinando, e vocês não me prenderam. || Mas tudo isso aconteceu para que se cumprissem os escritos dos profetas.
+

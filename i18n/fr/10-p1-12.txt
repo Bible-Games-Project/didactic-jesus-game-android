@@ -1,0 +1,479 @@
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@972d715f
+Bonjour, docteur de la Loi. Connais-tu Jérémie 31,15 ? Il dit : « Une voix s'élève dans Rama, des pleurs et de grandes lamentations : || c'est Rachel qui pleure ses enfants et refuse d'être consolée, car ils ne sont plus. » Cela parle du moment où Hérode a fait tuer tous les garçons de moins de deux ans à Bethléem.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@09396fde
+Ça m'est égal.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@3b5149e7
+D'où lui vient une telle intelligence ?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@6f52a665
+Bonjour, docteur de la Loi. Sais-tu interpréter le livre de Michée ? || En Michée 5,1, il est écrit : « Et toi, Bethléem Éphrata, le plus petit des clans de Juda, || de toi sortira pour moi celui qui doit gouverner Israël ; ses origines remontent aux temps anciens, aux jours d'éternité. » || Je suis né à Bethléem...
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@431471dc
+Petit morveux... tu cherches les ennuis ? || Ne va pas plus loin. Tu ne sais pas qu'on pourrait te condamner pour blasphème ?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@056c6c60
+\C[6]Puis Jésus retourna en Galilée, \C[18]en prenant la route au nord de la porte des Brebis.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@3e5f1ee4
+Bonjour, tu as besoin de quelque chose ?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@801981f2
+Bonjour, il te faut quelque chose ?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@a9e5aa3c
+Je peux t'aider ?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@0cd60d0b
+Je ne te vendrai rien. Je ne donne même pas d'eau aux gens de Nazareth.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@6a54024b
+Bonjour, je peux t'aider ?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@467631a4
+Bonjour, tu peux m'acheter quelque chose ?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@d2d425e7
+J'ai les meilleures cartes de la région ! Ça t'intéresse ?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@6b8999d8
+\C[6]On était déjà au milieu de la fête quand Jésus monta au Temple et se mit à enseigner.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@1cba2492
+Comment cet homme connaît-il les Écritures sans avoir étudié ?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@53937690
+Mon enseignement ne vient pas de moi, mais de celui qui m'a envoyé.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@8acbb7e2
+N'est-ce pas celui qu'on cherche à tuer ? Et le voilà qui parle ouvertement, et on ne lui dit rien.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@6b22692b
+Les chefs auraient-ils vraiment reconnu que c'est le Christ ? Mais lui, nous savons d'où il est. Quand le Christ viendra, personne ne saura d'où il est.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@99f16f61
+Vous me connaissez, et vous savez d'où je suis. Je ne suis pas venu de moi-même, mais celui qui m'a envoyé est vrai.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@fe653704
+Vous ne le connaissez pas, mais moi, je le connais, parce que je viens de lui et que c'est lui qui m'a envoyé.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@c5047aae
+\C[6]Quand les pharisiens entendirent la foule murmurer cela au sujet de Jésus, eux et les grands prêtres envoyèrent des gardes pour l'arrêter.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@1048c9d7
+Je suis encore avec vous pour peu de temps, puis je m'en vais auprès de celui qui m'a envoyé. Vous me chercherez, mais vous ne me trouverez pas ; et là où je suis, vous ne pouvez pas venir.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@df9cd226
+\C[6]Le dernier jour, le grand jour de la fête, Jésus, debout, s'écria :
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@143ef78e
+Si quelqu'un a soif, qu'il vienne à moi, et qu'il boive. Celui qui croit en moi, comme dit l'Écriture : « De son cœur couleront des fleuves d'eau vive. »
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@c1879071
+\C[6]Il parlait de l'Esprit que devaient recevoir ceux qui croiraient en lui. || \C[6]En effet, l'Esprit n'avait pas encore été donné, car Jésus n'avait pas encore été glorifié. \C[11]\N[23], \C[6]dirige-toi vers le mont des Oliviers (à l'est de Jérusalem).
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@c65f3122
+\C[6]Tout le peuple venait à lui, et il s'assit pour les enseigner.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@cef67d3d
+\C[6]Les scribes et les pharisiens lui amenèrent une femme surprise en adultère. Ils la placèrent au milieu et lui dirent :
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@6a903191
+Maître, cette femme a été surprise en flagrant délit d'adultère. Dans la Loi, Moïse nous a ordonné de lapider ces femmes-là.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@7ccae52c
+Et toi, qu'en dis-tu ?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@bedd6f0f
+\C[6]Ils disaient cela pour le mettre à l'épreuve, afin de pouvoir l'accuser. Mais Jésus s'était baissé et, du doigt, il écrivait sur le sol.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@21e7440c
+\C[6]Comme ils continuaient à l'interroger, il se redressa et leur dit :
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@9dfabcca
+Que celui d'entre vous qui est sans péché lui jette la première pierre.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@a92742ee
+\C[6]Et il se baissa de nouveau pour écrire sur le sol. En entendant cela, ils s'en allèrent un par un, en commençant par les plus âgés.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@5ed3558b
+\C[6]Jésus resta seul avec la femme toujours là. Alors il se redressa et lui demanda :
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0d01c68b
+Femme, où sont-ils, ceux qui t'accusaient ? Personne ne t'a condamnée ?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Mary of Magdala
+@477a972a
+Personne, Seigneur.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@d1e5a2b2
+Moi non plus, je ne te condamne pas. Va, et désormais ne pèche plus.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@f3d764a6
+\C[6]Tu dois parler à une femme juive blonde. Elle est au marché du Temple, tout en haut.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@a03ea9b3
+\C[6]Va tout droit. Tu trouveras un prêtre.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@e37de57c
+Abraham votre père a tressailli d'allégresse à la pensée de voir mon jour. Il l'a vu, et il s'est réjoui.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@fbb63b62
+Tu n'as même pas cinquante ans, et tu as vu Abraham ?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@9bdbedb7
+Amen, amen, je vous le dis : avant qu'Abraham fût, moi, je suis !
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@d6c9aef1
+\C[6]Alors ils ramassèrent des pierres pour les lui jeter. Mais Jésus se cacha et sortit du Temple. \C[18]Survis 30 secondes.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@2ac6bcae
+\C[6]Bravo ! \C[18]Maintenant, dirige-toi vers la piscine de Siloé, \C[6]qui se trouve \C[18]au sud de la ville basse de Jérusalem.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@31d6e606
+\C[6]Jésus allait et venait dans le Temple, sous la colonnade de Salomon. Les Juifs l'entourèrent et lui dirent :
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jew
+@bf5accdf
+Combien de temps vas-tu nous tenir en haleine ? Si c'est toi le Christ, dis-le-nous ouvertement.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@e4ed2da9
+Je vous l'ai déjà dit, et vous ne croyez pas. Les œuvres que je fais au nom de mon Père témoignent de moi. Mais vous ne croyez pas, parce que vous n'êtes pas de mes brebis.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@ed817b6d
+\C[6]Les Juifs, de nouveau, ramassèrent des pierres pour le lapider.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@0e1795e8
+\C[6]Puis Jésus repartit de l'autre côté du Jourdain, à l'endroit où Jean avait d'abord baptisé, et il y demeura. || \C[6]Répare le pont au sud du Jourdain, là où tu as été baptisé. Puis traverse la grotte pour atteindre la synagogue de la région de Pérée.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@3c3686e2
+\C[6]Jésus entra à Jérusalem, dans le Temple. Il regarda tout autour de lui, mais comme il était déjà tard, il sortit pour aller à Béthanie avec les Douze.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@311ef0cc
+\C[6]Arrivés à Jérusalem, Jésus entra dans le Temple et se mit à chasser ceux qui y vendaient et y achetaient.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0691e263
+N'est-il pas écrit : « Ma maison sera appelée maison de prière pour toutes les nations » ? || Mais vous, vous en avez fait une « caverne de bandits ».
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@db035496
+\C[6]Le soir venu, Jésus et ses disciples sortirent de la ville.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@28ede91c
+\C[6]Les collecteurs d'impôts et les pécheurs venaient tous à Jésus pour l'écouter. Les pharisiens et les scribes se mirent à murmurer :
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@2e373955
+Cet homme fait bon accueil aux pécheurs, et il mange avec eux !
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@7d14e594
+\C[6]Alors Jésus leur dit cette parabole :
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@eff1df4c
+C'est tout près.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Roman Soldier
+@ea23fce3
+J'en ai assez de vous, les Juifs...
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Roman Centurion
+@a043c567
+C'est nous qui commandons ici et sur la moitié du monde.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@baa41939
+Tu es Jésus ? J'ai entendu des choses merveilleuses sur toi !
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@85ec933e
+J'adore Jérusalem. Il y a plein de monde et on y mange bien.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — James
+@6863c35d
+Le Maître te fait dire : Où est la salle où je pourrai manger la Pâque avec mes disciples ?
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@396fc748
+Dans cette maison, à l'étage : une grande salle, aménagée et prête.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@10d222ea
+On dit que le Messie est venu. Si tu le vois, préviens-moi.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@21fd4a9f
+C'est moi. Suis-moi.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@15b1fd3d
+J'adore jouer dans Jérusalem !
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@87e90d49
+Je m'ennuie... mes parents s'aiment trop.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@dc72e5b2
+\C[6]Un jour de sabbat, Jésus alla manger chez un chef des pharisiens, et ceux-ci l'observaient attentivement.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@095e610e
+\C[18]Va au nord de la ville haute de Jérusalem. Tu y trouveras la maison du pharisien. Entre et mets-toi à table avec eux. Compris ?
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@307948f1
+\C[6]Il y avait un homme malade, appelé Lazare. Il habitait Béthanie, le village de Marie et de sa sœur Marthe.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@16eec38d
+\C[6](C'est cette Marie qui allait verser du parfum sur le Seigneur et lui essuyer les pieds avec ses cheveux ; et c'était son frère Lazare qui était malade.) || \C[6]Les deux sœurs envoyèrent dire à Jésus :
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@dca23558
+Seigneur, celui que tu aimes est malade.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@6bb6728c
+Cette maladie ne conduit pas à la mort. Elle est pour la gloire de Dieu, afin que par elle le Fils de Dieu soit glorifié.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@92218dad
+\C[6]Jésus aimait Marthe, sa sœur et Lazare. Pourtant, quand il apprit que Lazare était malade, il resta encore deux jours à l'endroit où il était.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@fef63baa
+\C[6]Puis il dit aux disciples :
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@b4d944a1
+Retournons en Judée.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Matthew
+@7fc0fb3c
+Rabbi, tout récemment, les Juifs cherchaient à te lapider, et tu y retournes ?
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@7ad165fc
+N'y a-t-il pas douze heures dans une journée ? Celui qui marche pendant le jour ne trébuche pas, parce qu'il voit la lumière de ce monde.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@908c48b7
+Mais celui qui marche pendant la nuit trébuche, parce que la lumière n'est pas en lui.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@b6a6af94
+Lazare, notre ami, s'est endormi ; mais je vais aller le réveiller.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Thomas
+@d05d859c
+Seigneur, s'il s'est endormi, il va guérir.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@2f133f5a
+\C[6]Ils pensaient que Jésus parlait du sommeil, mais il parlait de la mort de Lazare. Alors Jésus leur dit ouvertement :
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@040df36e
+Lazare est mort, et je me réjouis pour vous de ne pas avoir été là, afin que vous croyiez. Mais allons auprès de lui.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Thomas
+@2fe45a68
+Allons-y, nous aussi, pour mourir avec lui.
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@b43bc672
+Quel malheur...
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@fb8147d3
+\C[18]Va à l'ouest de la ville haute de Jérusalem. Cherche un homme devant une maison, à côté d'une cruche d'eau.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@d15a2acd
+C'est moi qui t'envoie !
+
+# Map043 (Capernaum (Cafarnaún)) — Levi
+@730cc1ed
+Tu dois payer tes impôts.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@3d1a396d
+Lévi, suis-moi.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@28f13696
+\C[6]Lévi rejoignit le groupe. Ils allèrent manger chez Lévi. \C[18](Au nord-ouest de Capharnaüm.)
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@f77bbc24
+\C[6]Là, un centurion avait un serviteur auquel il tenait beaucoup ; celui-ci était malade, sur le point de mourir.
+
+# Map043 (Capernaum (Cafarnaún)) — Roman Centurion
+@b5944b82
+Il mérite que tu lui accordes cela, car il aime notre nation, et c'est lui qui nous a construit la synagogue.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@bdfa8f2e
+J'y vais.
+
+# Map043 (Capernaum (Cafarnaún))
+@cd11b842
+Seigneur, ne te donne pas cette peine, car je ne suis pas digne que tu entres sous mon toit. C'est pourquoi je ne me suis pas jugé digne de venir jusqu'à toi. || Mais dis seulement une parole, et mon serviteur sera guéri. Car moi aussi, je suis soumis à une autorité, et j'ai des soldats sous mes ordres. || Je dis à l'un : « Va », et il va ; à un autre : « Viens », et il vient.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@827fdb35
+Je vous le dis : même en Israël, je n'ai pas trouvé une telle foi.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@d03d46f4
+Va ! Que tout se passe pour toi selon ta foi.
+
+# Map043 (Capernaum (Cafarnaún))
+@6f986e07
+\C[6]Et à cette heure même, le serviteur fut guéri.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@991d76a9
+\C[6]Après cela, Jésus alla à Tibériade. Tu devras y aller en barque.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@32cdea24
+\C[6]En débarquant, Jésus vit une grande foule. Il fut saisi de compassion pour eux, parce qu'ils étaient comme des brebis sans berger.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@d34f9404
+\C[6]Et il se mit à les enseigner longuement.
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@90f9900b
+L'endroit est désert, et il est déjà tard. || Renvoie-les, qu'ils aillent dans les campagnes et les villages des environs s'acheter de quoi manger.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@e53fc1e7
+Donnez-leur vous-mêmes à manger.
+
+# Map043 (Capernaum (Cafarnaún)) — James
+@adcb8111
+Faut-il aller dépenser deux cents deniers pour acheter du pain et leur donner à manger ?
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@b999ab5c
+Combien de pains avez-vous ? Allez voir.
+
+# Map043 (Capernaum (Cafarnaún)) — Matthew
+@a005ce40
+Cinq, et deux poissons.
+
+# Map043 (Capernaum (Cafarnaún))
+@2e31684a
+\C[6]Il leur ordonna de les faire tous asseoir par groupes sur l'herbe verte. || \C[6]Ils s'assirent par rangées de cent et de cinquante.
+
+# Map043 (Capernaum (Cafarnaún))
+@fdb1af99
+\C[6]Jésus prit les cinq pains et les deux poissons, leva les yeux au ciel, prononça la bénédiction et rompit les pains. Puis il les donna aux disciples pour qu'ils les distribuent.
+
+# Map043 (Capernaum (Cafarnaún))
+@bdcb0316
+\C[6]Il partagea aussi les deux poissons entre eux tous. Tous mangèrent à leur faim.
+
+# Map043 (Capernaum (Cafarnaún))
+@e7b56df7
+\C[6]Les disciples ramassèrent les morceaux de pain et de poisson : il y en avait douze paniers pleins. Ceux qui avaient mangé les pains étaient cinq mille hommes.
+
+# Map043 (Capernaum (Cafarnaún))
+@90f60696
+\C[6]Aussitôt, Jésus obligea ses disciples à monter dans la barque et à le précéder sur l'autre rive, vers Bethsaïde, pendant que lui-même renvoyait la foule. || \C[6]Après les avoir congédiés, il s'en alla sur la montagne pour prier.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@d8539e37
+\C[6]Quand les gens trouvèrent Jésus de l'autre côté de la mer, ils lui demandèrent :
+
+# Map043 (Capernaum (Cafarnaún)) — Disciple
+@e142f5d7
+Rabbi, quand es-tu arrivé ici ?
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@3d4c34de
+Amen, amen, je vous le dis : vous me cherchez, non parce que vous avez vu des signes, mais parce que vous avez mangé du pain et que vous avez été rassasiés.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@ece77c04
+Travaillez non pas pour la nourriture qui se perd, mais pour la nourriture qui demeure jusque dans la vie éternelle.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@ac94204a
+C'est le Fils de l'homme qui vous la donnera, car c'est lui que Dieu le Père a marqué de son sceau.
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@37052393
+\C[6]À partir de ce moment, beaucoup de ses disciples s'en retournèrent et cessèrent de l'accompagner. Alors Jésus dit aux Douze :
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@de49bfac
+Voulez-vous partir, vous aussi ?
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@9836183e
+Seigneur, à qui irions-nous ? Tu as les paroles de la vie éternelle. Quant à nous, nous croyons, et nous savons que tu es le Saint de Dieu.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@53a8e3f5
+N'est-ce pas moi qui vous ai choisis, vous les Douze ? Et l'un de vous est un diable !
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@1cec31b8
+\C[6]Il parlait de Judas, fils de Simon l'Iscariote. Car c'était lui qui allait le livrer, lui, l'un des Douze.

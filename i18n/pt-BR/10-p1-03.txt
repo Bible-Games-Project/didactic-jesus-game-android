@@ -1,0 +1,302 @@
+@choice:He told him and the crowd the parable of the gold coins.
+Contou a ele e à multidão a parábola das moedas de ouro.
+
+@choice:\C[6]Go home
+\C[6]Ir para casa
+
+@choice:Sit here while I go over there and pray.
+Sentem-se aqui enquanto vou ali orar.
+
+@choice:My soul is consumed with sorrow to the point of death.
+Minha alma está triste até a morte.
+
+@choice:My Father, if it is possible, let this cup pass from me.
+Meu Pai, se for possível, afaste de mim este cálice.
+
+@choice:I came to testify to the truth. Everyone who belongs to the truth listens to my voice.
+Vim dar testemunho da verdade. Quem é da verdade ouve a minha voz.
+
+@choice:My kingdom is in this world, and I will send an army of angels to defend me.
+Meu reino é deste mundo, e enviarei um exército de anjos para me defender.
+
+@choice:You Romans have no authority to crucify me.
+Vocês, romanos, não têm autoridade para me crucificar.
+
+@choice:None of these is correct.
+Nenhuma está correta.
+
+@choice:My God, my God, why have you forsaken me?
+Meu Deus, meu Deus, por que me abandonaste?
+
+@choice:I am thirsty.
+Tenho sede.
+
+@choice:Father, forgive them, for they do not know what they are doing.
+Pai, perdoa-lhes, porque não sabem o que fazem.
+
+@choice:What are you discussing so intently as you walk along?
+O que vocês estão discutindo pelo caminho?
+
+@choice:Peace be with you.
+A paz esteja com vocês.
+
+@choice:O foolish ones, and slow of heart to believe all that the prophets have spoken!
+Ó insensatos, lentos de coração para crer no que os profetas disseram!
+
+@choice:All authority in heaven and on earth has been given to me.
+Toda autoridade no céu e na terra me foi dada.
+
+@choice:Therefore go and make disciples of all nations.
+Portanto, vão e façam discípulos de todas as nações.
+
+@choice:And surely I am with you always, even to the end of the age.
+E eu estou com vocês todos os dias, até o fim dos tempos.
+
+@choice:\C[18]Take a screenshot
+\C[18]Tirar uma captura de tela
+
+@choice:\C[18]Go to the Temple and talk to the man who was healed
+\C[18]Ir ao Templo e falar com o homem que foi curado
+
+@choice:Session 2: (1st year) Baptism, temptations, first miracle, disciples
+Sessão 2: (1º ano) Batismo, tentações, primeiro milagre, discípulos
+
+@choice:Session 3: Stay in Capernaum, miracles, parables, exorcisms
+Sessão 3: Estadia em Cafarnaum, milagres, parábolas, exorcismos
+
+@choice:Session 4: (2nd year) Jerusalem, the Twelve, Beatitudes, miracles, John the Baptist dies
+Sessão 4: (2º ano) Jerusalém, os Doze, Bem-aventuranças, milagres, morte de João Batista
+
+@choice:Session 5: (3rd year) Healings, Transfiguration, Feast of Tabernacles, parables, prayer
+Sessão 5: (3º ano) Curas, Transfiguração, Festa das Tendas, parábolas, oração
+
+@choice:Session 6: Bethany, Feast of Dedication, healings, parables, Lazarus, Zacchaeus, Bartimaeus
+Sessão 6: Betânia, Festa da Dedicação, curas, parábolas, Lázaro, Zaqueu, Bartimeu
+
+@choice:Session 7: Holy Thursday, Passion, Resurrection, Ascension
+Sessão 7: Quinta-feira Santa, Paixão, Ressurreição, Ascensão
+
+@choice:\C[18]Light all the lamps. You have 25 seconds.
+\C[18]Acenda todas as lâmpadas. Você tem 25 segundos.
+
+@choice:\C[18]Put the 10 commandments in order
+\C[18]Pôr os 10 mandamentos em ordem
+
+@choice:\C[18]Don't look at any woman in the pool. Run!
+\C[18]Não olhe para nenhuma mulher no tanque. Corra!
+
+@choice:\C[18]Buy some bread for someone in need.
+\C[18]Comprar pão para alguém necessitado.
+
+@choice:\C[18]Pick up the sword.
+\C[18]Pegar a espada.
+
+@choice:\C[18]I'll try!
+\C[18]Vou tentar!
+
+@choice:\C[18]Head to Capernaum
+\C[18]Seguir para Cafarnaum
+
+@choice:\C[18]Pick some heads of wheat.
+\C[18]Colher algumas espigas de trigo.
+
+@choice:\C[18]Talk to the people between Gennesaret and Magdala
+\C[18]Falar com as pessoas entre Genesaré e Magdala
+
+@choice:\C[18]Head to Gergesea.
+\C[18]Seguir para Gergesa.
+
+@choice:\C[18]The mountain is north of Gergesea.
+\C[18]O monte fica ao norte de Gergesa.
+
+@choice:\C[18]Go to the house east of Gergesea.
+\C[18]Ir à casa a leste de Gergesa.
+
+@choice:\C[18]Go to eat.
+\C[18]Ir comer.
+
+@choice:\C[18]Go to Mount Ginosar
+\C[18]Ir ao monte Ginosar
+
+@choice:\C[18]Find him.
+\C[18]Encontrá-lo.
+
+@choice:\C[18]Go back up Mount Ginosar.
+\C[18]Subir de novo o monte Ginosar.
+
+@choice:\C[18]Go to the house of the synagogue official.
+\C[18]Ir à casa do chefe da sinagoga.
+
+@choice:\C[18]Head to Capernaum.
+\C[18]Seguir para Cafarnaum.
+
+@choice:\C[18]Go to Nain.
+\C[18]Ir a Naim.
+
+@choice:Go to school
+Ir para a escola
+
+@choice:Back to bed
+Voltar para a cama
+
+@choice:Back to sleep
+Voltar a dormir
+
+@choice:\C[6]Where's my classroom?
+\C[6]Onde fica minha sala?
+
+@choice:\C[6]Can I go home?
+\C[6]Posso ir para casa?
+
+@choice:\C[6]Are you happy?
+\C[6]Você está feliz?
+
+@choice:\C[6]Where's the playground?
+\C[6]Onde fica o pátio?
+
+@choice:\C[6]Where's the cafeteria?
+\C[6]Onde fica a cantina?
+
+@choice:\C[18]I think I'll sit next to Anne!
+\C[18]Acho que vou sentar ao lado da Anne!
+
+@choice:\C[18]Go talk to Alex.
+\C[18]Ir falar com Alex.
+
+@choice:Go to class.
+Ir para a aula.
+
+@choice:\C[18]Go to sleep.
+\C[18]Ir dormir.
+
+@choice:\C[18]Go through Sidon, and follow the road.
+\C[18]Passar por Sidônia e seguir a estrada.
+
+@choice:\C[18]Go to Magadan and talk to the Pharisees.
+\C[18]Ir a Magadã e falar com os fariseus.
+
+@choice:\C[18]Go to Bethsaida and look for a blind man.
+\C[18]Ir a Betsaida e procurar um cego.
+
+@choice:\C[18]It's late. Sleep in the guest bed.
+\C[18]Está tarde. Dormir na cama de hóspedes.
+
+@choice:\C[18]Go to Mount Tabor.
+\C[18]Ir ao monte Tabor.
+
+@choice:\C[18]Enter the cave.
+\C[18]Entrar na caverna.
+
+@choice:Can I visit my sick grandmother?
+Posso visitar minha avó doente?
+
+@choice:Is Jesus alive?
+Jesus está vivo?
+
+@choice:Can I steal something?
+Posso roubar alguma coisa?
+
+@choice:\C[18]Go to the casino
+\C[18]Ir ao cassino
+
+@choice:\C[18]OK
+\C[18]OK
+
+@choice:Can you give me some money?
+Você pode me dar um dinheiro?
+
+@choice:Where are we?
+Onde estamos?
+
+@choice:\C[18]Go to see her
+\C[18]Ir vê-la
+
+@choice:\C[18]Visit as many patients as you can
+\C[18]Visitar o máximo de doentes que puder
+
+@choice:\C[18]Go to my room and sleep
+\C[18]Ir para o meu quarto dormir
+
+@choice:\C[18]Go out partying
+\C[18]Sair para a balada
+
+@choice:\C[6]Follow Anne.
+\C[6]Seguir a Anne.
+
+@choice:\C[18]I'm going to talk to the police!
+\C[18]Vou falar com a polícia!
+
+@choice:Me too
+Eu também
+
+@choice:I don't like it
+Não gosto
+
+@choice:Read something
+Ler alguma coisa
+
+@choice:Play Didactic Jesus Game
+Jogar Didactic Jesus Game
+
+@choice:\C[18]Find a comfortable place and pray a little.
+\C[18]Achar um lugar confortável e rezar um pouco.
+
+@choice:\C[6]And in the morning \C[18]he returned to the Temple.
+\C[6]E de manhã \C[18]voltou ao Templo.
+
+@choice:\C[18]Talk to Peter.
+\C[18]Falar com Pedro.
+
+@choice:\C[18]Go to Peter's house.
+\C[18]Ir à casa de Pedro.
+
+@choice:\C[18]Go to the Temple.
+\C[18]Ir ao Templo.
+
+@choice:\C[18]Let's go.
+\C[18]Vamos.
+
+@choice:\C[6]Okay.
+\C[6]Tá bom.
+
+@choice:\C[18]Get out of the house.
+\C[18]Sair de casa.
+
+@choice:\C[18]Head to Jericho.
+\C[18]Seguir para Jericó.
+
+@choice:\C[18]Look for the tomb of Lazarus.
+\C[18]Procurar o túmulo de Lázaro.
+
+@choice:\C[18]Go to Ephraim's inn, north of Jerusalem
+\C[18]Ir à pousada de Efraim, ao norte de Jerusalém
+
+@choice:\C[18]Go to the Antonia Fortress (new city of Jerusalem)
+\C[18]Ir à Fortaleza Antônia (cidade nova de Jerusalém)
+
+@choice:\C[6]Understood.
+\C[6]Entendido.
+
+@choice:\C[18]Go to Perea.
+\C[18]Ir à Pereia.
+
+@choice:\C[18]Go to Jericho.
+\C[18]Ir a Jericó.
+
+@choice:\C[18]Leave Jericho by the north road.
+\C[18]Sair de Jericó pela estrada do norte.
+
+@choice:\C[18]Go to Bethany
+\C[18]Ir a Betânia
+
+@choice:\C[18]Go to the Mount of Olives
+\C[18]Ir ao Monte das Oliveiras
+
+@choice:\C[18]Go to Herod's palace (Upper City of Jerusalem).
+\C[18]Ir ao palácio de Herodes (cidade alta de Jerusalém).
+
+@choice:\C[18]Take Jesus and have him whipped.
+\C[18]Levar Jesus e mandar açoitá-lo.
+
+@choice:Yeeeeeeees
+Siiiiiiiim

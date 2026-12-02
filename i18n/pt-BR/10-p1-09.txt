@@ -1,0 +1,299 @@
+@55c24ac2
+\C[6]Os que cuidavam dos porcos fugiram e contaram isso na cidade e nos campos, e o povo saiu para ver o que tinha acontecido.
+
+@3c5db5d4
+\C[6]Ao chegarem perto de Jesus, viram o homem que tinha sido possuído pela legião de demônios sentado, vestido e em perfeito juízo; e ficaram com medo. || \C[6]Os que tinham visto contaram o que acontecera ao endemoninhado e também aos porcos. \C[18]Cuidado, querem machucar você! Saia de Gerasa.
+
+@e44ae7ac
+\C[6]Assim que Jesus desceu do barco, veio ao seu encontro, saindo dos túmulos, um homem com um espírito impuro.
+
+@af9e264e
+\C[6]Esse homem vivia nos túmulos, e ninguém conseguia mais prendê-lo, nem mesmo com correntes. || \C[6]Muitas vezes tinha sido preso com correntes e grilhões, mas arrebentava as correntes e quebrava os grilhões. Ninguém tinha força para dominá-lo. || \C[6]Noite e dia, nos túmulos e nos montes, ele gritava e se feria com pedras.
+
+@8f7b23fb
+Maldição...
+
+@21eb497b
+Qual é o seu nome?
+
+@7e1f4991
+Meu nome é Legião, porque somos muitos.
+
+@04bcf7c2
+Manda-nos para os porcos, para que entremos neles.
+
+@0e2e83a3
+Vão.
+
+@0449f219
+\I[81]Não conseguiu roubar você: você está usando um cinto de proteção!
+
+@8966518a
+\I[74] Roubaram 25 denários de você!
+
+@62c6dd0a
+\I[314] Você encontrou 80 denários!
+
+@20fa1e5a
+Muita gente se pergunta se o que aconteceu na vida do meu Filho, Jesus, há mais de dois mil anos foi real... ou só um fato isolado que não importa hoje.
+
+@f1e103f9
+A vida passa depressa, e as perguntas continuam: Quem é Jesus? Ele realmente ressuscitou? Existe vida eterna?
+
+@0f3309b3
+E se tudo isso for verdade... vale a pena seguir Jesus? Você {mesmo|mesma} terá que responder a essas perguntas.
+
+@8f274098
+Escolha o personagem:
+
+@afb92772
+\C[6]Ei! Aqui!
+
+@3527dfb7
+\C[6]\N[23], tive uma ideia. Se você quer ser nosso {amigo|amiga}... podemos ir roubar coisas do hospital. As pessoas lá estão muito doentes, nem vão perceber. || \C[6]Topa?
+
+@e2606730
+\C[6]O hospital fica no sul da cidade. Vamos seguir você, \N[23].
+
+@545f1aa4
+\C[6](Não quero ir... mas é o único jeito de fazer amigos.)
+
+@39145f3f
+\C[6]Não conheço você... posso ser seu {amigo|amiga}?
+
+@1e191587
+\C[6]Mãe, gostei da escola, principalmente da aula de religião.
+
+@85b661c3
+\C[6]Você não sabe como isso me deixa feliz.
+
+@ef02dbcb
+\C[6]Pediram para a gente enfeitar a casa, para lembrar que no Natal celebramos o aniversário de Jesus.
+
+@15f7a13d
+\C[6]Que ótimo. \C[18]Os enfeites estão lá em cima, no depósito. Tá bom?
+
+@3788e51e
+\C[18]Os enfeites estão lá em cima, no depósito.
+
+@2a38a500
+\C[6]Oi, meu amor.
+
+@6df57c95
+Esta coroa tem 4 velas, para nos prepararmos para o nascimento de Jesus durante quatro semanas.
+
+@42974039
+\C[6]Obrigada, meu amor. Assim vai ser mais fácil lembrar o verdadeiro sentido do Natal: Jesus. \C[18]Agora vá para o seu quarto dormir.
+
+@9f78a454
+\C[11]\N[23], \C[18]está na hora de dormir. Vá para o seu quarto descansar.
+
+@20770835
+\C[6]Quem está batendo palmas...?
+
+@aea9fb8d
+\C[6]Eu me diverti tanto!
+
+@3e031444
+\I[314] Você encontrou 17 denários!
+
+@0f6f9bf3
+\C[6]Então os fariseus e alguns escribas que tinham vindo de Jerusalém se reuniram em torno de Jesus.
+
+@d1cd4e60
+\C[6]Viram que alguns de seus discípulos comiam com as mãos impuras, isto é, sem lavá-las.
+
+@6eef3fa4
+Olá, Mestre, esta é a minha casa. Entrem todos.
+
+@a9b51653
+Escutem-me todos e entendam: nada do que entra no homem, vindo de fora, pode torná-lo impuro; || mas o que sai do homem, isso é o que o torna impuro.
+
+@761a25c2
+\C[6]Jesus saiu dali e foi para a região de Tiro.
+
+@13823548
+\C[6]Quando chegaram a Betsaida, trouxeram um cego e pediram a Jesus que o tocasse.
+
+@4b79e74e
+\C[6]Jesus pegou o cego pela mão e o levou para fora do povoado.
+
+@85caf634
+\C[6]Depois cuspiu nos olhos do homem e pôs as mãos sobre ele. “Você está vendo alguma coisa?”, perguntou.
+
+@7d7c2c7e
+Vejo as pessoas, mas parecem árvores andando.
+
+@15eba7d9
+\C[6]Jesus pôs de novo as mãos sobre os olhos do homem, e, quando ele os abriu, sua vista foi restaurada, e ele via tudo com clareza. || \C[6]Jesus o mandou para casa e disse:
+
+@1cb3ca81
+Não volte ao povoado.
+
+@1242469f
+\C[6]Depois Jesus e seus discípulos foram para os povoados perto de \C[18]Cesareia de Filipe.
+
+@5138e5f3
+Parece que está fechado...
+
+@00788e80
+O deserto fica a leste de Jericó. Cuidado, é perigoso.
+
+@5c366113
+Um caixão... um dia todos nós vamos morrer. \C[11]\N[23]\C[0], você tem medo de morrer?
+
+@5298f026
+É normal... mas não se preocupe. A morte terrena é o começo da vida eterna.
+
+@6f7bac7c
+\C[11]\N[23]\C[0], se você perdeu alguém na sua vida, convido você agora a rezar pela alma dessa pessoa.
+
+@ecca398e
+Ótimo! Acho que você não tem medo porque acredita na vida eterna.
+
+@e53bfafd
+Esta estrada leva ao deserto de Jericó. Cuidado, há espíritos maus.
+
+@731e9f6a
+\C[6]Havia um homem chamado Zaqueu, chefe dos cobradores de impostos, que era muito rico. || \C[6]Ele queria ver quem era Jesus, mas não conseguia por causa da multidão, pois era de baixa estatura.
+
+@ab60d1a6
+\C[6]Então correu na frente e subiu num sicômoro para vê-lo, pois Jesus ia passar por ali.
+
+@81b5b4bb
+O que você quer que eu lhe faça?
+
+@86cdd3ad
+Rabôni, que eu volte a ver.
+
+@5b5317c3
+\C[6]E imediatamente ele recuperou a vista e seguiu Jesus pelo caminho.
+
+@2372ffad
+\C[6]Ele disse:
+
+@86b92613
+Zaqueu, desça depressa, pois hoje preciso ficar em sua casa.
+
+@0ed31e55
+\C[6]Zaqueu desceu depressa e o recebeu com alegria.
+
+@4d1c236c
+\C[18]Vá à casa de Zaqueu. \C[6]Fica aqui, na cidade de Jericó.
+
+@90d1209a
+\C[6]Depois chegaram a Jericó. || \C[6]E quando Jesus e seus discípulos saíam de Jericó com uma grande multidão, um mendigo cego chamado Bartimeu, filho de Timeu, estava sentado à beira do caminho.
+
+@21c42326
+\C[6]Quando ouviu que era Jesus de Nazaré, começou a gritar:
+
+@6c1927d9
+Jesus, Filho de Davi, tem piedade de mim!
+
+@f8c2f13d
+\C[6]Muitos o repreendiam para que ficasse calado, mas ele gritava ainda mais:
+
+@708eb362
+Filho de Davi, tem piedade de mim!
+
+@74508a17
+Chamem-no.
+
+@a1322f9b
+Coragem! Levante-se! Ele está chamando você.
+
+@437fe78a
+\C[6]Jogando fora o manto, Bartimeu deu um pulo e foi até Jesus.
+
+@a2b77761
+Filipe, siga-me.
+
+@9588f632
+\C[6]Filipe era de Betsaida, a mesma cidade de André e Pedro. Filipe encontrou Natanael (Bartolomeu).
+
+@5dbfaa7d
+Natanael, venha! Encontramos aquele sobre quem Moisés escreveu na Lei e de quem os profetas falaram: Jesus de Nazaré, filho de José.
+
+@bb8c951c
+De Nazaré pode sair alguma coisa boa?
+
+@806e0636
+Venha e veja.
+
+@db912fb4
+Eis um verdadeiro israelita, em quem não há falsidade.
+
+@d6efcbd0
+De onde me conheces?
+
+@0a185458
+Antes que Filipe chamasse você, eu o vi debaixo da figueira.
+
+@d0c678b2
+Rabi, tu és o Filho de Deus! Tu és o Rei de Israel!
+
+@42d48b4d
+Você crê só porque eu disse que o vi debaixo da figueira? Você verá coisas maiores do que essas.
+
+@fef17055
+Em verdade, em verdade lhes digo: vocês verão o céu aberto e os anjos de Deus subindo e descendo sobre o Filho do Homem.
+
+@f3c136f2
+Siga-me.
+
+@215bc4d6
+\C[6]No terceiro dia, houve um casamento em Caná da Galileia. A mãe de Jesus estava lá, e Jesus e seus discípulos também tinham sido convidados para o casamento.
+
+@9a06df9a
+\C[6]No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. Ele estava com Deus no princípio.
+
+@5b369b90
+\C[6]Tudo foi feito por meio dele, e sem ele nada do que foi feito se fez. || \C[6]Nele estava a vida, e a vida era a luz dos homens. A luz brilha nas trevas, e as trevas não a venceram.
+
+@a1ae2e9f
+\C[6]Surgiu um homem enviado por Deus. Seu nome era João. Ele veio como testemunha, para dar testemunho da Luz, a fim de que todos cressem por meio dele.
+
+@cca7dc40
+\C[6]Ele não era a Luz, mas veio para dar testemunho da Luz. || \C[6]A verdadeira Luz, que ilumina todo homem, estava chegando ao mundo.
+
+@3a136511
+\C[6]Ele estava no mundo, e o mundo foi feito por meio dele, mas o mundo não o reconheceu. || \C[6]Veio para o que era seu, e os seus não o receberam.
+
+@885d0f1f
+\C[6]Mas a todos que o receberam, aos que creem em seu nome, deu o direito de se tornarem filhos de Deus,
+
+@5f9b1ee7
+\C[6]filhos que não nasceram do sangue, nem do desejo da carne, nem da vontade do homem, mas nasceram de Deus.
+
+@498dbcbe
+\C[6]O Verbo se fez carne e habitou entre nós. Vimos a sua glória, glória do Filho único vindo do Pai, cheio de graça e de verdade. || \C[6]João deu testemunho dele.
+
+@6bc4086d
+\C[6]Ele clamou: “Este é aquele de quem eu disse: ‘Aquele que vem depois de mim passou à minha frente, porque existia antes de mim.’”
+
+@fd0c07ba
+\C[6]Da sua plenitude todos nós recebemos graça sobre graça. Pois a Lei foi dada por meio de Moisés; a graça e a verdade vieram por meio de Jesus Cristo.
+
+@0237e19d
+\C[6]Ninguém jamais viu a Deus, mas o Filho único, que é Deus e está junto do Pai, foi quem o revelou.
+
+@cf4698fb
+Filho, preciso te pedir uma coisa.
+
+@9cb58938
+É mesmo o único jeito de salvar o mundo?
+
+@b1729126
+O quê? Eu ainda nem te pedi nada...
+
+@b606b923
+Pai, nós três somos o mesmo Deus. Sabemos tudo, sabemos o que o outro pensa.
+
+@09a4dc1c
+Tem razão. Mas \C[11]\N[23] \C[0]talvez não saiba do que se trata. || O mundo está um caos... Por isso, Jesus, peço que você desça ao mundo para salvá-lo de seus pecados. Mas quero que faça isso como ser humano.
+
+@5c06a17a
+Está bem, Pai.
+
+@e3ce86c7
+Esta é a sua casa! Tem lugar para todos.

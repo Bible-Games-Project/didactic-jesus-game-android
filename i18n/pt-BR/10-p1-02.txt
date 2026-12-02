@@ -1,0 +1,578 @@
+@choice:Yes. I love you, Mom.
+Sim. Eu te amo, mãe.
+
+@choice:Where?
+Onde?
+
+@choice:OK. I love you, Dad.
+Tá bom. Eu te amo, pai.
+
+@choice:I'm not sleepy...
+Não estou com sono...
+
+@choice:Watch TV
+Ver TV
+
+@choice:Talk to my family
+Conversar com minha família
+
+@choice:\C[18]Go and talk to Mom
+\C[18]Ir falar com a mãe
+
+@choice:\C[18]Go to Thaddeus' house, here in Bethsaida
+\C[18]Ir à casa de Tadeu, aqui em Betsaida
+
+@choice:\C[18]Go to Tyre.
+\C[18]Ir a Tiro.
+
+@choice:\C[18]Go to Caesarea Philippi.
+\C[18]Ir a Cesareia de Filipe.
+
+@choice:\C[18]Talk to Bartimaeus
+\C[18]Falar com Bartimeu
+
+@choice:I will!
+Vou fazer isso!
+
+@choice:\C[18]Perfect!
+\C[18]Perfeito!
+
+@choice:\C[18]Flee to the cliff (west) and heal the sick
+\C[18]Fugir para o penhasco (oeste) e curar os doentes
+
+@choice:\C[18]Go to the mountain between Nazareth and Cana
+\C[18]Ir ao monte entre Nazaré e Caná
+
+@choice:\C[18]Capture the donkey
+\C[18]Pegar o jumentinho
+
+@choice:\C[18]Go to Hebron.
+\C[18]Ir a Hebron.
+
+@choice:\C[18]Go to the Temple in Jerusalem
+\C[18]Ir ao Templo de Jerusalém
+
+@choice:\C[18]Go to where Joseph used to live
+\C[18]Ir aonde José morava
+
+@choice:\C[18]Yes
+\C[18]Sim
+
+@choice:\C[18]Go to the neighbor's house.
+\C[18]Ir à casa do vizinho.
+
+@choice:\C[18]Go to see Joseph.
+\C[18]Ir ver José.
+
+@choice:\C[18]Go to Mary's house.
+\C[18]Ir à casa de Maria.
+
+@choice:\C[18]Make the offering in the Temple.
+\C[18]Fazer a oferta no Templo.
+
+@choice:\C[18]Go to sleep at the Capernaum inn.
+\C[18]Dormir na pousada de Cafarnaum.
+
+@choice:\C[18]Talk to Mary.
+\C[18]Falar com Maria.
+
+@choice:\C[18]Go and see Jesus in the stable in Bethlehem
+\C[18]Ir ver Jesus no estábulo de Belém
+
+@choice:\C[18]Meet Jesus near Nazareth
+\C[18]Encontrar Jesus perto de Nazaré
+
+@choice:\C[18]Take him to Pilate
+\C[18]Levá-lo a Pilatos
+
+@choice:\C[18]Run away!
+\C[18]Fuja!
+
+@choice:\C[18]Buy 2 doves or pigeons (in the Temple market)
+\C[18]Comprar 2 rolas ou pombinhos (no mercado do Templo)
+
+@choice:\C[18]Preach to the teachers of the Law
+\C[18]Pregar aos mestres da Lei
+
+@choice:\C[18]Go to the road between Jerusalem and Samaria. You will find a Pharisee spying on you.
+\C[18]Ir à estrada entre Jerusalém e Samaria. Um fariseu vai espionar você.
+
+@choice:\C[18]Go to the Mount of Olives (Gethsemane)
+\C[18]Ir ao Monte das Oliveiras (Getsêmani)
+
+@choice:\C[18]Talk to a blonde woman in the Temple market
+\C[18]Falar com uma mulher loira no mercado do Templo
+
+@choice:\C[18]Go to the pool in the lower city of Jerusalem.
+\C[18]Ir ao tanque na cidade baixa de Jerusalém.
+
+@choice:\C[18]Run! Save yourself!
+\C[18]Corra! Salve-se!
+
+@choice:\C[18]Repair the bridge south of the Jordan
+\C[18]Consertar a ponte ao sul do Jordão
+
+@choice:\C[18]Go to Bethany (to the house of Martha and Mary)
+\C[18]Ir a Betânia (à casa de Marta e Maria)
+
+@choice:\C[18]Go north
+\C[18]Ir para o norte
+
+@choice:\C[18]Go to Bethany.
+\C[18]Ir a Betânia.
+
+@choice:\C[18]OK.
+\C[18]OK.
+
+@choice:Thank you!
+{Obrigado|Obrigada}!
+
+@choice:\C[18]Take the boat to Tiberias
+\C[18]Pegar o barco para Tiberíades
+
+@choice:\C[18]Take the boat to Bethsaida
+\C[18]Pegar o barco para Betsaida
+
+@choice:\C[18]Go to the synagogue
+\C[18]Ir à sinagoga
+
+@choice:\C[18]Talk to people to get them out!
+\C[18]Falar com as pessoas para tirá-las de lá!
+
+@choice:\C[18]Go up the narrow path
+\C[18]Subir pelo caminho estreito
+
+@choice:\C[18]Return to Jesus
+\C[18]Voltar para Jesus
+
+@choice:\C[18]Head to the Temple
+\C[18]Seguir para o Templo
+
+@choice:\C[18]Talk to the people near the hippodrome
+\C[18]Falar com as pessoas perto do hipódromo
+
+@choice:\C[18]Go to Egypt!
+\C[18]Ir para o Egito!
+
+@choice:\C[18]Go to Nazareth
+\C[18]Ir a Nazaré
+
+@choice:\C[18]Go and baptize
+\C[18]Ir batizar
+
+@choice:\C[18]Go through Sychar (Samaria), but be careful.
+\C[18]Passar por Sicar (Samaria), mas com cuidado.
+
+@choice:\C[18]Go to the well.
+\C[18]Ir ao poço.
+
+@choice:\C[6]OK!
+\C[6]OK!
+
+@choice:\C[18]Go to Cana, south.
+\C[18]Ir a Caná, ao sul.
+
+@choice:\C[18]Get on the boat.
+\C[18]Subir no barco.
+
+@choice:\C[18]Now head to Gennesaret Beach.
+\C[18]Agora siga para a praia de Genesaré.
+
+@choice:\C[18]Convert 5 people.
+\C[18]Converter 5 pessoas.
+
+@choice:Try it!
+Experimente!
+
+@choice:\C[18]Got it.
+\C[18]Entendi.
+
+@choice:\C[18]Great!
+\C[18]Ótimo!
+
+@choice:\C[18]Get on the boat at Capernaum.
+\C[18]Subir no barco em Cafarnaum.
+
+@choice:\C[18]Go to Bethsaida.
+\C[18]Ir a Betsaida.
+
+@choice:\C[18]Go to Peter's mother-in-law's house.
+\C[18]Ir à casa da sogra de Pedro.
+
+@choice:\C[18]Yes.
+\C[18]Sim.
+
+@choice:\C[18]Go to the synagogue.
+\C[18]Ir à sinagoga.
+
+@choice:It means that you have to water the plants well.
+Que é preciso regar bem as plantas.
+
+@choice:It means that many hear the message but don't follow it, so they bear no fruit.
+Que muitos ouvem a mensagem, mas não a seguem, e não dão fruto.
+
+@choice:It means that you have to give your time and money for the cause of Christ.
+Que é preciso dar seu tempo e dinheiro pela causa de Cristo.
+
+@choice:It means that Jesus is the Savior, and that only in Him can we be truly happy.
+Que Jesus é o Salvador, e só nele somos felizes de verdade.
+
+@choice:Read them again
+Ler de novo
+
+@choice:Go to the next session
+Ir para a próxima sessão
+
+@choice:Because he had to be in his Father's house.
+Porque devia estar na casa de seu Pai.
+
+@choice:Because he was afraid of being seen with his parents.
+Porque tinha vergonha de ser visto com os pais.
+
+@choice:Because he wanted to learn more about the Scriptures from the teachers.
+Porque queria aprender mais das Escrituras com os mestres.
+
+@choice:Because the teachers of the Law had kidnapped him.
+Porque os mestres da Lei o tinham sequestrado.
+
+@choice:Turn stones into bread.
+Transformar pedras em pão.
+
+@choice:Jump off a cliff.
+Pular de um penhasco.
+
+@choice:Swear an oath in God's name.
+Jurar em nome de Deus.
+
+@choice:Kneel before Satan.
+Ajoelhar-se diante de Satanás.
+
+@choice:Peter, Philip, John, James.
+Pedro, Filipe, João, Tiago.
+
+@choice:Simon, Andrew, Bartholomew, John.
+Simão, André, Bartolomeu, João.
+
+@choice:Peter, Philip, Bartholomew, Andrew.
+Pedro, Filipe, Bartolomeu, André.
+
+@choice:Simon, John, Andrew, James.
+Simão, João, André, Tiago.
+
+@choice:Because he already had it planned.
+Porque ele já tinha planejado.
+
+@choice:Because his mother asked him to.
+Porque sua mãe lhe pediu.
+
+@choice:Because he really likes wine.
+Porque ele gosta muito de vinho.
+
+@choice:Because the servants asked him to.
+Porque os servos lhe pediram.
+
+@choice:The Samaritans.
+Os samaritanos.
+
+@choice:The Hebrews.
+Os hebreus.
+
+@choice:The Greeks.
+Os gregos.
+
+@choice:The Americans.
+Os americanos.
+
+@choice:Great!
+Ótimo!
+
+@choice:What a drag... Can I do something else?
+Que chato... Posso fazer outra coisa?
+
+@choice:To save us from our sins.
+Para nos salvar dos nossos pecados.
+
+@choice:Because he missed us.
+Porque sentia saudade de nós.
+
+@choice:To become famous.
+Para ficar famoso.
+
+@choice:To judge us.
+Para nos julgar.
+
+@choice:Jesus will be born of the Virgin Mary + his cousin will have a son named Zechariah.
+Jesus nascerá da Virgem Maria + sua prima terá um filho chamado Zacarias.
+
+@choice:Jesus will be conceived by the Holy Spirit + Elizabeth will have a son in her old age.
+Jesus será concebido pelo Espírito Santo + Isabel terá um filho na velhice.
+
+@choice:Jesus will be born in Nazareth + Elizabeth will have a son named Zechariah.
+Jesus nascerá em Nazaré + Isabel terá um filho chamado Zacarias.
+
+@choice:Jesus will be born in Bethlehem + Zechariah will have a son named Zechariah.
+Jesus nascerá em Belém + Zacarias terá um filho chamado Zacarias.
+
+@choice:Jesus: Nazareth. John: Capernaum.
+Jesus: Nazaré. João: Cafarnaum.
+
+@choice:Jesus: Nazareth. John: Hebron.
+Jesus: Nazaré. João: Hebron.
+
+@choice:Jesus: Bethlehem. John: Capernaum.
+Jesus: Belém. João: Cafarnaum.
+
+@choice:Jesus: Bethlehem. John: Hebron.
+Jesus: Belém. João: Hebron.
+
+@choice:Herod wanted to meet Jesus, but his family didn't want to mix with royalty.
+Herodes queria conhecer Jesus, mas a família não queria se misturar com reis.
+
+@choice:The wise men told Herod where Jesus was so he could kill him, in exchange for a reward.
+Os magos disseram a Herodes onde Jesus estava, em troca de uma recompensa.
+
+@choice:Herod ordered all the boys under two in and around Bethlehem to be killed.
+Herodes mandou matar os meninos de menos de dois anos de Belém e arredores.
+
+@choice:They didn't flee. They just wanted to see Egypt.
+Eles não fugiram. Só queriam conhecer o Egito.
+
+@choice:\C[18]Go home
+\C[18]Ir para casa
+
+@choice:Methuselah (son of Noah) / Mattathias (son of Abraham) / Isaac (son of David)
+Matusalém (filho de Noé) / Matatias (filho de Abraão) / Isaac (filho de Davi)
+
+@choice:Nahor (son of Noah) / Isaac (son of Abraham) / Terah (son of David)
+Naor (filho de Noé) / Isaac (filho de Abraão) / Terá (filho de Davi)
+
+@choice:Shem (son of Noah) / Isaac (son of Abraham) / Nathan (son of David)
+Sem (filho de Noé) / Isaac (filho de Abraão) / Natã (filho de Davi)
+
+@choice:Do not be afraid. From now on you will catch men.
+Não tenha medo. De agora em diante você pescará homens.
+
+@choice:Don't be afraid. With love, everything is possible.
+Não tenha medo. Com amor, tudo é possível.
+
+@choice:Whoever follows me will be happy forever.
+Quem me segue será feliz para sempre.
+
+@choice:The boat sinks.
+O barco afunda.
+
+@choice:Be silent! Come out of him!
+Cale-se! Saia dele!
+
+@choice:Let us go on to the neighboring towns so I can preach there as well.
+Vamos aos povoados vizinhos, para que eu pregue também lá.
+
+@choice:See that you don't tell anyone.
+Não conte nada a ninguém.
+
+@choice:Your sins are forgiven.
+Seus pecados estão perdoados.
+
+@choice:If one of you has a sheep and it falls into a pit on the Sabbath, will he not lift it out?
+Se sua ovelha cair num buraco no sábado, você não vai tirá-la de lá?
+
+@choice:Here is my servant, whom I have chosen, my beloved, in whom my soul delights.
+Eis o meu servo, que escolhi, meu amado, em quem minha alma se agrada.
+
+@choice:It is not the healthy who need a doctor, but the sick.
+Não são os sadios que precisam de médico, mas os doentes.
+
+@choice:He who is not with me is against me, and he who does not gather with me scatters.
+Quem não está comigo está contra mim; quem não ajunta comigo espalha.
+
+@choice:To a mustard seed.
+A um grão de mostarda.
+
+@choice:To a hidden treasure.
+A um tesouro escondido.
+
+@choice:To a pearl of great value.
+A uma pérola de grande valor.
+
+@choice:All the answers are correct.
+Todas as respostas estão certas.
+
+@choice:Legion.
+Legião.
+
+@choice:Bastion.
+Bastião.
+
+@choice:Beelzebul.
+Belzebu.
+
+@choice:Lucifer.
+Lúcifer.
+
+@choice:The salt of the earth and the light of the world
+O sal da terra e a luz do mundo
+
+@choice:The mustard and the light of the world
+A mostarda e a luz do mundo
+
+@choice:The salt and the seed of the world
+O sal e a semente do mundo
+
+@choice:None of the above
+Nenhuma das anteriores
+
+@choice:An eye for an eye and a tooth for a tooth
+Olho por olho e dente por dente
+
+@choice:If someone slaps you on your right cheek, turn to him the other also
+Se alguém lhe bater na face direita, ofereça também a outra
+
+@choice:Everything is yet to come
+Tudo ainda está por vir
+
+@choice:Take revenge only for sins against the Holy Spirit
+Vingue-se só dos pecados contra o Espírito Santo
+
+@choice:He is not welcomed
+Ele não é bem recebido
+
+@choice:They stone him
+Eles o apedrejam
+
+@choice:Everyone is amazed and learns from him
+Todos ficam admirados e aprendem com ele
+
+@choice:None of these is correct
+Nenhuma está correta
+
+@choice:I am sending you out like sheep in a pen
+Eu os envio como ovelhas num curral
+
+@choice:I am sending you out like angels in a world of darkness
+Eu os envio como anjos num mundo de trevas
+
+@choice:I am sending you out like a light in a dark place
+Eu os envio como luz num lugar escuro
+
+@choice:I am sending you out like sheep among wolves
+Eu os envio como ovelhas no meio de lobos
+
+@choice:Herod didn't like John
+Herodes não gostava de João
+
+@choice:Herod's wife had fallen in love with John
+A esposa de Herodes se apaixonou por João
+
+@choice:To keep a promise he had made to his wife's daughter
+Para cumprir uma promessa à filha de sua esposa
+
+@choice:I'll go there
+Vou até lá
+
+@choice:Zipporah and Rameses
+Séfora e Ramsés
+
+@choice:Abraham and Jacob
+Abraão e Jacó
+
+@choice:Joseph and Isaac
+José e Isaac
+
+@choice:Moses and Elijah
+Moisés e Elias
+
+@choice:He bent down and began to write on the ground with his finger.
+Inclinou-se e começou a escrever no chão com o dedo.
+
+@choice:He told them: “Let him who is without sin among you be the first to cast a stone at her.”
+Disse: “Quem de vocês estiver sem pecado, atire a primeira pedra.”
+
+@choice:He told the woman: “Now go and sin no more.”
+Disse à mulher: “Vá e não peque mais.”
+
+@choice:All of these are correct.
+Todas estão corretas.
+
+@choice:Hidden in his room
+Escondida no quarto dele
+
+@choice:In the mouth of a fish
+Na boca de um peixe
+
+@choice:In Judas' pocket
+No bolso de Judas
+
+@choice:He didn't pay the tax
+Ele não pagou o imposto
+
+@choice:He leaves the 99 sheep and goes looking for the lost one.
+Deixa as 99 ovelhas e vai atrás da perdida.
+
+@choice:He stays with the rest of the flock and mourns the lost one.
+Fica com o rebanho e chora pela perdida.
+
+@choice:He complains about the wolves that are killing his flock.
+Reclama dos lobos que matam seu rebanho.
+
+@choice:None of the above.
+Nenhuma das anteriores.
+
+@choice:Take only a purse, a bag and sandals.
+Levem só uma bolsa, um saco e sandálias.
+
+@choice:I am sending you out like lambs among wolves.
+Eu os envio como cordeiros no meio de lobos.
+
+@choice:Whatever house you enter, begin by saying: “God bless you.”
+Em qualquer casa onde entrarem, digam: “Deus os abençoe.”
+
+@choice:Go and eat in the cafeteria.
+Vão comer na lanchonete.
+
+@choice:Mary has chosen the worst portion, and it will not be taken away from her.
+Maria escolheu a pior parte, e esta não lhe será tirada.
+
+@choice:Martha, Martha, you are worried and upset about many things. Only one thing is necessary.
+Marta, Marta, você se preocupa com muitas coisas. Só uma é necessária.
+
+@choice:Let him who is without sin be the first to cast a stone.
+Quem estiver sem pecado, atire a primeira pedra.
+
+@choice:Jesus heals them all, but only one comes back to thank him.
+Jesus cura todos, mas só um volta para agradecer.
+
+@choice:Jesus doesn't heal them because their hearts are hard.
+Jesus não os cura, pois têm o coração duro.
+
+@choice:Jesus looks at them sadly and takes pity on some of them.
+Jesus os olha com tristeza e tem pena de alguns.
+
+@choice:Jesus heals them, and they throw a party for him.
+Jesus os cura, e eles fazem uma festa para ele.
+
+@choice:Because he was a tax collector, and Jesus knew it.
+Porque era cobrador de impostos, e Jesus sabia.
+
+@choice:Because the Pharisee had been harsh with him.
+Porque o fariseu tinha sido duro com ele.
+
+@choice:Because he beat his breast and said: “God, have mercy on me, a sinner!”
+Porque batia no peito e dizia: “Ó Deus, tem piedade de mim, pecador!”
+
+@choice:Because God would rather forgive a tax collector than a Pharisee.
+Porque Deus prefere perdoar um cobrador de impostos a um fariseu.
+
+@choice:Give your body and soul to God. That way, no one can blame you for anything.
+Dê corpo e alma a Deus. Assim ninguém poderá culpar você de nada.
+
+@choice:Give money to your neighbors and bury your dead, and you will have treasure in heaven.
+Dê dinheiro aos vizinhos e enterre seus mortos, e terá um tesouro no céu.
+
+@choice:Sell everything you own and give to the poor... Then come, follow me.
+Venda tudo o que tem e dê aos pobres... Depois venha e siga-me.
+
+@choice:Zacchaeus, hurry down, for I must stay at your house today.
+Zaqueu, desça depressa, pois hoje preciso ficar em sua casa.
+
+@choice:Today salvation has come to this house... The Son of Man came to seek and to save the lost.
+Hoje a salvação entrou nesta casa... O Filho do Homem veio buscar e salvar o perdido.

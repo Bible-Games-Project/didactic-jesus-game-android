@@ -1,0 +1,519 @@
+# Speaker names, choices and database texts
+@speaker:\C[6]Teacher
+\C[6]Professora
+
+@speaker:John the Baptist
+João Batista
+
+@speaker:Jesus
+Jesus
+
+@speaker:God the Father
+Deus Pai
+
+@speaker:Priest of Jerusalem
+Sacerdote de Jerusalém
+
+@speaker:Devil
+Diabo
+
+@speaker:Simon
+Simão
+
+@speaker:Andrew
+André
+
+@speaker:John
+João
+
+@speaker:Evil
+Maligno
+
+@speaker:Simon's mother-in-law
+Sogra de Simão
+
+@speaker:Teacher of the Law
+Mestre da Lei
+
+@speaker:Nathanael
+Natanael
+
+@speaker:Peter
+Pedro
+
+@speaker:Joan Sabé
+Joan Sabé
+
+@speaker:Mary
+Maria
+
+@speaker:James
+Tiago
+
+@speaker:Thaddeus
+Tadeu
+
+@speaker:\C[6]Mother
+\C[6]Mãe
+
+@speaker:\C[6]Older Sister
+\C[6]Irmã mais velha
+
+@speaker:\C[6]Father
+\C[6]Pai
+
+@speaker:\C[6]Police
+\C[6]Polícia
+
+@speaker:\C[6]Alex
+\C[6]Alex
+
+@speaker:Oriol Sabé
+Oriol Sabé
+
+@speaker:\C[6]\N[23]
+\C[6]\N[23]
+
+@speaker:Man with Evil Spirits
+Homem com espíritos maus
+
+@speaker:Mob
+Multidão
+
+@speaker:Alex
+Alex
+
+@speaker:\C[6]Kate
+\C[6]Kate
+
+@speaker:\C[6]Mom
+\C[6]Mãe
+
+@speaker:\C[6]Dad
+\C[6]Pai
+
+@speaker:Thaddeus, apostle
+Tadeu, apóstolo
+
+@speaker:Bartimaeus
+Bartimeu
+
+@speaker:Philip
+Filipe
+
+@speaker:Holy Spirit
+Espírito Santo
+
+@speaker:Angel Gabriel
+Anjo Gabriel
+
+@speaker:Groom
+Noivo
+
+@speaker:Bride
+Noiva
+
+@speaker:Priest
+Sacerdote
+
+@speaker:Government official
+Funcionário do rei
+
+@speaker:Zechariah
+Zacarias
+
+@speaker:Archangel Gabriel
+Arcanjo Gabriel
+
+@speaker:Joseph
+José
+
+@speaker:Anne
+Ana
+
+@speaker:Joachim
+Joaquim
+
+@speaker:Squatter
+Ocupante
+
+@speaker:Elizabeth
+Isabel
+
+@speaker:Neighbor
+Vizinho
+
+@speaker:Angel
+Anjo
+
+@speaker:Angels
+Anjos
+
+@speaker:Roman Soldier
+Soldado romano
+
+@speaker:Herod I, the Great
+Herodes I, o Grande
+
+@speaker:Balthazar
+Baltasar
+
+@speaker:Melchior
+Belchior
+
+@speaker:Herod Antipas
+Herodes Antipas
+
+@speaker:Herod's daughter
+Filha de Herodes
+
+@speaker:Herod's wife
+Esposa de Herodes
+
+@speaker:Jew
+Judeu
+
+@speaker:Zechariah (priest)
+Zacarias (sacerdote)
+
+@speaker:Simeon
+Simeão
+
+@speaker:Anna (daughter of Phanuel)
+Ana (filha de Fanuel)
+
+@speaker:Pharisee
+Fariseu
+
+@speaker:Mary of Magdala
+Maria de Magdala
+
+@speaker:Roman Centurion
+Centurião romano
+
+@speaker:Matthew
+Mateus
+
+@speaker:Thomas
+Tomé
+
+@speaker:Levi
+Levi
+
+@speaker:Disciple
+Discípulo
+
+@speaker:Tax collector
+Cobrador de impostos
+
+@speaker:Slave
+Escravo
+
+@speaker:Samaritan
+Samaritano
+
+@speaker:Leper
+Leproso
+
+@speaker:Possessed
+Possesso
+
+@speaker:\C[6]Adam
+\C[6]Adam
+
+@speaker:\C[6]Nancy
+\C[6]Nancy
+
+@speaker:\C[6]Oscar
+\C[6]Oscar
+
+@speaker:\C[29]GOD
+\C[29]DEUS
+
+@speaker:\C[6]Rodrigo
+\C[6]Rodrigo
+
+@speaker:\C[6]God
+\C[6]Deus
+
+@speaker:Judas Iscariot
+Judas Iscariotes
+
+@speaker:Young Jesus
+Jesus menino
+
+@speaker:Rich man
+Homem rico
+
+@speaker:Jairus
+Jairo
+
+@speaker:\C[6]Sister
+\C[6]Irmã
+
+@speaker:God
+Deus
+
+@speaker:\C[6]Receptionist
+\C[6]Recepcionista
+
+@speaker:Diamond
+Diamante
+
+@speaker:\C[6]Anne
+\C[6]Anne
+
+@speaker:Evil Spirit
+Espírito mau
+
+@speaker:Police
+Polícia
+
+@speaker:Nurse
+Enfermeira
+
+@speaker:Zacchaeus
+Zaqueu
+
+@speaker:King
+Rei
+
+@speaker:Martha
+Marta
+
+@speaker:Nicodemus
+Nicodemos
+
+@speaker:Servant
+Servo
+
+@speaker:Caiaphas
+Caifás
+
+@speaker:Judge
+Juiz
+
+@speaker:Simon (Pharisee)
+Simão (fariseu)
+
+@speaker:Prodigal son
+Filho pródigo
+
+@speaker:Father
+Pai
+
+@speaker:Older brother
+Irmão mais velho
+
+@speaker:Pilate
+Pilatos
+
+@speaker:Joan
+Joan
+
+@speaker:Criminal
+Malfeitor
+
+@speaker:Dimas
+Dimas
+
+@speaker:Roman centurion
+Centurião romano
+
+@speaker:...
+...
+
+@speaker:Pontius Pilate
+Pôncio Pilatos
+
+@speaker:Cleopas
+Cléofas
+
+@speaker:\C[6]Faith educator
+\C[6]Catequista
+
+@choice:Yes
+Sim
+
+@choice:No
+Não
+
+@choice:\C[18]Go to the desert of Jericho
+\C[18]Ir ao deserto de Jericó
+
+@choice:Turn them into bread
+Transformá-las em pão
+
+@choice:Don't turn them into bread
+Não transformá-las em pão
+
+@choice:Jump
+Pular
+
+@choice:Don't jump
+Não pular
+
+@choice:Kneel
+Ajoelhar-se
+
+@choice:Stay standing
+Ficar de pé
+
+@choice:\C[18]Ok!
+\C[18]Ok!
+
+@choice:\C[18]Go to Cana.
+\C[18]Ir a Caná.
+
+@choice:\C[18]Go to rest at the inn in Nain.
+\C[18]Descansar na pousada de Naim.
+
+@choice:\C[18]Talk with her.
+\C[18]Falar com ela.
+
+@choice:\C[6]Heal as many sick people as you can, here in Nain.
+\C[6]Cure o máximo de doentes que puder aqui em Naim.
+
+@choice:\C[18]Go to the synagogue in Nazareth.
+\C[18]Ir à sinagoga de Nazaré.
+
+@choice:\C[18]Talk to Levi on the lakeshore
+\C[18]Falar com Levi à beira do lago
+
+@choice:It means that God does not sow evil. It is the evil one who does it.
+Que Deus não semeia o mal. Quem faz isso é o Maligno.
+
+@choice:It means that Jesus comes to earth to sow seed, and the devil picks it up.
+Que Jesus vem semear, e o diabo recolhe a semente.
+
+@choice:It means that the righteous and sinners live together, but we will all go to Heaven.
+Que justos e pecadores convivem, mas todos iremos para o Céu.
+
+@choice:\C[18]Board the boat in Capernaum
+\C[18]Embarcar em Cafarnaum
+
+@choice:\C[18]Catch the red fish!
+\C[18]Pegue o peixe vermelho!
+
+@choice:\C[18]Pay the tax.
+\C[18]Pagar o imposto.
+
+@choice:Why did you make the game?
+Por que você fez o jogo?
+
+@choice:How can I help?
+Como posso ajudar?
+
+@choice:Who helped you?
+Quem ajudou você?
+
+@choice:No, thank you.
+Não, {obrigado|obrigada}.
+
+@choice:Pray for me and the project:
+Reze por mim e pelo projeto:
+
+@choice:Follow me on social media:
+Siga-me nas redes sociais:
+
+@choice:Sign up with your email:
+Inscreva-se com seu e-mail:
+
+@choice:Send me suggestions, questions, requests...
+Envie sugestões, perguntas, pedidos...
+
+@choice:Donate to help improve the games:
+Doe para ajudar a melhorar os jogos:
+
+@choice:Twitter
+Twitter
+
+@choice:Instagram
+Instagram
+
+@choice:Patreon
+Patreon
+
+@choice:Tumblr
+Tumblr
+
+@choice:--Maybe another time--
+--Talvez outra hora--
+
+@choice:PayPal
+PayPal
+
+@choice:\C[18]Board the boat in Magadan (Magdala) and head to Capernaum
+\C[18]Embarcar em Magadã (Magdala) rumo a Cafarnaum
+
+@choice:\C[18]Let's go!
+\C[18]Vamos!
+
+@choice:\C[18]Go to Bethesda (north of Jerusalem)
+\C[18]Ir a Betesda (norte de Jerusalém)
+
+@choice:\C[18]Go to Jerusalem, in the lower city.
+\C[18]Ir a Jerusalém, à cidade baixa.
+
+@choice:\C[18]Go to Jerusalem, to the upper city.
+\C[18]Ir a Jerusalém, à cidade alta.
+
+@choice:\C[18]Go to Bethphage (near Bethany)
+\C[18]Ir a Betfagé (perto de Betânia)
+
+@choice:\C[18]Repair the Capernaum bridge
+\C[18]Consertar a ponte de Cafarnaum
+
+@choice:Accept the money
+Aceitar o dinheiro
+
+@choice:Don't accept the money
+Não aceitar o dinheiro
+
+@choice:Go to church whenever I can
+Vou à igreja sempre que posso
+
+@choice:Go from time to time
+Vou de vez em quando
+
+@choice:Only on special occasions
+Só em ocasiões especiais
+
+@choice:Never go
+Nunca vou
+
+@choice:Give him the proof
+Entregar a prova a ele
+
+@choice:Keep the proof
+Ficar com a prova
+
+@choice:\C[6]Go to the church
+\C[6]Ir à igreja
+
+@choice:I'm going to ask
+Vou perguntar
+
+@choice:I'd better not say anything
+Melhor não dizer nada
+
+@choice:Follow the footprints
+Seguir as pegadas
+
+@choice:Forgive
+Perdoar
+
+@choice:Condemn
+Condenar
+
+@choice:\C[18]Go south.
+\C[18]Ir para o sul.
+
+@choice:Girl
+Menina
+
+@choice:Boy
+Menino
+
+@choice:OK
+OK

@@ -1,0 +1,360 @@
+@6bdd7043
+\C[3]COMEÇAR PELA SESSÃO 3:
+
+@79bb198d
+\C[6]Se você começar o jogo na sessão 3, sua nota inicial será de 10 pontos. Se preferir manter a nota que tinha, volte e continue o seu jogo salvo.
+
+@6daa5e70
+\C[3]COMEÇAR PELA SESSÃO 1:
+
+@574755b7
+\C[6]Olá, eu sou Deus. Você quer começar do início?
+
+@d5b717e4
+\C[6]Então, com qual sessão você quer começar?
+
+@0af1cf63
+\C[3]COMEÇAR PELA SESSÃO 4:
+
+@86dba066
+\C[6]Se você começar o jogo na sessão 4, sua nota inicial será de 10 pontos. Se preferir manter a nota que tinha, volte e continue o seu jogo salvo.
+
+@e42fef40
+\C[3]COMEÇAR PELA SESSÃO 5:
+
+@bc868231
+\C[6]Se você começar o jogo na sessão 5, sua nota inicial será de 10 pontos. Se preferir manter a nota que tinha, volte e continue o seu jogo salvo.
+
+@449bb480
+\C[3]COMEÇAR PELA SESSÃO 6:
+
+@003c9589
+\C[6]Se você começar o jogo na sessão 6, sua nota inicial será de 10 pontos. Se preferir manter a nota que tinha, volte e continue o seu jogo salvo.
+
+@64b40ccc
+\C[3]COMEÇAR PELA SESSÃO 7:
+
+@7dba0bc0
+\C[6]Se você começar o jogo na sessão 7, sua nota inicial será de 10 pontos. Se preferir manter a nota que tinha, volte e continue o seu jogo salvo.
+
+@cf236ca3
+Vocês são a luz do mundo. Uma cidade construída sobre um monte não pode ficar escondida. || Ninguém acende uma lâmpada para colocá-la debaixo de um cesto. Ao contrário, coloca-a no candelabro, e ela ilumina todos os que estão na casa.
+
+@50691920
+Assim também brilhe a luz de vocês diante das pessoas, para que vejam as suas boas obras e glorifiquem o Pai de vocês, que está no céu.
+
+@3920e5b0
+Vocês são o sal da terra.
+
+@689678f0
+Mas, se o sal perder o sabor, como poderá ficar salgado de novo? Já não serve para nada, a não ser para ser jogado fora e pisado pelas pessoas.
+
+@866624cf
+\C[18]Não deixe que pisem em você, senão você perde o sabor. Este mundo precisa de bons cristãos.
+
+@6eb17a75
+\C[6]Pisaram em você. Parece que você não entendeu a parte do sal. Jesus quis dizer que não devemos deixar que pessoas más nos desviem do caminho.
+
+@46c2d7c5
+Pois eu digo a vocês: se a justiça de vocês não for maior que a dos escribas e fariseus, vocês jamais entrarão no Reino dos Céus.
+
+@bfbc3b54
+Vocês ouviram o que foi dito aos antigos: ‘Não mate’ e ‘Quem matar estará sujeito a julgamento.’ || Mas eu digo a vocês que todo aquele que ficar com raiva do seu irmão estará sujeito a julgamento. || E quem disser ao seu irmão: ‘Seu inútil!’, estará sujeito ao Sinédrio. E quem disser: ‘Seu louco!’, estará sujeito ao fogo do inferno.
+
+@884f0afb
+Portanto, se você estiver apresentando a sua oferta no altar e ali se lembrar de que o seu irmão tem alguma coisa contra você, deixe a sua oferta ali, diante do altar. || Vá primeiro fazer as pazes com o seu irmão; depois volte e apresente a sua oferta.
+
+@3d28e20d
+Lembra-te de santificar o Dia do Senhor.
+
+@f2060ad2
+\C[11]\N[23]\C[6], você acha que este é o próximo mandamento?
+
+@193400e0
+\C[6]Essa é a resposta errada... Você perde 10 denários.
+
+@b5e67fed
+\C[6]Muito bem! Continue procurando o certo.
+
+@bd5470de
+\C[6]Muito bem! Agora recolha os pergaminhos.
+
+@8e88595b
+\C[6]Essa é a resposta errada. Você perde 10 denários. Mas, como eu já disse a resposta, recolha os pergaminhos mesmo assim.
+
+@4b487497
+Não tomarás o nome do SENHOR teu Deus em vão.
+
+@3373d510
+Não terás outros deuses diante de mim.
+
+@b3d1779c
+\C[11]\N[23]\C[6], você acha que este é o primeiro mandamento?
+
+@4e258add
+\C[6]Muito bem! Agora recolha os pergaminhos e leve-os até o baú.
+
+@d8a2893b
+Honra teu pai e tua mãe.
+
+@aa46c81b
+Não matarás.
+
+@f2767861
+Não cometerás adultério.
+
+@2ba4ac1e
+Não furtarás.
+
+@8369ccdb
+Não levantarás falso testemunho contra o teu próximo.
+
+@5880fec0
+Não cobiçarás a mulher do teu próximo.
+
+@284aa42c
+Não cobiçarás os bens do teu próximo.
+
+@e9a772a2
+\C[6]Não está ativado, depressa.
+
+@9d953f9c
+Não pensem que eu vim abolir a Lei ou os Profetas. Não vim aboli-los, mas cumpri-los. || Pois eu lhes digo a verdade: até que o céu e a terra passem, nem a menor letra, nem um traço sequer desaparecerá da Lei, até que tudo se cumpra.
+
+@b35da496
+Portanto, quem desobedecer a um só destes mandamentos, mesmo o menor, e ensinar os outros a fazer o mesmo, será chamado o menor no Reino dos Céus.
+
+@968096ff
+Mas quem os praticar e ensinar será chamado grande no Reino dos Céus.
+
+@4b4752de
+\C[6]Eu quero ser chamada grande no Reino dos Céus. Por isso estou ensinando a vocês os 10 mandamentos.
+
+@50f368e8
+\C[6]Comece pelo primeiro. \C[18]Você vai perder 10 denários a cada erro.
+
+@e60309cd
+Meu irmão... me perdoe.
+
+@aa69b9e7
+Não se preocupe... você sabe que todos nós erramos. Eu perdoo você.
+
+@49c699c8
+Tem certeza?!
+
+@d9db0fa6
+Entre logo em acordo com o seu adversário, enquanto ainda estão a caminho do tribunal. || Senão, ele poderá entregar você ao juiz, e o juiz ao guarda, e você será jogado na prisão. || Em verdade lhe digo: você não sairá de lá enquanto não pagar o último centavo.
+
+@34cc2a69
+Vocês ouviram o que foi dito: ‘Não cometa adultério.’ || Mas eu digo a vocês que todo aquele que olhar para uma mulher com desejo impuro já cometeu adultério com ela no seu coração.
+
+@0072951b
+Se o seu olho direito leva você a pecar, arranque-o e jogue-o fora. É melhor perder uma parte do seu corpo do que o corpo inteiro ser jogado no inferno.
+
+@9fec2502
+E se a sua mão direita leva você a pecar, corte-a e jogue-a fora. É melhor perder uma parte do seu corpo do que o corpo inteiro ir para o inferno.
+
+@2499384f
+\C[6]Olhar para as pessoas com desejo impuro é pecado, seja na internet ou na rua. Aqui vai um desafio:
+
+@a131ad64
+Também foi dito: ‘Quem se divorciar de sua mulher deve dar a ela uma certidão de divórcio.’ || Mas eu digo a vocês que todo aquele que se divorcia de sua mulher, exceto por imoralidade sexual, faz com que ela cometa adultério.
+
+@4d55bd92
+Você me dá nojo. Quero me separar.
+
+@2b65e7b1
+Alguém quer se casar comigo?
+
+@b7281773
+E quem se casa com uma mulher divorciada comete adultério.
+
+@6d2c9388
+\C[6]Você olhou para uma mulher com desejo impuro. Você pecou... esse não é o caminho do Senhor.
+
+@3cf5d9a0
+Quer se casar comigo?
+
+@8522a957
+Você cometeu adultério. Jesus diz que quem se casa com uma mulher divorciada comete adultério. Pague 20 denários por não ter entendido a Palavra de Deus.
+
+@36a39f30
+\C[6]Parabéns! Você entendeu o esforço que o amor exige.
+
+@fd525558
+Tenham cuidado para não praticar as suas boas obras diante das pessoas para serem vistos por elas. Se fizerem isso, não terão nenhuma recompensa do Pai de vocês, que está no céu.
+
+@fc272e08
+Por isso, quando você der esmola aos necessitados, não mande tocar trombeta à sua frente, como fazem os hipócritas nas sinagogas e nas ruas...
+
+@756b3c70
+...para serem honrados pelas pessoas.
+
+@eba6bd9f
+Vejam como eu sou bom! Vou dar dinheiro a esta mulher necessitada.
+
+@36586797
+Mas, quando você der esmola aos necessitados, que a sua mão esquerda não saiba o que a direita está fazendo, para que a sua esmola fique em segredo. || E o seu Pai, que vê o que é feito em segredo, recompensará você.
+
+@9340e1d8
+Vocês ouviram o que foi dito: ‘Ame o seu próximo’ e ‘Odeie o seu inimigo.’ || Mas eu digo a vocês: amem os seus inimigos e rezem por aqueles que os perseguem, para que vocês sejam filhos do seu Pai que está no céu. || Ele faz o seu sol nascer sobre maus e bons e faz chover sobre justos e injustos. || Se vocês amam aqueles que os amam, que recompensa terão? Os cobradores de impostos não fazem o mesmo? || E se cumprimentam só os seus irmãos, o que fazem de mais que os outros? Os pagãos não fazem o mesmo?
+
+@3c49c541
+Portanto, sejam perfeitos como o Pai de vocês, que está no céu, é perfeito.
+
+@5783ed97
+Perdoem-me, irmãos... Jesus me fez entender que a violência não é a resposta.
+
+@fd70899d
+\C[18]Inimigos estão vindo machucar você... Como você acha que deve reagir?
+
+@c655cb56
+Se alguém quiser processar você e tirar a sua túnica, deixe que leve também o manto; || e se alguém obrigar você a andar uma milha, vá com ele duas.
+
+@30a24ca5
+Dê a quem lhe pede, e não dê as costas a quem quer pedir algo emprestado a você.
+
+@7e92f852
+Jesus quer que sejamos perfeitos e que façamos o bem a quem nos machuca... Não sei se consigo.
+
+@95d1988c
+Vocês ouviram o que foi dito: ‘Olho por olho e dente por dente.’
+
+@45e4a119
+Mas eu digo a vocês: não resistam a quem é mau. Se alguém lhe der um tapa na face direita, ofereça-lhe também a outra.
+
+@8fab2737
+Acho que não estou fazendo o que Jesus quer. A verdade é que, toda vez que machuco alguém, perco a paz do meu coração...
+
+@f7597d98
+Você pode me dar um pedaço de pão?
+
+@59884277
+Hum... tá bom.
+
+@13e773d2
+Como posso ajudar você?
+
+@6007496c
+\C[6]Você não alcançou o objetivo.
+
+@878d697f
+E, quando vocês rezarem, não sejam como os hipócritas. Eles gostam de rezar em pé nas sinagogas e nas esquinas das ruas para serem vistos pelas pessoas.
+
+@39856f6f
+Em verdade lhes digo: eles já receberam toda a sua recompensa.
+
+@b9c8fd3b
+Mas, quando você rezar, entre no seu quarto, feche a porta e reze ao seu Pai, que não se vê. E o seu Pai, que vê o que é feito em segredo, recompensará você.
+
+@10bdf56c
+E, quando rezarem, não fiquem repetindo palavras à toa como os pagãos, pois eles pensam que, por falarem muito, serão ouvidos.
+
+@85f3d389
+Não sejam como eles, pois o Pai de vocês sabe do que vocês precisam antes mesmo de pedirem a ele.
+
+@87a690b1
+Mas acumulem para vocês tesouros no céu, onde a traça e a ferrugem não destroem, e onde os ladrões não arrombam nem roubam. || Pois onde estiver o seu tesouro, aí estará também o seu coração.
+
+@49605b1f
+\C[18]Recolha as riquezas da terra e leve-as para o Céu.
+
+@af2f57ef
+\C[18]Abra o baú uma vez para cada baú que você recolheu.
+
+@3bb2a6bb
+O olho é a lâmpada do corpo. Se os seus olhos forem bons, todo o seu corpo estará cheio de luz. || Mas, se os seus olhos forem maus, todo o seu corpo estará cheio de escuridão. Se, então, a luz que há em você é escuridão, como é grande essa escuridão!
+
+@c7838c92
+Ninguém pode servir a dois senhores: ou odiará um e amará o outro, ou se dedicará a um e desprezará o outro. || Vocês não podem servir a Deus e ao dinheiro.
+
+@5e5ee22b
+\C[6]Não caia na tentação do dinheiro. Se o diabo tocar em você, você perde.
+
+@46428a4f
+Eu sou o caminho da felicidade e do amor. Você escolheu bem. Agora siga para a próxima lição do meu Filho.
+
+@75c2f399
+Cuidado com a tentação do dinheiro.
+
+@a6ff6b32
+Você caiu na tentação do dinheiro. Você perdeu.
+
+@b6869026
+Por isso eu digo a vocês: não se preocupem com a sua vida, com o que vão comer ou beber; nem com o seu corpo, com o que vão vestir. || A vida não é mais que o alimento, e o corpo mais que a roupa?
+
+@dd5b54cd
+Olhem as aves do céu: elas não semeiam, nem colhem, nem guardam em celeiros, e mesmo assim o Pai de vocês, que está no céu, as alimenta.
+
+@4a80e583
+\C[18]Colha as frutas que Deus Pai dá às aves para alimentá-las. Mas cuidado para não ser {comido|comida} pelas corujas.
+
+@c624369c
+Não julguem, para que vocês não sejam julgados. Pois com o mesmo julgamento com que julgarem, vocês serão julgados, e com a medida que usarem, serão medidos. || Por que você olha o cisco no olho do seu irmão e não repara na trave que está no seu próprio olho?
+
+@ae5f2a53
+Como você pode dizer ao seu irmão: ‘Deixe-me tirar o cisco do seu olho’, se ainda há uma trave no seu próprio olho? Hipócrita!
+
+@468afe98
+Tire primeiro a trave do seu próprio olho, e então você verá bem para tirar o cisco do olho do seu irmão.
+
+@34f4a38a
+Irmã, você viu o cisco no seu olho? Deixa eu tirar para você.
+
+@fb647d94
+Por que você está me incomodando, se não repara na trave que está no seu próprio olho?
+
+@7b6edceb
+Hipócrita! Tire primeiro a trave do seu próprio olho, e então você verá bem para tirar o cisco do olho do seu irmão.
+
+@b30b4386
+Não deem aos cães o que é sagrado, nem joguem as suas pérolas aos porcos. Se fizerem isso, eles podem pisá-las e depois se voltar contra vocês e despedaçá-los.
+
+@cbb51e0b
+Mãe, posso comer um pedaço de pão, por favor?
+
+@7319647c
+Claro, filho.
+
+@badf71fb
+Peçam, e lhes será dado; busquem, e encontrarão; batam, e a porta lhes será aberta. Pois todo aquele que pede recebe.
+
+@4dc7a33d
+Oi, mãe!
+
+@3758537e
+Mãe, posso comer frutos do mar?
+
+@6881b259
+x1:\I[260]Você recebeu uma travessa de frutos do mar.
+
+@6099787d
+Portanto, em tudo, façam aos outros o que vocês querem que eles façam a vocês. Pois esta é a essência da Lei e dos Profetas.
+
+@816d788f
+Cuidado com os falsos profetas. Eles vêm até vocês disfarçados de ovelhas, mas por dentro são lobos ferozes.
+
+@df3e2486
+Pelos seus frutos vocês os reconhecerão. Será que se colhem uvas dos espinheiros ou figos dos cardos? || Assim, toda árvore boa dá frutos bons, mas a árvore má dá frutos maus.
+
+@b7a4e771
+Uma árvore boa não pode dar frutos maus, e uma árvore má não pode dar frutos bons.
+
+@ac741e46
+\C[18]Colha frutos bons das árvores boas. Mas cuidado com os falsos profetas. Na verdade, eles são lobos.
+
+@62361d8d
+\C[18]Entre na fila.
+
+@98dfb52a
+O próximo.
+
+@4a72b17c
+Senhor, Senhor, não profetizamos em teu nome, e em teu nome não expulsamos demônios e não fizemos muitos milagres?
+
+@90c81c1f
+Nunca conheci vocês; afastem-se de mim, vocês que praticam o mal!
+
+@909f8309
+Portanto, todo aquele que ouve estas minhas palavras e as põe em prática é como um homem sábio que construiu a sua casa sobre a rocha.
+

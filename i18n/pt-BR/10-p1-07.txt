@@ -1,0 +1,284 @@
+@8b6d9a07
+Pegue a minha mão e levante-se.
+
+@f1472188
+Um milagre! Estou curado!
+
+@2a0e0d81
+\C[6]Naquela tarde, depois do pôr do sol, levaram a Jesus todos os doentes e endemoninhados, || \C[6]e a cidade inteira se reuniu à porta.
+
+@a133b091
+\C[6]E Jesus curou muitos que sofriam de várias doenças e expulsou muitos demônios. \C[18]Saia de casa e cure o máximo de doentes e possessos que puder.
+
+@8b7199d6
+\C[6]A sogra de Simão estava de cama, com febre, e logo falaram dela a Jesus.
+
+@95ac90da
+\C[6]Então alguns homens lhe trouxeram um paralítico deitado numa maca. Vendo a fé deles, Jesus disse ao paralítico:
+
+@c6e24b36
+Coragem, filho; seus pecados estão perdoados.
+
+@adc797b5
+\C[6]Vendo isso, alguns escribas disseram consigo mesmos:
+
+@8cb1fbd2
+(Este homem está blasfemando!)
+
+@4f7bc109
+\C[6]Mas Jesus, sabendo o que pensavam, disse:
+
+@875faaed
+Por que vocês guardam maldade no coração? O que é mais fácil: dizer ‘Seus pecados estão perdoados’, ou dizer ‘Levante-se e ande’?
+
+@d216a3e7
+Mas, para que vocês saibam que o Filho do Homem tem autoridade na terra para perdoar pecados...
+
+@323e0195
+Levante-se, pegue sua maca e vá para casa.
+
+@5d9549d1
+\C[6]E o homem se levantou e foi para casa. Vendo isso, a multidão ficou cheia de temor e glorificou a Deus, que tinha dado tal autoridade aos homens.
+
+@f9d056ff
+\C[6]Saindo dali, Jesus viu um homem chamado Mateus sentado na coletoria de impostos. \C[18](À beira do lago, em Cafarnaum.)
+
+@6f6ccdb8
+Explique-nos a parábola do joio no campo.
+
+@5abe8cff
+Quem semeia a boa semente é o Filho do Homem. O campo é o mundo, e a boa semente são os filhos do Reino. || O joio são os filhos do Maligno, e o inimigo que o semeia é o diabo. || A colheita é o fim dos tempos, e os ceifeiros são os anjos.
+
+@104e856a
+Assim como o joio é recolhido e queimado no fogo, assim será no fim dos tempos. || O Filho do Homem enviará seus anjos, e eles tirarão do seu Reino tudo o que leva ao pecado e todos os que praticam o mal.
+
+@45181435
+E os lançarão na fornalha ardente, onde haverá choro e ranger de dentes. || Então os justos brilharão como o sol no Reino de seu Pai. Quem tem ouvidos, ouça.
+
+@c81b4130
+(Ainda não entendo muita coisa...)
+
+@79aca20c
+E você, entendeu agora? Quem acertar ganha um prêmio.
+
+@1388072b
+\C[6]Aqui está seu prêmio: uma salva de palmas.
+
+@8d6ea1d2
+\C[6]Não está certo. Não se preocupe... aos poucos você vai entender.
+
+@33a5844c
+Queremos outra parábola, eu adoro!
+
+@b68a63a5
+Aqui está a parábola do tesouro escondido:
+
+@b2c82f82
+O Reino dos Céus também é como um comerciante que procura pérolas finas. || Quando encontrou uma pérola de grande valor, foi, vendeu tudo o que tinha e a comprou.
+
+@79997683
+O Reino dos Céus também é como uma rede lançada ao mar, que apanha peixes de todo tipo. || Quando está cheia, os pescadores a puxam para a praia. Sentam-se, separam os peixes bons em cestos e jogam fora os ruins. || Assim será no fim dos tempos: os anjos virão e separarão os maus dos justos...
+
+@3cbe0605
+...e os lançarão na fornalha ardente, onde haverá choro e ranger de dentes.
+
+@cea40c2a
+Vocês entenderam todas essas coisas?
+
+@c53c562d
+Sim.
+
+@ff0d328b
+Por isso, todo escriba que se tornou discípulo do Reino dos Céus é como um dono de casa que tira do seu tesouro coisas novas e coisas velhas.
+
+@f915d7b9
+\C[6]Quando Jesus terminou essas parábolas, retirou-se dali e disse:
+
+@80eaa079
+Vamos para o outro lado do lago.
+
+@d47812fe
+\C[6]É costume se purificar antes de entrar.
+
+@5786022e
+x0:\I[7]Não tem nenhum efeito, mas é uma delícia.
+
+@f7d09d6d
+O que você acha, Simão? De quem os reis da terra cobram tributos e impostos: de seus filhos ou dos outros?
+
+@745794d2
+Dos outros.
+
+@b7e7e917
+Então os filhos estão isentos. Mas, para não escandalizá-los, vá ao mar e jogue o anzol.
+
+@0a116b90
+Pegue o primeiro peixe que fisgar \C[18]neste povoado, \C[0]e, ao abrir a boca dele, você encontrará uma moeda de quatro dracmas. Entendeu? \C[18]É um peixe vermelho.
+
+@7e61006a
+Pegue-a e entregue a eles pelo meu imposto e pelo seu. Depois volte aqui.
+
+@79710624
+Está feito, Mestre.
+
+@54138b72
+Obrigado, Pedro.
+
+@ecf06483
+\I[260] Você encontrou uma rede!
+
+@5e829df4
+O preço é 35 denários por noite. Quer ficar?
+
+@031ed66a
+Você não tem dinheiro suficiente.
+
+@79341ef4
+\C[6]Os discípulos de João contaram a ele (João Batista) todas essas coisas. Então João chamou dois de seus discípulos e os enviou ao Senhor.
+
+@5e8b2066
+\C[6]Quando se levantou para ler, entregaram-lhe o rolo do profeta Isaías.
+
+@39fb74d2
+\C[6]...Desenrolando-o, encontrou o lugar onde estava escrito:
+
+@e41242b6
+O Espírito do Senhor está sobre mim, porque ele me ungiu para anunciar a boa-nova aos pobres. || Enviou-me para proclamar libertação aos cativos e recuperação da vista aos cegos,
+
+@23606584
+para libertar os oprimidos e proclamar o ano da graça do Senhor.
+
+@53008199
+\C[6]Depois enrolou o rolo, devolveu-o ao ajudante e sentou-se.
+
+@2b1d645d
+\C[6]Todos na sinagoga tinham os olhos fixos nele, e ele começou dizendo:
+
+@546b0ba8
+Hoje se cumpriu esta Escritura que vocês acabaram de ouvir.
+
+@e009ecac
+\C[6]Todos falavam bem dele e se admiravam das palavras cheias de graça que saíam de seus lábios.
+
+@a4243a1f
+Este não é o filho de José?
+
+@e68ecfd2
+Com certeza vocês vão me citar este provérbio: ‘Médico, cure-se a si mesmo! || Faça aqui na sua terra o que ouvimos que você fez em Cafarnaum.’
+
+@714fbd81
+Em verdade lhes digo: nenhum profeta é bem recebido em sua própria terra.
+
+@dd978f04
+\C[6]Ao ouvirem isso, todos na sinagoga ficaram furiosos. || \C[6]Levantaram-se, expulsaram-no da cidade e o levaram até o alto do monte sobre o qual a cidade estava construída, para jogá-lo do precipício.
+
+@1a8001ee
+\C[6]Mas Jesus passou pelo meio da multidão e seguiu seu caminho.
+
+@f98d3567
+\C[6]Como era seu costume, entrou na sinagoga no sábado. Levantou-se para ler.
+
+@a06effd7
+\C[6]Depois Jesus percorria os povoados, ensinando o povo.
+
+@83923baa
+\C[6]Chamou os Doze e começou a enviá-los dois a dois, dando-lhes autoridade sobre os espíritos impuros. || \C[6]Enviou-os com as seguintes instruções:
+
+@0c57b508
+Não sigam pelo caminho dos gentios nem entrem em cidade de samaritanos. Vão antes às ovelhas perdidas de Israel. || Pelo caminho, preguem esta mensagem: ‘O Reino dos Céus está próximo.’ Curem os doentes, ressuscitem os mortos, purifiquem os leprosos, expulsem os demônios.
+
+@68d275f7
+De graça vocês receberam; de graça deem.
+
+@6b88b79f
+\C[6]Vá com Tadeu e Judas e ponha em prática a primeira parte das instruções de Jesus. \C[18]Escolha um dos 6 caminhos para o sul.
+
+@e735b434
+Eis que eu os envio como ovelhas no meio de lobos; portanto, sejam prudentes como as serpentes e simples como as pombas.
+
+@2d6ef44a
+\C[6]Vá com Tiago, filho de Alfeu, e Mateus, e ponha em prática a segunda parte das instruções de Jesus. \C[18]Escolha outro dos 6 caminhos para o sul.
+
+@cf07cb95
+Ah!
+
+@3d8b0095
+Não levem nada para a viagem, a não ser um cajado: nem pão, nem bolsa, nem dinheiro no cinto. Calcem sandálias, mas não levem duas túnicas.
+
+@d1e7bed9
+Quando entrarem numa casa, fiquem nela até saírem daquele lugar.
+
+@17a2e156
+Se alguém não os receber nem os ouvir, sacudam a poeira dos pés ao sair dali, como testemunho contra eles.
+
+@ef079709
+Não tenham medo dos que matam o corpo, mas não podem matar a alma. Temam antes aquele que pode destruir a alma e o corpo no inferno.
+
+@1e0b9e1f
+Portanto, não tenham medo deles. Pois não há nada encoberto que não venha a ser revelado, nem nada escondido que não venha a ser conhecido. || O que eu lhes digo no escuro, digam à luz do dia; o que é sussurrado ao seu ouvido, proclamem dos telhados.
+
+@1aad3ab4
+\C[6]Vá com os irmãos João e Tiago e ponha em prática a terceira parte das instruções de Jesus. \C[18]Escolha outro dos 6 caminhos para o sul.
+
+@c37c1cea
+Portanto, quem me reconhecer diante dos homens, eu também o reconhecerei diante de meu Pai que está nos céus. || Mas quem me negar diante dos homens, eu também o negarei diante de meu Pai que está nos céus.
+
+@a22961d0
+\C[6]Vá com Filipe e Natanael e ponha em prática a quarta parte das instruções de Jesus. \C[18]Escolha outro dos 6 caminhos para o sul.
+
+@42d6ffe2
+Quem recebe vocês recebe a mim, e quem me recebe recebe aquele que me enviou. || Quem recebe um profeta por ser profeta receberá a recompensa de profeta.
+
+@13b1c227
+E quem recebe um justo por ser justo receberá a recompensa de justo.
+
+@f5dc178f
+E quem der nem que seja um copo de água fria a um destes pequeninos por ser meu discípulo, em verdade lhes digo, de modo nenhum perderá sua recompensa.
+
+@51cca216
+\C[6]Quando Jesus terminou de dar instruções a seus doze discípulos, partiu dali para ensinar e pregar nas cidades deles.
+
+@2627c73c
+\C[6]O rei Herodes ouviu falar disso, pois o nome de Jesus tinha se tornado conhecido.
+
+@8e61710f
+\C[6]Diziam: “João Batista ressuscitou dos mortos! Por isso operam nele poderes milagrosos.” || \C[6]Outros diziam: “É Elias”, e outros ainda: “É um profeta, como um dos profetas antigos.” || \C[6]Mas Herodes, ao ouvir isso, disse: “É João, que eu mandei decapitar, que ressuscitou dos mortos!”
+
+@8a791150
+\C[6]Pois o próprio Herodes tinha mandado prender João, amarrá-lo e pô-lo na prisão, por causa de Herodíades, mulher de seu irmão Filipe, com quem Herodes tinha se casado. || \C[6]Porque João dizia a Herodes: “Não lhe é permitido ter a mulher de seu irmão!”
+
+@aba881ba
+\I[110] Você encontrou um martelo!
+
+@76e55d20
+\I[314] Você encontrou 43 denários!
+
+@d0c1ff70
+Senhor, são poucos os que serão salvos?
+
+@489fbc8d
+Esforcem-se para entrar pela porta estreita. Pois eu lhes digo que muitos tentarão entrar e não conseguirão.
+
+@41377752
+Olá! Meu nome é Joan Sabé e sou o criador do Bible Games Project. Muito prazer, e muito obrigado por jogar o primeiro jogo cristão que eu fiz.
+
+@7087ba6a
+Você tem alguma pergunta?
+
+@d4502e6d
+Meu objetivo é ajudar as pessoas a perceber o quanto Deus nos ama. Deus está vivo e nos ama! Por isso faço videogames cristãos: para tornar Jesus conhecido. || Espero que este jogo ajude as pessoas a ler o Evangelho. Sei que é muito texto, mas... você não acha que vale a pena ler o Evangelho pelo menos uma vez na vida?
+
+@9220e8aa
+Há várias maneiras de você me ajudar. Aqui estão algumas:
+
+@ea63134e
+Diga comigo: "Jesus, pedimos que este não seja um jogo qualquer, mas que nos aproxime de Ti. Ajuda-nos a Te conhecer, Te amar e Te seguir. Pedimos isso em Teu nome. Amém."
+
+@9ba8988c
+Quer me seguir agora?
+
+@91bb2666
+Ótimo!
+
+@ed250db5
+Me passe seu e-mail e eu aviso quando fizer novos jogos. Prometo que não vou mandar spam. Você pode se inscrever em www.biblegamesproject.com. || Quer fazer isso agora?

@@ -1,0 +1,392 @@
+@db:Jesus (Jesús)
+Jesus
+
+@db:Young Jesus (Jesús Joven)
+Jesus menino
+
+@db:Simon (Simón)
+Simão
+
+@db:Peter (Pedro)
+Pedro
+
+@db:Andrew (Andrés)
+André
+
+@db:James (Santiago)
+Tiago
+
+@db:John (Juan)
+João
+
+@db:Matthew (Mateo)
+Mateus
+
+@db:Levi
+Levi
+
+@db:Zacharias (Zacarías)
+Zacarias
+
+@db:Mary (María)
+Maria
+
+@db:Joseph (José)
+José
+
+@db:Baby Jesus (Jesús Bebé)
+Menino Jesus
+
+@db:Melchior (Melchor)
+Belchior
+
+@db:Gaspar
+Gaspar
+
+@db:Balthazar (Baltasar)
+Baltasar
+
+@db:Philip (Felipe)
+Filipe
+
+@db:Nathanael (Natanael)
+Natanael
+
+@db:Bartholomew (Bartolomé)
+Bartolomeu
+
+@db:Bird (Ave)
+Ave
+
+@db:Thief (Ladrón)
+Ladrão
+
+@db:Sheep (Oveja)
+Ovelha
+
+@db:Farmer (Granjero)
+Fazendeiro
+
+@db:Teacher (Maestra)
+Professora
+
+@db:Student
+Aluno
+
+@db:Salt (Sal)
+Sal
+
+@db:Thomas (Tomás)
+Tomé
+
+@db:James son of Alphaeus (Santiago hijo de Alfeo)
+Tiago, filho de Alfeu
+
+@db:Thaddeus (Tadeo)
+Tadeu
+
+@db:Simon the Canaanite (Simón el Cananeo)
+Simão, o Cananeu
+
+@db:Judas Iscariot (Judas Iscariote)
+Judas Iscariotes
+
+@db:Light (Luz)
+Luz
+
+@db:Car (Coche)
+Carro
+
+@db:Sister (Hermana)
+Irmã
+
+@db:Glorious Jesus (Jesús Glorioso)
+Jesus glorioso
+
+@db:Herod Antipas (Herodes Antipas)
+Herodes Antipas
+
+@db:The tetrarch (El Tetrarca)
+O tetrarca
+
+@db:Donkey (Burro)
+Jumento
+
+@db:Ball (Pelota)
+Bola
+
+@db:Alex
+Alex
+
+@db:Kate
+Kate
+
+@db:Adam
+Adam
+
+@db:Mary Magdalene (María Magdalena)
+Maria Madalena
+
+@db:King (Rey)
+Rei
+
+@db:Joan (Juana)
+Joana
+
+@db:Cuza's wife
+Esposa de Cuza
+
+@db:Cuza, her husband, is Herod's steward\n(Cuza, su marido, es el administrador de Herodes)
+Cuza, seu marido, é o administrador de Herodes
+
+@db:Suzanne (Susana)
+Susana
+
+@db:Soldier (Soldado)
+Soldado
+
+@db:Horse soldier (Soldado a cavallo)
+Soldado a cavalo
+
+@db:Simon of Cyrene (Simón de Cirene)
+Simão de Cirene
+
+@db:Cross (Cruz)
+Cruz
+
+@db:Anne
+Anne
+
+@db:Wise Man (Reyes Magos)
+Mago
+
+@db:Player (Jugador)
+Jogador
+
+@db:Son of God (Hijo de Dios)
+Filho de Deus
+
+@db:Family of Jesus (Família de Jesús)
+Família de Jesus
+
+@db:Apostle (Apóstol)
+Apóstolo
+
+@db:Heavenly (Celestial)
+Celestial
+
+@db:Storyteller (Narrador)
+Narrador
+
+@db:Random
+Aleatório
+
+@db:Students (Alumnos)
+Alunos
+
+@db:Coke (Coca-cola)
+Coca-Cola
+
+@db:This has no effect\n(No tiene ningún efecto)
+Isto não tem nenhum efeito
+
+@db:Chicken (Pollo)
+Frango
+
+@db:Bread (Pan)
+Pão
+
+@db:Treasure / Tesoro
+Tesouro
+
+@db:Wood (Madera)
+Madeira
+
+@db:This is used to repair bridges\n(Se utiliza para reparar puentes)
+Serve para consertar pontes
+
+@db:Cat food (Comida para gato)
+Ração de gato
+
+@db:Seafood / Marisco
+Frutos do mar
+
+@db:Heaven Shards (Fragmento del Cielo)
+Fragmentos do Céu
+
+@db:If you collect 10 Heaven Shards, you'll get a hefty prize.\n(Si consigues 10 fragmentos del Cielo, tendrás un suculento premio)
+Se juntar 10 Fragmentos do Céu,\nvocê ganha um belo prêmio.
+
+@db:Death Note
+Death Note
+
+@db:There is written evidence of the crime\n(Hay escritas pruebas del delito)
+Aqui há provas escritas do crime
+
+@db:Chandelier (Candelabro)
+Candelabro
+
+@db:This is necessary to see in the dark\n(Esto es necesario para ver en la oscuridad)
+Necessário para enxergar no escuro
+
+@db:Map of Israel (Mapa de Israel)
+Mapa de Israel
+
+@db:Map of Israel at the time of Jesus\n(Mapa de Israel en tiempos de Jesús)
+Mapa de Israel no tempo de Jesus
+
+@db:Boat Driving License (Carné de conducir bote)
+Habilitação de barco
+
+@db:This is necessary for boat fishing\n(Necesario para pescar con bote)
+Necessária para pescar de barco
+
+@db:Fish (Pescado)
+Peixe
+
+@db:It can be exchanged for money\n(Se puede cambiar por dinero)
+Pode ser trocado por dinheiro
+
+@db:Fruit (Fruta)
+Fruta
+
+@db:Vegetables (Hortalizas)
+Verduras
+
+@db:Milk (Leche)
+Leite
+
+@db:Botella de agua
+Garrafa de água
+
+@db:Wine bottle (Botella de vino)
+Garrafa de vinho
+
+@db:Dove (Pichón)
+Pombinho
+
+@db:(Animal used for sacrifice and offerings to God)\nAnimal utilizado para el sacrificio y las ofrendas a Dios
+Animal usado em sacrifícios\ne ofertas a Deus
+
+@db:Pigeon (Tórtola)
+Rola
+
+@db:Cerdo
+Porco
+
+@db:Oveja
+Ovelha
+
+@db:Egypt Prison Key (Llave Prisión Egipto)
+Chave da prisão do Egito
+
+@db:This is used to open the prison cells\n(Esto sirve para abrir las celdas de la prisión)
+Serve para abrir as celas da prisão
+
+@db:Drachm (Dracma)
+Dracma
+
+@db:Currency. Every year, each person had to pay a didrachma (= 2 drachmas) for the Temple.\n(Moneda. Cada año, cada persona tenía que pagar un didracma (= 2 dracmas) para el Templo.)
+Moeda. Todo ano, cada pessoa pagava uma didracma\n(= 2 dracmas) para o Templo.
+
+@db:Sickle (Hoz)
+Foice
+
+@db:This is necessary to collect vegetables\n(Esto es necesario para recoger las hortalizas)
+Necessária para colher verduras
+
+@db:Breast pump (Saca leches)
+Ordenhadeira
+
+@db:This is used to get milk from animals\n(Esto se utiliza para sacar la leche de los animales)
+Serve para tirar leite dos animais
+
+@db:Net (Red)
+Rede
+
+@db:This is for catching fish\n(Sirve para pescar peces)
+Serve para pescar peixes
+
+@db:Ax (Hacha)
+Machado
+
+@db:It is used to cut wood\n(Sirve para cortar madera)
+Serve para cortar madeira
+
+@db:Hammer (Martillo)
+Martelo
+
+@db:It is used to repair things: bridges, houses...\n(Sirve para reparar cosas: puentes, casas...
+Serve para consertar coisas: pontes, casas...
+
+@db:Belt (Cinturón)
+Cinto
+
+@db:Good for preventing robberies from thieves\n(Bueno para evitar robos de ladrones)
+Bom para evitar roubos
+
+@db:Holy water (Agua bendita)
+Água benta
+
+@db:Repellent against spirits\n(Repelente contra espíritus)
+Repelente contra espíritos
+
+@db:Shoes (Zapatos)
+Sapatos
+
+@db:Perfect for not pricking your feet\n(Perfecto para no pinchar tus pies)
+Perfeitos para não espetar os pés
+
+@db:Wolf Breastplate (Coraza de lobos)
+Couraça contra lobos
+
+@db:Good for repelling wolf attacks\n(Bueno para repelar ataques de lobos)
+Boa para repelir ataques de lobos
+
+@db:Shield (Escudo)
+Escudo
+
+@db:Good against snakes\n(Bueno contra serpientes)
+Bom contra serpentes
+
+@db:Face mask (Mascarilla)
+Máscara
+
+@db:Repellent against leprosy: the Covid of the time\n(Repelente contra la lepra: el Covid de la época)
+Repelente contra a lepra:\na Covid daquela época
+
+@db:Lobo
+Lobo
+
+@db:Posesión
+Possessão
+
+@db:Leví
+Levi
+
+@db:Fariseo
+Fariseu
+
+@db:Fiera desierto
+Fera do deserto
+
+@db:Niña ocupa casa María
+Menina na casa de Maria
+
+@db:Maestro de la ley
+Mestre da Lei
+
+@db:Demonio
+Demônio
+
+@db:Judío 1
+Judeu 1
+
+@db:Judío 2
+Judeu 2
+
+@db:Judía 1
+Judia 1
+
+@db:Judía 2
+Judia 2

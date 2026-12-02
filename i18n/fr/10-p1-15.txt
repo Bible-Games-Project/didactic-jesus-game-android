@@ -1,0 +1,187 @@
+# Map061 — Jesus
+@2922c9db
+Celui qui a des oreilles, qu'il entende.
+
+# Map061 — \C[6]Teacher
+@f6f600c8
+\C[6]Les disciples s'approchèrent de Jésus et lui dirent : « Pourquoi leur parles-tu en paraboles ? »
+
+# Map061 — Jesus
+@32a4ff60
+À vous, il est donné de connaître les mystères du royaume des cieux, mais à eux, ce n'est pas donné. || À celui qui a, on donnera, et il sera dans l'abondance ; à celui qui n'a pas, on enlèvera même ce qu'il a. || Si je leur parle en paraboles, c'est parce qu'ils regardent sans regarder, et qu'ils écoutent sans écouter ni comprendre.
+
+# Map061 — \C[6]Teacher
+@032910da
+Tu as compris, \C[11]\N[23]\C[0] ?
+
+# Map061 — \C[6]Teacher
+@88949599
+\C[6]Si tu devines le sens de la parabole, tu gagnes 20 deniers.
+
+# Map061 — \C[6]Teacher
+@5be63a90
+\C[6]Ce n'est pas ça. Ne t'inquiète pas : nous avons tous à apprendre, et Jésus t'aime même quand tu te trompes.
+
+# Map061
+@165991c5
+\C[6]Super !
+
+# Map061 — Jesus
+@ddc87c1f
+Le semeur est sorti pour semer.
+
+# Map061 — Jesus
+@143d3ac3
+Comme il semait, des grains sont tombés au bord du chemin, et les oiseaux sont venus tout manger.
+
+# Map061 — Jesus
+@deac0842
+D'autres sont tombés sur un sol pierreux, où ils n'avaient pas beaucoup de terre. Ils ont levé aussitôt, parce que la terre était peu profonde.
+
+# Map061 — Jesus
+@5dfdfb31
+Mais le soleil s'étant levé, les jeunes pousses ont brûlé et, faute de racines, elles ont séché.
+
+# Map062 — Jesus
+@61e3a934
+Le royaume des cieux est comparable à un homme qui a semé du bon grain dans son champ.
+
+# Map062 — Jesus
+@901991e3
+Mais pendant que les gens dormaient, son ennemi est venu, il a semé de l'ivraie au milieu du blé, et il s'en est allé.
+
+# Map062 — Jesus
+@afd1e916
+Quand la tige a poussé et produit l'épi, alors l'ivraie est apparue aussi.
+
+# Map062 — Jesus
+@53953bf4
+Les serviteurs du maître vinrent lui dire :
+
+# Map062
+@60232d7a
+Seigneur, n'as-tu pas semé du bon grain dans ton champ ? D'où vient donc qu'il y ait de l'ivraie ?
+
+# Map062
+@6e4de3fc
+C'est un ennemi qui a fait cela.
+
+# Map062
+@42be3f3d
+Veux-tu que nous allions l'arracher ?
+
+# Map062
+@33337e3c
+Non, en enlevant l'ivraie, vous risquez d'arracher le blé en même temps. Laissez-les pousser ensemble jusqu'à la moisson. || Au temps de la moisson, je dirai aux moissonneurs : Enlevez d'abord l'ivraie, liez-la en bottes pour la brûler ; quant au blé, ramassez-le pour le mettre dans mon grenier.
+
+# Map063
+@0efe48c0
+Ne touche pas à mes moutons.
+
+# Map065
+@41e47078
+Qu'est-ce que tu veux ? Ce champ est à moi. Tu n'auras jamais assez d'argent pour l'acheter.
+
+# Map065
+@7a2fd30b
+Où as-tu trouvé autant d'argent ?
+
+# Map065
+@52d3da60
+Je vais t'acheter le champ.
+
+# Map065
+@15d14044
+Je ne peux pas refuser ça... il est à toi.
+
+# Map065
+@524e8952
+Un trésor ! Je vais vendre tout ce que j'ai pour acheter ce champ, et le trésor sera à moi.
+
+# Map065
+@e179a102
+Tu as trouvé 20 deniers !
+
+# Map065
+@0e90519b
+Bonjour, je peux t'aider ?
+
+# Map065
+@335be99b
+Je veux vendre tout ce que j'ai.
+
+# Map065
+@95394551
+(Il est devenu fou...)
+
+# Map065
+@030ad06e
+D'accord, voici ton argent.
+
+# Map065 — Jesus
+@1bd1f5a1
+Le royaume des cieux est comparable à un trésor caché dans un champ. || L'homme qui l'a découvert le cache de nouveau. Dans sa joie, il va vendre tout ce qu'il possède, et il achète ce champ.
+
+# Map066 — Jesus
+@fdb58230
+Il en est du royaume de Dieu comme d'un homme qui jette la semence en terre.
+
+# Map066 — Jesus
+@6da02cee
+Nuit et jour, qu'il dorme ou qu'il se lève, la semence germe et grandit, il ne sait comment.
+
+# Map066 — Jesus
+@e52957be
+D'elle-même, la terre produit d'abord l'herbe, puis l'épi, puis du blé plein l'épi.
+
+# Map066 — Jesus
+@22996d43
+Et dès que le blé est mûr, il y met la faucille, puisque le temps de la moisson est arrivé.
+
+# Map067 — \C[6]Adam
+@9dbe69b0
+\C[6]Ce que je préfère, c'est jouer. Les cours, c'est vraiment dur pour moi...
+
+# Map067 — \C[6]Teacher
+@b35aca37
+\C[6]Bonjour, \C[11]\N[23]\C[6], pas la peine de me faire des courbettes.
+
+# Map067 — \C[6]Teacher
+@36c2ab43
+\C[6]Chers élèves, aujourd'hui nous accueillons {un|une} {nouvel|nouvelle} élève.
+
+# Map067 — \C[6]Teacher
+@f2c9e7f5
+\C[6]Vas-y, n'aie pas peur.
+
+# Map067
+@bc94b747
+\C[6]Bonjour, comment tu t'appelles ?
+
+# Map067
+@ea20fcab
+\C[6]Enchanté, \C[11]\N[23].
+
+# Map067
+@ee588e89
+\C[6]Assieds-toi.
+
+# Map067 — \C[6]Nancy
+@ebaeec24
+\C[6]Un jour, je veux devenir professeure.
+
+# Map067 — \C[6]Oscar
+@56a21ba4
+\C[6]Je veux être heureux, mais je n'y arrive pas toujours.
+
+# Map067 — \C[6]Alex
+@5e9c574d
+\C[6]Si tu veux avoir des amis, tu devras passer quelques épreuves.
+
+# Map067 — \C[6]Teacher
+@f83e829d
+\C[6]Aujourd'hui, je vais vous raconter l'histoire de la personne la plus importante de tous les temps.
+
+# Map067 — \C[6]Teacher
+@fbc86022
+\C[6]Où est la Bible ?

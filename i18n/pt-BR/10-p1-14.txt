@@ -1,0 +1,314 @@
+@c447c04b
+Em verdade, em verdade lhes digo...
+
+@7736a90e
+\I[314] Você encontrou 14 denários!
+
+@c89788ad
+Levante-se! Pegue o menino e a mãe dele e fuja para o Egito. Fique lá até que eu lhe diga, pois Herodes vai procurar o menino para matá-lo.
+
+@70a57a0d
+Maria, acorde! Vamos para o Egito (a sudoeste de Israel). Herodes quer matar Jesus.
+
+@899ddb34
+\C[6]Assim se cumpriu o que o Senhor tinha dito pelo profeta: “Do Egito chamei o meu Filho.”
+
+@e1d6be95
+\C[6]Quando Herodes percebeu que tinha sido enganado pelos magos, ficou furioso.
+
+@f725e706
+\C[6]Mandou matar todos os meninos de Belém e arredores com dois anos ou menos, de acordo com o tempo que tinha descoberto pelos magos.
+
+@cb5fefb2
+\C[6]“Ouve-se uma voz em Ramá, choro e grande lamento: é Raquel chorando por seus filhos e recusando ser consolada, porque já não existem.”
+
+@3a0824c8
+\C[6]Depressa! Os soldados estão vindo atrás de vocês! Fujam para o Egito.
+
+@06d833d6
+\C[6]Depois que Herodes morreu, um anjo do Senhor apareceu em sonho a José, no Egito:
+
+@e999ef6c
+\C[6]“Levante-se! Pegue o menino e a mãe dele e vá para a terra de Israel, pois já morreram os que queriam tirar a vida do menino.” || \C[6]José se levantou, pegou o menino e a mãe dele e foi para a terra de Israel.
+
+@74fb519c
+\C[6]Mas, ao saber que Arquelau reinava na Judeia no lugar de seu pai, Herodes, teve medo de ir para lá. || \C[6]Avisado em sonho, retirou-se para a região da Galileia e foi morar numa cidade chamada Nazaré. || \C[6]Assim se cumpriu o que fora dito pelos profetas: “Ele será chamado Nazareno.”
+
+@6870991e
+\C[6]Vá a Nazaré. Chegando lá, vá para casa (agora será a casa de José ou a de Maria?).
+
+@cccd184b
+\C[6]Cuidado com as cobras! Elas são venenosas.
+
+@0df3b199
+Estamos procurando um lugar para morar. Podemos pagar. Vamos ficar bastante tempo (até Herodes morrer e pararem de nos perseguir).
+
+@ba309e7b
+Hum... Sobrou um quarto. O pagamento é adiantado: 70 denários. Se ficarem mais tempo, pagam a diferença. Querem ficar?
+
+@ca07e67e
+\C[6]O quarto de vocês fica no porão. É o quarto do fundo, à esquerda.
+
+@36f5f2c5
+Sou escravo, não fale comigo.
+
+@b6d70088
+Obrigado, Senhor, por cuidar da nossa família.
+
+@c8da4594
+Levante-se! Pegue o menino e a mãe dele e vá para a terra de Israel, pois já morreram os que queriam tirar a vida do menino.
+
+@5608a618
+\C[6]Depois disso, Jesus e seus discípulos foram para a região da Judeia, onde ele ficou algum tempo com eles e batizava. \C[18](Junto ao rio Jordão.) Vá até lá.
+
+@fad79a26
+Jesus! Quero receber o batismo.
+
+@04860ef8
+Bem-vindo à família dos filhos e filhas de Deus.
+
+@c31b15a7
+Um dos meus discípulos vai batizar você.
+
+@84bf7784
+Parabéns, você recebeu o batismo.
+
+@d7112fe1
+\C[6]João também batizava em Enon, perto de Salim, porque ali havia muita água, e o povo vinha para ser batizado.
+
+@4e4c4d57
+\C[6]Jesus e seus discípulos passaram algum tempo batizando.
+
+@1329011d
+\I[314] Você encontrou 13 denários!
+
+@8afe0b4a
+\C[6]Surgiu então uma discussão entre os discípulos de João e um judeu sobre a purificação.
+
+@9c2769a7
+Rabi, aquele que estava contigo do outro lado do Jordão, de quem deste testemunho, está batizando, e todos vão até ele.
+
+@3d8c763c
+Ninguém pode receber nada se não lhe for dado do céu. Vocês mesmos são testemunhas de que eu disse: ‘Eu não sou o Cristo, mas fui enviado à frente dele.’
+
+@902eda3b
+A noiva pertence ao noivo. O amigo do noivo fica perto e o escuta, e se enche de alegria ao ouvir a voz do noivo. || Essa alegria é minha, e agora está completa. É preciso que ele cresça e eu diminua.
+
+@df5dd88b
+\C[6]Com estas e muitas outras exortações, João anunciava a boa-nova ao povo. Depois Herodes mandou prender João.
+
+@4441f59e
+\C[6]Os fariseus souberam que Jesus fazia e batizava mais discípulos do que João (embora não fosse Jesus quem batizava, mas seus discípulos).
+
+@fcae952c
+\C[6]Quando Jesus percebeu isso, deixou a Judeia e voltou para a Galileia.
+
+@3fe435b9
+\C[6]Ali ficava o poço de Jacó, e Jesus, cansado da viagem, sentou-se junto ao poço. Era por volta do meio-dia.
+
+@72038f13
+\C[6]Uma mulher samaritana veio tirar água. (Seus discípulos tinham ido à cidade comprar comida.)
+
+@d08a583a
+Dê-me de beber.
+
+@61ee5f5b
+\C[6]Pois os judeus não se dão com os samaritanos.
+
+@9fa5520c
+Você é judeu. Como pede de beber a mim, uma mulher samaritana?
+
+@66cb9582
+Se você conhecesse o dom de Deus e quem é que lhe pede de beber, você é que lhe pediria, e ele lhe daria água viva.
+
+@98ce9fd2
+Senhor, você não tem com que tirar água, e o poço é fundo. De onde vai tirar essa água viva? || Por acaso você é maior do que o nosso pai Jacó, que nos deu este poço e dele bebeu, ele, seus filhos e seus rebanhos?
+
+@60bc8da5
+Quem bebe desta água vai ter sede de novo. Mas quem beber da água que eu lhe der nunca mais terá sede.
+
+@85393f81
+Pelo contrário, a água que eu lhe der se tornará nele uma fonte de água que jorra para a vida eterna.
+
+@a529ebd5
+Senhor, dê-me dessa água, para que eu não tenha mais sede nem precise vir aqui tirar água.
+
+@3680356f
+Vá, chame seu marido e volte aqui.
+
+@78fae1e9
+Não tenho marido.
+
+@b051cc30
+Você tem razão em dizer que não tem marido. Na verdade, você já teve cinco maridos, e o homem que tem agora não é seu marido. Nisso você disse a verdade.
+
+@26c1ede7
+Senhor, vejo que você é profeta. Nossos pais adoraram neste monte, mas vocês, judeus, dizem que o lugar onde se deve adorar é Jerusalém.
+
+@c2e95b37
+Creia em mim, mulher: está chegando a hora em que vocês não vão adorar o Pai nem neste monte nem em Jerusalém. || Vocês adoram o que não conhecem; nós adoramos o que conhecemos, pois a salvação vem dos judeus. || Mas está chegando a hora, e já chegou, em que os verdadeiros adoradores adorarão o Pai em espírito e em verdade, pois são esses os adoradores que o Pai procura. || Deus é Espírito, e os que o adoram devem adorá-lo em espírito e em verdade.
+
+@f3559831
+Eu sei que o Messias vai vir. Quando ele vier, vai nos explicar tudo.
+
+@e0be321f
+Sou eu, que estou falando com você.
+
+@200f7dbe
+\C[6]Nisso chegaram os discípulos e se admiraram de vê-lo conversando com uma mulher. || \C[6]A mulher deixou o seu cântaro, voltou à cidade e disse ao povo:
+
+@e46f8c45
+Venham ver um homem que me disse tudo o que eu já fiz. Será que não é o Cristo?
+
+@afcfe598
+Rabi, come alguma coisa.
+
+@eada0917
+Eu tenho para comer um alimento que vocês não conhecem.
+
+@f92b16c9
+Será que alguém trouxe comida para ele?
+
+@0589024e
+\C[6]Muitos samaritanos daquela cidade creram em Jesus por causa do testemunho da mulher: “Ele me disse tudo o que eu já fiz.”
+
+@ba671b62
+Jesus, fique conosco, por favor!
+
+@82bf27b1
+\C[6]E Jesus ficou ali dois dias.
+
+@7d60f537
+\C[6]Cuidado com o povo de Samaria... eles não se dão bem com os judeus. Fique longe deles.
+
+@c6303a04
+\C[6]Dois dias depois, Jesus partiu para a Galileia. Ele mesmo tinha afirmado que um profeta não é honrado em sua própria terra.
+
+@d8caaaa1
+\C[18]Jesus voltou a Caná da Galileia (ao sul), onde tinha transformado água em vinho.
+
+@cab49baa
+\C[6]Ao entrar num povoado, dez leprosos vieram ao seu encontro. Pararam de longe e gritaram:
+
+@73a42b6d
+Jesus, Mestre, tem piedade de nós!
+
+@afa4b30a
+Vão mostrar-se aos sacerdotes.
+
+@feb547fa
+\C[6]E, enquanto iam, ficaram purificados.
+
+@a2212309
+\C[6]Um deles, ao ver que estava curado, voltou glorificando a Deus em alta voz. Prostrou-se aos pés de Jesus, agradecendo-lhe; e ele era samaritano.
+
+@d3d5cef1
+Não foram dez os purificados? Onde estão os outros nove? Não houve quem voltasse para dar glória a Deus, a não ser este estrangeiro?
+
+@8ded48b7
+Levante-se e vá; a sua fé o salvou!
+
+@c5117bea
+\C[18]Siga para Cafarnaum. Lá, vá à beira do mar e fale com um grupo de crianças que querem que você conte mais uma parábola.
+
+@b0d567ca
+\C[6]Jesus voltou então a Caná da Galileia, onde tinha transformado água em vinho.
+
+@a0ccead3
+\C[6]Certa vez, Jesus estava junto ao lago de Genesaré, e a multidão se apertava ao seu redor para ouvir a palavra de Deus.
+
+@95c95b95
+\C[6]Ele viu dois barcos na beira do lago. Os pescadores tinham descido deles e lavavam as redes. || \C[6]Jesus entrou no barco que era de Simão e pediu que o afastasse um pouco da margem.
+
+@ffc03e61
+Arrependa-se dos seus pecados e você será salvo.
+
+@f5b59dac
+\C[6]Muito bem, \C[11]\N[23]\C[6]! Você é muito {bom|boa} em espalhar a Boa-Nova.
+
+@7e0ebc01
+\C[18]Missão: Pregue ao povo de Genesaré e converta o máximo de pessoas que puder.
+
+@c96a6dd6
+Estamos orando. Não incomode.
+
+@e059cb8d
+Se quiser pescar, você precisa de uma habilitação de barco. Quer fazer a prova? \C[18]Vá para a sua direita.
+
+@7d78d8d6
+Se quiser pescar, você precisa de uma habilitação de barco. Quer fazer a prova? Cada tentativa custa 30 denários.
+
+@d7562b50
+Nós já dissemos ao Mestre que passamos a noite toda pescando...
+
+@17da5aca
+Ele não confia na gente...?
+
+@6eae3a5b
+...
+
+@7621aebe
+\C[6]Fizeram isso e apanharam tantos peixes que as redes começaram a se romper. Então fizeram sinal aos companheiros do outro barco para que viessem ajudá-los.
+
+@c0163ca1
+\C[6]Eles vieram e encheram os dois barcos, a ponto de quase afundarem. Ao ver isso, Simão Pedro caiu de joelhos diante de Jesus e disse:
+
+@6b244bdd
+Afasta-te de mim, Senhor, porque sou um homem pecador.
+
+@864f3461
+\C[6]Pois ele e todos os seus companheiros estavam espantados com a pesca que tinham feito, e também Tiago e João, filhos de Zebedeu, sócios de Simão. || \C[6]Jesus disse a Simão:
+
+@7f4bd735
+Não tenha medo. De agora em diante você pescará homens.
+
+@8a42fd43
+\C[6]E, depois de levarem os barcos para a terra, deixaram tudo e o seguiram.
+
+@5417dd94
+Mestre, teu primo João Batista está na prisão.
+
+@143a2aa0
+\C[6]Quando Jesus soube que João tinha sido preso, retirou-se para a Galileia. || \C[6]Deixando Nazaré, foi morar em Cafarnaum, à beira do mar, na região de Zabulon e Neftali.
+
+@05d205b2
+\C[6]Assim se cumpriu o que fora dito pelo profeta Isaías: “Terra de Zabulon e terra de Neftali, caminho do mar, além do Jordão, Galileia dos gentios: || \C[6]o povo que vivia nas trevas viu uma grande luz; para os que viviam na terra da sombra da morte, uma luz raiou.”
+
+@95392323
+\C[6]Desde então Jesus começou a pregar: “Arrependam-se, porque o Reino dos Céus está próximo.”
+
+@b7b3c806
+\C[18]Jesus foi à sinagoga de Cafarnaum.
+
+@2219dfe1
+\C[6]Jesus e seus companheiros foram a Cafarnaum, e logo, no sábado, Jesus entrou na sinagoga e começou a ensinar. \C[18](Da bimá.)
+
+@aee07f00
+Hoje quero explicar a vocês o sentido das Escrituras.
+
+@ede1a9f6
+\C[6]O povo ficava admirado com o seu ensinamento, porque ele ensinava como quem tem autoridade, e não como os escribas.
+
+@8ffb15ee
+\C[6]De repente, um homem com um espírito impuro gritou na sinagoga:
+
+@d11e6e3b
+O que queres conosco, Jesus de Nazaré? Vieste nos destruir? Sei quem tu és: o Santo de Deus!
+
+@84dd4e06
+Cale-se! Saia dele!
+
+@7509a217
+Pegue-me se puder!
+
+@32f563b3
+Será que este é o Filho de Davi?
+
+@89a0cd76
+É só por Belzebu, o príncipe dos demônios, que este homem expulsa demônios.
+
+@dc8e8417
+Todo reino dividido contra si mesmo será arruinado, e toda cidade ou casa dividida contra si mesma não ficará de pé. || Se Satanás expulsa Satanás, está dividido contra si mesmo. Como, então, o seu reino vai ficar de pé? || E, se eu expulso demônios por Belzebu, por quem os seguidores de vocês os expulsam? Por isso, eles mesmos serão seus juízes. || Mas, se eu expulso demônios pelo Espírito de Deus, então o Reino de Deus chegou até vocês.
+
+@bf2608af
+De fato, ninguém pode entrar na casa de um homem forte para roubar seus bens, se primeiro não amarrar o homem forte. Só então poderá saquear a casa dele.

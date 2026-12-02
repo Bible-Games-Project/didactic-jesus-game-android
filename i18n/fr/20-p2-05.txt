@@ -1,0 +1,359 @@
+@b45f12cc
+Je crois ; viens en aide à mon manque de foi !
+
+@a57cbdc5
+\C[6]Jésus, voyant que la foule accourait, menaça l'esprit impur.
+
+@b8f86e1a
+Esprit sourd et muet, je te l'ordonne : sors de cet enfant et n'y rentre plus jamais.
+
+@a1e48d11
+\C[6]Après avoir poussé des cris et l'avoir violemment secoué, l'esprit sortit. L'enfant devint comme un cadavre, si bien que beaucoup disaient : « Il est mort. »
+
+@f8c97f0b
+\C[6]Mais Jésus le prit par la main et l'aida à se relever, et il se mit debout.
+
+@70434352
+\C[6]Oh non ! L'esprit que tu as chassé vient te chercher !
+
+@1fffb6db
+\C[6]Bravo ! Maintenant, tu peux quitter la montagne.
+
+@dbf3b34e
+\C[6]Après cela, Jésus parcourait la Galilée. Il ne voulait pas parcourir la Judée, car les Juifs de là-bas cherchaient à le tuer.
+
+@b268e325
+\C[6]La fête juive des Tentes était proche ; les frères de Jésus lui dirent donc :
+
+@c3da5e59
+Tu ne peux passer qu'avec une autorisation. Demande à l'accueil de l'hôpital.
+
+@9d8dd35f
+\C[6]Tu as besoin d'un médecin ?
+
+@ec5e34c4
+Bonjour. Je peux t'aider ?
+
+@072f756c
+Oui. Mais fais attention à ne pas faire de bruit.
+
+@690ca371
+Je crois, oui. Et toi ? Tu crois que c'est vrai ?
+
+@2b3d2fe6
+S'il te plaît, ne dis pas de bêtises.
+
+@5ed6bd54
+\C[6]Est-ce que mon père va guérir ?
+
+@303f951e
+\C[6]Tu prieras pour moi ? Je veux aller au Ciel.
+
+@bf0a79d7
+\C[6]Je ne sortirai pas d'ici vivant...
+
+@eade64ea
+\C[6]Il y a un casino dans cet hôpital, c'est bizarre. Il y a un coffre-fort là-dedans, et Adam connaît la combinaison. Son père est policier.
+
+@0ed3ab8f
+\C[6]Oui, mon père est le meilleur. J'espère qu'il ne va pas se fâcher...
+
+@47940d2a
+\C[6]Allez, on va au casino !
+
+@a8242ece
+Tu ne peux pas entrer dans ce bâtiment. C'est pour les petits.
+
+@053e6c85
+\C[6]Chut ! Ne fais pas de bruit. Je ne veux pas aller en cours. Qu'ils ne me voient pas !
+
+@b6455f66
+\C[6]Personne ne me passe le ballon...
+
+@8f6f90b0
+\C[6]On va gagner ce match !
+
+@facce2bb
+\C[6]Notre classe est tellement nulle... heureusement pour vous que je suis dans l'équipe.
+
+@ec28265f
+\C[6]On est la meilleure classe.
+
+@8e2ce62f
+\C[6]Buuuuuuut !!!
+
+@589a267c
+\C[6]On est la meilleure classe. Vous êtes trop nuls...
+
+@df0645b7
+\C[6](Bizarre... j'ai gagné, mais je ne me sens pas mieux. Est-ce à cause de l'histoire de Jésus et de la Samaritaine ? Est-ce que c'est mieux de ne pas avoir d'ennemis ?)
+
+@75433e90
+\C[6]Tout le monde en classe !
+
+@bbd0906b
+\C[6]Qu'est-ce que tu fais ici ? Tu devrais être en classe.
+
+@80342574
+\C[11]\N[23],\C[6] on joue la classe A contre la classe B. C'est la dernière action du match et on a besoin de toi ! Mets le ballon dans le but de gauche, et on gagne.
+
+@3514b3be
+\C[6]Tu cherches ton chemin ?
+
+@2ca8b9ad
+Évidemment... que non.
+
+@0d7e68f7
+Sur la planète Terre.
+
+@6fb3222e
+\C[6]Tu veux jouer avec moi ?
+
+@4ca4fffe
+\C[6]C'est mon jour de chance.
+
+@0488fc28
+\C[6]J'avais tellement faim !
+
+@47bdc2c5
+\C[6]Bonjour, est-ce qu'on peut vous aider ?
+
+@89769b52
+\C[6]Je ne me sens pas très bien... mais merci d'être venus me voir.
+
+@a77e3a3c
+\C[6]Non. Mais rien qu'en entendant ces mots, je me sens déjà mieux. Merci.
+
+@92bcc8b2
+\C[6]Mon fils va s'en sortir, tu verras ! J'ai confiance en Dieu, c'est lui qui me donne la force.
+
+@2d255552
+\C[6]Qu'est-ce que tu fais ici ? Cette zone est réservée aux patients. Sors, s'il te plaît.
+
+@93e1c978
+\C[6]Bonjour, comment allez-vous ?
+
+@7c740556
+\C[6]J'ai connu des jours meilleurs. Mais merci de demander. Tu es très {gentil|gentille} !
+
+@ef1de734
+Tu as trouvé beaucoup d'argent !
+
+@0d0b1149
+\C[6]Ce n'était pas Anne ?
+
+@d8b3bb76
+\C[6]Les gars, à demain. J'ai quelque chose à faire.
+
+@6746f1df
+\C[6]Pas étonnant que tu n'aies pas d'amis. Tu es vraiment bizarre...
+
+@0218568c
+\C[6]À demain.
+
+@c33e48d9
+\C[6]Qu'est-ce qu'Anne fait ici ?
+
+@21b82552
+\C[6]Salut, Anne ! Qu'est-ce que tu fais ici ?
+
+@bc22ccb1
+\C[6]Tu m'as fait peur ! Salut, \N[23]. Je rends visite aux malades, comme Jésus. Il était toujours attentif aux besoins des gens, surtout des malades. Et toi ?
+
+@8b69b308
+\C[6](Je suis {venu|venue} ici pour voler... et je ne me sens pas {heureux|heureuse}. Mais Anne a l'air si heureuse...)
+
+@a5298766
+\C[6]Je suis {venu|venue} ici parce que je me suis {perdu|perdue}. Je peux t'aider à rendre visite aux malades ?
+
+@1ef89c16
+\C[6]Bien sûr !
+
+@9f2ef7c2
+\C[6]\N[23], j'ai passé un bon moment. Aider les gens, c'est ça le Chemin. Je dois y aller. À demain.
+
+@b9ca2553
+\C[6]Quelle sensation étrange... je me sens si {heureux|heureuse}. Pourquoi, je me demande ?
+
+@547cf3a7
+\C[6]Il est si tard ! \C[18]Je dois rentrer à la maison et dormir. \C[6]J'ai école demain.
+
+@dab86c68
+\C[6]Je ne crois pas qu'un membre de ta famille soit dans cet hôpital...
+
+@028aa7f7
+\C[6]Ne dérange pas les gens. Va à l'école.
+
+@219e3806
+Je rédige un dossier. Ne me dérange pas.
+
+@77c881b4
+\C[6]On va tous mourir...
+
+@6346737a
+\C[6]J'ai très mal au coude...
+
+@e123322d
+\C[6]Sors d'ici ! C'est une zone privée.
+
+@b89ce524
+\C[6]J'arrive trop tard ! Ce qu'ils ont fait à ce pauvre chien est horrible !
+
+@5b28d64a
+\C[6]Ils ont tout saccagé...
+
+@40ba35eb
+\C[6]Bonjour. Tu veux t'asseoir ? Ma femme n'est pas encore arrivée.
+
+@560522bd
+Attention ! Tu pourrais te brûler...
+
+@1c44e277
+Qu'est-ce que tu fais chez moi ?!
+
+@ecd957b1
+Tu as reçu de la nourriture pour chat !
+
+@06c7bb83
+\C[6]Salut, minou... tu as faim ? Mange ça.
+
+@f8a51fbc
+Ce chat m'empêche de me concentrer sur mon sermon. Si tu le calmes, je te donnerai une récompense, \C[11]\N[23]\C[0]. Je crois qu'il a faim.
+
+@6d5016ef
+\C[6]Merci beaucoup, \N[23] ! Ta récompense : une salve d'applaudissements de notre communauté !
+
+@ebbb9570
+\C[6]Ces empreintes... elles ressemblent à celles de la maison qui fait peur. La personne suspecte que j'ai vue dans cette maison serait-elle dans le coin... ?
+
+@e840736a
+\C[6]Je crois qu'ils ne me suivent plus... Suivre Jésus, c'est vraiment difficile.
+
+@0cc5fc75
+\C[6]Encore Anne ? Je vais lui demander ce qu'elle fait ici.
+
+@9c800140
+\C[6]Salut, \N[23] ! Ça me fait plaisir de te voir à l'église. Tu es {venu|venue} prier ?
+
+@cd9a14d6
+\C[6]Je vais au groupe de jeunes de la paroisse. Si tu veux venir, on sera dans la salle à l'étage.
+
+@9c7b5e64
+\C[6]Aller à un groupe de jeunes chrétiens ?
+
+@6be0c12f
+\I[189]Tu as reçu un Death Note !
+
+@a2991cfc
+\C[6]C'est un Death Note ! Il contient le nom de celui qui a saccagé la maison qui fait peur. C'est une preuve du crime.
+
+@64b8fc5c
+\C[6]Salut, \C[11]\N[23]\C[6], ce n'est pas ta classe.
+
+@891ecdae
+\C[6]J'adore lire. Et toi ?
+
+@7e40dbcd
+\C[6]On pourrait se retrouver pour lire un de ces jours.
+
+@c594e149
+\C[6]Pourquoi est-ce que c'est toujours moi qu'on punit ?
+
+@19e5a35d
+\C[6]Salut, \N[23]. Qu'est-ce que tu fais ici ?
+
+@962388ae
+Il n'y a rien à l'intérieur...
+
+@930d53ae
+Qu'est-ce que tu fais chez moi ? Tu veux me voler ?
+
+@36f30b02
+Ça alors...
+
+@1cad7a31
+S'il te plaît, ne nous dérange pas. Ma femme dort.
+
+@a94b910a
+« Par ordre du roi Hérode, les propriétaires de cette maison sont condamnés à mort pour avoir refusé à plusieurs reprises de payer leurs impôts. Que chacun en prenne note. Le roi Hérode »
+
+@b570bb15
+Qu'est-ce que tu fais chez moi ? Tu veux que j'appelle la garde d'Hérode pour qu'elle te tue ?
+
+@2d1368c6
+Chut, ne me parle pas. Mon mari ne me laisse pas parler aux inconnus... J'ai l'impression d'être sa servante. Les hommes et les femmes seront-ils un jour égaux ?
+
+@8bbfaac5
+C'est fermé à clé.
+
+@f372f105
+Le plafond s'effondre. Cours !
+
+@c7568a54
+\C[6]Voyant cela, tous récriminaient : « Il est allé loger chez un pécheur ! » Mais Zachée, debout, dit au Seigneur :
+
+@cbd245f1
+Voici, Seigneur, je donne la moitié de mes biens aux pauvres, et si j'ai fait du tort à quelqu'un, je lui rends quatre fois plus.
+
+@78918380
+Aujourd'hui, le salut est arrivé pour cette maison, car lui aussi est un fils d'Abraham. En effet, le Fils de l'homme est venu chercher et sauver ce qui était perdu.
+
+@3535abb8
+\C[6]Comme les gens écoutaient cela, Jésus ajouta une parabole, || \C[6]parce qu'il était près de Jérusalem et qu'ils pensaient que le Royaume de Dieu allait se manifester tout de suite.
+
+@1a3e8fe5
+\C[6]Il dit donc :
+
+@d450974f
+Un voleur s'est évadé !
+
+@38fa120e
+\I[314] Tu trouves 17 deniers !
+
+@2eb413d5
+Désolé, il ne nous reste plus rien. Les gens boivent trop, tu ne trouves pas ?
+
+@772d8484
+C'est la balise gagnante ! Félicitations, tu as réussi l'épreuve.
+
+@104e32f6
+Il y a 15 balises. Tu as une minute pour trouver la balise gagnante.
+
+@5b186b7c
+\C[6]Jésus se rendit au mont des Oliviers.
+
+@9508d419
+Merci, Père...
+
+@038b2cab
+Asseyez-vous ici, pendant que je vais là-bas pour prier.
+
+@eb1714f5
+Mon âme est triste à en mourir. Restez ici et veillez avec moi.
+
+@6dc2c8d9
+Vous n'avez donc pas pu veiller une heure avec moi ? Veillez et priez, pour ne pas entrer en tentation. || L'esprit est ardent, mais la chair est faible. Dormez-vous encore et vous reposez-vous ? || Voici que l'heure est proche : le Fils de l'homme est livré aux mains des pécheurs. Levez-vous ! Allons ! Voici qu'il est proche, celui qui me livre !
+
+@84d8ee14
+\C[6]Jésus parlait encore lorsque Judas, l'un des Douze, arriva, accompagné d'une grande foule armée d'épées et de bâtons, || \C[6]envoyée par les grands prêtres et les anciens du peuple. Celui qui le livrait leur avait donné un signe :
+
+@a25c1be7
+Celui que j'embrasserai, c'est lui ; arrêtez-le.
+
+@0a845dec
+Salut, Rabbi !
+
+@40298b94
+Mon ami, fais ce pour quoi tu es venu.
+
+@20b0bb80
+\C[6]Alors les hommes s'avancèrent, mirent la main sur Jésus et l'arrêtèrent. || \C[6]L'un de ceux qui étaient avec Jésus tira son épée, frappa le serviteur du grand prêtre et lui trancha l'oreille.
+
+@acb645c8
+Penses-tu que je ne puisse pas faire appel à mon Père, qui mettrait aussitôt à ma disposition plus de douze légions d'anges ?
+
+@d3b47076
+Mais alors, comment s'accompliraient les Écritures, selon lesquelles il faut qu'il en soit ainsi ?
+
+@8a876467
+Suis-je un bandit, pour que vous soyez venus m'arrêter avec des épées et des bâtons ? Chaque jour, j'étais assis dans le Temple à enseigner, et vous ne m'avez pas arrêté. || Mais tout cela est arrivé pour que s'accomplissent les écrits des prophètes.

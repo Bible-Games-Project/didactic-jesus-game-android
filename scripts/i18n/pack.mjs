@@ -94,8 +94,18 @@ export function pack(code, src = englishSource()) {
   return { code, coverage, problems };
 }
 
-export function writeLanguages() {
-  const list = Object.keys(LANGUAGES).filter(c => fs.existsSync(path.join(OUT, `${c}.json`))).map(c => ({ code: c, name: LANGUAGES[c] }));
+// The menu offers only the languages whose messages are (almost) all translated.
+export const MIN_COVERAGE = 99;
+export function writeLanguages(src = englishSource()) {
+  const covered = c => {
+    const file = path.join(OUT, `${c}.json`);
+    if (!fs.existsSync(file)) return false;
+    const runs = JSON.parse(fs.readFileSync(file, "utf8")).runs;
+    let all = 0, done = 0;
+    for (const t of src.runsById.values()) { all += t.length; if (runs[norm(t)] != null) done += t.length; }
+    return all && (100 * done) / all >= MIN_COVERAGE;
+  };
+  const list = Object.keys(LANGUAGES).filter(covered).map(c => ({ code: c, name: LANGUAGES[c] }));
   fs.writeFileSync(path.join(OUT, "languages.json"), JSON.stringify(list, null, 1) + "\n");
 }
 
@@ -107,5 +117,5 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     if (!LANGUAGES[c]) { console.error(`Unknown language ${c} (${Object.keys(LANGUAGES).join(" ")})`); process.exit(1); }
     pack(c, src);
   }
-  writeLanguages();
+  writeLanguages(src);
 }

@@ -1,0 +1,371 @@
+@db:Save (Guardar)
+Sauvegarder
+
+@db:Quit (Salir)
+Quitter
+
+@db:Options (Opciones)
+Options
+
+@db:Weapon (Arma)
+Arme
+
+@db:Armor (Armadura)
+Armure
+
+@db:Key object (Objeto clave)
+Objet clé
+
+@db:Equip
+Équiper
+
+@db:New Game (Partida Nueva)
+Nouvelle partie
+
+@db:Continue (Continuar)
+Continuer
+
+@db:Go to Title (Ir al Título)
+Écran titre
+
+@db:Cancel (Cancelar)
+Annuler
+
+@db:Buy (Comprar)
+Acheter
+
+@db:Sell (Vender)
+Vendre
+
+@db:Max. Life (Vida)
+Vie max.
+
+@db:Max. Mark (Nota)
+Note max.
+
+@db:Always run (Correr siempre)
+Toujours courir
+
+@db:Recordar comando
+Mémoriser la commande
+
+@db:IU táctil
+Interface tactile
+
+@db:(Music volume) Volumen de música 
+Volume de la musique
+
+@db:Environment volume (Volumen de ambiente)
+Volume de l'ambiance
+
+@db:Melody volume (Volumen de melodía)
+Volume des mélodies
+
+@db:Effects volume (Volumen de efectos)
+Volume des effets
+
+@db:Have (Tienes)
+Possédé
+
+@db:Where do you want to save? (¿Dónde quieres guardar?)
+Où veux-tu sauvegarder ?
+
+@db:Select which file to upload (Seleccione qué archivo cargar)
+Choisis le fichier à charger
+
+@db:File (Archivo)
+Fichier
+
+@db:Autosave (Autoguardado)
+Sauvegarde auto
+
+@db:%1 ha perdido.
+%1 a perdu.
+
+@db:¡Recibes %1 %2!
+Tu reçois %1 %2 !
+
+@db:¡Obtienes %1\G!
+Tu obtiens %1\G !
+
+@db:¡Obtienes %1!
+Tu obtiens %1 !
+
+@db:¡%1 está ahora a %2 %3!
+%1 est maintenant %2 %3 !
+
+@db:¡Ha aprendido %1!
+%1 appris !
+
+@db:¡%1 usa %2!
+%1 utilise %2 !
+
+@db:¡Un golpe impresionante!
+Un coup impressionnant !
+
+@db:¡Un golpe doloroso!
+Un coup douloureux !
+
+@db:¡%1 ha recibido un daño de %2!
+%1 subit %2 points de dégâts !
+
+@db:¡%1 ha recuperado %3 %2!
+%1 récupère %3 %2 !
+
+@db:¡%1 ha obtenido %3 %2!
+%1 gagne %3 %2 !
+
+@db:¡%1 ha perdido %3 %2!
+%1 perd %3 %2 !
+
+@db:¡A %1 le han drenado %3 %2!
+%1 se fait drainer %3 %2 !
+
+@db:¡%1 no ha recibido ningún daño!
+%1 ne subit aucun dégât !
+
+@db:¡Fallo! ¡%1 no ha recibido ningún daño!
+Raté ! %1 ne subit aucun dégât !
+
+@db:¡%1 ha esquivado el ataque!
+%1 esquive l'attaque !
+
+@db:¡%1 ha anulado la magia!
+%1 annule la magie !
+
+@db:¡%1 ha reflejado la magia!
+%1 renvoie la magie !
+
+@db:¡%1 ha contraatacado!
+%1 contre-attaque !
+
+@db:¡%1 ha protegido a %2!
+%1 protège %2 !
+
+@db:¡Ha subido %2 de %1!
+%2 de %1 augmente !
+
+@db:¡Ha bajado %2 de %1!
+%2 de %1 diminue !
+
+@db:¡%2 de %1 ha vuelto a la normalidad!
+%2 de %1 redevient normal !
+
+@db:¡No ha tenido efecto en %1!
+Aucun effet sur %1 !
+
+@db:Bethany of Transjordan (Betania de Transjordania)
+Béthanie de Transjordanie
+
+@db:Jericho Desert (Desierto de Jericó)
+Désert de Jéricho
+
+@db:Nain
+Naïn
+
+@db:Synagogue (Sinagoga)
+Synagogue
+
+@db:Inn (Posada)
+Auberge
+
+@db:ISRAEL
+ISRAËL
+
+@db:Town (Pueblo)
+Village
+
+@db:Shop (Tienda)
+Boutique
+
+@db:Gerash (Gerasa)
+Gérasa
+
+@db:Home (Hogar)
+Maison
+
+@db:Bethsaida
+Bethsaïde
+
+@db:Jericho (Jericó)
+Jéricho
+
+@db:Heaven (Cielo)
+Ciel
+
+@db:Cana (Caná)
+Cana
+
+@db:Inside the Temple (Interior del Templo)
+Intérieur du Temple
+
+@db:Nazareth (Nazaret)
+Nazareth
+
+@db:Hebron
+Hébron
+
+@db:Bethlehem (Belén)
+Bethléem
+
+@db:Herod's Palace (Palacio de Herodes)
+Palais d'Hérode
+
+@db:Outside of the Temple (Exterior del Templo)
+Extérieur du Temple
+
+@db:Jerusalem (upper city) / Jerusalén (ciudad alta)
+Jérusalem (ville haute)
+
+@db:Capernaum (Cafarnaún)
+Capharnaüm
+
+@db:Jerusalem (Lower City) / Jerusalén (Ciudad Baja)
+Jérusalem (ville basse)
+
+@db:Egypt (Egipto)
+Égypte
+
+@db:Jordan river (Río Jordan)
+Jourdain
+
+@db:Aenon (Enón)
+Aïnone
+
+@db:Sychar (Samaria)
+Sychar (Samarie)
+
+@db:Gennesaret (Genesaret)
+Génésareth
+
+@db:Betzata Pool (Piscina de Betzatá)
+Piscine de Bethzatha
+
+@db:Beatitudes (Bienaventuranzas)
+Béatitudes
+
+@db:Gergesea
+Gergésa
+
+@db:Mount Ginosar (Monte Ginosar)
+Mont Ginosar
+
+@db:Tiberias (Tiberíades)
+Tibériade
+
+@db:School (Escuela)
+École
+
+@db:Tyre (Tiro)
+Tyr
+
+@db:Sidon
+Sidon
+
+@db:Magdala (Magadán)
+Magdala (Magadan)
+
+@db:Caesarea Philippi (Cesarea de Filip)
+Césarée de Philippe
+
+@db:Mount Tabor (Monte Tabor)
+Mont Thabor
+
+@db:Hospital
+Hôpital
+
+@db:Creepy house (Casa espeluznante)
+Maison qui fait peur
+
+@db:Church (Iglesia)
+Église
+
+@db:Prison (Prisión)
+Prison
+
+@db:Mount of Olives (Monte de los Olivos)
+Mont des Oliviers
+
+@db:Bethany (Betania)
+Béthanie
+
+@db:House of the pharisee (Casa del fariseo)
+Maison du pharisien
+
+@db:House of Caiaphas (Casa de Caifás)
+Maison de Caïphe
+
+@db:Ephraim (Efraín)
+Éphraïm
+
+@db:Casa Simón el Fariseo
+Maison de Simon le pharisien
+
+@db:Bethfague (Betfagué) 
+Bethphagé
+
+@db:Cenacle (Cenáculo)
+Cénacle
+
+@db:Jerusalem (New City) / Jerusalén (Ciudad Nueva)
+Jérusalem (ville neuve)
+
+@db:Antonia Fortress (Fortaleza Antonia)
+Forteresse Antonia
+
+@db:Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)
+Mont du Crâne (Golgotha)
+
+@db:Sheol
+Shéol
+
+@db:Emmaus (Emmaús)
+Emmaüs
+
+# Common events — \C[6]Teacher
+@9dde16c8
+\C[6]Tu as échoué... mais Jésus, lui, n'échoue jamais.
+
+# Common events — \C[6]Teacher
+@d96ce696
+\C[6]Tu as réussi ! Par tes prières et tes exorcismes, les esprits mauvais ont fui. Tu peux retourner auprès du Maître.
+
+# Common events
+@7115da02
+Un tremblement de terre ! Mets-toi à l'abri !
+
+# Common events
+@676d0d34
+Ce sera bientôt fini.
+
+# Common events
+@e663da25
+C'est fini...
+
+# Common events
+@cb5c22e9
+Dépêche-toi !
+
+# Common events
+@f6ea273a
+Tu as échoué... mais Jésus, lui, n'échoue jamais. Tu as besoin de t'entraîner encore.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@22192ad5
+Convertissez-vous à Dieu, confessez vos péchés et soyez baptisés...
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@10740f36
+Voici l'Agneau de Dieu, qui enlève le péché du monde ! || C'est de lui que j'ai dit : « Après moi vient un homme qui m'a devancé, car avant moi il était. » || Moi-même, je ne le connaissais pas, mais c'est pour qu'il soit manifesté à Israël que je suis venu baptiser dans l'eau.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@0240c5ec
+C'est moi qui ai besoin d'être baptisé par toi, et c'est toi qui viens à moi ?
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — Jesus
+@adf6a5ca
+Laisse faire pour le moment. Il convient que nous accomplissions ainsi toute justice.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@ccf6ef3f
+Tu es sûr que tu veux que je te baptise ?

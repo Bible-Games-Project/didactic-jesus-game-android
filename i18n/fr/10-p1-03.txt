@@ -1,0 +1,359 @@
+@choice:It means that Jesus is the Savior, and that only in Him can we be truly happy.
+Cela veut dire que Jésus est le Sauveur, et qu'en Lui seul nous sommes vraiment heureux.
+
+@choice:Read them again
+Les relire
+
+@choice:Go to the next session
+Aller à la séance suivante
+
+@choice:Because he had to be in his Father's house.
+Parce qu'il devait être dans la maison de son Père.
+
+@choice:Because he was afraid of being seen with his parents.
+Parce qu'il avait peur d'être vu avec ses parents.
+
+@choice:Because he wanted to learn more about the Scriptures from the teachers.
+Parce qu'il voulait apprendre les Écritures auprès des maîtres.
+
+@choice:Because the teachers of the Law had kidnapped him.
+Parce que les docteurs de la Loi l'avaient enlevé.
+
+@choice:Turn stones into bread.
+Changer des pierres en pain.
+
+@choice:Jump off a cliff.
+Sauter d'une falaise.
+
+@choice:Swear an oath in God's name.
+Prêter serment au nom de Dieu.
+
+@choice:Kneel before Satan.
+S'agenouiller devant Satan.
+
+@choice:Peter, Philip, John, James.
+Pierre, Philippe, Jean, Jacques.
+
+@choice:Simon, Andrew, Bartholomew, John.
+Simon, André, Barthélemy, Jean.
+
+@choice:Peter, Philip, Bartholomew, Andrew.
+Pierre, Philippe, Barthélemy, André.
+
+@choice:Simon, John, Andrew, James.
+Simon, Jean, André, Jacques.
+
+@choice:Because he already had it planned.
+Parce qu'il l'avait déjà prévu.
+
+@choice:Because his mother asked him to.
+Parce que sa mère le lui a demandé.
+
+@choice:Because he really likes wine.
+Parce qu'il aime beaucoup le vin.
+
+@choice:Because the servants asked him to.
+Parce que les serviteurs le lui ont demandé.
+
+@choice:The Samaritans.
+Les Samaritains.
+
+@choice:The Hebrews.
+Les Hébreux.
+
+@choice:The Greeks.
+Les Grecs.
+
+@choice:The Americans.
+Les Américains.
+
+@choice:Great!
+Super !
+
+@choice:What a drag... Can I do something else?
+Quelle barbe... Je peux faire autre chose ?
+
+@choice:To save us from our sins.
+Pour nous sauver de nos péchés.
+
+@choice:Because he missed us.
+Parce que nous lui manquions.
+
+@choice:To become famous.
+Pour devenir célèbre.
+
+@choice:To judge us.
+Pour nous juger.
+
+@choice:Jesus will be born of the Virgin Mary + his cousin will have a son named Zechariah.
+Jésus naîtra de la Vierge Marie + sa cousine aura un fils nommé Zacharie.
+
+@choice:Jesus will be conceived by the Holy Spirit + Elizabeth will have a son in her old age.
+Jésus sera conçu par l'Esprit Saint + Élisabeth aura un fils dans sa vieillesse.
+
+@choice:Jesus will be born in Nazareth + Elizabeth will have a son named Zechariah.
+Jésus naîtra à Nazareth + Élisabeth aura un fils nommé Zacharie.
+
+@choice:Jesus will be born in Bethlehem + Zechariah will have a son named Zechariah.
+Jésus naîtra à Bethléem + Zacharie aura un fils nommé Zacharie.
+
+@choice:Jesus: Nazareth. John: Capernaum.
+Jésus : Nazareth. Jean : Capharnaüm.
+
+@choice:Jesus: Nazareth. John: Hebron.
+Jésus : Nazareth. Jean : Hébron.
+
+@choice:Jesus: Bethlehem. John: Capernaum.
+Jésus : Bethléem. Jean : Capharnaüm.
+
+@choice:Jesus: Bethlehem. John: Hebron.
+Jésus : Bethléem. Jean : Hébron.
+
+@choice:Herod wanted to meet Jesus, but his family didn't want to mix with royalty.
+Hérode voulait voir Jésus, mais sa famille ne voulait pas fréquenter les rois.
+
+@choice:The wise men told Herod where Jesus was so he could kill him, in exchange for a reward.
+Les mages ont dit à Hérode où était Jésus pour qu'il le tue, contre une récompense.
+
+@choice:Herod ordered all the boys under two in and around Bethlehem to be killed.
+Hérode a fait tuer tous les garçons de moins de deux ans à Bethléem et alentour.
+
+@choice:They didn't flee. They just wanted to see Egypt.
+Ils n'ont pas fui. Ils voulaient juste visiter l'Égypte.
+
+@choice:\C[18]Go home
+\C[18]Rentre à la maison
+
+@choice:Methuselah (son of Noah) / Mattathias (son of Abraham) / Isaac (son of David)
+Mathusalem (fils de Noé) / Mattathias (fils d'Abraham) / Isaac (fils de David)
+
+@choice:Nahor (son of Noah) / Isaac (son of Abraham) / Terah (son of David)
+Nahor (fils de Noé) / Isaac (fils d'Abraham) / Térah (fils de David)
+
+@choice:Shem (son of Noah) / Isaac (son of Abraham) / Nathan (son of David)
+Sem (fils de Noé) / Isaac (fils d'Abraham) / Nathan (fils de David)
+
+@choice:Do not be afraid. From now on you will catch men.
+Sois sans crainte. Désormais, tu pêcheras des hommes.
+
+@choice:Don't be afraid. With love, everything is possible.
+N'aie pas peur. Avec l'amour, tout est possible.
+
+@choice:Whoever follows me will be happy forever.
+Celui qui me suit sera heureux pour toujours.
+
+@choice:The boat sinks.
+La barque coule.
+
+@choice:Be silent! Come out of him!
+Tais-toi ! Sors de cet homme !
+
+@choice:Let us go on to the neighboring towns so I can preach there as well.
+Allons dans les villages voisins, pour que j'y prêche aussi.
+
+@choice:See that you don't tell anyone.
+Garde-toi d'en parler à personne.
+
+@choice:Your sins are forgiven.
+Tes péchés sont pardonnés.
+
+@choice:If one of you has a sheep and it falls into a pit on the Sabbath, will he not lift it out?
+Si votre brebis tombe dans un trou le jour du sabbat, ne la sortirez-vous pas ?
+
+@choice:Here is my servant, whom I have chosen, my beloved, in whom my soul delights.
+Voici mon serviteur que j'ai choisi, mon bien-aimé, en qui mon âme se réjouit.
+
+@choice:It is not the healthy who need a doctor, but the sick.
+Ce ne sont pas les bien-portants qui ont besoin du médecin, mais les malades.
+
+@choice:He who is not with me is against me, and he who does not gather with me scatters.
+Qui n'est pas avec moi est contre moi ; qui ne rassemble pas avec moi disperse.
+
+@choice:To a mustard seed.
+À une graine de moutarde.
+
+@choice:To a hidden treasure.
+À un trésor caché.
+
+@choice:To a pearl of great value.
+À une perle de grande valeur.
+
+@choice:All the answers are correct.
+Toutes les réponses sont justes.
+
+@choice:Legion.
+Légion.
+
+@choice:Bastion.
+Bastion.
+
+@choice:Beelzebul.
+Béelzéboul.
+
+@choice:Lucifer.
+Lucifer.
+
+@choice:The salt of the earth and the light of the world
+Le sel de la terre et la lumière du monde
+
+@choice:The mustard and the light of the world
+La moutarde et la lumière du monde
+
+@choice:The salt and the seed of the world
+Le sel et la graine du monde
+
+@choice:None of the above
+Aucune de ces réponses
+
+@choice:An eye for an eye and a tooth for a tooth
+Œil pour œil, dent pour dent
+
+@choice:If someone slaps you on your right cheek, turn to him the other also
+Si quelqu'un te gifle sur la joue droite, tends-lui aussi l'autre
+
+@choice:Everything is yet to come
+Tout reste à venir
+
+@choice:Take revenge only for sins against the Holy Spirit
+Se venger seulement des péchés contre l'Esprit Saint
+
+@choice:He is not welcomed
+On ne l'accueille pas
+
+@choice:They stone him
+On le lapide
+
+@choice:Everyone is amazed and learns from him
+Tous sont émerveillés et apprennent de lui
+
+@choice:None of these is correct
+Aucune n'est correcte
+
+@choice:I am sending you out like sheep in a pen
+Je vous envoie comme des brebis dans un enclos
+
+@choice:I am sending you out like angels in a world of darkness
+Je vous envoie comme des anges dans un monde de ténèbres
+
+@choice:I am sending you out like a light in a dark place
+Je vous envoie comme une lumière dans un lieu obscur
+
+@choice:I am sending you out like sheep among wolves
+Je vous envoie comme des brebis au milieu des loups
+
+@choice:Herod didn't like John
+Hérode n'aimait pas Jean
+
+@choice:Herod's wife had fallen in love with John
+La femme d'Hérode était tombée amoureuse de Jean
+
+@choice:To keep a promise he had made to his wife's daughter
+Pour tenir une promesse faite à la fille de sa femme
+
+@choice:I'll go there
+J'y vais
+
+@choice:Zipporah and Rameses
+Séphora et Ramsès
+
+@choice:Abraham and Jacob
+Abraham et Jacob
+
+@choice:Joseph and Isaac
+Joseph et Isaac
+
+@choice:Moses and Elijah
+Moïse et Élie
+
+@choice:He bent down and began to write on the ground with his finger.
+Il se baissa et se mit à écrire sur le sol avec son doigt.
+
+@choice:He told them: “Let him who is without sin among you be the first to cast a stone at her.”
+Il leur dit : « Que celui d'entre vous qui est sans péché lui jette la première pierre. »
+
+@choice:He told the woman: “Now go and sin no more.”
+Il dit à la femme : « Va, et désormais ne pèche plus. »
+
+@choice:All of these are correct.
+Toutes ces réponses sont justes.
+
+@choice:Hidden in his room
+Caché dans sa chambre
+
+@choice:In the mouth of a fish
+Dans la bouche d'un poisson
+
+@choice:In Judas' pocket
+Dans la poche de Judas
+
+@choice:He didn't pay the tax
+Il n'a pas payé l'impôt
+
+@choice:He leaves the 99 sheep and goes looking for the lost one.
+Il laisse les 99 brebis et part chercher celle qui est perdue.
+
+@choice:He stays with the rest of the flock and mourns the lost one.
+Il reste avec le troupeau et pleure la brebis perdue.
+
+@choice:He complains about the wolves that are killing his flock.
+Il se plaint des loups qui tuent son troupeau.
+
+@choice:None of the above.
+Aucune de ces réponses.
+
+@choice:Take only a purse, a bag and sandals.
+Ne prendre qu'une bourse, un sac et des sandales.
+
+@choice:I am sending you out like lambs among wolves.
+Je vous envoie comme des agneaux au milieu des loups.
+
+@choice:Whatever house you enter, begin by saying: “God bless you.”
+Dans toute maison où vous entrez, dites d'abord : « Que Dieu vous bénisse. »
+
+@choice:Go and eat in the cafeteria.
+Allez manger à la cafétéria.
+
+@choice:Mary has chosen the worst portion, and it will not be taken away from her.
+Marie a choisi la pire part, et elle ne lui sera pas enlevée.
+
+@choice:Martha, Martha, you are worried and upset about many things. Only one thing is necessary.
+Marthe, Marthe, tu t'agites pour bien des choses. Une seule est nécessaire.
+
+@choice:Let him who is without sin be the first to cast a stone.
+Que celui qui est sans péché jette la première pierre.
+
+@choice:Jesus heals them all, but only one comes back to thank him.
+Jésus les guérit tous, mais un seul revient le remercier.
+
+@choice:Jesus doesn't heal them because their hearts are hard.
+Jésus ne les guérit pas, car leur cœur est endurci.
+
+@choice:Jesus looks at them sadly and takes pity on some of them.
+Jésus les regarde tristement et prend pitié de certains.
+
+@choice:Jesus heals them, and they throw a party for him.
+Jésus les guérit, et ils font une fête pour lui.
+
+@choice:Because he was a tax collector, and Jesus knew it.
+Parce que c'était un collecteur d'impôts, et Jésus le savait.
+
+@choice:Because the Pharisee had been harsh with him.
+Parce que le pharisien avait été dur avec lui.
+
+@choice:Because he beat his breast and said: “God, have mercy on me, a sinner!”
+Parce qu'il se frappait la poitrine : « Mon Dieu, prends pitié du pécheur que je suis ! »
+
+@choice:Because God would rather forgive a tax collector than a Pharisee.
+Parce que Dieu préfère pardonner à un collecteur d'impôts qu'à un pharisien.
+
+@choice:Give your body and soul to God. That way, no one can blame you for anything.
+Donne ton corps et ton âme à Dieu. Ainsi, personne ne pourra rien te reprocher.
+
+@choice:Give money to your neighbors and bury your dead, and you will have treasure in heaven.
+Donne de l'argent à tes voisins et enterre tes morts : tu auras un trésor au ciel.
+
+@choice:Sell everything you own and give to the poor... Then come, follow me.
+Vends tout ce que tu as et donne-le aux pauvres... Puis viens, suis-moi.
+
+@choice:Zacchaeus, hurry down, for I must stay at your house today.
+Zachée, descends vite, car aujourd'hui je dois demeurer chez toi.

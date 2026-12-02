@@ -1,0 +1,288 @@
+# Common events — \C[6]Teacher
+@9dde16c8
+\C[6]Você falhou... mas Jesus nunca falha.
+
+@d96ce696
+\C[6]Conseguiu! Com suas orações e exorcismos, os espíritos maus fugiram. Agora você pode voltar para o Mestre.
+
+@7115da02
+Um terremoto! Protejam-se!
+
+@676d0d34
+Já vai passar.
+
+@e663da25
+Acabou...
+
+@cb5c22e9
+Depressa!
+
+@f6ea273a
+Você falhou... mas Jesus nunca falha. Você precisa praticar mais.
+
+# Map001 (Bethany of Transjordan)
+@22192ad5
+Voltem-se para Deus, confessem seus pecados e sejam batizados...
+
+@10740f36
+Eis o Cordeiro de Deus, que tira o pecado do mundo! || É dele que eu disse: ‘Depois de mim vem um homem que passou à minha frente, porque existia antes de mim.’ || Eu mesmo não o conhecia, mas vim batizar com água para que ele fosse revelado a Israel.
+
+@0240c5ec
+Eu é que preciso ser batizado por ti, e tu vens a mim?
+
+@adf6a5ca
+Deixe assim por enquanto. Convém que cumpramos assim toda a justiça.
+
+@ccf6ef3f
+Tem certeza de que quer que eu te batize?
+
+@0cd91d53
+Este é o meu Filho amado, em quem me comprazo!
+
+@0baafaf1
+Vi o Espírito descer do céu como uma pomba e permanecer sobre ele. || Eu mesmo não o conhecia, mas aquele que me enviou a batizar com água me disse: || ‘Aquele sobre quem você vir o Espírito descer e permanecer, esse é o que batiza com o Espírito Santo.’ || Eu vi e dou testemunho de que este é o Filho de Deus.
+
+@f98a588f
+\C[6]Logo o Espírito levou Jesus \C[18]para o deserto (de Jericó). \C[6]Ele ficou lá quarenta dias, sendo tentado por Satanás. || \C[6]Estava com os animais selvagens, e os anjos cuidavam dele.
+
+@c71f447d
+Quem é você?
+
+@83fde78a
+Eu não sou o Cristo.
+
+@da0f93f8
+Então quem é você? É Elias?
+
+@b6fd3c76
+Não sou.
+
+@1844d0ac
+Você é o Profeta?
+
+@b8b9f136
+Não.
+
+@8b21b200
+Quem é você? Precisamos dar uma resposta a quem nos enviou. O que você diz de si mesmo?
+
+@e8ae07b5
+Como está escrito no livro das palavras do profeta Isaías: ‘Voz de quem clama no deserto: “Preparem o caminho do Senhor, endireitem as suas veredas. || Todo vale será aterrado, e todo monte e colina, rebaixados. Os caminhos tortos serão endireitados, e os ásperos, aplanados. || E toda a humanidade verá a salvação de Deus.”’
+
+@f36e9a7b
+Então por que você batiza, se não é o Cristo, nem Elias, nem o Profeta?
+
+@77ec2feb
+Eu os batizo com água, mas virá alguém mais poderoso do que eu, de quem não sou digno de desamarrar as correias das sandálias. || Ele os batizará com o Espírito Santo e com fogo.
+
+@f66a5ce9
+\C[6]João usava uma roupa de pelo de camelo, com um cinto de couro na cintura. Comia gafanhotos e mel silvestre.
+
+@3a7f7766
+\C[6]Vinha até ele gente de Jerusalém, de toda a Judeia e de toda a região do Jordão. Confessando seus pecados, eram batizados por ele no rio Jordão.
+
+@d074f05b
+\C[6]Quando João viu muitos fariseus e saduceus vindo ao lugar onde batizava, disse-lhes:
+
+@38147b89
+Raça de víboras, quem lhes ensinou a fugir da ira que está para vir? Produzam frutos dignos de arrependimento. || E não pensem que podem dizer a si mesmos: ‘Temos Abraão por pai.’ Pois eu lhes digo que destas pedras Deus pode fazer surgir filhos de Abraão.
+
+@9c715a8f
+\C[6]Jesus tinha uns trinta anos quando começou seu ministério. || \C[6]Era considerado filho de José, filho de Eli, filho de Matã, filho de Levi, filho de Melqui, filho de Janai, filho de José, || \C[6]filho de Matatias, filho de Amós, filho de Naum, filho de Esli, filho de Nagai...
+
+# Map002 (Jericho Desert)
+@95297ded
+Se você é o Filho de Deus, mande que estas pedras se transformem em pão.
+
+@f73b2a5e
+Você caiu na tentação! (Jesus nunca caiu em nenhuma tentação.) Agora enfrente meus demônios! Depois me procure de novo nestas montanhas.
+
+@505ffb2c
+\C[6]Cuidado. Demônios se combatem com oração e fé!
+
+@e7273f9c
+Está escrito: ‘Não só de pão viverá o homem, mas de toda palavra que sai da boca de Deus.’
+
+@240f18c6
+Maldição! Ele é esperto... Enfrente meus demônios! Depois me procure de novo nestas montanhas.
+
+@8a4050b7
+\C[6]Cuidado. Demônios se combatem com oração e fé! \C[18]Expulse todos os demônios. Objetivo: não cair em tentação.
+
+@83c12aa9
+\C[6]Então Jesus foi levado pelo Espírito ao deserto para ser tentado pelo diabo. Depois de jejuar quarenta dias e quarenta noites, teve fome.
+
+@66b9027e
+\C[6]O tentador se aproximou dele.
+
+@746c3aba
+\I[128]Não doeu: você está protegido!
+
+@4a7b1e0d
+\C[6]É melhor você comprar um candelabro! Isto aqui dá medo...
+
+@5d72917c
+Se você é o Filho de Deus, jogue-se daqui para baixo. Pois está escrito: || ‘Ele dará ordens a seus anjos a seu respeito, e eles o sustentarão nas mãos, para que você não tropece em nenhuma pedra.’
+
+@a37021c6
+Você caiu na tentação! Agora enfrente as consequências! Depois venha à caverna para a última tentação.
+
+@a1dbd17b
+Também está escrito: ‘Não ponha à prova o Senhor, seu Deus.’
+
+@dd991d4f
+Maldição! Ele é esperto... Enfrente meus demônios. Depois venha à caverna para a última tentação.
+
+@79024c1f
+\C[18]A segunda tentação foi ativada. Encontre-a, mas cuidado...
+
+@a2e95625
+\C[18]A terceira tentação foi ativada. Encontre-a, mas cuidado...
+
+@8a04773c
+Não fuja: expulse os demônios. Você é mais forte!
+
+@f791302b
+\I[314] Você encontrou 35 denários!
+
+# Map003
+@e7206885
+Tudo isto eu lhe darei, se você se prostrar e me adorar.
+
+@724eca67
+Você caiu na tentação! Agora enfrente meu exército!
+
+@e145c291
+Vá embora, Satanás! Pois está escrito: ‘Adore o Senhor, seu Deus, e só a ele sirva.’
+
+@0909ef29
+Seu peste... Agora enfrente meu exército!
+
+@fc7281f6
+\C[18]Depois disso, Jesus partiu de novo, ao norte de Jericó.
+
+# Map004
+@947b53af
+Simão, venha, siga-me, e eu farei de você pescador de homens.
+
+@ffd97702
+Agora mesmo!
+
+@5498ad38
+André, venha você também.
+
+@8210a480
+Como quiser, Mestre.
+
+@461af06e
+\C[6]Imediatamente eles deixaram as redes e o seguiram. Indo um pouco adiante, viu outros dois irmãos, Tiago, filho de Zebedeu, e seu irmão João.
+
+@85ac69a9
+\C[6]Estavam num barco com o pai, Zebedeu, consertando as redes. || \C[6]Jesus os chamou, e logo eles deixaram o barco e o pai e o seguiram.
+
+@e2be7645
+João, venha, siga-me, e eu farei de você pescador de homens.
+
+@f58abdfe
+Sim, Mestre!
+
+@decdd7b1
+Você também, Tiago.
+
+@e8f61240
+\C[6]No dia seguinte, Jesus decidiu partir para a Galileia.
+
+@b73d7c33
+\C[6]Andando à beira do mar da Galileia, Jesus viu dois irmãos, Simão, chamado Pedro, e seu irmão André. || \C[6]Eles lançavam a rede ao mar, pois eram pescadores.
+
+@ca370dbb
+x5:\I[295] Madeira
+
+@62876a3f
+x0:\I[5]Você precisa de um machado para cortar lenha
+
+@9c32474a
+x10:\I[260] Peixe
+
+@ab73ad7f
+x0:\I[5]Você precisa de uma rede para pescar
+
+# Map005 (Nain)
+@cbf14b40
+Não chore.
+
+@88e104aa
+Como você se atreve a dizer que ela não chore...?
+
+@98107105
+Jovem, eu lhe digo: levante-se!
+
+@3174ab78
+\C[6]Todos ficaram cheios de temor e glorificavam a Deus.
+
+@303bf638
+Um grande profeta surgiu entre nós!
+
+@2e5ea878
+Deus visitou o seu povo!
+
+@5548d8e5
+\C[6]E a notícia sobre Jesus se espalhou por toda a Judeia e por toda a região ao redor.
+
+@764c437c
+\C[6]Quando se aproximava da porta da cidade, viu que levavam um morto, filho único de sua mãe, que era viúva. || \C[6]Uma grande multidão da cidade a acompanhava. Ao vê-la, o Senhor teve compaixão dela e lhe disse:
+
+@2b76ba50
+\C[6]Quando os homens chegaram a Jesus, disseram:
+
+@d0dbfac6
+João Batista nos enviou para perguntar: ‘És tu aquele que havia de vir, ou devemos esperar outro?’
+
+@81fa7855
+\C[6]Naquela mesma hora, Jesus curou muitas pessoas de doenças, sofrimentos e espíritos maus, e deu a vista a muitos cegos.
+
+@37a40d4d
+\C[6]Cure o máximo de doentes que puder. Assim você convencerá os discípulos de João de que Jesus é o Messias. || \C[6]Mas depressa: se não os convencer logo, eles vão embora.
+
+@23414c65
+Jesus, você não pode fazer nada contra mim. \C[18]Venha me pegar, se tiver coragem.
+
+@35c6371d
+x3:\I[278] Verduras
+
+@84a9d1be
+x0:\I[5]Você precisa de uma foice para colher verduras.
+
+@56d93124
+x5:\I[275] Leite
+
+@1cbc2dc7
+x0:\I[5]Você precisa de uma ordenhadeira para tirar leite
+
+# Map006 (Synagogue)
+@58ad2b97
+\C[6]Ele respondeu aos mensageiros de João:
+
+@f7282e07
+Voltem e contem a João o que vocês viram e ouviram: || Os cegos veem, os coxos andam, os leprosos são purificados, os surdos ouvem, os mortos ressuscitam e a boa-nova é anunciada aos pobres.
+
+@bdde9202
+\C[6]Depois que os mensageiros de João partiram, Jesus começou a falar às multidões sobre João:
+
+@e5013e8d
+O que vocês foram ver no deserto? Um caniço agitado pelo vento? Ou o que foram ver? Um homem vestido com roupas finas?
+
+@671ceec4
+Ora, os que usam roupas elegantes e vivem no luxo estão nos palácios. Então, o que foram ver? Um profeta? || Sim, eu lhes digo, e mais do que um profeta.
+
+@66c47b79
+É dele que está escrito: ‘Eis que envio o meu mensageiro à tua frente; ele preparará o teu caminho diante de ti.’ || Eu lhes digo: entre os nascidos de mulher não há ninguém maior do que João; mas o menor no Reino de Deus é maior do que ele.
+
+@49ffb166
+Todo o povo que ouviu isso, até os cobradores de impostos, reconheceu a justiça de Deus, pois tinham recebido o batismo de João.
+
+@64f8b3d8
+Mas os fariseus e os peritos na lei rejeitaram o propósito de Deus para eles, porque não tinham sido batizados por João.
+
+@e729404d
+\C[6]Depois disso, \C[18]Jesus foi a Nazaré, onde tinha sido criado.

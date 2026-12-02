@@ -1,0 +1,360 @@
+@697d4d68
+\C[6]Mais ou menos... mas sinto um vazio por dentro.
+
+@7e64bf52
+\C[6]À sua direita. É a primeira porta que você encontrar.
+
+@00a1818b
+\C[6]No segundo andar.
+
+@0fa2324f
+\C[6]Que emoção! Espero que suas aulas sejam boas.
+
+@23d39348
+\C[6]É, muita emoção...
+
+@4f139528
+\C[6]Posso saber por que você não está na aula? Na sua idade, Jesus não perdia tempo...
+
+@9b8dc8f7
+\C[6]Desculpe... cheguei tarde.
+
+@060a6f70
+Eu adoro estudar. É incrível. Você não acha?
+
+@45770aaa
+\C[6]A comida não é muito boa...
+
+@610d755b
+\C[6]Estou com tanta fome!
+
+@8c14f9bb
+\C[6]Quer sentar comigo?
+
+@55ff4cce
+\C[6]Vou procurar um lugar para sentar.
+
+@a05c37f7
+\C[6]Oi, Ana! Posso sentar com você?
+
+@dc3e1718
+\C[6]Claro!
+
+@cbea3446
+\C[6]O que o Alex está fazendo não é certo. Me lembra a mulher pega em adultério no Templo. O que Jesus faria?
+
+@78984853
+\C[6]Acho que eu sei...
+
+@af24955a
+\C[6]O que você quer, \N[23]?
+
+@fb3fafee
+\C[6]Você furou a fila. Isso não está certo. Alguém tem que dizer isso a você.
+
+@6b2798a5
+\C[6]Doeu... e eu não ganhei nada com isso.
+
+@617d9c10
+\C[6]Mas, ao mesmo tempo, estou feliz. Acho que estou aprendendo a viver como Jesus viveu!
+
+@383acdcf
+\C[6]A hora do almoço acabou.
+
+@8a174cb3
+\C[29]PARABÉNS! VOCÊ CHEGOU AO FIM DO CAPÍTULO 5 DO JOGO.
+
+@ee1d0b9a
+\N[23], agora eu convido você a pensar no que vimos nesta sessão. Anote as seguintes perguntas no seu caderno:
+
+@ffec1b58
+1. Imagine ver a Transfiguração. Como você se sentiria? 2. Jesus deixa 99 ovelhas para ir procurar você. O que você acha disso? 3. Do que você mais gostou nesta sessão? 4. Você reza para Jesus? || Você acha que deveria rezar mais?
+
+@1b496b2d
+\C[6]Agora vou enfeitar a casa.
+
+@00612b7a
+Mas, quando entregarem vocês, não se preocupem com o modo de responder nem com o que dizer. Naquela hora será dado a vocês o que dizer. || Pois não serão vocês que falarão, mas o Espírito do Pai de vocês falará por meio de vocês.
+
+@c2fae4e0
+Cuidado com as pessoas, pois elas entregarão vocês aos tribunais e os açoitarão nas suas sinagogas.
+
+@0fc2c8c7
+Por minha causa vocês serão levados diante de governadores e reis, como testemunhas para eles e para os pagãos.
+
+@c7222dd2
+O irmão entregará à morte o irmão, e o pai, o filho; os filhos se levantarão contra os pais e os farão morrer.
+
+@e9ca90ec
+Vocês serão odiados por todos por causa do meu nome, mas quem perseverar até o fim será salvo. || Quando perseguirem vocês numa cidade, fujam para a seguinte.
+
+@64f1d846
+Em verdade lhes digo: vocês não terão percorrido todas as cidades de Israel antes que venha o Filho do Homem.
+
+@238488ec
+\C[6]Depressa, fuja para outra cidade!
+
+@d7c63fb1
+Você não pode passar.
+
+@b0b60855
+O discípulo não está acima do seu mestre, nem o servo acima do seu senhor. Basta ao discípulo ser como o seu mestre, e ao servo, como o seu senhor.
+
+@30267d7a
+Se chamaram de Belzebu o dono da casa, quanto mais os de sua família!
+
+@3322e1bd
+\C[6]Parabéns, você completou a segunda parte do ensinamento de Jesus.
+
+@e39e6868
+Precisamos de ajuda! Espíritos maus aparecem por aqui à noite. Vocês podem nos ajudar?
+
+@57e3ccc4
+Claro. Vamos abençoar a água do poço e, com oração, vamos vencê-los. Vocês precisam jejuar.
+
+@63644cbd
+Não se vendem dois pardais por uma moedinha? Mas nenhum deles cai no chão sem a vontade do Pai de vocês.
+
+@e1a1ada7
+E até os fios de cabelo da cabeça de vocês estão todos contados. Portanto, não tenham medo; vocês valem mais do que muitos pardais.
+
+@ff835315
+Senhor, abençoa esta água que vamos usar para a cura dos corpos e a expulsão dos espíritos maus.
+
+@2874641f
+O diabo está vindo... Vamos nos preparar para rezar como nunca.
+
+@fa8f9a4d
+Filha, aonde você vai? Não vai atrás daqueles seguidores de Jesus, vai? Vou ficar muito bravo...
+
+@d005d654
+Não pensem que eu vim trazer paz à terra; não vim trazer paz, mas espada.
+
+@ca68c9ca
+Pois eu vim pôr ‘o homem contra seu pai, a filha contra sua mãe, a nora contra sua sogra. || Os inimigos do homem serão os da sua própria casa.’
+
+@9a728bcc
+Vocês são discípulos de Cristo, não são?
+
+@a8e75745
+Eu também quero segui-lo, mas meu pai vai ficar bravo comigo. O que eu faço?
+
+@7db78388
+Jesus disse: “Quem ama seu pai ou sua mãe mais do que a mim não é digno de mim; || quem ama seu filho ou sua filha mais do que a mim não é digno de mim.”
+
+@3b5fb289
+Ele também disse: “Quem não toma a sua cruz e não me segue não é digno de mim. || Quem acha a sua vida a perderá, e quem perde a sua vida por minha causa a encontrará.”
+
+@d742f8f4
+Vou com vocês!
+
+@2af54b1d
+Vocês ainda não entendem? Não compreendem? Nada do que entra numa pessoa, vindo de fora, pode torná-la impura...
+
+@590abcd2
+...porque não entra no seu coração, mas vai para o estômago e depois é eliminado.
+
+@0de3448c
+Tadeu, preciso dormir. Posso usar a sua cama?
+
+@cd251bc9
+Claro, Mestre!
+
+@1d4731b2
+\C[18]Entre numa casa escondida no oeste de Tiro.
+
+@1b231826
+\C[6]Ele não queria que ninguém soubesse que estava ali e entrou numa casa, mas não conseguiu passar despercebido.
+
+@bc3c99eb
+\C[6]Depois Jesus deixou a região de Tiro e foi, passando por Sidônia, até o mar da Galileia, na região da Decápole.
+
+@0f57dc52
+\C[6]Uma mulher cuja filhinha tinha um espírito impuro logo ouviu falar de Jesus, veio e se jogou aos seus pés. || \C[6]Essa mulher era grega, de origem siro-fenícia.
+
+@62120387
+\C[6]Ela pedia sem parar a Jesus que expulsasse o demônio da sua filha. Mas Jesus disse:
+
+@107f1910
+Deixe primeiro que os filhos comam até ficarem satisfeitos. Pois não é certo tirar o pão dos filhos e jogá-lo aos cachorrinhos.
+
+@7b8a6e9c
+Sim, Senhor, mas até os cachorrinhos debaixo da mesa comem as migalhas das crianças.
+
+@ab2ca011
+Por causa dessa resposta, pode ir. O demônio saiu da sua filha.
+
+@184eb63a
+Obrigada!
+
+@c996ed6a
+Por que você me expulsou do corpo da menina? Agora lute comigo!
+
+@a86807e7
+\C[6]Cuidado com os lobos! Há muitos deles. É melhor você comprar uma couraça, senão eles vão despedaçar você...
+
+@09fc9a66
+\C[6]E, olhando para o céu, suspirou profundamente e lhe disse:
+
+@f6e6dc63
+Efatá! (que quer dizer: “Abra-se!”)
+
+@36ad027b
+\C[6]Na mesma hora os ouvidos do homem se abriram, a sua língua se soltou, e ele começou a falar claramente. || \C[6]Jesus ordenou que não contassem a ninguém. Mas, quanto mais ele ordenava, mais eles o anunciavam. || \C[6]O povo ficou muito admirado e dizia: “Ele faz tudo bem-feito!”
+
+@46f18fa2
+\C[6]Jesus subiu a um monte e se sentou.
+
+@5cb221a3
+\C[6]Então Jesus o levou à parte, longe da multidão, e pôs os dedos nos ouvidos do homem. Depois cuspiu e tocou a língua dele.
+
+@1ef1e29c
+\C[6]Grandes multidões vinham até ele, trazendo coxos, cegos, aleijados, mudos e muitos outros, e os deixavam aos seus pés, e ele os curava.
+
+@9e0afdf8
+\C[6]A multidão ficou admirada ao ver os mudos falando, os aleijados curados, os coxos andando e os cegos enxergando. E glorificavam o Deus de Israel.
+
+@d99b60dd
+Tenho compaixão desta multidão, porque já faz três dias que estão comigo e não têm nada para comer. || Não quero mandá-los embora com fome, senão podem desmaiar pelo caminho.
+
+@b0822eea
+Onde vamos encontrar, neste lugar deserto, pão suficiente para alimentar uma multidão tão grande?
+
+@18f918da
+Quantos pães vocês têm?
+
+@a95f6a08
+Sete, e alguns peixinhos.
+
+@d3552d41
+\C[6]E Jesus mandou a multidão sentar-se no chão. Depois tomou os sete pães e os peixes.
+
+@1aadcc27
+\C[6]Deu graças e os partiu. Depois os deu aos discípulos, e os discípulos os deram ao povo.
+
+@cefff7de
+\C[6]Todos comeram e ficaram satisfeitos, e os discípulos recolheram sete cestos cheios dos pedaços que sobraram. || \C[6]Ao todo, foram alimentados quatro mil homens, sem contar mulheres e crianças.
+
+@1e7cd91f
+\C[6]Depois de despedir as multidões, Jesus entrou no barco e foi para a região de \C[18]Magadã. Lá você vai encontrar fariseus e escribas.
+
+@ff64f5fe
+\C[6]Então alguns dos escribas e fariseus lhe disseram:
+
+@bff9fc90
+Mestre, queremos ver um sinal da tua parte.
+
+@2877ed39
+Uma geração má e adúltera pede um sinal, mas nenhum sinal lhe será dado, a não ser o sinal do profeta Jonas.
+
+@203a17cd
+Pois, assim como Jonas esteve três dias e três noites no ventre do grande peixe, assim o Filho do Homem estará três dias e três noites no coração da terra.
+
+@8d79b21f
+\C[6]Agora você pode ir a Betsaida. Lá, procure um cego na estrada.
+
+@b19b6943
+\C[6]O mar está agitado. Melhor não ir de barco.
+
+@8b87a434
+Não entendo por que os soldados de Herodes precisam nos vigiar tanto... Pelo menos os soldados romanos não estão por aqui hoje.
+
+@fdc39d70
+\C[6]Vá até a casa de Natanael.
+
+@7224a39a
+\C[6]Então Jesus começou a ensinar aos discípulos que o Filho do Homem devia sofrer muitas coisas || \C[6]e ser rejeitado pelos anciãos, pelos chefes dos sacerdotes e pelos escribas, e que devia ser morto...
+
+@d95c3757
+\C[6]...e ressuscitar depois de três dias. Ele dizia isso abertamente.
+
+@50215945
+\C[6]Pedro o chamou à parte e começou a repreendê-lo.
+
+@65ef0991
+Para trás, Satanás! Você não pensa nas coisas de Deus, mas nas coisas dos homens.
+
+@60bea9e7
+Se alguém quer vir após mim, negue a si mesmo, tome a sua cruz e siga-me.
+
+@b5507b7c
+Pois quem quiser salvar a sua vida a perderá, mas quem perder a sua vida por minha causa e pelo evangelho a salvará.
+
+@f731788d
+\C[6]Seis dias depois, Jesus foi a um monte alto.
+
+@3ad48d62
+\C[6]Na subida, cuidado com as aves.
+
+@0e7fa2e8
+\C[6]Seis dias depois, Jesus levou consigo Pedro, Tiago e João, e os conduziu sozinhos a um monte alto.
+
+@4aae2015
+\C[6]Ali ele foi transfigurado diante deles.
+
+@766d0149
+\C[6]As suas roupas ficaram resplandecentes, tão brancas como nenhum lavadeiro na terra conseguiria branqueá-las.
+
+@1269f4b4
+\C[6]E Elias e Moisés apareceram diante deles, conversando com Jesus.
+
+@59c9f912
+Rabi, é bom estarmos aqui. Vamos fazer três tendas: uma para ti, uma para Moisés e uma para Elias.
+
+@b63c9a0c
+\C[6]Pois estavam todos tão assustados que Pedro não sabia o que dizer. Então apareceu uma nuvem que os cobriu, e da nuvem saiu uma voz:
+
+@161d5813
+Este é o meu Filho amado. Escutem o que ele diz!
+
+@a00cff69
+\C[6]De repente, olhando ao redor, não viram mais ninguém com eles, a não ser Jesus.
+
+@59c3ff90
+\C[6]Enquanto desciam do monte, Jesus lhes ordenou que não contassem a ninguém o que tinham visto, até que o Filho do Homem ressuscitasse dos mortos.
+
+@d4987100
+Por que os escribas dizem que Elias deve vir primeiro?
+
+@fd90d82e
+De fato, Elias vem primeiro e restaura todas as coisas. Então, por que está escrito que o Filho do Homem deve sofrer muitas coisas e ser rejeitado?
+
+@877c3854
+Mas eu lhes digo que Elias já veio, e fizeram com ele tudo o que quiseram, como está escrito a respeito dele.
+
+@b4c3b7b6
+\C[6]Quando voltaram para junto dos outros discípulos, viram uma grande multidão ao redor deles e escribas discutindo com eles.
+
+@78a52983
+\C[6]Assim que toda a gente viu Jesus, ficou cheia de espanto e correu para cumprimentá-lo.
+
+@466a6297
+O que vocês estão discutindo com eles?
+
+@bc087a81
+\C[6]Alguém da multidão respondeu:
+
+@57579258
+Mestre, eu te trouxe o meu filho, que tem um espírito que o deixa mudo. || Sempre que o domina, joga-o no chão. Ele espuma pela boca...
+
+@65fbb313
+...range os dentes e fica rígido. Pedi aos teus discípulos que o expulsassem, mas eles não conseguiram.
+
+@b6135228
+Ó geração sem fé! Até quando vou ficar com vocês? Até quando vou ter que suportá-los? Tragam o menino aqui.
+
+@d506fbc2
+\C[6]Então o trouxeram e, ao ver Jesus, o espírito logo sacudiu o menino com convulsões. Ele caiu no chão e rolava, espumando pela boca.
+
+@4862b2be
+\C[6]Jesus perguntou ao pai do menino:
+
+@dfc0e04f
+Há quanto tempo ele está assim?
+
+@0184fd8c
+Desde criança. Muitas vezes o joga no fogo ou na água para matá-lo. || Mas, se podes fazer alguma coisa, tem compaixão de nós e ajuda-nos.
+
+@82d215d2
+Se podes? Tudo é possível para quem crê!
+

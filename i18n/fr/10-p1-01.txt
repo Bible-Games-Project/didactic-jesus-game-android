@@ -1,0 +1,360 @@
+# Speaker names, choices and database texts
+@speaker:\C[6]Teacher
+\C[6]Professeure
+
+@speaker:John the Baptist
+Jean le Baptiste
+
+@speaker:Jesus
+Jésus
+
+@speaker:God the Father
+Dieu le Père
+
+@speaker:Priest of Jerusalem
+Prêtre de Jérusalem
+
+@speaker:Devil
+Diable
+
+@speaker:Simon
+Simon
+
+@speaker:Andrew
+André
+
+@speaker:John
+Jean
+
+@speaker:Evil
+Mal
+
+@speaker:Simon's mother-in-law
+Belle-mère de Simon
+
+@speaker:Teacher of the Law
+Docteur de la Loi
+
+@speaker:Nathanael
+Nathanaël
+
+@speaker:Peter
+Pierre
+
+@speaker:Joan Sabé
+Joan Sabé
+
+@speaker:Mary
+Marie
+
+@speaker:James
+Jacques
+
+@speaker:Thaddeus
+Thaddée
+
+@speaker:\C[6]Mother
+\C[6]Mère
+
+@speaker:\C[6]Older Sister
+\C[6]Grande sœur
+
+@speaker:\C[6]Father
+\C[6]Père
+
+@speaker:\C[6]Police
+\C[6]Police
+
+@speaker:\C[6]Alex
+\C[6]Alex
+
+@speaker:Oriol Sabé
+Oriol Sabé
+
+@speaker:\C[6]\N[23]
+\C[6]\N[23]
+
+@speaker:Man with Evil Spirits
+Homme possédé
+
+@speaker:Mob
+Foule
+
+@speaker:Alex
+Alex
+
+@speaker:\C[6]Kate
+\C[6]Kate
+
+@speaker:\C[6]Mom
+\C[6]Maman
+
+@speaker:\C[6]Dad
+\C[6]Papa
+
+@speaker:Thaddeus, apostle
+Thaddée, apôtre
+
+@speaker:Bartimaeus
+Bartimée
+
+@speaker:Philip
+Philippe
+
+@speaker:Holy Spirit
+Esprit Saint
+
+@speaker:Angel Gabriel
+Ange Gabriel
+
+@speaker:Groom
+Marié
+
+@speaker:Bride
+Mariée
+
+@speaker:Priest
+Prêtre
+
+@speaker:Government official
+Fonctionnaire royal
+
+@speaker:Zechariah
+Zacharie
+
+@speaker:Archangel Gabriel
+Archange Gabriel
+
+@speaker:Joseph
+Joseph
+
+@speaker:Anne
+Anne
+
+@speaker:Joachim
+Joachim
+
+@speaker:Squatter
+Squatteur
+
+@speaker:Elizabeth
+Élisabeth
+
+@speaker:Neighbor
+Voisin
+
+@speaker:Angel
+Ange
+
+@speaker:Angels
+Anges
+
+@speaker:Roman Soldier
+Soldat romain
+
+@speaker:Herod I, the Great
+Hérode Ier le Grand
+
+@speaker:Balthazar
+Balthazar
+
+@speaker:Melchior
+Melchior
+
+@speaker:Herod Antipas
+Hérode Antipas
+
+@speaker:Herod's daughter
+Fille d'Hérode
+
+@speaker:Herod's wife
+Femme d'Hérode
+
+@speaker:Jew
+Juif
+
+@speaker:Zechariah (priest)
+Zacharie (prêtre)
+
+@speaker:Simeon
+Siméon
+
+@speaker:Anna (daughter of Phanuel)
+Anne (fille de Phanuel)
+
+@speaker:Pharisee
+Pharisien
+
+@speaker:Mary of Magdala
+Marie de Magdala
+
+@speaker:Roman Centurion
+Centurion romain
+
+@speaker:Matthew
+Matthieu
+
+@speaker:Thomas
+Thomas
+
+@speaker:Levi
+Lévi
+
+@speaker:Disciple
+Disciple
+
+@speaker:Tax collector
+Collecteur d'impôts
+
+@speaker:Slave
+Esclave
+
+@speaker:Samaritan
+Samaritaine
+
+@speaker:Leper
+Lépreux
+
+@speaker:Possessed
+Possédé
+
+@speaker:\C[6]Adam
+\C[6]Adam
+
+@speaker:\C[6]Nancy
+\C[6]Nancy
+
+@speaker:\C[6]Oscar
+\C[6]Oscar
+
+@speaker:\C[29]GOD
+\C[29]DIEU
+
+@speaker:\C[6]Rodrigo
+\C[6]Rodrigo
+
+@speaker:Judas Iscariot
+Judas Iscariote
+
+@speaker:Young Jesus
+Jésus enfant
+
+@speaker:Rich man
+Homme riche
+
+@speaker:Jairus
+Jaïre
+
+@speaker:\C[6]Sister
+\C[6]Sœur
+
+@speaker:God
+Dieu
+
+@speaker:\C[6]Receptionist
+\C[6]Réceptionniste
+
+@speaker:Diamond
+Diamond
+
+@speaker:\C[6]Anne
+\C[6]Anne
+
+@speaker:Evil Spirit
+Esprit mauvais
+
+@speaker:Police
+Police
+
+@speaker:Nurse
+Infirmière
+
+@speaker:Zacchaeus
+Zachée
+
+@speaker:King
+Roi
+
+@speaker:Martha
+Marthe
+
+@speaker:Nicodemus
+Nicodème
+
+@speaker:Servant
+Serviteur
+
+@speaker:Caiaphas
+Caïphe
+
+@speaker:Judge
+Juge
+
+@speaker:Simon (Pharisee)
+Simon (pharisien)
+
+@speaker:Prodigal son
+Fils prodigue
+
+@speaker:Father
+Père
+
+@speaker:Older brother
+Frère aîné
+
+@speaker:Pilate
+Pilate
+
+@speaker:Joan
+Joan
+
+@speaker:Criminal
+Malfaiteur
+
+@speaker:Dimas
+Dismas
+
+@speaker:Roman centurion
+Centurion romain
+
+@speaker:...
+...
+
+@speaker:Pontius Pilate
+Ponce Pilate
+
+@speaker:Cleopas
+Cléophas
+
+@speaker:\C[6]Faith educator
+\C[6]Catéchiste
+
+@choice:\C[18]Go to the desert of Jericho
+\C[18]Va dans le désert de Jéricho
+
+@choice:Turn them into bread
+Les changer en pain
+
+@choice:Don't turn them into bread
+Ne pas les changer en pain
+
+@choice:Jump
+Sauter
+
+@choice:Don't jump
+Ne pas sauter
+
+@choice:Kneel
+S'agenouiller
+
+@choice:Stay standing
+Rester debout
+
+@choice:\C[18]Ok!
+\C[18]D'accord !
+
+@choice:\C[18]Go to Cana.
+\C[18]Va à Cana.
+
+@choice:\C[18]Go to rest at the inn in Nain.
+\C[18]Va te reposer à l'auberge de Naïn.

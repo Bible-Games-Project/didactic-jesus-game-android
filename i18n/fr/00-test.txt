@@ -1,0 +1,28 @@
+# Test du système de traduction (premier écran)
+
+@574755b7
+\C[6]Bonjour, je suis Dieu. Veux-tu commencer depuis le début ?
+
+@d5b717e4
+\C[6]Alors, par quelle séance veux-tu commencer ?
+
+@da088cd2
+\C[6]Comment t'appelles-tu ? (En fait, je le sais déjà. Je suis Dieu, je sais tout !)
+
+@choice:Yes
+Oui
+
+@choice:No
+Non
+
+@choice:Girl
+Fille
+
+@choice:Boy
+Garçon
+
+@speaker:\C[6]God
+\C[6]Dieu
+
+@db:Jesus (Jesús)
+Jésus
