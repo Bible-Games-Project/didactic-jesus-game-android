@@ -1,0 +1,348 @@
+# Speaker names, choices and database texts
+@ui:Denarii (Denarios)
+Dinar
+
+@ui:Arma
+Silah
+
+@ui:Escudo
+Kalkan
+
+@ui:Casco
+Miğfer
+
+@ui:Coraza
+Göğüs zırhı
+
+@ui:Accesorio
+Aksesuar
+
+@ui:Time
+Süre
+
+@ui:Biography
+Biyografi
+
+@ui:General
+Genel
+
+@ui:Parameters
+Parametreler
+
+@ui:Properties
+Özellikler
+
+@ui:Elements
+Elementler
+
+@ui:Field
+Savaş dışı
+
+@ui:Battle
+Savaş
+
+@ui:Consumable
+Tüketilebilir
+
+@ui:Nonconsumable
+Tüketilmez
+
+@ui:Usable
+Kullanılır
+
+@ui:Materials
+Malzemeler
+
+@ui:Special Items
+Özel eşyalar
+
+@ui:Unique Items
+Eşsiz eşyalar
+
+@ui:Switch Category
+Kategori değiştir
+
+@ui:Remove
+Çıkar
+
+@ui:Unequip
+Çıkar
+
+@ui:NEW!
+YENİ!
+
+@ui:Type
+Tür
+
+@ui:Accuracy
+İsabet
+
+@ui:Applies
+Ekler
+
+@ui:Removes
+Giderir
+
+@ui:Element
+Element
+
+@ui:No Element
+Elementsiz
+
+@ui:Hits
+Vuruş
+
+@ui:Speed
+Hız
+
+@ui:Fastest
+En hızlı
+
+@ui:Faster
+Daha hızlı
+
+@ui:Fast
+Hızlı
+
+@ui:Normal
+Normal
+
+@ui:Slow
+Yavaş
+
+@ui:Slower
+Daha yavaş
+
+@ui:Slowest
+En yavaş
+
+@ui:Neutral
+Nötr
+
+@ui:Physical
+Fiziksel
+
+@ui:Magical
+Büyüsel
+
+@ui:Anytime Use
+Her zaman
+
+@ui:Battle-Only
+Savaşta
+
+@ui:Field-Only
+Savaş dışı
+
+@ui:No Target
+Hedef yok
+
+@ui:User
+Kendisi
+
+@ui:1 Ally
+1 müttefik
+
+@ui:1 Foe
+1 düşman
+
+@ui:Random Foe
+Rastgele düşman
+
+@ui:%1 Random Foes
+%1 rastgele düşman
+
+@ui:%1 Random Allies
+%1 rastgele müttefik
+
+@ui:%1 Random Units
+%1 rastgele hedef
+
+@ui:All Allies
+Müttefikler
+
+@ui:All Foes
+Tüm düşmanlar
+
+@ui:Alive Allies
+Canlılar
+
+@ui:Dead Ally
+1 düşmüş
+
+@ui:Dead Allies
+Düşmüşler
+
+@ui:Any Ally
+1 müttefik
+
+@ui:Other Allies
+Diğerleri
+
+@ui:Everybody
+Herkes
+
+@ui:%1 Damage
+%1 hasarı
+
+@ui:%1 Recovery
+%1 yenileme
+
+@ui:%1 Damage Multiplier
+%1 hasar çarpanı
+
+@ui:%1 Recovery Multiplier
+%1 yenileme çarpanı
+
+@ui:%1 Drain Multiplier
+%1 emme çarpanı
+
+@ui:User %1
+Kendine %1
+
+@ui:Save Successful!
+Kayıt başarılı!
+
+@ui:Could not save!
+Kaydedilemedi!
+
+@ui:Could not load save file!
+Kayıt dosyası yüklenemedi!
+
+@ui:Autosaved!
+Otomatik kaydedildi!
+
+@ui:Autosave failed!
+Otomatik kayıt başarısız!
+
+@ui:Pick a file to start a new game.
+Yeni oyuna başlamak için bir dosya seç.
+
+@ui:Exploration
+Keşif
+
+@ui:Screen
+Ekran
+
+@ui:Display FPS
+FPS göster
+
+@ui:Full Screen
+Tam ekran
+
+@ui:Stretch Screen
+Ekranı genişlet
+
+@ui:Special Effects
+Özel efektler
+
+@ui:Audio
+Ses
+
+@ui:Volume
+Ses düzeyi
+
+@ui:Master Volume
+Ana ses
+
+@ui:Advanced Sound Options
+Gelişmiş ses ayarları
+
+@ui:Sound Effects
+Ses efektleri
+
+@ui:Letter Sounds
+Harf sesleri
+
+@ui:Cursor SFX
+İmleç sesi
+
+@ui:Confirm SFX
+Onay sesi
+
+@ui:Cancel SFX
+İptal sesi
+
+@ui:Buzzer SFX
+Hata sesi
+
+@ui:Cursor %1
+İmleç %1
+
+@ui:Confirm %1
+Onay %1
+
+@ui:Cancel %1
+İptal %1
+
+@ui:Buzzer %1
+Hata %1
+
+@ui:UI
+Arayüz
+
+@ui:Windows
+Pencereler
+
+@ui:Window Tone: Red
+Pencere tonu: Kırmızı
+
+@ui:Window Tone: Green
+Pencere tonu: Yeşil
+
+@ui:Window Tone: Blue
+Pencere tonu: Mavi
+
+@ui:Text
+Metin
+
+@ui:Text Font
+Yazı tipi
+
+@ui:Default
+Varsayılan
+
+@ui:Recommended
+Önerilen
+
+@ui:Custom
+Özel
+
+@ui:Text Speed
+Metin hızı
+
+@ui:Instant
+Anında
+
+@ui:Touch Input
+Dokunmatik kontrol
+
+@ui:Button Position
+Düğme konumu
+
+@ui:Hover Select
+Üzerine gelince seç
+
+@ui:Menu Arrangement
+Menü düzeni
+
+@ui:Menu Style
+Menü stili
+
+@ui:Help Window Position
+Yardım penceresi konumu
+
+@ui:Input Window Position
+Giriş penceresi konumu
+
+@ui:Battle UI
+Savaş arayüzü
+
+@ui:Autosave
+Otomatik kayıt
+
+@ui:ON
+AÇIK
+
+@ui:OFF
+KAPALI

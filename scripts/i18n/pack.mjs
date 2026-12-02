@@ -7,6 +7,7 @@
 //   @speaker:Jesus       a speaker name (as printed in English)
 //   @choice:Yes          a choice option
 //   @db:Bread (Pan)      a database text (names, descriptions, menu terms; db-strings.mjs)
+//   @ui:Master Volume    an interface text from plugin settings (the list is i18n/ui.txt)
 // In a message or choice, "{prêt|prête}" gives the boy's or the girl's form (one word each),
 // and "¶" starts a new line. todo.mjs writes what is still missing, ready to translate.
 // It checks the control codes (\C[n], \I[n], \N[n], \V[n], "x5:" prefixes) against the English,
@@ -33,7 +34,14 @@ export function englishSource() {
     const L = langOf(list);
     list.forEach((c, i) => { if (c.code === 102 && L[i] === "en") for (const s of c.parameters[0]) choices.add(norm(s)); });
   }
-  return { runsById, names, choices };
+  return { runsById, names, choices, ui: uiStrings() };
+}
+
+// The interface texts to translate (options, saving, items…), one per line in i18n/ui.txt.
+export function uiStrings() {
+  const file = path.join(ROOT, "i18n", "ui.txt");
+  if (!fs.existsSync(file)) return [];
+  return fs.readFileSync(file, "utf8").split(/\r?\n/).map(l => l.trim()).filter(l => l && !l.startsWith("#"));
 }
 
 const codes = s => (s.match(/\\[CINV]\[\d+\]|^x\d+:/gi) || []).map(c => c.toUpperCase()).sort().join(" ");
@@ -44,7 +52,7 @@ const badGender = s => { const rest = s.replace(/\{[^{}|\s\\]*\|[^{}\s\\]*\}/g, 
 
 function readBatches(code) {
   const dir = path.join(ROOT, "i18n", code);
-  const out = { runs: new Map(), names: new Map(), choices: new Map(), db: new Map() };
+  const out = { runs: new Map(), names: new Map(), choices: new Map(), db: new Map(), ui: new Map() };
   if (!fs.existsSync(dir)) return out;
   for (const file of fs.readdirSync(dir).filter(f => f.endsWith(".txt")).sort()) {
     for (const block of fs.readFileSync(path.join(dir, file), "utf8").split(/\r?\n\s*\r?\n/)) {
@@ -53,7 +61,7 @@ function readBatches(code) {
       const head = lines[0].trim(), to = norm(lines.slice(1).join(" "));
       if (!head.startsWith("@") || !to) { console.error(`${file}: bad block:\n${block}`); process.exitCode = 1; continue; }
       const [kind, key] = head.startsWith("@speaker:") ? ["names", head.slice(9)] : head.startsWith("@choice:") ? ["choices", head.slice(8)]
-        : head.startsWith("@db:") ? ["db", head.slice(4)] : ["runs", head.slice(1)];
+        : head.startsWith("@db:") ? ["db", head.slice(4)] : head.startsWith("@ui:") ? ["ui", head.slice(4)] : ["runs", head.slice(1)];
       out[kind].set(kind === "runs" ? key : norm(key), { to, file });
     }
   }
@@ -62,7 +70,7 @@ function readBatches(code) {
 
 export function pack(code, src = englishSource()) {
   const b = readBatches(code);
-  const json = { runs: {}, names: {}, choices: {}, db: {} };
+  const json = { runs: {}, names: {}, choices: {}, db: {}, ui: {} };
   let problems = 0;
   const warn = m => { problems++; if (problems <= 40) console.log(`  ${m}`); };
   for (const [id, { to, file }] of b.runs) {
@@ -82,13 +90,18 @@ export function pack(code, src = englishSource()) {
     if (!src.names.has(en)) warn(`${file}: @speaker:${en} is not an English speaker name`);
     json.names[en] = to;
   }
+  for (const [en, { to, file }] of b.ui) {
+    if (!src.ui.includes(en)) warn(`${file}: @ui:${en} is not in i18n/ui.txt`);
+    if (en.includes("%1") !== to.includes("%1")) warn(`${file}: @ui:${en} must keep "%1"`);
+    json.ui[en] = to;
+  }
   for (const [en, { to }] of b.db) json.db[norm(en.replace(/\\n(?!\[)/g, " "))] = to;
   const total = src.runsById.size, done = Object.keys(json.runs).length;
   const chars = [...src.runsById.values()].reduce((a, t) => a + t.length, 0);
   const doneChars = [...src.runsById.values()].filter(t => json.runs[norm(t)] != null).reduce((a, t) => a + t.length, 0);
   const coverage = chars ? Math.round(1000 * doneChars / chars) / 10 : 0;
   if (problems > 40) console.log(`  … ${problems - 40} more`);
-  console.log(`${code}: ${done}/${total} messages (${coverage}% of the text), ${Object.keys(json.choices).length}/${src.choices.size} choices, ${Object.keys(json.names).length}/${src.names.size} names, ${Object.keys(json.db).length} database texts${problems ? `, ${problems} PROBLEMS` : ""}`);
+  console.log(`${code}: ${done}/${total} messages (${coverage}% of the text), ${Object.keys(json.choices).length}/${src.choices.size} choices, ${Object.keys(json.names).length}/${src.names.size} names, ${Object.keys(json.db).length} database texts, ${Object.keys(json.ui).length}/${src.ui.length} interface texts${problems ? `, ${problems} PROBLEMS` : ""}`);
   fs.mkdirSync(OUT, { recursive: true });
   fs.writeFileSync(path.join(OUT, `${code}.json`), JSON.stringify(json));
   return { code, coverage, problems };

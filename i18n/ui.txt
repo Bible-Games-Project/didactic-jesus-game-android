@@ -1,0 +1,124 @@
+# Interface texts that are not in the database: plugin settings (options, saving, items,
+# status) and a few System.json lists. pack.mjs and todo.mjs read this list; translations
+# go in i18n/<code>/ as "@ui:<text>" blocks. "%1" stands for a number or a name.
+# Currency and equipment types (System.json)
+Denarii (Denarios)
+Arma
+Escudo
+Casco
+Coraza
+Accesorio
+# Main menu, status
+Time
+Biography
+General
+Parameters
+Properties
+Elements
+# Items and equipment
+Field
+Battle
+Consumable
+Nonconsumable
+Usable
+Materials
+Special Items
+Unique Items
+Switch Category
+Remove
+Unequip
+NEW!
+Type
+Accuracy
+Applies
+Removes
+Element
+No Element
+Hits
+Speed
+Fastest
+Faster
+Fast
+Normal
+Slow
+Slower
+Slowest
+Neutral
+Physical
+Magical
+Anytime Use
+Battle-Only
+Field-Only
+No Target
+User
+1 Ally
+1 Foe
+Random Foe
+%1 Random Foes
+%1 Random Allies
+%1 Random Units
+All Allies
+All Foes
+Alive Allies
+Dead Ally
+Dead Allies
+Any Ally
+Other Allies
+Everybody
+%1 Damage
+%1 Recovery
+%1 Damage Multiplier
+%1 Recovery Multiplier
+%1 Drain Multiplier
+User %1
+# Saving
+Save Successful!
+Could not save!
+Could not load save file!
+Autosaved!
+Autosave failed!
+Pick a file to start a new game.
+# Options
+Exploration
+Screen
+Display FPS
+Full Screen
+Stretch Screen
+Special Effects
+Audio
+Volume
+Master Volume
+Advanced Sound Options
+Sound Effects
+Letter Sounds
+Cursor SFX
+Confirm SFX
+Cancel SFX
+Buzzer SFX
+Cursor %1
+Confirm %1
+Cancel %1
+Buzzer %1
+UI
+Windows
+Window Tone: Red
+Window Tone: Green
+Window Tone: Blue
+Text
+Text Font
+Default
+Recommended
+Custom
+Text Speed
+Instant
+Touch Input
+Button Position
+Hover Select
+Menu Arrangement
+Menu Style
+Help Window Position
+Input Window Position
+Battle UI
+Autosave
+ON
+OFF

@@ -1,0 +1,348 @@
+# Speaker names, choices and database texts
+@ui:Denarii (Denarios)
+Denare
+
+@ui:Arma
+Waffe
+
+@ui:Escudo
+Schild
+
+@ui:Casco
+Helm
+
+@ui:Coraza
+Rüstung
+
+@ui:Accesorio
+Accessoire
+
+@ui:Time
+Zeit
+
+@ui:Biography
+Biografie
+
+@ui:General
+Allgemein
+
+@ui:Parameters
+Parameter
+
+@ui:Properties
+Eigenschaften
+
+@ui:Elements
+Elemente
+
+@ui:Field
+Karte
+
+@ui:Battle
+Kampf
+
+@ui:Consumable
+Verbrauchbar
+
+@ui:Nonconsumable
+Dauerhaft
+
+@ui:Usable
+Benutzbar
+
+@ui:Materials
+Materialien
+
+@ui:Special Items
+Spezial
+
+@ui:Unique Items
+Unikate
+
+@ui:Switch Category
+Kategorie wechseln
+
+@ui:Remove
+Ablegen
+
+@ui:Unequip
+Ablegen
+
+@ui:NEW!
+NEU!
+
+@ui:Type
+Typ
+
+@ui:Accuracy
+Trefferquote
+
+@ui:Applies
+Verursacht
+
+@ui:Removes
+Entfernt
+
+@ui:Element
+Element
+
+@ui:No Element
+Kein Element
+
+@ui:Hits
+Treffer
+
+@ui:Speed
+Tempo
+
+@ui:Fastest
+Am schnellsten
+
+@ui:Faster
+Schneller
+
+@ui:Fast
+Schnell
+
+@ui:Normal
+Normal
+
+@ui:Slow
+Langsam
+
+@ui:Slower
+Langsamer
+
+@ui:Slowest
+Am langsamsten
+
+@ui:Neutral
+Neutral
+
+@ui:Physical
+Physisch
+
+@ui:Magical
+Magisch
+
+@ui:Anytime Use
+Immer
+
+@ui:Battle-Only
+Nur im Kampf
+
+@ui:Field-Only
+Nur auf Karte
+
+@ui:No Target
+Kein Ziel
+
+@ui:User
+Anwender
+
+@ui:1 Ally
+1 Verbündeter
+
+@ui:1 Foe
+1 Gegner
+
+@ui:Random Foe
+Zufälliger Gegner
+
+@ui:%1 Random Foes
+%1 zufällige Gegner
+
+@ui:%1 Random Allies
+%1 zufällige Verbündete
+
+@ui:%1 Random Units
+%1 zufällige Ziele
+
+@ui:All Allies
+Alle Freunde
+
+@ui:All Foes
+Alle Gegner
+
+@ui:Alive Allies
+Lebende
+
+@ui:Dead Ally
+1 K.O.
+
+@ui:Dead Allies
+Alle K.O.
+
+@ui:Any Ally
+1 Freund
+
+@ui:Other Allies
+Andere
+
+@ui:Everybody
+Alle
+
+@ui:%1 Damage
+Schaden (%1)
+
+@ui:%1 Recovery
+Heilung (%1)
+
+@ui:%1 Damage Multiplier
+Schadensrate (%1)
+
+@ui:%1 Recovery Multiplier
+Heilungsrate (%1)
+
+@ui:%1 Drain Multiplier
+Entzugsrate (%1)
+
+@ui:User %1
+%1 (Anwender)
+
+@ui:Save Successful!
+Gespeichert!
+
+@ui:Could not save!
+Speichern fehlgeschlagen!
+
+@ui:Could not load save file!
+Spielstand konnte nicht geladen werden!
+
+@ui:Autosaved!
+Automatisch gespeichert!
+
+@ui:Autosave failed!
+Autospeicherung fehlgeschlagen!
+
+@ui:Pick a file to start a new game.
+Wähle einen Spielstand für ein neues Spiel.
+
+@ui:Exploration
+Erkundung
+
+@ui:Screen
+Bildschirm
+
+@ui:Display FPS
+FPS anzeigen
+
+@ui:Full Screen
+Vollbild
+
+@ui:Stretch Screen
+Bild strecken
+
+@ui:Special Effects
+Spezialeffekte
+
+@ui:Audio
+Audio
+
+@ui:Volume
+Lautstärke
+
+@ui:Master Volume
+Gesamtlautstärke
+
+@ui:Advanced Sound Options
+Erweiterte Audio-Optionen
+
+@ui:Sound Effects
+Soundeffekte
+
+@ui:Letter Sounds
+Buchstabentöne
+
+@ui:Cursor SFX
+Cursorton
+
+@ui:Confirm SFX
+Bestätigungston
+
+@ui:Cancel SFX
+Abbruchton
+
+@ui:Buzzer SFX
+Fehlerton
+
+@ui:Cursor %1
+Cursor %1
+
+@ui:Confirm %1
+Bestätigung %1
+
+@ui:Cancel %1
+Abbruch %1
+
+@ui:Buzzer %1
+Fehler %1
+
+@ui:UI
+Oberfläche
+
+@ui:Windows
+Fenster
+
+@ui:Window Tone: Red
+Fensterfarbe: Rot
+
+@ui:Window Tone: Green
+Fensterfarbe: Grün
+
+@ui:Window Tone: Blue
+Fensterfarbe: Blau
+
+@ui:Text
+Text
+
+@ui:Text Font
+Schriftart
+
+@ui:Default
+Standard
+
+@ui:Recommended
+Empfohlen
+
+@ui:Custom
+Eigene
+
+@ui:Text Speed
+Textgeschwindigkeit
+
+@ui:Instant
+Sofort
+
+@ui:Touch Input
+Touch-Eingabe
+
+@ui:Button Position
+Tastenposition
+
+@ui:Hover Select
+Auswahl per Hover
+
+@ui:Menu Arrangement
+Menüanordnung
+
+@ui:Menu Style
+Menüstil
+
+@ui:Help Window Position
+Position Hilfefenster
+
+@ui:Input Window Position
+Position Eingabefenster
+
+@ui:Battle UI
+Kampfoberfläche
+
+@ui:Autosave
+Autospeicherung
+
+@ui:ON
+AN
+
+@ui:OFF
+AUS

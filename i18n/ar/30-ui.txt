@@ -1,0 +1,348 @@
+# Speaker names, choices and database texts
+@ui:Denarii (Denarios)
+دنانير
+
+@ui:Arma
+سلاح
+
+@ui:Escudo
+ترس
+
+@ui:Casco
+خوذة
+
+@ui:Coraza
+درع الصدر
+
+@ui:Accesorio
+إكسسوار
+
+@ui:Time
+الوقت
+
+@ui:Biography
+السيرة
+
+@ui:General
+عام
+
+@ui:Parameters
+الإحصائيات
+
+@ui:Properties
+الخصائص
+
+@ui:Elements
+العناصر
+
+@ui:Field
+خارج المعركة
+
+@ui:Battle
+المعركة
+
+@ui:Consumable
+استهلاكي
+
+@ui:Nonconsumable
+غير استهلاكي
+
+@ui:Usable
+قابل
+
+@ui:Materials
+مواد
+
+@ui:Special Items
+أغراض خاصة
+
+@ui:Unique Items
+أغراض فريدة
+
+@ui:Switch Category
+تبديل الفئة
+
+@ui:Remove
+نزع
+
+@ui:Unequip
+نزع
+
+@ui:NEW!
+جديد!
+
+@ui:Type
+النوع
+
+@ui:Accuracy
+الدقة
+
+@ui:Applies
+يضيف
+
+@ui:Removes
+يزيل
+
+@ui:Element
+العنصر
+
+@ui:No Element
+بلا عنصر
+
+@ui:Hits
+الضربات
+
+@ui:Speed
+السرعة
+
+@ui:Fastest
+الأسرع
+
+@ui:Faster
+أسرع
+
+@ui:Fast
+سريع
+
+@ui:Normal
+عادي
+
+@ui:Slow
+بطيء
+
+@ui:Slower
+أبطأ
+
+@ui:Slowest
+الأبطأ
+
+@ui:Neutral
+محايد
+
+@ui:Physical
+جسدي
+
+@ui:Magical
+سحري
+
+@ui:Anytime Use
+في أي وقت
+
+@ui:Battle-Only
+في المعركة
+
+@ui:Field-Only
+خارج المعركة
+
+@ui:No Target
+بلا هدف
+
+@ui:User
+المستخدم
+
+@ui:1 Ally
+حليف واحد
+
+@ui:1 Foe
+عدو واحد
+
+@ui:Random Foe
+عدو عشوائي
+
+@ui:%1 Random Foes
+أعداء عشوائيون: %1
+
+@ui:%1 Random Allies
+حلفاء عشوائيون: %1
+
+@ui:%1 Random Units
+أهداف عشوائية: %1
+
+@ui:All Allies
+كل الحلفاء
+
+@ui:All Foes
+كل الأعداء
+
+@ui:Alive Allies
+الأحياء
+
+@ui:Dead Ally
+حليف ساقط
+
+@ui:Dead Allies
+الساقطون
+
+@ui:Any Ally
+أي حليف
+
+@ui:Other Allies
+الآخرون
+
+@ui:Everybody
+الجميع
+
+@ui:%1 Damage
+ضرر %1
+
+@ui:%1 Recovery
+استعادة %1
+
+@ui:%1 Damage Multiplier
+مضاعف ضرر %1
+
+@ui:%1 Recovery Multiplier
+مضاعف استعادة %1
+
+@ui:%1 Drain Multiplier
+مضاعف امتصاص %1
+
+@ui:User %1
+%1 للمستخدم
+
+@ui:Save Successful!
+تم الحفظ بنجاح!
+
+@ui:Could not save!
+تعذّر الحفظ!
+
+@ui:Could not load save file!
+تعذّر تحميل ملف الحفظ!
+
+@ui:Autosaved!
+تم الحفظ التلقائي!
+
+@ui:Autosave failed!
+فشل الحفظ التلقائي!
+
+@ui:Pick a file to start a new game.
+اختيار ملف لبدء لعبة جديدة.
+
+@ui:Exploration
+الاستكشاف
+
+@ui:Screen
+الشاشة
+
+@ui:Display FPS
+عرض FPS
+
+@ui:Full Screen
+ملء الشاشة
+
+@ui:Stretch Screen
+تمديد الشاشة
+
+@ui:Special Effects
+المؤثرات الخاصة
+
+@ui:Audio
+الصوت
+
+@ui:Volume
+مستوى الصوت
+
+@ui:Master Volume
+الصوت العام
+
+@ui:Advanced Sound Options
+خيارات صوت متقدمة
+
+@ui:Sound Effects
+المؤثرات الصوتية
+
+@ui:Letter Sounds
+صوت الحروف
+
+@ui:Cursor SFX
+صوت المؤشر
+
+@ui:Confirm SFX
+صوت التأكيد
+
+@ui:Cancel SFX
+صوت الإلغاء
+
+@ui:Buzzer SFX
+صوت الخطأ
+
+@ui:Cursor %1
+مؤشر %1
+
+@ui:Confirm %1
+تأكيد %1
+
+@ui:Cancel %1
+إلغاء %1
+
+@ui:Buzzer %1
+خطأ %1
+
+@ui:UI
+الواجهة
+
+@ui:Windows
+النوافذ
+
+@ui:Window Tone: Red
+لون النوافذ: أحمر
+
+@ui:Window Tone: Green
+لون النوافذ: أخضر
+
+@ui:Window Tone: Blue
+لون النوافذ: أزرق
+
+@ui:Text
+النص
+
+@ui:Text Font
+الخط
+
+@ui:Default
+افتراضي
+
+@ui:Recommended
+مُوصى به
+
+@ui:Custom
+مخصص
+
+@ui:Text Speed
+سرعة النص
+
+@ui:Instant
+فوري
+
+@ui:Touch Input
+التحكم باللمس
+
+@ui:Button Position
+موضع الأزرار
+
+@ui:Hover Select
+التحديد بالتمرير
+
+@ui:Menu Arrangement
+ترتيب القائمة
+
+@ui:Menu Style
+نمط القائمة
+
+@ui:Help Window Position
+موضع نافذة المساعدة
+
+@ui:Input Window Position
+موضع نافذة الإدخال
+
+@ui:Battle UI
+واجهة المعركة
+
+@ui:Autosave
+الحفظ التلقائي
+
+@ui:ON
+تشغيل
+
+@ui:OFF
+إيقاف

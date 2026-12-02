@@ -1,0 +1,348 @@
+# Speaker names, choices and database texts
+@ui:Denarii (Denarios)
+Денарии
+
+@ui:Arma
+Оружие
+
+@ui:Escudo
+Щит
+
+@ui:Casco
+Шлем
+
+@ui:Coraza
+Доспех
+
+@ui:Accesorio
+Аксессуар
+
+@ui:Time
+Время
+
+@ui:Biography
+Биография
+
+@ui:General
+Общее
+
+@ui:Parameters
+Параметры
+
+@ui:Properties
+Свойства
+
+@ui:Elements
+Стихии
+
+@ui:Field
+Вне боя
+
+@ui:Battle
+Бой
+
+@ui:Consumable
+Расходуемые
+
+@ui:Nonconsumable
+Многоразовые
+
+@ui:Usable
+Используемые
+
+@ui:Materials
+Материалы
+
+@ui:Special Items
+Особые
+
+@ui:Unique Items
+Уникальные
+
+@ui:Switch Category
+Сменить категорию
+
+@ui:Remove
+Снять
+
+@ui:Unequip
+Снять
+
+@ui:NEW!
+НОВОЕ!
+
+@ui:Type
+Тип
+
+@ui:Accuracy
+Точность
+
+@ui:Applies
+Накладывает
+
+@ui:Removes
+Снимает
+
+@ui:Element
+Стихия
+
+@ui:No Element
+Без стихии
+
+@ui:Hits
+Удары
+
+@ui:Speed
+Скорость
+
+@ui:Fastest
+Очень быстро
+
+@ui:Faster
+Быстрее
+
+@ui:Fast
+Быстро
+
+@ui:Normal
+Обычно
+
+@ui:Slow
+Медленно
+
+@ui:Slower
+Медленнее
+
+@ui:Slowest
+Очень медленно
+
+@ui:Neutral
+Нейтральный
+
+@ui:Physical
+Физический
+
+@ui:Magical
+Магический
+
+@ui:Anytime Use
+Всегда
+
+@ui:Battle-Only
+Только в бою
+
+@ui:Field-Only
+Вне боя
+
+@ui:No Target
+Без цели
+
+@ui:User
+На себя
+
+@ui:1 Ally
+1 союзник
+
+@ui:1 Foe
+1 враг
+
+@ui:Random Foe
+Случайный враг
+
+@ui:%1 Random Foes
+Случайные враги: %1
+
+@ui:%1 Random Allies
+Случайные союзники: %1
+
+@ui:%1 Random Units
+Случайные цели: %1
+
+@ui:All Allies
+Все союзники
+
+@ui:All Foes
+Все враги
+
+@ui:Alive Allies
+Живые
+
+@ui:Dead Ally
+1 павший
+
+@ui:Dead Allies
+Павшие
+
+@ui:Any Ally
+Любой союзник
+
+@ui:Other Allies
+Другие
+
+@ui:Everybody
+Все
+
+@ui:%1 Damage
+Урон: %1
+
+@ui:%1 Recovery
+Восстановление: %1
+
+@ui:%1 Damage Multiplier
+Множитель урона: %1
+
+@ui:%1 Recovery Multiplier
+Множитель восст.: %1
+
+@ui:%1 Drain Multiplier
+Множитель поглощения: %1
+
+@ui:User %1
+Себе: %1
+
+@ui:Save Successful!
+Игра сохранена!
+
+@ui:Could not save!
+Не удалось сохранить!
+
+@ui:Could not load save file!
+Не удалось загрузить сохранение!
+
+@ui:Autosaved!
+Автосохранение выполнено!
+
+@ui:Autosave failed!
+Ошибка автосохранения!
+
+@ui:Pick a file to start a new game.
+Выбери файл, чтобы начать новую игру.
+
+@ui:Exploration
+Исследование
+
+@ui:Screen
+Экран
+
+@ui:Display FPS
+Показывать FPS
+
+@ui:Full Screen
+Полный экран
+
+@ui:Stretch Screen
+Растянуть экран
+
+@ui:Special Effects
+Спецэффекты
+
+@ui:Audio
+Звук
+
+@ui:Volume
+Громкость
+
+@ui:Master Volume
+Общая громкость
+
+@ui:Advanced Sound Options
+Доп. настройки звука
+
+@ui:Sound Effects
+Звуковые эффекты
+
+@ui:Letter Sounds
+Звук букв
+
+@ui:Cursor SFX
+Звук курсора
+
+@ui:Confirm SFX
+Звук подтверждения
+
+@ui:Cancel SFX
+Звук отмены
+
+@ui:Buzzer SFX
+Звук ошибки
+
+@ui:Cursor %1
+Курсор %1
+
+@ui:Confirm %1
+Подтверждение %1
+
+@ui:Cancel %1
+Отмена %1
+
+@ui:Buzzer %1
+Ошибка %1
+
+@ui:UI
+Интерфейс
+
+@ui:Windows
+Окна
+
+@ui:Window Tone: Red
+Оттенок окон: красный
+
+@ui:Window Tone: Green
+Оттенок окон: зелёный
+
+@ui:Window Tone: Blue
+Оттенок окон: синий
+
+@ui:Text
+Текст
+
+@ui:Text Font
+Шрифт
+
+@ui:Default
+По умолчанию
+
+@ui:Recommended
+Рекомендуемый
+
+@ui:Custom
+Свой
+
+@ui:Text Speed
+Скорость текста
+
+@ui:Instant
+Мгновенно
+
+@ui:Touch Input
+Сенсорное управление
+
+@ui:Button Position
+Положение кнопок
+
+@ui:Hover Select
+Выбор наведением
+
+@ui:Menu Arrangement
+Расположение меню
+
+@ui:Menu Style
+Стиль меню
+
+@ui:Help Window Position
+Положение окна справки
+
+@ui:Input Window Position
+Положение окна ввода
+
+@ui:Battle UI
+Интерфейс боя
+
+@ui:Autosave
+Автосохранение
+
+@ui:ON
+ВКЛ
+
+@ui:OFF
+ВЫКЛ

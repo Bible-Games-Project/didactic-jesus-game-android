@@ -1,0 +1,348 @@
+# Speaker names, choices and database texts
+@ui:Denarii (Denarios)
+デナリオン
+
+@ui:Arma
+武器
+
+@ui:Escudo
+盾
+
+@ui:Casco
+頭
+
+@ui:Coraza
+身体
+
+@ui:Accesorio
+装飾品
+
+@ui:Time
+時間
+
+@ui:Biography
+経歴
+
+@ui:General
+基本
+
+@ui:Parameters
+能力値
+
+@ui:Properties
+特性
+
+@ui:Elements
+属性
+
+@ui:Field
+フィールド
+
+@ui:Battle
+戦闘
+
+@ui:Consumable
+消耗品
+
+@ui:Nonconsumable
+非消耗品
+
+@ui:Usable
+使用可能
+
+@ui:Materials
+素材
+
+@ui:Special Items
+特殊アイテム
+
+@ui:Unique Items
+貴重品
+
+@ui:Switch Category
+カテゴリー切替
+
+@ui:Remove
+外す
+
+@ui:Unequip
+装備解除
+
+@ui:NEW!
+NEW!
+
+@ui:Type
+タイプ
+
+@ui:Accuracy
+命中率
+
+@ui:Applies
+付与
+
+@ui:Removes
+解除
+
+@ui:Element
+属性
+
+@ui:No Element
+無属性
+
+@ui:Hits
+回数
+
+@ui:Speed
+速度
+
+@ui:Fastest
+最速
+
+@ui:Faster
+とても速い
+
+@ui:Fast
+速い
+
+@ui:Normal
+普通
+
+@ui:Slow
+遅い
+
+@ui:Slower
+とても遅い
+
+@ui:Slowest
+最も遅い
+
+@ui:Neutral
+中立
+
+@ui:Physical
+物理
+
+@ui:Magical
+魔法
+
+@ui:Anytime Use
+常時使用可
+
+@ui:Battle-Only
+戦闘のみ
+
+@ui:Field-Only
+フィールド
+
+@ui:No Target
+対象なし
+
+@ui:User
+使用者
+
+@ui:1 Ally
+味方1体
+
+@ui:1 Foe
+敵1体
+
+@ui:Random Foe
+敵ランダム
+
+@ui:%1 Random Foes
+敵ランダム%1体
+
+@ui:%1 Random Allies
+味方ランダム%1体
+
+@ui:%1 Random Units
+ランダム%1体
+
+@ui:All Allies
+味方全体
+
+@ui:All Foes
+敵全体
+
+@ui:Alive Allies
+生存中の味方
+
+@ui:Dead Ally
+倒れた味方1体
+
+@ui:Dead Allies
+倒れた味方
+
+@ui:Any Ally
+味方1体
+
+@ui:Other Allies
+他の味方
+
+@ui:Everybody
+敵味方全体
+
+@ui:%1 Damage
+%1ダメージ
+
+@ui:%1 Recovery
+%1回復
+
+@ui:%1 Damage Multiplier
+%1ダメージ倍率
+
+@ui:%1 Recovery Multiplier
+%1回復倍率
+
+@ui:%1 Drain Multiplier
+%1吸収倍率
+
+@ui:User %1
+使用者%1
+
+@ui:Save Successful!
+セーブしました！
+
+@ui:Could not save!
+セーブできませんでした！
+
+@ui:Could not load save file!
+ロードできませんでした！
+
+@ui:Autosaved!
+オートセーブしました！
+
+@ui:Autosave failed!
+オートセーブ失敗！
+
+@ui:Pick a file to start a new game.
+ニューゲームを始めるファイルを選んでください。
+
+@ui:Exploration
+探索
+
+@ui:Screen
+画面
+
+@ui:Display FPS
+FPS表示
+
+@ui:Full Screen
+フルスクリーン
+
+@ui:Stretch Screen
+画面引き伸ばし
+
+@ui:Special Effects
+特殊効果
+
+@ui:Audio
+サウンド
+
+@ui:Volume
+音量
+
+@ui:Master Volume
+マスター音量
+
+@ui:Advanced Sound Options
+サウンド詳細設定
+
+@ui:Sound Effects
+効果音
+
+@ui:Letter Sounds
+文字送り音
+
+@ui:Cursor SFX
+カーソル音
+
+@ui:Confirm SFX
+決定音
+
+@ui:Cancel SFX
+キャンセル音
+
+@ui:Buzzer SFX
+ブザー音
+
+@ui:Cursor %1
+カーソル%1
+
+@ui:Confirm %1
+決定%1
+
+@ui:Cancel %1
+キャンセル%1
+
+@ui:Buzzer %1
+ブザー%1
+
+@ui:UI
+UI
+
+@ui:Windows
+ウィンドウ
+
+@ui:Window Tone: Red
+ウィンドウ色：赤
+
+@ui:Window Tone: Green
+ウィンドウ色：緑
+
+@ui:Window Tone: Blue
+ウィンドウ色：青
+
+@ui:Text
+テキスト
+
+@ui:Text Font
+フォント
+
+@ui:Default
+標準
+
+@ui:Recommended
+おすすめ
+
+@ui:Custom
+カスタム
+
+@ui:Text Speed
+文字速度
+
+@ui:Instant
+瞬間
+
+@ui:Touch Input
+タッチ操作
+
+@ui:Button Position
+ボタン位置
+
+@ui:Hover Select
+ホバー選択
+
+@ui:Menu Arrangement
+メニュー配置
+
+@ui:Menu Style
+メニュー形式
+
+@ui:Help Window Position
+ヘルプウィンドウ位置
+
+@ui:Input Window Position
+入力ウィンドウ位置
+
+@ui:Battle UI
+戦闘UI
+
+@ui:Autosave
+オートセーブ
+
+@ui:ON
+ON
+
+@ui:OFF
+OFF

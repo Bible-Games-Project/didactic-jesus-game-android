@@ -1,0 +1,348 @@
+# Speaker names, choices and database texts
+@ui:Denarii (Denarios)
+데나리온
+
+@ui:Arma
+무기
+
+@ui:Escudo
+방패
+
+@ui:Casco
+투구
+
+@ui:Coraza
+갑옷
+
+@ui:Accesorio
+장신구
+
+@ui:Time
+시간
+
+@ui:Biography
+소개
+
+@ui:General
+기본
+
+@ui:Parameters
+능력치
+
+@ui:Properties
+특성
+
+@ui:Elements
+속성
+
+@ui:Field
+필드
+
+@ui:Battle
+전투
+
+@ui:Consumable
+소모품
+
+@ui:Nonconsumable
+비소모품
+
+@ui:Usable
+사용 가능
+
+@ui:Materials
+재료
+
+@ui:Special Items
+특수 아이템
+
+@ui:Unique Items
+귀중품
+
+@ui:Switch Category
+분류 전환
+
+@ui:Remove
+해제
+
+@ui:Unequip
+장비 해제
+
+@ui:NEW!
+NEW!
+
+@ui:Type
+유형
+
+@ui:Accuracy
+명중률
+
+@ui:Applies
+부여
+
+@ui:Removes
+해제
+
+@ui:Element
+속성
+
+@ui:No Element
+무속성
+
+@ui:Hits
+횟수
+
+@ui:Speed
+속도
+
+@ui:Fastest
+가장 빠름
+
+@ui:Faster
+매우 빠름
+
+@ui:Fast
+빠름
+
+@ui:Normal
+보통
+
+@ui:Slow
+느림
+
+@ui:Slower
+매우 느림
+
+@ui:Slowest
+가장 느림
+
+@ui:Neutral
+중립
+
+@ui:Physical
+물리
+
+@ui:Magical
+마법
+
+@ui:Anytime Use
+항상 사용
+
+@ui:Battle-Only
+전투 전용
+
+@ui:Field-Only
+필드 전용
+
+@ui:No Target
+대상 없음
+
+@ui:User
+사용자
+
+@ui:1 Ally
+아군 1명
+
+@ui:1 Foe
+적 1명
+
+@ui:Random Foe
+무작위 적
+
+@ui:%1 Random Foes
+무작위 적 %1명
+
+@ui:%1 Random Allies
+무작위 아군 %1명
+
+@ui:%1 Random Units
+무작위 %1명
+
+@ui:All Allies
+아군 전체
+
+@ui:All Foes
+적 전체
+
+@ui:Alive Allies
+생존 아군
+
+@ui:Dead Ally
+쓰러진 1명
+
+@ui:Dead Allies
+쓰러진 전원
+
+@ui:Any Ally
+아군 1명
+
+@ui:Other Allies
+다른 아군
+
+@ui:Everybody
+모두
+
+@ui:%1 Damage
+%1 피해
+
+@ui:%1 Recovery
+%1 회복
+
+@ui:%1 Damage Multiplier
+%1 피해 배율
+
+@ui:%1 Recovery Multiplier
+%1 회복 배율
+
+@ui:%1 Drain Multiplier
+%1 흡수 배율
+
+@ui:User %1
+사용자 %1
+
+@ui:Save Successful!
+저장 완료!
+
+@ui:Could not save!
+저장 실패!
+
+@ui:Could not load save file!
+불러오기 실패!
+
+@ui:Autosaved!
+자동 저장 완료!
+
+@ui:Autosave failed!
+자동 저장 실패!
+
+@ui:Pick a file to start a new game.
+새 게임을 시작할 파일을 고르세요.
+
+@ui:Exploration
+탐색
+
+@ui:Screen
+화면
+
+@ui:Display FPS
+FPS 표시
+
+@ui:Full Screen
+전체 화면
+
+@ui:Stretch Screen
+화면 늘이기
+
+@ui:Special Effects
+특수 효과
+
+@ui:Audio
+오디오
+
+@ui:Volume
+볼륨
+
+@ui:Master Volume
+마스터 볼륨
+
+@ui:Advanced Sound Options
+고급 사운드 설정
+
+@ui:Sound Effects
+효과음
+
+@ui:Letter Sounds
+글자 소리
+
+@ui:Cursor SFX
+커서음
+
+@ui:Confirm SFX
+결정음
+
+@ui:Cancel SFX
+취소음
+
+@ui:Buzzer SFX
+경고음
+
+@ui:Cursor %1
+커서음 %1
+
+@ui:Confirm %1
+결정음 %1
+
+@ui:Cancel %1
+취소음 %1
+
+@ui:Buzzer %1
+경고음 %1
+
+@ui:UI
+UI
+
+@ui:Windows
+창
+
+@ui:Window Tone: Red
+창 색조: 빨강
+
+@ui:Window Tone: Green
+창 색조: 초록
+
+@ui:Window Tone: Blue
+창 색조: 파랑
+
+@ui:Text
+텍스트
+
+@ui:Text Font
+글꼴
+
+@ui:Default
+기본
+
+@ui:Recommended
+추천
+
+@ui:Custom
+사용자 지정
+
+@ui:Text Speed
+텍스트 속도
+
+@ui:Instant
+즉시
+
+@ui:Touch Input
+터치 입력
+
+@ui:Button Position
+버튼 위치
+
+@ui:Hover Select
+호버 선택
+
+@ui:Menu Arrangement
+메뉴 배치
+
+@ui:Menu Style
+메뉴 스타일
+
+@ui:Help Window Position
+도움말 창 위치
+
+@ui:Input Window Position
+입력 창 위치
+
+@ui:Battle UI
+전투 UI
+
+@ui:Autosave
+자동 저장
+
+@ui:ON
+ON
+
+@ui:OFF
+OFF

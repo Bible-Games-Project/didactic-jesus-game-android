@@ -58,3 +58,9 @@ language is kept in the save (`$gameSystem._bgpLang`).
 When the English changes, its message ids change too: `todo.mjs` lists those again.
 Arabic: the engine draws it right to left by itself (the face goes to the right). The game font
 has no Arabic, Korean or some Chinese characters: the device font is used for them.
+
+Interface texts that are not in the database (options, saving, item info, the currency and
+the equipment slots) are listed in `i18n/ui.txt` and translated as `@ui:<text>` blocks
+(`i18n/<code>/30-ui.txt`; `%1` = a number or a name). The plugin swaps them where they are
+drawn, so a new label from a plugin only needs a line in `ui.txt` and its translations.
+They must fit narrow cells: check the item screen and the options in the game.

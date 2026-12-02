@@ -16,5 +16,5 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   `scripts/i18n/pack.mjs` into `data/i18n/` and shown by `js/plugins/BGP_Translate.js`
   (adds them to the Map069 language menu, runs the English branch, remembers the choice for
   the title screen). After changing English text, `scripts/i18n/todo.mjs <code>` lists what
-  each language must redo. Not translated yet: Options/save labels from VisuMZ plugin
-  settings and text inside images.
+  each language must redo. Interface labels from plugin settings:
+  `i18n/ui.txt`. Not translated: text inside images (map of Israel, Game Over).

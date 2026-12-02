@@ -1,0 +1,348 @@
+# Speaker names, choices and database texts
+@ui:Denarii (Denarios)
+银币
+
+@ui:Arma
+武器
+
+@ui:Escudo
+盾牌
+
+@ui:Casco
+头盔
+
+@ui:Coraza
+铠甲
+
+@ui:Accesorio
+饰品
+
+@ui:Time
+时间
+
+@ui:Biography
+简介
+
+@ui:General
+基本
+
+@ui:Parameters
+能力值
+
+@ui:Properties
+特性
+
+@ui:Elements
+属性
+
+@ui:Field
+地图
+
+@ui:Battle
+战斗
+
+@ui:Consumable
+消耗品
+
+@ui:Nonconsumable
+非消耗品
+
+@ui:Usable
+可使用
+
+@ui:Materials
+材料
+
+@ui:Special Items
+特殊物品
+
+@ui:Unique Items
+贵重物品
+
+@ui:Switch Category
+切换分类
+
+@ui:Remove
+卸下
+
+@ui:Unequip
+卸下装备
+
+@ui:NEW!
+NEW!
+
+@ui:Type
+类型
+
+@ui:Accuracy
+命中率
+
+@ui:Applies
+附加
+
+@ui:Removes
+解除
+
+@ui:Element
+属性
+
+@ui:No Element
+无属性
+
+@ui:Hits
+次数
+
+@ui:Speed
+速度
+
+@ui:Fastest
+最快
+
+@ui:Faster
+很快
+
+@ui:Fast
+快
+
+@ui:Normal
+普通
+
+@ui:Slow
+慢
+
+@ui:Slower
+很慢
+
+@ui:Slowest
+最慢
+
+@ui:Neutral
+中立
+
+@ui:Physical
+物理
+
+@ui:Magical
+魔法
+
+@ui:Anytime Use
+随时可用
+
+@ui:Battle-Only
+仅限战斗
+
+@ui:Field-Only
+仅限地图
+
+@ui:No Target
+无目标
+
+@ui:User
+使用者
+
+@ui:1 Ally
+我方单体
+
+@ui:1 Foe
+敌方单体
+
+@ui:Random Foe
+随机敌人
+
+@ui:%1 Random Foes
+随机%1名敌人
+
+@ui:%1 Random Allies
+随机%1名队友
+
+@ui:%1 Random Units
+随机%1人
+
+@ui:All Allies
+我方全体
+
+@ui:All Foes
+敌方全体
+
+@ui:Alive Allies
+存活的队友
+
+@ui:Dead Ally
+倒下的队友
+
+@ui:Dead Allies
+倒下队友
+
+@ui:Any Ally
+任一队友
+
+@ui:Other Allies
+其他队友
+
+@ui:Everybody
+敌我全体
+
+@ui:%1 Damage
+%1伤害
+
+@ui:%1 Recovery
+%1恢复
+
+@ui:%1 Damage Multiplier
+%1伤害倍率
+
+@ui:%1 Recovery Multiplier
+%1恢复倍率
+
+@ui:%1 Drain Multiplier
+%1吸收倍率
+
+@ui:User %1
+使用者%1
+
+@ui:Save Successful!
+保存成功！
+
+@ui:Could not save!
+无法保存！
+
+@ui:Could not load save file!
+无法读取存档！
+
+@ui:Autosaved!
+已自动保存！
+
+@ui:Autosave failed!
+自动保存失败！
+
+@ui:Pick a file to start a new game.
+请选择一个存档开始新游戏。
+
+@ui:Exploration
+探索
+
+@ui:Screen
+画面
+
+@ui:Display FPS
+显示FPS
+
+@ui:Full Screen
+全屏
+
+@ui:Stretch Screen
+拉伸画面
+
+@ui:Special Effects
+特效
+
+@ui:Audio
+音频
+
+@ui:Volume
+音量
+
+@ui:Master Volume
+主音量
+
+@ui:Advanced Sound Options
+高级音效设置
+
+@ui:Sound Effects
+音效
+
+@ui:Letter Sounds
+文字音效
+
+@ui:Cursor SFX
+光标音效
+
+@ui:Confirm SFX
+确认音效
+
+@ui:Cancel SFX
+取消音效
+
+@ui:Buzzer SFX
+警告音效
+
+@ui:Cursor %1
+光标%1
+
+@ui:Confirm %1
+确认%1
+
+@ui:Cancel %1
+取消%1
+
+@ui:Buzzer %1
+警告%1
+
+@ui:UI
+界面
+
+@ui:Windows
+窗口
+
+@ui:Window Tone: Red
+窗口色调：红
+
+@ui:Window Tone: Green
+窗口色调：绿
+
+@ui:Window Tone: Blue
+窗口色调：蓝
+
+@ui:Text
+文字
+
+@ui:Text Font
+字体
+
+@ui:Default
+默认
+
+@ui:Recommended
+推荐
+
+@ui:Custom
+自定义
+
+@ui:Text Speed
+文字速度
+
+@ui:Instant
+瞬间
+
+@ui:Touch Input
+触控输入
+
+@ui:Button Position
+按钮位置
+
+@ui:Hover Select
+悬停选择
+
+@ui:Menu Arrangement
+菜单布局
+
+@ui:Menu Style
+菜单样式
+
+@ui:Help Window Position
+帮助窗口位置
+
+@ui:Input Window Position
+输入窗口位置
+
+@ui:Battle UI
+战斗界面
+
+@ui:Autosave
+自动保存
+
+@ui:ON
+开
+
+@ui:OFF
+关

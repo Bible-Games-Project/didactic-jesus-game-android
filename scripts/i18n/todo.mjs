@@ -3,12 +3,12 @@
 // Each part is a batch file: "#" lines give the context (map, speaker), then "@id" and the
 // English text. Replace the English with the translation, save it as i18n/<code>/NN-name.txt
 // and check it with pack.mjs. Part 1 also has the speaker names, the choices and the
-// database texts. Things already translated in i18n/<code>/ are left out.
+// database texts and the interface texts (i18n/ui.txt). Things already translated in i18n/<code>/ are left out.
 import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { ROOT, eventFiles, readData, lists, runs, runText, idOf, norm, langOf } from "./lib.mjs";
-import { LANGUAGES } from "./pack.mjs";
+import { LANGUAGES, uiStrings } from "./pack.mjs";
 
 const args = process.argv.slice(2);
 const code = args[0];
@@ -45,6 +45,7 @@ for (const n of names) if (!done.has(`@speaker:${n}`)) extra.push(`@speaker:${n}
 for (const c of choices) if (!done.has(`@choice:${c}`)) extra.push(`@choice:${c}\n${c}\n`);
 const db = execFileSync("node", [path.join(ROOT, "scripts/i18n/db-strings.mjs")], { encoding: "utf8" }).split("\n").filter(Boolean);
 for (const l of db) if (!done.has(l.trim())) extra.push(`${l}\n${l.slice(4)}\n`);
+for (const u of uiStrings()) if (!done.has(`@ui:${u}`)) extra.push(`@ui:${u}\n${u}\n`);
 
 const total = runsOut.reduce((a, r) => a + r.size, 0);
 fs.mkdirSync(outDir, { recursive: true });

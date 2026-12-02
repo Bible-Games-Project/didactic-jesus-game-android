@@ -370,6 +370,8 @@
       db: DB().map(([arr, keys]) => arr.map(o => o && Object.fromEntries(keys.map(k => [k, o[k]])))),
       terms: JSON.parse(JSON.stringify($dataSystem.terms)),
       title: $dataSystem.gameTitle,
+      currency: $dataSystem.currencyUnit,
+      equipTypes: $dataSystem.equipTypes.slice(),
     };
   }
 
@@ -395,6 +397,8 @@
     DB().forEach(([arr], i) => arr.forEach((o, j) => { if (o) Object.assign(o, originals.db[i][j]); }));
     $dataSystem.terms = JSON.parse(JSON.stringify(originals.terms));
     $dataSystem.gameTitle = originals.title;
+    $dataSystem.currencyUnit = originals.currency;
+    $dataSystem.equipTypes = originals.equipTypes.slice();
     syncActors();
   }
 
@@ -407,8 +411,71 @@
     const terms = $dataSystem.terms;
     for (const k of ["basic", "commands", "params"]) terms[k] = terms[k].map(t);
     for (const k of Object.keys(terms.messages)) terms.messages[k] = t(terms.messages[k]);
+    $dataSystem.currencyUnit = uiText($dataSystem.currencyUnit);
+    $dataSystem.equipTypes = $dataSystem.equipTypes.map(uiText);
     syncActors();
   }
+
+  //---------------------------------------------------------------------------
+  // Interface texts from plugin settings (options, saving, items…): i18n/ui.txt
+  //---------------------------------------------------------------------------
+  // They are swapped where they are drawn and measured, so the windows keep their layout.
+  let uiPatterns = null, uiPatternsOf = null;
+  function uiText(s) {
+    if (!active() || !pack.ui || typeof s !== "string" || !s) return s;
+    const key = s.trim();
+    if (!key || key.length > 60) return s;
+    let t = pack.ui[key];
+    if (t == null) {
+      if (uiPatternsOf !== pack) {
+        uiPatternsOf = pack;
+        uiPatterns = Object.keys(pack.ui).filter(k => k.includes("%1")).map(k => {
+          const esc = k.split("%1").map(p => p.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+          return [new RegExp("^" + esc.join("(\\S.*?)") + "$"), pack.ui[k]];
+        });
+      }
+      for (const [re, to] of uiPatterns) {
+        const m = key.match(re);
+        if (m) { t = to.replace("%1", m[1]); break; }
+      }
+      if (t == null) return s;
+    }
+    return s.replace(key, t);
+  }
+  const _Bitmap_drawText = Bitmap.prototype.drawText;
+  // (some plugins leave the alignment out: the canvas then keeps the last one, which puts
+  // right-to-left text in the wrong place)
+  Bitmap.prototype.drawText = function(text, x, y, maxWidth, lineHeight, align) {
+    return _Bitmap_drawText.call(this, uiText(text), x, y, maxWidth, lineHeight, align || "left");
+  };
+  const _Bitmap_measureTextWidth = Bitmap.prototype.measureTextWidth;
+  Bitmap.prototype.measureTextWidth = function(text) {
+    return _Bitmap_measureTextWidth.call(this, uiText(text));
+  };
+
+  // Arabic in menus: the engine right-aligns it in the width it is given, which in some
+  // plugin windows is not the cell (labels overlap their values or float mid-row). Outside
+  // messages, choices and help, start it where a left-to-right label would start.
+  const RTL_WINDOWS = () => [Window_Message, Window_ChoiceList, Window_Help, Window_ScrollText];
+  const _Window_Base_createTextState = Window_Base.prototype.createTextState;
+  Window_Base.prototype.createTextState = function(text, x, y, width) {
+    const state = _Window_Base_createTextState.call(this, text, x, y, width);
+    if (state.rtl && !this._bgpMeasuring && !RTL_WINDOWS().some(c => this instanceof c)) {
+      this._bgpMeasuring = true;
+      const w = this.textSizeEx(text).width;
+      this._bgpMeasuring = false;
+      state.x = state.startX = x + (width > 0 ? Math.min(w, width) : w);
+    }
+    return state;
+  };
+
+  // (and the engine draws an icon in right-to-left text as if it were left-to-right)
+  const _Window_Base_processDrawIcon = Window_Base.prototype.processDrawIcon;
+  Window_Base.prototype.processDrawIcon = function(iconIndex, textState) {
+    if (!textState.rtl) return _Window_Base_processDrawIcon.call(this, iconIndex, textState);
+    textState.x -= ImageManager.iconWidth + 4;
+    if (textState.drawing) this.drawIcon(iconIndex, textState.x + 2, textState.y + 2);
+  };
 
   const _Game_Map_displayName = Game_Map.prototype.displayName;
   Game_Map.prototype.displayName = function() {

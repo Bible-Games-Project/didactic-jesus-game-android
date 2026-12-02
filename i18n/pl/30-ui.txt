@@ -1,0 +1,348 @@
+# Speaker names, choices and database texts
+@ui:Denarii (Denarios)
+Denary
+
+@ui:Arma
+Broń
+
+@ui:Escudo
+Tarcza
+
+@ui:Casco
+Hełm
+
+@ui:Coraza
+Pancerz
+
+@ui:Accesorio
+Akcesorium
+
+@ui:Time
+Czas
+
+@ui:Biography
+Biografia
+
+@ui:General
+Ogólne
+
+@ui:Parameters
+Parametry
+
+@ui:Properties
+Właściwości
+
+@ui:Elements
+Żywioły
+
+@ui:Field
+Poza walką
+
+@ui:Battle
+Walka
+
+@ui:Consumable
+Zużywalne
+
+@ui:Nonconsumable
+Niezużywalne
+
+@ui:Usable
+Użytkowe
+
+@ui:Materials
+Materiały
+
+@ui:Special Items
+Specjalne
+
+@ui:Unique Items
+Unikatowe
+
+@ui:Switch Category
+Zmień kategorię
+
+@ui:Remove
+Zdejmij
+
+@ui:Unequip
+Zdejmij
+
+@ui:NEW!
+NOWE!
+
+@ui:Type
+Typ
+
+@ui:Accuracy
+Celność
+
+@ui:Applies
+Nakłada
+
+@ui:Removes
+Usuwa
+
+@ui:Element
+Żywioł
+
+@ui:No Element
+Brak żywiołu
+
+@ui:Hits
+Trafienia
+
+@ui:Speed
+Szybkość
+
+@ui:Fastest
+Najszybsza
+
+@ui:Faster
+Szybsza
+
+@ui:Fast
+Szybka
+
+@ui:Normal
+Normalna
+
+@ui:Slow
+Wolna
+
+@ui:Slower
+Wolniejsza
+
+@ui:Slowest
+Najwolniejsza
+
+@ui:Neutral
+Neutralny
+
+@ui:Physical
+Fizyczny
+
+@ui:Magical
+Magiczny
+
+@ui:Anytime Use
+Zawsze
+
+@ui:Battle-Only
+Tylko w walce
+
+@ui:Field-Only
+Poza walką
+
+@ui:No Target
+Brak celu
+
+@ui:User
+Na siebie
+
+@ui:1 Ally
+1 sojusznik
+
+@ui:1 Foe
+1 wróg
+
+@ui:Random Foe
+Losowy wróg
+
+@ui:%1 Random Foes
+Losowi wrogowie: %1
+
+@ui:%1 Random Allies
+Losowi sojusznicy: %1
+
+@ui:%1 Random Units
+Losowe cele: %1
+
+@ui:All Allies
+Sojusznicy
+
+@ui:All Foes
+Wrogowie
+
+@ui:Alive Allies
+Żywi
+
+@ui:Dead Ally
+1 pokonany
+
+@ui:Dead Allies
+Pokonani
+
+@ui:Any Ally
+1 sojusznik
+
+@ui:Other Allies
+Inni
+
+@ui:Everybody
+Wszyscy
+
+@ui:%1 Damage
+Obrażenia: %1
+
+@ui:%1 Recovery
+Odnowienie: %1
+
+@ui:%1 Damage Multiplier
+Mnożnik obrażeń: %1
+
+@ui:%1 Recovery Multiplier
+Mnożnik odnowienia: %1
+
+@ui:%1 Drain Multiplier
+Mnożnik wysysania: %1
+
+@ui:User %1
+Dla siebie: %1
+
+@ui:Save Successful!
+Zapisano grę!
+
+@ui:Could not save!
+Nie udało się zapisać!
+
+@ui:Could not load save file!
+Nie udało się wczytać zapisu!
+
+@ui:Autosaved!
+Zapisano automatycznie!
+
+@ui:Autosave failed!
+Autozapis nieudany!
+
+@ui:Pick a file to start a new game.
+Wybierz plik, aby zacząć nową grę.
+
+@ui:Exploration
+Eksploracja
+
+@ui:Screen
+Ekran
+
+@ui:Display FPS
+Pokaż FPS
+
+@ui:Full Screen
+Pełny ekran
+
+@ui:Stretch Screen
+Rozciągnij ekran
+
+@ui:Special Effects
+Efekty specjalne
+
+@ui:Audio
+Dźwięk
+
+@ui:Volume
+Głośność
+
+@ui:Master Volume
+Głośność ogólna
+
+@ui:Advanced Sound Options
+Zaawansowane opcje dźwięku
+
+@ui:Sound Effects
+Efekty dźwiękowe
+
+@ui:Letter Sounds
+Dźwięk liter
+
+@ui:Cursor SFX
+Dźwięk kursora
+
+@ui:Confirm SFX
+Dźwięk zatwierdzenia
+
+@ui:Cancel SFX
+Dźwięk anulowania
+
+@ui:Buzzer SFX
+Dźwięk błędu
+
+@ui:Cursor %1
+Kursor %1
+
+@ui:Confirm %1
+Zatwierdź %1
+
+@ui:Cancel %1
+Anuluj %1
+
+@ui:Buzzer %1
+Błąd %1
+
+@ui:UI
+Interfejs
+
+@ui:Windows
+Okna
+
+@ui:Window Tone: Red
+Odcień okien: czerwony
+
+@ui:Window Tone: Green
+Odcień okien: zielony
+
+@ui:Window Tone: Blue
+Odcień okien: niebieski
+
+@ui:Text
+Tekst
+
+@ui:Text Font
+Czcionka
+
+@ui:Default
+Domyślne
+
+@ui:Recommended
+Zalecane
+
+@ui:Custom
+Własne
+
+@ui:Text Speed
+Szybkość tekstu
+
+@ui:Instant
+Natychmiast
+
+@ui:Touch Input
+Sterowanie dotykowe
+
+@ui:Button Position
+Pozycja przycisków
+
+@ui:Hover Select
+Wybór najechaniem
+
+@ui:Menu Arrangement
+Układ menu
+
+@ui:Menu Style
+Styl menu
+
+@ui:Help Window Position
+Pozycja okna pomocy
+
+@ui:Input Window Position
+Pozycja okna wpisywania
+
+@ui:Battle UI
+Interfejs walki
+
+@ui:Autosave
+Autozapis
+
+@ui:ON
+WŁ.
+
+@ui:OFF
+WYŁ.
