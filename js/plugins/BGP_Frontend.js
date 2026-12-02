@@ -31,81 +31,95 @@
   ];
   const KEYS = ["choose", "newGame", "continue", "settings", "credits", "language", "autosave",
     "fullscreen", "volume", "music", "sounds", "on", "off", "rotate", "thanks", "god", "family",
-    "donors", "aGame", "madeWith", "plugins", "bible", "fonts"];
+    "donors", "aGame", "madeWith", "plugins", "bible", "fonts", "textSpeed", "slow", "normal", "instant"];
   const TEXTS = {
     en: ["Choose your language", "New Game", "Continue", "Settings", "Credits", "Language", "Autosave",
       "Full screen", "Volume", "Music", "Sounds", "ON", "OFF", "Turn your device sideways to play",
       "Thanks", "To God.", "To my family and friends, especially my brother Pau.",
       "To all the donors and players.", "A game by %1", "Made with %1", "Plugins: %1",
-      "Bible quotations: %1", "Fonts: %1"],
+      "Bible quotations: %1", "Fonts: %1",
+      "Text speed", "Slow", "Normal", "Instant"],
     es: ["Elige tu idioma", "Nueva partida", "Continuar", "Ajustes", "Créditos", "Idioma", "Autoguardado",
       "Pantalla completa", "Volumen", "Música", "Sonidos", "SÍ", "NO", "Gira el dispositivo para jugar",
       "Agradecimientos", "A Dios.", "A mi familia y a mis amigos, especialmente a mi hermano Pau.",
       "A todos los donantes y jugadores.", "Un juego de %1", "Hecho con %1", "Plugins: %1",
-      "Citas bíblicas: %1", "Tipografías: %1"],
+      "Citas bíblicas: %1", "Tipografías: %1",
+      "Velocidad del texto", "Lenta", "Normal", "Instantánea"],
     ca: ["Tria el teu idioma", "Partida nova", "Continuar", "Configuració", "Crèdits", "Idioma",
       "Desament automàtic", "Pantalla completa", "Volum", "Música", "Sons", "SÍ", "NO",
       "Gira el dispositiu per jugar", "Agraïments", "A Déu.",
       "A la meva família i als meus amics, especialment al meu germà Pau.",
       "A tots els donants i jugadors.", "Un joc de %1", "Fet amb %1", "Connectors: %1",
-      "Cites bíbliques: %1", "Tipografies: %1"],
+      "Cites bíbliques: %1", "Tipografies: %1",
+      "Velocitat del text", "Lenta", "Normal", "Instantània"],
     fr: ["Choisis ta langue", "Nouvelle partie", "Continuer", "Paramètres", "Crédits", "Langue",
       "Sauvegarde auto", "Plein écran", "Volume", "Musique", "Sons", "OUI", "NON",
       "Tourne ton appareil pour jouer", "Remerciements", "À Dieu.",
       "À ma famille et à mes amis, en particulier à mon frère Pau.",
       "À tous les donateurs et à tous les joueurs.", "Un jeu de %1", "Réalisé avec %1",
-      "Plugins : %1", "Citations bibliques : %1", "Polices : %1"],
+      "Plugins : %1", "Citations bibliques : %1", "Polices : %1",
+      "Vitesse du texte", "Lente", "Normale", "Instantanée"],
     de: ["Wähle deine Sprache", "Neues Spiel", "Fortsetzen", "Einstellungen", "Mitwirkende", "Sprache",
       "Automatisch speichern", "Vollbild", "Lautstärke", "Musik", "Geräusche", "AN", "AUS",
       "Dreh dein Gerät quer, um zu spielen", "Danksagung", "An Gott.",
       "An meine Familie und meine Freunde, besonders an meinen Bruder Pau.",
       "An alle Spender und Spieler.", "Ein Spiel von %1", "Erstellt mit %1", "Plugins: %1",
-      "Bibelzitate: %1", "Schriftarten: %1"],
+      "Bibelzitate: %1", "Schriftarten: %1",
+      "Textgeschwindigkeit", "Langsam", "Normal", "Sofort"],
     it: ["Scegli la tua lingua", "Nuova partita", "Continua", "Impostazioni", "Crediti", "Lingua",
       "Salvataggio automatico", "Schermo intero", "Volume", "Musica", "Suoni", "SÌ", "NO",
       "Gira il dispositivo per giocare", "Ringraziamenti", "A Dio.",
       "Alla mia famiglia e ai miei amici, specialmente a mio fratello Pau.",
       "A tutti i donatori e i giocatori.", "Un gioco di %1", "Realizzato con %1", "Plugin: %1",
-      "Citazioni bibliche: %1", "Caratteri: %1"],
+      "Citazioni bibliche: %1", "Caratteri: %1",
+      "Velocità del testo", "Lenta", "Normale", "Istantanea"],
     "pt-BR": ["Escolha seu idioma", "Novo jogo", "Continuar", "Configurações", "Créditos", "Idioma",
       "Salvamento automático", "Tela cheia", "Volume", "Música", "Sons", "SIM", "NÃO",
       "Gire o aparelho para jogar", "Agradecimentos", "A Deus.",
       "À minha família e aos meus amigos, especialmente ao meu irmão Pau.",
       "A todos os doadores e jogadores.", "Um jogo de %1", "Feito com %1", "Plugins: %1",
-      "Citações bíblicas: %1", "Fontes: %1"],
+      "Citações bíblicas: %1", "Fontes: %1",
+      "Velocidade do texto", "Lenta", "Normal", "Instantânea"],
     pl: ["Wybierz język", "Nowa gra", "Kontynuuj", "Ustawienia", "Twórcy", "Język", "Autozapis",
       "Pełny ekran", "Głośność", "Muzyka", "Dźwięki", "WŁ.", "WYŁ.",
       "Obróć urządzenie poziomo, aby grać", "Podziękowania", "Bogu.",
       "Mojej rodzinie i przyjaciołom, a zwłaszcza mojemu bratu Pau.",
       "Wszystkim darczyńcom i graczom.", "Gra autorstwa %1", "Stworzono w %1", "Wtyczki: %1",
-      "Cytaty biblijne: %1", "Czcionki: %1"],
+      "Cytaty biblijne: %1", "Czcionki: %1",
+      "Szybkość tekstu", "Wolno", "Normalnie", "Natychmiast"],
     ru: ["Выбери язык", "Новая игра", "Продолжить", "Настройки", "Авторы", "Язык", "Автосохранение",
       "Полный экран", "Громкость", "Музыка", "Звуки", "ВКЛ", "ВЫКЛ",
       "Поверни устройство горизонтально", "Благодарности", "Богу.",
       "Моей семье и друзьям, особенно моему брату Пау.", "Всем жертвователям и игрокам.",
-      "Игра от %1", "Сделано на %1", "Плагины: %1", "Цитаты из Библии: %1", "Шрифты: %1"],
+      "Игра от %1", "Сделано на %1", "Плагины: %1", "Цитаты из Библии: %1", "Шрифты: %1",
+      "Скорость текста", "Медленно", "Обычно", "Мгновенно"],
     ja: ["言語を選んでください", "はじめから", "つづきから", "設定", "クレジット", "言語", "オートセーブ",
       "全画面", "音量", "音楽", "効果音", "オン", "オフ", "端末を横向きにしてください", "感謝",
       "神さまに。", "家族と友人たち、とくに兄弟のパウに。", "寄付してくださった方々と、すべてのプレイヤーに。",
-      "制作：%1", "%1で制作", "プラグイン：%1", "聖書の引用：%1", "フォント：%1"],
+      "制作：%1", "%1で制作", "プラグイン：%1", "聖書の引用：%1", "フォント：%1",
+      "文字の速さ", "おそい", "ふつう", "瞬間"],
     ko: ["언어를 선택하세요", "새 게임", "이어하기", "설정", "크레딧", "언어", "자동 저장", "전체 화면",
       "음량", "음악", "효과음", "켜기", "끄기", "기기를 가로로 돌려 주세요", "감사의 말", "하느님께.",
       "가족과 친구들, 특히 내 형제 파우에게.", "모든 후원자와 플레이어에게.", "제작: %1",
-      "%1(으)로 제작", "플러그인: %1", "성경 인용: %1", "글꼴: %1"],
+      "%1(으)로 제작", "플러그인: %1", "성경 인용: %1", "글꼴: %1",
+      "텍스트 속도", "느리게", "보통", "즉시"],
     tr: ["Dilini seç", "Yeni oyun", "Devam et", "Ayarlar", "Emeği geçenler", "Dil", "Otomatik kayıt",
       "Tam ekran", "Ses düzeyi", "Müzik", "Sesler", "AÇIK", "KAPALI",
       "Oynamak için cihazını yan çevir", "Teşekkürler", "Tanrı'ya.",
       "Aileme ve arkadaşlarıma, özellikle kardeşim Pau'ya.", "Tüm bağışçılara ve oyunculara.",
       "Yapım: %1", "%1 ile yapıldı", "Eklentiler: %1", "Kutsal Kitap alıntıları: %1",
-      "Yazı tipleri: %1"],
+      "Yazı tipleri: %1",
+      "Metin hızı", "Yavaş", "Normal", "Anında"],
     ar: ["اختر لغتك", "لعبة جديدة", "متابعة", "الإعدادات", "شكر وتقدير", "اللغة", "الحفظ التلقائي",
       "ملء الشاشة", "مستوى الصوت", "الموسيقى", "الأصوات", "تشغيل", "إيقاف", "أدِر جهازك أفقيًا لتلعب",
       "شكر", "إلى الله.", "إلى عائلتي وأصدقائي، وخاصة أخي باو.", "إلى جميع المتبرعين واللاعبين.",
       "لعبة من %1", "صُنعت باستخدام %1", "الإضافات: %1", "الاقتباسات من الكتاب المقدس: %1",
-      "الخطوط: %1"],
+      "الخطوط: %1",
+      "سرعة النص", "بطيئة", "عادية", "فورية"],
     "zh-Hans": ["选择语言", "新游戏", "继续", "设置", "制作人员", "语言", "自动存档", "全屏", "音量", "音乐",
       "音效", "开", "关", "请将设备横过来", "致谢", "感谢天主。", "感谢我的家人和朋友，特别是我的兄弟帕乌。",
-      "感谢所有捐助者和玩家。", "制作：%1", "使用 %1 制作", "插件：%1", "圣经引文：%1", "字体：%1"],
+      "感谢所有捐助者和玩家。", "制作：%1", "使用 %1 制作", "插件：%1", "圣经引文：%1", "字体：%1",
+      "文字速度", "慢", "普通", "瞬间"],
   };
   const current = () => (window.BGP_Translate ? BGP_Translate.currentLanguage() : "en");
   const L = (key, arg, code) => {
@@ -425,6 +439,14 @@
   };
   const canFullScreen = () => !isNative() && !isPhone() && !!document.fullscreenEnabled && window.self === window.top;
 
+  // Text speed (the message plugin: 1-10 = frames per letter 11 - n, above 10 instant).
+  // Normal is the speed the game always had.
+  const TEXT_SPEEDS = [[7, "slow"], [10, "normal"], [11, "instant"]];
+  const nearestSpeed = v => {
+    v = typeof v === "number" ? v : 10;
+    return TEXT_SPEEDS.reduce((a, b) => (Math.abs(b[0] - v) < Math.abs(a[0] - v) ? b : a))[0];
+  };
+
   function settingsItems() {
     const items = [
       { key: "language", type: "link" },
@@ -437,6 +459,8 @@
       });
     }
     items.push(
+      { key: "textSpeed", type: "choice", values: TEXT_SPEEDS,
+        get: () => nearestSpeed(ConfigManager.textSpeed), set: v => { ConfigManager.textSpeed = v; } },
       { key: "volume", type: "slider", get: masterVolume.get, set: masterVolume.set },
       { key: "music", type: "slider", get: () => ConfigManager.bgmVolume,
         set: v => { ConfigManager.bgmVolume = v; ConfigManager.meVolume = v; } },
@@ -488,6 +512,10 @@
       const name = (allLanguages().find(l => l.code === current()) || BASE_LANGUAGES[0]).name;
       this.changeTextColor(ColorManager.systemColor());
       this.drawText(isRtl() ? "‹  " + name : name + "  ›", a.x, a.y, a.w, isRtl() ? "left" : "right");
+    } else if (item.type === "choice") {
+      const label = L(item.values.find(x => x[0] === item.get())[1]);
+      this.changeTextColor(ColorManager.systemColor());
+      this.drawText("‹  " + label + "  ›", a.x, a.y, a.w, isRtl() ? "left" : "right");
     } else if (item.type === "toggle") {
       const on = item.get();
       const pw = 84, ph = 40, px = isRtl() ? a.x : a.x + a.w - pw, py = a.y + (a.h - ph) / 2;
@@ -516,6 +544,9 @@
       this.playCursorSound();
       // full screen answers a moment later
       if (item.key === "fullscreen") setTimeout(() => this.redrawItem(index), 400);
+    } else if (item.type === "choice") {
+      item.set(value);
+      this.playCursorSound();
     } else if (item.type === "slider") {
       const v = Math.max(0, Math.min(100, Math.round(value)));
       if (v === item.get()) return;
@@ -529,6 +560,14 @@
       this.playOkSound();
       this.callHandler("language");
     } else if (item.type === "toggle") this.change(index, !item.get());
+    else if (item.type === "choice") this.cycle(index, 1, true);
+  };
+  // Next or previous value (a tap goes round; the arrow keys stop at the ends).
+  Window_BgpSettings.prototype.cycle = function(index, dir, wrap) {
+    const item = this.item(index), n = item.values.length;
+    let i = item.values.findIndex(x => x[0] === item.get()) + dir;
+    if (wrap) i = (i + n) % n; else if (i < 0 || i >= n) return;
+    this.change(index, item.values[i][0]);
   };
   Window_BgpSettings.prototype.processOk = function() {
     if (this.index() >= 0) this.activateItem(this.index());
@@ -542,6 +581,7 @@
       this.change(this.index(), Math.round((item.get() + dir * 10) / 10) * 10);
       if (item.key === "sounds") this.playCursorSound();
     } else if (item.type === "toggle") this.change(this.index(), dir > 0);
+    else if (item.type === "choice") this.cycle(this.index(), dir, false);
   };
 
   // One tap does it; the bars follow the finger.
