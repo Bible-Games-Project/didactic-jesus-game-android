@@ -1,0 +1,662 @@
+//=============================================================================
+// BGP_Frontend.js
+//=============================================================================
+/*:
+ * @target MZ
+ * @plugindesc First language screen, title menu, settings, credits, full screen.
+ * @author Bible Games Project
+ *
+ * @help
+ * Needs BGP_Translate (above it in the plugin list).
+ *
+ * - The first time the game starts it asks for the language (the device's language
+ *   is preselected). The choice is kept in the options file; the language menu at the
+ *   start of a new game is then answered by itself (BGP_Translate).
+ * - Title: New Game, Continue, Settings, Credits, in the chosen language.
+ * - Settings (also from the game menu): language, autosave, full screen (browsers),
+ *   volume, music and sounds, with bars that can be dragged.
+ * - The screen is always filled: the game's world grows to the sides (or up and down)
+ *   to match the screen, while windows and pictures keep their 1280x720 layout in the
+ *   middle. On phones it is played sideways: upright, a "turn your device" notice shows.
+ */
+
+(() => {
+  "use strict";
+
+  //---------------------------------------------------------------------------
+  // Texts
+  //---------------------------------------------------------------------------
+  const BASE_LANGUAGES = [
+    { code: "en", name: "English" }, { code: "es", name: "Español" }, { code: "ca", name: "Català" },
+  ];
+  const KEYS = ["choose", "newGame", "continue", "settings", "credits", "language", "autosave",
+    "fullscreen", "volume", "music", "sounds", "on", "off", "rotate", "thanks", "god", "family",
+    "donors", "aGame", "madeWith", "plugins", "bible", "fonts"];
+  const TEXTS = {
+    en: ["Choose your language", "New Game", "Continue", "Settings", "Credits", "Language", "Autosave",
+      "Full screen", "Volume", "Music", "Sounds", "ON", "OFF", "Turn your device sideways to play",
+      "Thanks", "To God.", "To my family and friends, especially my brother Pau.",
+      "To all the donors and players.", "A game by %1", "Made with %1", "Plugins: %1",
+      "Bible quotations: %1", "Fonts: %1"],
+    es: ["Elige tu idioma", "Nueva partida", "Continuar", "Ajustes", "Créditos", "Idioma", "Autoguardado",
+      "Pantalla completa", "Volumen", "Música", "Sonidos", "SÍ", "NO", "Gira el dispositivo para jugar",
+      "Agradecimientos", "A Dios.", "A mi familia y a mis amigos, especialmente a mi hermano Pau.",
+      "A todos los donantes y jugadores.", "Un juego de %1", "Hecho con %1", "Plugins: %1",
+      "Citas bíblicas: %1", "Tipografías: %1"],
+    ca: ["Tria el teu idioma", "Partida nova", "Continuar", "Configuració", "Crèdits", "Idioma",
+      "Desament automàtic", "Pantalla completa", "Volum", "Música", "Sons", "SÍ", "NO",
+      "Gira el dispositiu per jugar", "Agraïments", "A Déu.",
+      "A la meva família i als meus amics, especialment al meu germà Pau.",
+      "A tots els donants i jugadors.", "Un joc de %1", "Fet amb %1", "Connectors: %1",
+      "Cites bíbliques: %1", "Tipografies: %1"],
+    fr: ["Choisis ta langue", "Nouvelle partie", "Continuer", "Paramètres", "Crédits", "Langue",
+      "Sauvegarde auto", "Plein écran", "Volume", "Musique", "Sons", "OUI", "NON",
+      "Tourne ton appareil pour jouer", "Remerciements", "À Dieu.",
+      "À ma famille et à mes amis, en particulier à mon frère Pau.",
+      "À tous les donateurs et à tous les joueurs.", "Un jeu de %1", "Réalisé avec %1",
+      "Plugins : %1", "Citations bibliques : %1", "Polices : %1"],
+    de: ["Wähle deine Sprache", "Neues Spiel", "Fortsetzen", "Einstellungen", "Mitwirkende", "Sprache",
+      "Automatisch speichern", "Vollbild", "Lautstärke", "Musik", "Geräusche", "AN", "AUS",
+      "Dreh dein Gerät quer, um zu spielen", "Danksagung", "An Gott.",
+      "An meine Familie und meine Freunde, besonders an meinen Bruder Pau.",
+      "An alle Spender und Spieler.", "Ein Spiel von %1", "Erstellt mit %1", "Plugins: %1",
+      "Bibelzitate: %1", "Schriftarten: %1"],
+    it: ["Scegli la tua lingua", "Nuova partita", "Continua", "Impostazioni", "Crediti", "Lingua",
+      "Salvataggio automatico", "Schermo intero", "Volume", "Musica", "Suoni", "SÌ", "NO",
+      "Gira il dispositivo per giocare", "Ringraziamenti", "A Dio.",
+      "Alla mia famiglia e ai miei amici, specialmente a mio fratello Pau.",
+      "A tutti i donatori e i giocatori.", "Un gioco di %1", "Realizzato con %1", "Plugin: %1",
+      "Citazioni bibliche: %1", "Caratteri: %1"],
+    "pt-BR": ["Escolha seu idioma", "Novo jogo", "Continuar", "Configurações", "Créditos", "Idioma",
+      "Salvamento automático", "Tela cheia", "Volume", "Música", "Sons", "SIM", "NÃO",
+      "Gire o aparelho para jogar", "Agradecimentos", "A Deus.",
+      "À minha família e aos meus amigos, especialmente ao meu irmão Pau.",
+      "A todos os doadores e jogadores.", "Um jogo de %1", "Feito com %1", "Plugins: %1",
+      "Citações bíblicas: %1", "Fontes: %1"],
+    pl: ["Wybierz język", "Nowa gra", "Kontynuuj", "Ustawienia", "Twórcy", "Język", "Autozapis",
+      "Pełny ekran", "Głośność", "Muzyka", "Dźwięki", "WŁ.", "WYŁ.",
+      "Obróć urządzenie poziomo, aby grać", "Podziękowania", "Bogu.",
+      "Mojej rodzinie i przyjaciołom, a zwłaszcza mojemu bratu Pau.",
+      "Wszystkim darczyńcom i graczom.", "Gra autorstwa %1", "Stworzono w %1", "Wtyczki: %1",
+      "Cytaty biblijne: %1", "Czcionki: %1"],
+    ru: ["Выбери язык", "Новая игра", "Продолжить", "Настройки", "Авторы", "Язык", "Автосохранение",
+      "Полный экран", "Громкость", "Музыка", "Звуки", "ВКЛ", "ВЫКЛ",
+      "Поверни устройство горизонтально", "Благодарности", "Богу.",
+      "Моей семье и друзьям, особенно моему брату Пау.", "Всем жертвователям и игрокам.",
+      "Игра от %1", "Сделано на %1", "Плагины: %1", "Цитаты из Библии: %1", "Шрифты: %1"],
+    ja: ["言語を選んでください", "はじめから", "つづきから", "設定", "クレジット", "言語", "オートセーブ",
+      "全画面", "音量", "音楽", "効果音", "オン", "オフ", "端末を横向きにしてください", "感謝",
+      "神さまに。", "家族と友人たち、とくに兄弟のパウに。", "寄付してくださった方々と、すべてのプレイヤーに。",
+      "制作：%1", "%1で制作", "プラグイン：%1", "聖書の引用：%1", "フォント：%1"],
+    ko: ["언어를 선택하세요", "새 게임", "이어하기", "설정", "크레딧", "언어", "자동 저장", "전체 화면",
+      "음량", "음악", "효과음", "켜기", "끄기", "기기를 가로로 돌려 주세요", "감사의 말", "하느님께.",
+      "가족과 친구들, 특히 내 형제 파우에게.", "모든 후원자와 플레이어에게.", "제작: %1",
+      "%1(으)로 제작", "플러그인: %1", "성경 인용: %1", "글꼴: %1"],
+    tr: ["Dilini seç", "Yeni oyun", "Devam et", "Ayarlar", "Emeği geçenler", "Dil", "Otomatik kayıt",
+      "Tam ekran", "Ses düzeyi", "Müzik", "Sesler", "AÇIK", "KAPALI",
+      "Oynamak için cihazını yan çevir", "Teşekkürler", "Tanrı'ya.",
+      "Aileme ve arkadaşlarıma, özellikle kardeşim Pau'ya.", "Tüm bağışçılara ve oyunculara.",
+      "Yapım: %1", "%1 ile yapıldı", "Eklentiler: %1", "Kutsal Kitap alıntıları: %1",
+      "Yazı tipleri: %1"],
+    ar: ["اختر لغتك", "لعبة جديدة", "متابعة", "الإعدادات", "شكر وتقدير", "اللغة", "الحفظ التلقائي",
+      "ملء الشاشة", "مستوى الصوت", "الموسيقى", "الأصوات", "تشغيل", "إيقاف", "أدِر جهازك أفقيًا لتلعب",
+      "شكر", "إلى الله.", "إلى عائلتي وأصدقائي، وخاصة أخي باو.", "إلى جميع المتبرعين واللاعبين.",
+      "لعبة من %1", "صُنعت باستخدام %1", "الإضافات: %1", "الاقتباسات من الكتاب المقدس: %1",
+      "الخطوط: %1"],
+    "zh-Hans": ["选择语言", "新游戏", "继续", "设置", "制作人员", "语言", "自动存档", "全屏", "音量", "音乐",
+      "音效", "开", "关", "请将设备横过来", "致谢", "感谢天主。", "感谢我的家人和朋友，特别是我的兄弟帕乌。",
+      "感谢所有捐助者和玩家。", "制作：%1", "使用 %1 制作", "插件：%1", "圣经引文：%1", "字体：%1"],
+  };
+  const current = () => (window.BGP_Translate ? BGP_Translate.currentLanguage() : "en");
+  const L = (key, arg, code) => {
+    const t = TEXTS[code || current()] || TEXTS.en;
+    const s = t[KEYS.indexOf(key)] || TEXTS.en[KEYS.indexOf(key)];
+    return arg == null ? s : s.replace("%1", arg);
+  };
+  const allLanguages = () => BASE_LANGUAGES.concat(window.$bgpLanguages || []);
+  const isRtl = code => (code || current()) === "ar";
+
+  // The device's language, as one of the game's languages.
+  function deviceLanguage() {
+    const codes = allLanguages().map(l => l.code);
+    for (const raw of navigator.languages || [navigator.language || "en"]) {
+      const tag = String(raw).toLowerCase();
+      const base = tag.split("-")[0];
+      if (base === "pt" && codes.includes("pt-BR")) return "pt-BR";
+      if (base === "zh" && codes.includes("zh-Hans")) return "zh-Hans";
+      const hit = codes.find(c => c.toLowerCase() === tag || c.toLowerCase() === base);
+      if (hit) return hit;
+    }
+    return "en";
+  }
+
+  //---------------------------------------------------------------------------
+  // Options file: always run (the game has no walking option that matters) and
+  // autosave on unless the player turned it off.
+  //---------------------------------------------------------------------------
+  const _ConfigManager_applyData = ConfigManager.applyData;
+  ConfigManager.applyData = function(config) {
+    _ConfigManager_applyData.call(this, config);
+    this.alwaysDash = true;
+    if (typeof config.autosave !== "boolean") this.autosave = true;
+  };
+  // The save plugin ignores the player's choice: respect it here.
+  const _Scene_Base_isAutosaveEnabled = Scene_Base.prototype.isAutosaveEnabled;
+  Scene_Base.prototype.isAutosaveEnabled = function() {
+    return ConfigManager.autosave !== false && _Scene_Base_isAutosaveEnabled.call(this);
+  };
+
+  //---------------------------------------------------------------------------
+  // Filling the screen
+  //---------------------------------------------------------------------------
+  let base = null; // the size the game was made for (1280x720)
+  const isPhone = () => Utils.isMobileDevice();
+  const isNative = () => !!(window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform());
+
+  function fitSize() {
+    let w = window.innerWidth || base.w, h = window.innerHeight || base.h;
+    if (isPhone() && h > w) [w, h] = [h, w]; // it is played sideways
+    const ratio = Math.min(Math.max(w / h, 4 / 3), 2.4);
+    return ratio >= base.w / base.h
+      ? [Math.round((base.h * ratio) / 2) * 2, base.h]
+      : [base.w, Math.round(base.w / ratio / 2) * 2];
+  }
+
+  Graphics._defaultStretchMode = () => true;
+  Object.defineProperty(Graphics, "_stretchEnabled", { get: () => true, set: () => {}, configurable: true });
+
+  const _Scene_Boot_resizeScreen = Scene_Boot.prototype.resizeScreen;
+  Scene_Boot.prototype.resizeScreen = function() {
+    const adv = $dataSystem.advanced;
+    base = base || { w: adv.screenWidth, h: adv.screenHeight };
+    [adv.screenWidth, adv.screenHeight] = fitSize();
+    _Scene_Boot_resizeScreen.call(this);
+  };
+
+  function refit() {
+    if (!base) return false;
+    const [w, h] = fitSize();
+    if (w === Graphics.width && h === Graphics.height) return false;
+    Graphics.resize(w, h);
+    return true;
+  }
+  // A new scene is laid out for the screen as it is now.
+  const _Scene_Base_create = Scene_Base.prototype.create;
+  Scene_Base.prototype.create = function() {
+    if (!(this instanceof Scene_Boot)) refit();
+    _Scene_Base_create.call(this);
+  };
+  // When the window changes shape (full screen, a desktop window resized), the title and
+  // the map are made again for it.
+  let resizeTimer = 0;
+  window.addEventListener("resize", () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      const scene = SceneManager._scene;
+      if (!base || !scene || SceneManager.isSceneChanging() || scene._bgpBusy) return;
+      const [w, h] = fitSize();
+      if (Math.abs(w - Graphics.width) < 8 && Math.abs(h - Graphics.height) < 8) return;
+      if (scene.constructor === Scene_Title || scene.constructor === Scene_Map) {
+        SceneManager.goto(scene.constructor);
+      }
+    }, 300);
+  });
+
+  // Pictures are placed for 1280x720: keep that area in the middle.
+  const _Spriteset_Base_createPictures = Spriteset_Base.prototype.createPictures;
+  Spriteset_Base.prototype.createPictures = function() {
+    _Spriteset_Base_createPictures.call(this);
+    if (base) {
+      this._pictureContainer.x = Math.floor((Graphics.width - base.w) / 2);
+      this._pictureContainer.y = Math.floor((Graphics.height - base.h) / 2);
+    }
+  };
+
+  //---------------------------------------------------------------------------
+  // Phones and tablets: sideways and full screen
+  //---------------------------------------------------------------------------
+  let rotateBox = null;
+  function updateRotateNotice() {
+    const show = isPhone() && window.innerHeight > window.innerWidth;
+    if (show && !rotateBox) {
+      rotateBox = document.createElement("div");
+      rotateBox.id = "bgpRotate";
+      rotateBox.style.cssText =
+        "position:fixed;inset:0;z-index:100;background:#0b0b10;color:#f3e6c8;display:flex;" +
+        "flex-direction:column;align-items:center;justify-content:center;gap:28px;" +
+        "font:600 22px sans-serif;text-align:center;padding:24px;";
+      rotateBox.innerHTML =
+        '<svg width="120" height="120" viewBox="0 0 120 120" style="animation:bgpTurn 2.4s ease-in-out infinite">' +
+        '<rect x="38" y="14" width="44" height="92" rx="8" fill="none" stroke="#f3e6c8" stroke-width="5"/>' +
+        '<circle cx="60" cy="94" r="4" fill="#f3e6c8"/></svg><div></div>' +
+        "<style>@keyframes bgpTurn{0%,20%{transform:rotate(0)}50%,80%{transform:rotate(-90deg)}100%{transform:rotate(0)}}</style>";
+      document.body.appendChild(rotateBox);
+    }
+    if (rotateBox) {
+      rotateBox.style.display = show ? "flex" : "none";
+      if (show) rotateBox.querySelector("div").textContent = L("rotate", null, langForNotice());
+    }
+  }
+  const langForNotice = () => {
+    try { return current(); } catch (e) { return deviceLanguage(); }
+  };
+  window.addEventListener("resize", updateRotateNotice);
+  window.addEventListener("orientationchange", updateRotateNotice);
+  window.addEventListener("load", updateRotateNotice);
+
+  // On a phone (browser or app), the first touch puts the game in full screen, sideways.
+  // Inside another page (e.g. a preview) it is left alone. The app's native files are
+  // managed by the console, so this is done from here.
+  const lockLandscape = () => {
+    try {
+      const p = screen.orientation && screen.orientation.lock && screen.orientation.lock("landscape");
+      if (p && p.catch) p.catch(() => {});
+    } catch (e) {}
+  };
+  function goFullScreenOnPhone() {
+    if (!isPhone() || window.self !== window.top) return;
+    const el = document.documentElement;
+    if (document.fullscreenElement || !el.requestFullscreen) return lockLandscape();
+    try {
+      el.requestFullscreen({ navigationUI: "hide" }).then(lockLandscape, lockLandscape);
+    } catch (e) { lockLandscape(); }
+  }
+  document.addEventListener("touchend", goFullScreenOnPhone, { passive: true });
+
+  //---------------------------------------------------------------------------
+  // Drawing helpers
+  //---------------------------------------------------------------------------
+  function roundRect(bitmap, x, y, w, h, r, color) {
+    const c = bitmap.context;
+    c.save();
+    c.fillStyle = color;
+    c.beginPath();
+    c.moveTo(x + r, y);
+    c.arcTo(x + w, y, x + w, y + h, r);
+    c.arcTo(x + w, y + h, x, y + h, r);
+    c.arcTo(x, y + h, x, y, r);
+    c.arcTo(x, y, x + w, y, r);
+    c.closePath();
+    c.fill();
+    c.restore();
+    bitmap._baseTexture.update();
+  }
+
+  function titleBackground(scene) {
+    const sprite = new Sprite(ImageManager.loadTitle1($dataSystem.title1Name));
+    scene.addChild(sprite);
+    sprite.bitmap.addLoadListener(() => {
+      scene.scaleSprite(sprite);
+      scene.centerSprite(sprite);
+    });
+    const shade = new Sprite(new Bitmap(Graphics.width, Graphics.height));
+    shade.bitmap.fillAll("rgba(8, 8, 16, 0.72)");
+    scene.addChild(shade);
+  }
+
+  function textSprite(text, y, size, color, width) {
+    const w = width || Graphics.boxWidth;
+    const sprite = new Sprite(new Bitmap(w, size + 24));
+    const b = sprite.bitmap;
+    b.fontFace = $gameSystem.mainFontFace();
+    b.fontSize = size;
+    b.textColor = color || "#f3e6c8";
+    b.outlineColor = "rgba(0, 0, 0, 0.8)";
+    b.outlineWidth = 6;
+    b.drawText(text, 0, 0, w, size + 24, "center");
+    sprite.x = (Graphics.width - w) / 2;
+    sprite.y = y;
+    return sprite;
+  }
+
+  //---------------------------------------------------------------------------
+  // Choosing the language (first start, and from the settings)
+  //---------------------------------------------------------------------------
+  function Window_BgpLanguages() { this.initialize(...arguments); }
+  Window_BgpLanguages.prototype = Object.create(Window_Command.prototype);
+  Window_BgpLanguages.prototype.constructor = Window_BgpLanguages;
+  Window_BgpLanguages.prototype.maxCols = function() { return 2; };
+  Window_BgpLanguages.prototype.itemHeight = function() { return 60; };
+  Window_BgpLanguages.prototype.makeCommandList = function() {
+    for (const l of allLanguages()) this.addCommand(l.name, l.code);
+  };
+  Window_BgpLanguages.prototype.itemTextAlign = function() { return "center"; };
+  Window_BgpLanguages.prototype.drawItem = function(index) {
+    const rect = this.itemLineRect(index);
+    this.resetTextColor();
+    this.contents.fontSize = 28;
+    this.drawText(this.commandName(index), rect.x, rect.y, rect.width, "center");
+    this.contents.fontSize = $gameSystem.mainFontSize();
+  };
+
+  function Scene_BgpLanguage() { this.initialize(...arguments); }
+  Scene_BgpLanguage.prototype = Object.create(Scene_Base.prototype);
+  Scene_BgpLanguage.prototype.constructor = Scene_BgpLanguage;
+  Scene_BgpLanguage.prototype.prepare = function(fromSettings) { this._fromSettings = !!fromSettings; };
+  Scene_BgpLanguage.prototype.create = function() {
+    Scene_Base.prototype.create.call(this);
+    titleBackground(this);
+    this.createWindowLayer();
+    const rows = Math.ceil(allLanguages().length / 2);
+    const ww = 720, wh = rows * 60 + $gameSystem.windowPadding() * 2;
+    const wy = Math.max(96, (Graphics.boxHeight - wh) / 2 + 40);
+    this._list = new Window_BgpLanguages(new Rectangle((Graphics.boxWidth - ww) / 2, wy, ww, wh));
+    this._list.setHandler("ok", this.onChoose.bind(this));
+    if (this._fromSettings) this._list.setHandler("cancel", this.popScene.bind(this));
+    const start = this._fromSettings ? current() : deviceLanguage();
+    this._list.selectSymbol(start);
+    if (this._list.index() < 0) this._list.select(0);
+    this.addWindow(this._list);
+    this._heading = new Sprite();
+    this._heading.y = (Graphics.height - Graphics.boxHeight) / 2 + wy - 84;
+    this.addChild(this._heading);
+    this._shown = null;
+  };
+  Scene_BgpLanguage.prototype.start = function() {
+    Scene_Base.prototype.start.call(this);
+    this.startFadeIn(this.fadeSpeed(), false);
+  };
+  Scene_BgpLanguage.prototype.update = function() {
+    Scene_Base.prototype.update.call(this);
+    const code = this._list.currentSymbol();
+    if (code && code !== this._shown) {
+      // the heading speaks the language under the cursor
+      this._shown = code;
+      const s = textSprite(L("choose", null, code), 0, 40);
+      this._heading.bitmap = s.bitmap;
+      this._heading.x = s.x;
+    }
+    if (this._waiting && BGP_Translate.isPackReady()) {
+      this._waiting = false;
+      if (this._fromSettings) this.popScene();
+      else {
+        this.fadeOutAll();
+        SceneManager.goto(Scene_Title);
+      }
+    }
+  };
+  Scene_BgpLanguage.prototype.onChoose = function() {
+    BGP_Translate.setLanguage(this._list.currentSymbol());
+    this._waiting = true;
+    this._bgpBusy = true;
+  };
+
+  // The first time: the language before anything else.
+  const _Scene_Boot_startNormalGame = Scene_Boot.prototype.startNormalGame;
+  Scene_Boot.prototype.startNormalGame = function() {
+    _Scene_Boot_startNormalGame.call(this);
+    if (!ConfigManager.bgpLanguage) SceneManager.goto(Scene_BgpLanguage);
+  };
+
+  //---------------------------------------------------------------------------
+  // Title: New Game, Continue, Settings, Credits
+  //---------------------------------------------------------------------------
+  Window_TitleCommand.prototype.makeCommandList = function() {
+    this.addCommand(L("newGame"), "newGame");
+    this.addCommand(L("continue"), "continue", this.isContinueEnabled());
+    this.addCommand(L("settings"), "options");
+    this.addCommand(L("credits"), "credits");
+  };
+  Scene_Title.prototype.commandWindowRect = function() {
+    const ww = 340, wh = this.calcWindowHeight(4, true);
+    const wx = (Graphics.boxWidth - ww) / 2 + $dataSystem.titleCommandWindow.offsetX;
+    const wy = Graphics.boxHeight - wh - 48 + $dataSystem.titleCommandWindow.offsetY;
+    return new Rectangle(wx, wy, ww, wh);
+  };
+  const _Scene_Title_createCommandWindow = Scene_Title.prototype.createCommandWindow;
+  Scene_Title.prototype.createCommandWindow = function() {
+    _Scene_Title_createCommandWindow.call(this);
+    this._commandWindow.setHandler("credits", () => {
+      this._commandWindow.close();
+      SceneManager.push(Scene_BgpCredits);
+    });
+  };
+
+  //---------------------------------------------------------------------------
+  // Settings (instead of the old options screen)
+  //---------------------------------------------------------------------------
+  const masterVolume = {
+    get: () => (ConfigManager.masterVolume != null ? ConfigManager.masterVolume : 100),
+    set: v => {
+      if ("masterVolume" in ConfigManager) ConfigManager.masterVolume = v;
+      WebAudio.setMasterVolume(v / 100);
+      if (window.Video && Video.setVolume) Video.setVolume(v / 100);
+    },
+  };
+  const canFullScreen = () => !isNative() && !isPhone() && !!document.fullscreenEnabled && window.self === window.top;
+
+  function settingsItems() {
+    const items = [
+      { key: "language", type: "link" },
+      { key: "autosave", type: "toggle", get: () => !!ConfigManager.autosave, set: v => { ConfigManager.autosave = v; } },
+    ];
+    if (canFullScreen()) {
+      items.push({
+        key: "fullscreen", type: "toggle", get: () => !!document.fullscreenElement,
+        set: v => (v ? Graphics._requestFullScreen() : Graphics._cancelFullScreen()),
+      });
+    }
+    items.push(
+      { key: "volume", type: "slider", get: masterVolume.get, set: masterVolume.set },
+      { key: "music", type: "slider", get: () => ConfigManager.bgmVolume,
+        set: v => { ConfigManager.bgmVolume = v; ConfigManager.meVolume = v; } },
+      { key: "sounds", type: "slider", get: () => ConfigManager.seVolume,
+        set: v => { ConfigManager.seVolume = v; ConfigManager.bgsVolume = v; } },
+    );
+    return items;
+  }
+
+  function Window_BgpSettings() { this.initialize(...arguments); }
+  Window_BgpSettings.prototype = Object.create(Window_Selectable.prototype);
+  Window_BgpSettings.prototype.constructor = Window_BgpSettings;
+  Window_BgpSettings.prototype.initialize = function(rect) {
+    this._items = settingsItems();
+    Window_Selectable.prototype.initialize.call(this, rect);
+    this._dragging = -1;
+    this._tapped = -1;
+    this.refresh();
+    this.select(0);
+    this.activate();
+  };
+  Window_BgpSettings.prototype.maxItems = function() { return this._items.length; };
+  Window_BgpSettings.prototype.itemHeight = function() { return 72; };
+  Window_BgpSettings.prototype.item = function(i) { return this._items[i]; };
+  Window_BgpSettings.prototype.isHoverEnabled = function() { return this._dragging < 0; };
+
+  // Where a row's value is drawn (the bar of a slider)
+  Window_BgpSettings.prototype.valueArea = function(index) {
+    const rect = this.itemLineRect(index);
+    const w = Math.floor(rect.width * 0.5);
+    return isRtl()
+      ? { x: rect.x, y: rect.y, w, h: rect.height, labelX: rect.x + w, labelW: rect.width - w }
+      : { x: rect.x + rect.width - w, y: rect.y, w, h: rect.height, labelX: rect.x, labelW: rect.width - w };
+  };
+  Window_BgpSettings.prototype.barArea = function(index) {
+    const a = this.valueArea(index);
+    return { x: a.x + 8, w: a.w - 100, y: a.y + a.h / 2 };
+  };
+
+  Window_BgpSettings.prototype.drawItem = function(index) {
+    const item = this.item(index);
+    const a = this.valueArea(index);
+    const b = this.contents;
+    this.resetTextColor();
+    b.fontSize = 28;
+    this.drawText(L(item.key), a.labelX, a.y, a.labelW, isRtl() ? "right" : "left");
+    b.fontSize = 26;
+    if (item.type === "link") {
+      const name = (allLanguages().find(l => l.code === current()) || BASE_LANGUAGES[0]).name;
+      this.changeTextColor(ColorManager.systemColor());
+      this.drawText(isRtl() ? "‹  " + name : name + "  ›", a.x, a.y, a.w, isRtl() ? "left" : "right");
+    } else if (item.type === "toggle") {
+      const on = item.get();
+      const pw = 84, ph = 40, px = isRtl() ? a.x : a.x + a.w - pw, py = a.y + (a.h - ph) / 2;
+      roundRect(b, px, py, pw, ph, ph / 2, on ? "#3fa66b" : "#4a4a55");
+      b.drawCircle(on ? px + pw - ph / 2 : px + ph / 2, py + ph / 2, ph / 2 - 5, "#f5f1e6");
+      this.changeTextColor(on ? "#9fe3b8" : "#a0a0aa");
+      const tx = isRtl() ? px + pw + 12 : a.x, tw = a.w - pw - 12;
+      this.drawText(on ? L("on") : L("off"), tx, a.y, tw, isRtl() ? "left" : "right");
+    } else {
+      const v = item.get();
+      const bar = this.barArea(index);
+      roundRect(b, bar.x, bar.y - 6, bar.w, 12, 6, "#3a3a46");
+      if (v > 0) roundRect(b, bar.x, bar.y - 6, Math.max(12, (bar.w * v) / 100), 12, 6, "#e8b64c");
+      b.drawCircle(bar.x + (bar.w * v) / 100, bar.y, 15, "#f5f1e6");
+      this.resetTextColor();
+      this.drawText(v + "%", bar.x + bar.w + 8, a.y, 84, "right");
+    }
+    this.resetTextColor();
+    b.fontSize = $gameSystem.mainFontSize();
+  };
+
+  Window_BgpSettings.prototype.change = function(index, value) {
+    const item = this.item(index);
+    if (item.type === "toggle") {
+      item.set(value);
+      this.playCursorSound();
+      // full screen answers a moment later
+      if (item.key === "fullscreen") setTimeout(() => this.redrawItem(index), 400);
+    } else if (item.type === "slider") {
+      const v = Math.max(0, Math.min(100, Math.round(value)));
+      if (v === item.get()) return;
+      item.set(v);
+    }
+    this.redrawItem(index);
+  };
+  Window_BgpSettings.prototype.activateItem = function(index) {
+    const item = this.item(index);
+    if (item.type === "link") {
+      this.playOkSound();
+      this.callHandler("language");
+    } else if (item.type === "toggle") this.change(index, !item.get());
+  };
+  Window_BgpSettings.prototype.processOk = function() {
+    if (this.index() >= 0) this.activateItem(this.index());
+  };
+  Window_BgpSettings.prototype.cursorRight = function() { this.step(isRtl() ? -1 : 1); };
+  Window_BgpSettings.prototype.cursorLeft = function() { this.step(isRtl() ? 1 : -1); };
+  Window_BgpSettings.prototype.step = function(dir) {
+    const item = this.item(this.index());
+    if (!item) return;
+    if (item.type === "slider") {
+      this.change(this.index(), Math.round((item.get() + dir * 10) / 10) * 10);
+      if (item.key === "sounds") this.playCursorSound();
+    } else if (item.type === "toggle") this.change(this.index(), dir > 0);
+  };
+
+  // One tap does it; the bars follow the finger.
+  Window_BgpSettings.prototype.touchX = function() {
+    const p = this.worldTransform.applyInverse(new Point(TouchInput.x, TouchInput.y));
+    return p.x - this.padding + this.origin.x;
+  };
+  Window_BgpSettings.prototype.dragTo = function(index) {
+    const bar = this.barArea(index);
+    this.change(index, ((this.touchX() - bar.x) / bar.w) * 100);
+  };
+  Window_BgpSettings.prototype.processTouch = function() {
+    if (!this.isOpenAndActive()) return;
+    if (TouchInput.isTriggered()) {
+      const hit = this.hitIndex();
+      if (hit >= 0) {
+        this.select(hit);
+        if (this.item(hit).type === "slider") {
+          this._dragging = hit;
+          this.dragTo(hit);
+        } else this._tapped = hit;
+      }
+    } else if (this._dragging >= 0 && TouchInput.isPressed()) {
+      if (TouchInput.isMoved()) this.dragTo(this._dragging);
+    } else if (this.isHoverEnabled() && TouchInput.isHovered()) {
+      this.onTouchSelect(false);
+    }
+    if (TouchInput.isReleased()) {
+      if (this._dragging >= 0 && this.item(this._dragging).key === "sounds") this.playCursorSound();
+      if (this._tapped >= 0 && this.hitIndex() === this._tapped) this.activateItem(this._tapped);
+      this._dragging = -1;
+      this._tapped = -1;
+    }
+    if (TouchInput.isCancelled()) this.processCancel();
+  };
+
+  function Scene_BgpSettings() { this.initialize(...arguments); }
+  Scene_BgpSettings.prototype = Object.create(Scene_MenuBase.prototype);
+  Scene_BgpSettings.prototype.constructor = Scene_BgpSettings;
+  Scene_BgpSettings.prototype.create = function() {
+    Scene_MenuBase.prototype.create.call(this);
+    const items = settingsItems().length;
+    const ww = 820, wh = items * 72 + $gameSystem.windowPadding() * 2;
+    const wy = Math.max(80, (Graphics.boxHeight - wh) / 2 + 30);
+    this._window = new Window_BgpSettings(new Rectangle((Graphics.boxWidth - ww) / 2, wy, ww, wh));
+    this._window.setHandler("cancel", this.popScene.bind(this));
+    this._window.setHandler("language", () => {
+      SceneManager.push(Scene_BgpLanguage);
+      SceneManager.prepareNextScene(true);
+    });
+    this.addWindow(this._window);
+    const top = (Graphics.height - Graphics.boxHeight) / 2;
+    this.addChild(textSprite(L("settings"), top + wy - 76, 40));
+  };
+  Scene_BgpSettings.prototype.helpAreaHeight = function() { return 0; };
+  Scene_BgpSettings.prototype.terminate = function() {
+    Scene_MenuBase.prototype.terminate.call(this);
+    ConfigManager.save();
+  };
+  // The title and the game menu open this one.
+  window.Scene_Options = Scene_BgpSettings;
+
+  //---------------------------------------------------------------------------
+  // Credits
+  //---------------------------------------------------------------------------
+  function Scene_BgpCredits() { this.initialize(...arguments); }
+  Scene_BgpCredits.prototype = Object.create(Scene_MenuBase.prototype);
+  Scene_BgpCredits.prototype.constructor = Scene_BgpCredits;
+  Scene_BgpCredits.prototype.createBackground = function() { titleBackground(this); };
+  Scene_BgpCredits.prototype.create = function() {
+    Scene_MenuBase.prototype.create.call(this);
+    const gold = "#f0c75e", light = "#f3e6c8", soft = "#cfc6b4";
+    const lines = [
+      ["DIDACTIC JESUS GAME", 52, gold, 70],
+      [L("aGame", "Bible Games Project"), 28, light, 70],
+      [L("thanks"), 36, gold, 52],
+      [L("god"), 28, light, 42],
+      [L("family"), 28, light, 42],
+      [L("donors"), 28, light, 70],
+      [L("madeWith", "RPG Maker MZ"), 22, soft, 32],
+      [L("plugins", "VisuStella MZ · Casper Gaming (CGMZ)"), 22, soft, 32],
+      [L("bible", "Berean Standard Bible · Santa Biblia libre para el mundo"), 22, soft, 32],
+      [L("fonts", "M+ FONTS · Kurale · Noto Serif · Amiri"), 22, soft, 32],
+    ];
+    const total = lines.reduce((s, l) => s + l[3], 0);
+    let y = (Graphics.height - total) / 2;
+    for (const [text, size, color, step] of lines) {
+      this.addChild(textSprite(text, y, size, color, Math.min(Graphics.width, 1240)));
+      y += step;
+    }
+  };
+  Scene_BgpCredits.prototype.update = function() {
+    Scene_MenuBase.prototype.update.call(this);
+    if (Input.isTriggered("cancel") || Input.isTriggered("ok") || TouchInput.isCancelled() ||
+        (TouchInput.isClicked() && !(this._cancelButton && this._cancelButton.isBeingTouched()))) {
+      SoundManager.playCancel();
+      this.popScene();
+    }
+  };
+
+  //---------------------------------------------------------------------------
+  // Game Over buttons in Spanish and Catalan (the other languages: i18n/ui.txt)
+  //---------------------------------------------------------------------------
+  const GAME_OVER = {
+    es: { Continue: "Continuar", "To Title": "Volver al título" },
+    ca: { Continue: "Continuar", "To Title": "Tornar al títol" },
+  };
+  const _Bitmap_drawText = Bitmap.prototype.drawText;
+  Bitmap.prototype.drawText = function(text, ...rest) {
+    if ((text === "Continue" || text === "To Title") && SceneManager._scene instanceof Scene_Gameover) {
+      const t = GAME_OVER[current()];
+      if (t) text = t[text];
+    }
+    return _Bitmap_drawText.call(this, text, ...rest);
+  };
+
+  window.BGP_Frontend = { deviceLanguage, fitSize, L, Scene_BgpLanguage, Scene_BgpSettings, Scene_BgpCredits };
+})();

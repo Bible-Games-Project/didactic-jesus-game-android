@@ -25,5 +25,6 @@ var $plugins =
 {"name":"--------------------------","status":false,"description":"---------------------------------------------------------------------","parameters":{}},
 {"name":"CGMZ_GameOver","status":true,"description":"Provides more flexibility to the Game Over scene","parameters":{"Custom Images and Music Options":"","GameOver Image Variable":"1","GameOver Music Variable":"2","Images":"[]","Music":"[]","Command Window Options":"","Show Command Window":"true","Command Continue":"Continue","Command Title":"To Title"}},
 {"name":"--------------------------","status":false,"description":"---------------------------------------------------------------------","parameters":{}},
-{"name":"BGP_Translate","status":true,"description":"More languages: swaps the English text at display time.","parameters":{}}
+{"name":"BGP_Translate","status":true,"description":"More languages: swaps the English text at display time.","parameters":{}},
+{"name":"BGP_Frontend","status":true,"description":"First language screen, title menu, settings, credits, full screen.","parameters":{}}
 ];

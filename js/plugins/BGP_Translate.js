@@ -77,17 +77,22 @@
     loadLanguages();
   };
   // The last language chosen (in the options file) is used on the title screen too.
+  // bgpLang: the extra language (null for English, Spanish and Catalan).
+  // bgpLanguage: the language chosen on the first screen (any code, "en", "es", "ca"…).
   ConfigManager.bgpLang = null;
+  ConfigManager.bgpLanguage = null;
   const _ConfigManager_makeData = ConfigManager.makeData;
   ConfigManager.makeData = function() {
     const config = _ConfigManager_makeData.call(this);
     config.bgpLang = this.bgpLang;
+    config.bgpLanguage = this.bgpLanguage;
     return config;
   };
   const _ConfigManager_applyData = ConfigManager.applyData;
   ConfigManager.applyData = function(config) {
     _ConfigManager_applyData.call(this, config);
     this.bgpLang = typeof config.bgpLang === "string" ? config.bgpLang : null;
+    this.bgpLanguage = typeof config.bgpLanguage === "string" ? config.bgpLanguage : this.bgpLang;
   };
   const offered = code => !!code && (window.$bgpLanguages || []).some(l => l.code === code);
   function remember(code) {
@@ -139,9 +144,11 @@
     const cmd = this._list && this._list[this._index];
     const isMenu = cmd && cmd.code === 102 && cmd.parameters[0]._bgpMenu;
     if (!isMenu || !extra.length) return _Game_Interpreter_command102.call(this, params);
-    const result = _Game_Interpreter_command102.call(this, params);
-    const callback = $gameMessage._choiceCallback;
-    $gameMessage._choiceCallback = n => {
+    // The language was chosen on the first screen: answer the menu without showing it.
+    const chosen = menuIndex(ConfigManager.bgpLanguage);
+    const result = chosen < 0 ? _Game_Interpreter_command102.call(this, params) : true;
+    const callback = chosen < 0 ? $gameMessage._choiceCallback : n => { this._branch[this._indent] = n; };
+    const answer = n => {
       const code = n >= 3 ? extra[n - 3].code : null;
       if (code !== lang()) {
         useLanguage(code);
@@ -151,8 +158,39 @@
       if (n >= 3) n = 0; // the English branch
       if (callback) callback(n);
     };
+    if (chosen < 0) $gameMessage._choiceCallback = answer; else answer(chosen);
     return result;
   };
+  // Position of a language in the menu (English, Español, Català, then the extra ones), or -1.
+  function menuIndex(code) {
+    if (!code) return -1;
+    const base = ["en", "es", "ca"].indexOf(code);
+    if (base >= 0) return base;
+    const i = (window.$bgpLanguages || []).findIndex(l => l.code === code);
+    return i < 0 ? -1 : 3 + i;
+  }
+
+  // Choosing a language (first screen, settings). In a game already under way the
+  // language switches change as the menu at the start would have set them.
+  function setLanguage(code) {
+    const extra = offered(code) ? code : null;
+    ConfigManager.bgpLanguage = code;
+    ConfigManager.bgpLang = extra;
+    ConfigManager.save();
+    if ($gameSwitches && [562, 563, 564].some(id => $gameSwitches.value(id))) {
+      $gameSwitches.setValue(562, code !== "es" && code !== "ca");
+      $gameSwitches.setValue(563, code === "es");
+      $gameSwitches.setValue(564, code === "ca");
+    }
+    useLanguage(extra);
+  }
+  // The language the player sees: the game's own if one is under way, else the chosen one.
+  function currentLanguage() {
+    if ($gameSwitches && [562, 563, 564].some(id => $gameSwitches.value(id))) {
+      return lang() || ($gameSwitches.value(563) ? "es" : $gameSwitches.value(564) ? "ca" : "en");
+    }
+    return ConfigManager.bgpLanguage || "en";
+  }
 
   // The message plugin reads the choices from the event list itself, so the list gets them.
   const menuCache = new WeakMap();
@@ -521,5 +559,8 @@
   };
 
   // For checks from the browser console: BGP_Translate.layout("text", true)
-  window.BGP_Translate = { layout, get pack() { return pack; }, get code() { return packCode; }, requestPack };
+  window.BGP_Translate = {
+    layout, get pack() { return pack; }, get code() { return packCode; }, requestPack,
+    setLanguage, currentLanguage, isPackReady, uiText,
+  };
 })();

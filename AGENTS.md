@@ -20,3 +20,11 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   `i18n/ui.txt`. The map of Israel has one picture per language (`Mapa Israel Png_<code>.png`,
   drawn by `scripts/i18n/map-labels/make.mjs`, chosen by the plugin; es/ca by switch). Game Over
   is drawn as text by the plugin (`img/system/GameOver.png` is no longer used).
+- `js/plugins/BGP_Frontend.js` (Dec 2026): first-start language screen (device language
+  preselected, saved as `ConfigManager.bgpLanguage`; a new game then skips the Map069 menu),
+  title menu New game / Continue / Settings / Credits, own settings scene replacing
+  `Scene_Options` (one-tap rows, draggable volume bars, autosave on by default and respected),
+  credits, and screen filling: the game size follows the window's shape (4:3–2.4, height 720),
+  the 1280x720 UI and pictures stay centred. Phones: first touch asks for full screen +
+  landscape lock, and a "rotate" notice in portrait. Do not edit android/ or ios/ files: the
+  console manages them and refuses commits that change them.
