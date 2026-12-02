@@ -1,0 +1,479 @@
+# Map052 (Sychar (Samaria))
+@0589024e
+\C[6]那城里有许多撒玛黎雅人信了耶稣，因为那妇人作证说：“他说出了我所做过的一切。”
+
+# Map052 (Sychar (Samaria))
+@ba671b62
+耶稣，请和我们住在一起吧！
+
+# Map052 (Sychar (Samaria))
+@82bf27b1
+\C[6]耶稣就在那里住了两天。
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@7d60f537
+\C[6]小心撒玛黎雅的人……他们和犹太人合不来。离他们远一点。
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@c6303a04
+\C[6]过了两天，耶稣离开那里，往加里肋亚去了。他自己曾作证说：先知在自己的家乡是不受尊敬的。
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@d8caaaa1
+\C[18]耶稣又来到加里肋亚的加纳（南边），就是他变水为酒的地方。
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@cab49baa
+\C[6]耶稣进入一个村庄时，迎面来了十个麻风病人。他们远远地站着，高声喊说：
+
+# Map052 (Sychar (Samaria)) — Leper
+@73a42b6d
+耶稣，师傅，可怜我们吧！
+
+# Map052 (Sychar (Samaria)) — Jesus
+@afa4b30a
+你们去，叫司祭们检查你们吧。
+
+# Map052 (Sychar (Samaria))
+@feb547fa
+\C[6]他们去的时候，就洁净了。
+
+# Map052 (Sychar (Samaria))
+@a2212309
+\C[6]其中一个看见自己痊愈了，就回来高声光荣天主，俯伏在耶稣脚前感谢他——这人是个撒玛黎雅人。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@d3d5cef1
+不是十个都洁净了吗？那九个在哪里呢？除了这个外邦人，没有别人回来光荣天主吗？
+
+# Map052 (Sychar (Samaria)) — Jesus
+@8ded48b7
+起来，去吧！你的信德救了你！
+
+# Map052 (Sychar (Samaria))
+@c5117bea
+\C[18]前往葛法翁。到了那里，就去海边，和一群想再听你讲一个比喻的孩子们谈谈。
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@b0d567ca
+\C[6]耶稣又来到加里肋亚的加纳，就是他变水为酒的地方。
+
+# Map053 (Gennesaret (Genesaret)) — \C[6]Teacher
+@a0ccead3
+\C[6]有一次，耶稣站在革乃撒勒湖边，群众拥挤着他，要听天主的话。
+
+# Map053 (Gennesaret (Genesaret))
+@95c95b95
+\C[6]他看见两只船停在湖边，渔夫们已经下了船，正在洗网。 || \C[6]耶稣上了其中一只属于西满的船，请他把船稍微划离岸边。
+
+# Map053 (Gennesaret (Genesaret)) — Jesus
+@ffc03e61
+你们要悔改自己的罪，就必得救。
+
+# Map053 (Gennesaret (Genesaret)) — \C[6]Teacher
+@f5b59dac
+\C[6]做得好，\C[11]\N[23]\C[6]！你很会传扬喜讯。
+
+# Map053 (Gennesaret (Genesaret))
+@7e0ebc01
+\C[18]任务：向革乃撒勒的人们宣讲，尽可能多地使人皈依。
+
+# Map053 (Gennesaret (Genesaret)) — Priest
+@c96a6dd6
+我们正在祈祷。请勿打扰。
+
+# Map053 (Gennesaret (Genesaret))
+@e059cb8d
+你要是想捕鱼，就需要小船驾驶执照。你想参加考试吗？\C[18]往你的右边走。
+
+# Map053 (Gennesaret (Genesaret))
+@7d78d8d6
+你要是想捕鱼，就需要小船驾驶执照。你想参加考试吗？每次考试要30个德纳。
+
+# Map054 — Philip
+@d7562b50
+我们已经告诉师傅，我们捕了一整夜的鱼了……
+
+# Map054 — Andrew
+@17da5aca
+他不相信我们吗……？
+
+# Map054 — Jesus
+@6eae3a5b
+……
+
+# Map054 — \C[6]Teacher
+@7621aebe
+\C[6]他们照做了，网住了一大群鱼，网都要破裂了。他们就招呼另一只船上的同伴来帮助他们。
+
+# Map054
+@c0163ca1
+\C[6]他们来了，装满了两只船，船都要沉下去了。西满伯多禄看见了，就跪伏在耶稣膝前，说：
+
+# Map054 — Simon
+@6b244bdd
+主，请你离开我，因为我是个罪人。
+
+# Map054
+@864f3461
+\C[6]因为他和同他在一起的人，对他们所捕获的鱼都十分惊讶；他的伙伴载伯德的儿子雅各伯和若望也是这样。 || \C[6]耶稣对西满说：
+
+# Map054 — Jesus
+@7f4bd735
+不要害怕，从今以后你要捕的是人。
+
+# Map054
+@8a42fd43
+\C[6]他们把船拢了岸，就舍弃一切，跟随了他。
+
+# Map055
+@5417dd94
+师傅，你的表兄洗者若翰被关进监狱了。
+
+# Map055 — \C[6]Teacher
+@143a2aa0
+\C[6]耶稣听说若翰被捕了，就退避到加里肋亚去。 || \C[6]他离开纳匝肋，来到靠海的葛法翁住下，那里属于则步隆和纳斐塔里地区。
+
+# Map055
+@05d205b2
+\C[6]这是为应验依撒意亚先知所说的话：“则步隆地和纳斐塔里地，沿海的路，约旦河对岸，外邦人的加里肋亚—— || \C[6]那坐在黑暗中的百姓，看见了一道皓光；那坐在死亡阴影之地的人，有光照亮了他们。”
+
+# Map055
+@95392323
+\C[6]从那时起，耶稣开始宣讲说：“你们悔改吧！因为天国临近了。”
+
+# Map055
+@b7b3c806
+\C[18]耶稣去了葛法翁的会堂。
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@2219dfe1
+\C[6]耶稣和同伴们来到葛法翁。一到安息日，耶稣就进了会堂施教。\C[18]（在诵经台上。）
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@aee07f00
+今天我要给你们讲解圣经的意义。
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@ede1a9f6
+\C[6]人们都惊奇他的教训，因为他教训他们，正像有权威的人，不像经师们一样。
+
+# Map057 (Synagogue (Sinagoga))
+@8ffb15ee
+\C[6]忽然，会堂里有一个附邪魔的人喊叫起来：
+
+# Map057 (Synagogue (Sinagoga)) — Possessed
+@d11e6e3b
+纳匝肋人耶稣，我们与你有什么相干？你来毁灭我们吗？我知道你是谁：你是天主的圣者！
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@84dd4e06
+不要作声！从他身上出来！
+
+# Map057 (Synagogue (Sinagoga)) — Evil
+@7509a217
+有本事就来抓我啊！
+
+# Map057 (Synagogue (Sinagoga))
+@32f563b3
+这人莫非就是达味之子吗？
+
+# Map057 (Synagogue (Sinagoga)) — Pharisee
+@89a0cd76
+这人驱魔，无非是仗赖魔王贝耳则布罢了。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@dc8e8417
+凡自相纷争的国家，必然荒废；凡自相纷争的城市或家庭，必站立不住。 || 如果撒殚驱逐撒殚，就是自相纷争，他的国怎能站得住呢？ || 如果我仗赖贝耳则布驱魔，你们的子弟又仗赖谁驱魔呢？为此，他们将是你们的判官。 || 但如果我是仗赖天主的神驱魔，那么，天主的国已来到你们中间了。
+
+# Map057 (Synagogue (Sinagoga)) — Teacher of the Law
+@bf2608af
+的确，人怎能进入壮士家中，抢劫他的家具呢？除非先把那壮士捆起来，才能抢劫他的家。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@ed0bbe97
+不与我在一起的，就是反对我；不与我一起收集的，就是在分散。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@50e01c9d
+所以我告诉你们：人所犯的一切罪和亵渎的话，都可以得到赦免；但亵渎圣神的，必不得赦免。 || 凡出言反对人子的，可以得到赦免；但出言反对圣神的，在今世和来世，都不得赦免。
+
+# Map057 (Synagogue (Sinagoga)) — Teacher of the Law
+@6a753f43
+你可真有把握……跟我们来，我们给你看样东西。
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@7f3fa45f
+\C[6]耶稣又在海边开始施教。
+
+# Map057 (Synagogue (Sinagoga))
+@ace46825
+\C[6]有极多的群众聚集到他那里，他只好上了一只船坐下，群众都在岸上。 || \C[6]他用比喻教训他们许多事。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@bf0f5ed9
+安息日许行善呢，还是作恶呢？救命呢，还是害命呢？
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@2a692a90
+\C[6]他们都不作声。耶稣怒目环视他们，因他们的心硬而悲伤。 || \C[6]然后对那人说：
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@51196045
+伸出你的手来！
+
+# Map057 (Synagogue (Sinagoga))
+@89c08d7a
+\C[6]他一伸手，手就复原了。
+
+# Map057 (Synagogue (Sinagoga))
+@632c093a
+谢谢你，耶稣！
+
+# Map057 (Synagogue (Sinagoga))
+@f9b3a6b1
+\C[6]法利塞人出去，就同黑落德党人商议怎样除掉耶稣。
+
+# Map057 (Synagogue (Sinagoga))
+@b7fd8ae7
+\C[6]耶稣知道了，就离开那里。有许多人跟随他，他治好了他们所有人，并嘱咐他们不要把他传扬出去。
+
+# Map057 (Synagogue (Sinagoga))
+@1c25e1f4
+\C[6]那时，有人给耶稣带来一个附魔的人，他又瞎又哑。耶稣治好了他，他就能说话，也能看见了。
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@dba5b4b7
+\C[6]那里有一个人，一只手枯了。 || \C[6]他们窥察耶稣会不会在安息日治病，好控告他。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@022a5acd
+起来，站到中间来。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@8d27acfa
+你，恢复视力和说话的能力吧。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@12fb7d38
+你还好吗？
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@a44122e9
+\C[6]去讲台那里讲话吧。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@b929fc05
+我是从天上降下的生活的食粮。谁吃了这食粮，必要生活到永远。 || 我所要赐给的食粮，就是我的肉，是为世界的生命而赐给的。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@ca283858
+凡父交给我的，必到我这里来；而到我这里来的，我必不把他抛弃。 || 因为我从天上降下来，不是为执行我的旨意，而是为执行派遣我来者的旨意。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@d21036e3
+派遣我来者的旨意就是：凡他交给我的，叫我连一个也不失落，而且在末日还要使他复活。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@bf4b020f
+因为我父的旨意是：凡看见子而信他的，必获得永生，并且在末日我要使他复活。
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@7c8f576c
+\C[6]于是犹太人对耶稣窃窃私议起来。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@2180e6f0
+父啊，天地的主宰！我称谢你，因为你将这些事瞒住了智慧和明达的人，而启示给了小孩子。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@58a5c5b6
+是的，父啊！因为这是你所喜悦的。我父将一切都交给了我。 || 除了父，没有人认识子；除了子和子所愿意启示的人，也没有人认识父。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@a169d90c
+凡劳苦和负重担的，你们都到我跟前来，我要使你们安息。 || 你们背起我的轭，跟我学吧！因为我是良善心谦的，这样你们必要找到你们灵魂的安息。 || 因为我的轭是柔和的，我的担子是轻松的。
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@16e3960e
+\C[6]那七十二人欢欢喜喜地回来了。
+
+# Map057 (Synagogue (Sinagoga))
+@8be70a26
+主，因着你的名，连魔鬼都屈服于我们。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@498f240e
+我看见撒殚像闪电一样从天上坠落。 || 看，我已给了你们权柄，可以践踏蛇和蝎子，并能制伏仇敌的一切势力，没有什么能伤害你们。 || 但是，你们不要因为魔鬼屈服于你们而喜乐，却要因为你们的名字已登记在天上而喜乐。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@ed1342a1
+是的，父啊！因为这是你所喜悦的。
+
+# Map057 (Synagogue (Sinagoga)) — Priest
+@452c8294
+师傅，我该做什么才能承受永生？
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@e5551eed
+法律上写了什么？你是怎样读的？
+
+# Map057 (Synagogue (Sinagoga))
+@8556fb12
+“你应当全心、全灵、全力、全意，爱上主你的天主；并爱近人如你自己。”
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@22a44356
+你答对了。你这样做，就必得生命。
+
+# Map057 (Synagogue (Sinagoga))
+@d12bb434
+可是，谁是我的近人呢？
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@6d8d6427
+\C[6]耶稣回答说：
+
+# Map057 (Synagogue (Sinagoga))
+@c6fbec74
+这是什么事？是一种带有权威的新教训！他连邪魔也命令，它们也都服从他！
+
+# Map057 (Synagogue (Sinagoga))
+@90d16f13
+\C[6]耶稣的名声就立刻传遍了加里肋亚全境。
+
+# Map057 (Synagogue (Sinagoga))
+@10e532bf
+\C[6]耶稣和同伴们一出会堂，就同雅各伯和若望来到西满和安德肋的家。\C[18]（在葛法翁。）
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@ccb9c21b
+\C[6]现在\C[18]去伯达尼，耶稣的朋友玛利亚、玛尔大和拉匝禄住的村子。找到他们，和玛尔大谈谈。\C[6]好吗？
+
+# Map058 — \C[6]Teacher
+@35f2bda2
+\C[6]有一个麻风病人来到耶稣跟前，跪下求他说：
+
+# Map058 — Leper
+@36864c68
+你若愿意，就能洁净我。
+
+# Map058
+@fa6b4d79
+\C[6]耶稣动了怜悯的心，伸手摸了摸他。
+
+# Map058 — Jesus
+@678f7e1e
+我愿意，你洁净了吧！
+
+# Map058 — Leper
+@93bae66a
+你治好我了！
+
+# Map058
+@8bd7c971
+\C[6]麻风病立刻离开了他，他就洁净了。耶稣随即严厉嘱咐他，打发他走，说：
+
+# Map058 — Jesus
+@8c59df7a
+你要小心，什么也不要告诉人；但要去叫司祭检查你，并为你的洁净献上梅瑟所规定的礼物，给他们作证据。
+
+# Map058
+@3afbc265
+\C[6]那人出去后，却开始大肆宣扬，把这事传开了。 || \C[6]以致耶稣不能再公然进城，只好留在外面荒野的地方。人们却从各处到他那里来。
+
+# Map058
+@991ff75e
+\C[18]回到葛法翁，去西满岳母的家。
+
+# Map058 — \C[6]Teacher
+@e47a3f90
+\C[6]小心麻风病！它通过空气传播。你可以买个口罩。它就是两千年前的“新冠”。好吗？
+
+# Map058 — \C[6]Teacher
+@ad4aeb28
+\C[6]不要碰麻风病人。就算戴着口罩，你也防不住他们！
+
+# Map059 — \C[6]Teacher
+@48b1a109
+\C[6]后来，耶稣在玛窦家里吃饭的时候，有许多税吏和罪人也来同耶稣和他的门徒一起吃饭。
+
+# Map059
+@7963038d
+你们的师傅为什么和税吏、罪人一起吃饭呢？
+
+# Map059 — Jesus
+@ab6453dc
+不是健康的人需要医生，而是有病的人。 || 你们去研究一下“我喜欢仁爱胜过祭献”是什么意思吧。
+
+# Map059 — \C[6]Teacher
+@c32ce626
+\C[6]耶稣又进了会堂。
+
+# Map060 — Jesus
+@e60efd86
+听着！我要给你们讲几个比喻。
+
+# Map060 — Jesus
+@3a08004f
+我困了。
+
+# Map060 — Jesus
+@4b651451
+呼呼……
+
+# Map060 — \C[6]Teacher
+@453347a3
+\C[6]忽然起了一阵狂风，波浪打进船里，船里几乎满了水。
+
+# Map060
+@94e52eb1
+\C[6]耶稣却在船尾枕着枕头睡觉。
+
+# Map060 — Peter
+@fbed07d4
+师傅，我们要丧亡了，你不管吗？
+
+# Map060 — Jesus
+@5edf871a
+住口！安静吧！
+
+# Map060 — Jesus
+@b0f12523
+你们为什么这样胆怯？你们还没有信德吗？
+
+# Map060 — Andrew
+@e8b7dda0
+这到底是谁？连风和海也听从他？
+
+# Map060
+@e0c21c15
+\C[6]他们来到海的对岸，到了革拉撒人的地区。
+
+# Map060 — \C[6]Teacher
+@73584589
+\C[6]他又给他们讲了另一个比喻：
+
+# Map060 — Jesus
+@ca613da9
+天国好像酵母，有个妇女拿来，藏在三斗面里，直到全部发了酵。
+
+# Map060
+@40289929
+\C[6]耶稣用比喻对群众讲了这一切，不用比喻，就什么也不对他们讲。这是为应验先知所说的话：
+
+# Map060
+@f330caed
+\C[6]“我要开口讲说比喻，我要讲出创世以来所隐藏的事。”
+
+# Map060
+@5b8682a3
+\C[6]耶稣遣散了群众，\C[18]就到西满的岳母家去了（在葛法翁）。
+
+# Map060 — \C[6]Teacher
+@0419f738
+\C[6]耶稣又问：
+
+# Map060 — Jesus
+@b5b7f219
+我们可以把天主的国比作什么呢？或者用什么比喻来表达它呢？它好像一粒芥子，撒在地里的时候，比地上的一切种子都小。

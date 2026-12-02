@@ -1,0 +1,479 @@
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@ac94204a
+这食物是人子要赐给你们的，因为他是天父天主所印证的。
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@37052393
+\C[6]从此，耶稣的门徒中有许多人退去了，不再同他往来。耶稣就问那十二人：
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@de49bfac
+你们也愿意走吗？
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@9836183e
+主，你有永生的话，我们去投奔谁呢？我们已经相信，并且知道你是天主的圣者。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@53a8e3f5
+我不是拣选了你们十二人吗？但你们中间却有一个是魔鬼！
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@1cec31b8
+\C[6]他是指依斯加略人西满的儿子犹达斯说的。因为这人虽是十二人中的一个，后来却要出卖耶稣。
+
+# Map043 (Capernaum (Cafarnaún))
+@a392baeb
+\C[6]村子里还剩下一些魔鬼。
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@7d8b34b7
+\C[6]清晨，天还很黑，耶稣就起来，出去到一个荒野的地方祈祷。
+
+# Map043 (Capernaum (Cafarnaún)) — Simon
+@ded3426b
+大家都在找你！
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@c28eb74a
+我们到邻近的村镇去吧，好让我也在那里宣讲，因为我是为这事而来的。
+
+# Map043 (Capernaum (Cafarnaún))
+@82161f11
+你要是想捕鱼，就需要小船驾驶执照。只有在革乃撒勒海岸才能考到。
+
+# Map043 (Capernaum (Cafarnaún))
+@77d1aa1b
+\C[6]他们来到葛法翁，收双德拉克马殿税的人来到伯多禄跟前，问他说：
+
+# Map043 (Capernaum (Cafarnaún)) — Tax collector
+@34d19753
+你们的师傅不纳双德拉克马吗？
+
+# Map043 (Capernaum (Cafarnaún))
+@fc57c277
+\C[6]伯多禄一进屋，耶稣就先对他说话。
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@099fa23b
+给，这是师傅和我的。
+
+# Map043 (Capernaum (Cafarnaún))
+@e3f88602
+好的。
+
+# Map043 (Capernaum (Cafarnaún))
+@344ad83b
+x1:\I[260] 鱼 x4:\I[314] 德拉克马
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@906fa065
+我派遣你们！
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@81d0411c
+\C[18]去这个镇上的会堂。到了那里，就去叫作“约柜”的地方，\C[6]那里存放着《托拉》经卷。明白吗？
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@888e4580
+你们小心，不要轻视这些小子中的任何一个，因为我告诉你们：他们的天使在天上常见我在天之父的面。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@c68aad0a
+你们以为如何……？
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@b2d39ff3
+\C[6]那时，伯多禄前来对耶稣说：
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@67fed842
+主，若我的弟兄得罪了我，我该宽恕他多少次？到七次吗？
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@36e12419
+我告诉你：不是到七次，而是到七十七次！
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@c08040ee
+所以……
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@e1ff9af0
+\C[6]这些事以后，主又指定了另外七十二人，派遣他们两个两个地在他前面，到他自己要去的各城各地方去。 || \C[6]他对他们说：
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@216ffe52
+你们要求庄稼的主人，派工人来收他的庄稼。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@6b479bed
+去吧！我派遣你们，好像羊羔进入狼群中。
+
+# Map043 (Capernaum (Cafarnaún))
+@ccb7a945
+\C[18]和被选中的人谈谈，派他们出去传扬喜讯。
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@f2ab8815
+\C[6]耶稣给他们讲了一个比喻，说明应当常常祈祷，不可灰心。
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@c55b5eb6
+\C[6]这些事以后，耶稣在提庇黎雅海边又显现给门徒们。他是这样显现的：
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@81454439
+孩子们，你们有什么鱼吗？
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@a2ae957a
+你们把网撒在船的右边，就会捕到。
+
+# Map043 (Capernaum (Cafarnaún)) — John
+@551499e9
+是主！
+
+# Map043 (Capernaum (Cafarnaún))
+@7a121089
+\C[6]西满伯多禄一听说是主，就束上外衣（他原是赤着身子的），跳进海里。
+
+# Map043 (Capernaum (Cafarnaún))
+@8583968f
+\C[6]其他的门徒乘着小船，拖着满网的鱼来了，因为他们离岸不远，只有一百米左右。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@7a6cec6e
+把你们刚才捕的鱼拿几条来。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@44d951e0
+若望的儿子西满，你比这些人更爱我吗？
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@838884cf
+是的，主，你知道我爱你。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@d68792d1
+你喂养我的羔羊。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@5a6b049e
+若望的儿子西满，你爱我吗？
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@91733931
+你放牧我的羊群。
+
+# Map043 (Capernaum (Cafarnaún))
+@bcc90f50
+主，你知道一切，你知道我爱你。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@a8cecb96
+你喂养我的羊群。 || 我实实在在告诉你：你年少的时候，自己束上腰，往你愿意的地方去； || 但到了老年，你要伸出手来，别人要给你束上腰，带你往你不愿意的地方去。
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@dccf7691
+\C[6]耶稣说这话，是指明伯多禄要以怎样的死来光荣天主。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@fa3af125
+跟随我吧！
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@569837df
+主，他怎么样呢？
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@644709c0
+如果我愿意他留下，直到我回来，与你有什么关系？你跟随我吧！
+
+# Map043 (Capernaum (Cafarnaún))
+@38785bf8
+\C[6]十一个门徒往加里肋亚去，到了耶稣给他们指定的山上。他们一看见他，就朝拜了他，但也有人心里怀疑。 || \C[6]耶稣就上前对他们说：
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@a14e435c
+\C[6]过了几天，耶稣又回到葛法翁。 || \C[6]人们一听说他在家里，就聚集了许多人，甚至连门前也没有空地了，耶稣就向他们讲道。
+
+# Map043 (Capernaum (Cafarnaún))
+@e21f46ab
+\C[6]前往贝特赛达。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@6d30ae61
+\C[6]士兵们不会让你进入耶路撒冷新城。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@3831293b
+\C[6]于是犹太人在节日里寻找他。 || \C[18]前往圣殿。\C[6]你可以从耶路撒冷下城东北边的台阶上去。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@34548f11
+那个耶稣……他是个好人。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@20ee7c5e
+那个耶稣……他不是好东西。他在欺骗百姓。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@ff546965
+\C[6]耶稣前行时，看见一个生来就瞎眼的人。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Peter
+@57d7e38f
+辣彼，是谁犯了罪，是他自己，还是他的父母，以致他生来就瞎眼呢？
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@45bb7942
+不是他犯了罪，也不是他的父母，而是为在他身上显扬天主的作为。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@23bce225
+趁着白天，我们必须做派遣我来者的工作；黑夜一到，就没有人能工作了。 || 我在世界上的时候，我是世界的光。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@82f635de
+\C[6]耶稣说了这话，就往地上吐了唾沫，用唾沫和了泥，抹在那人的眼睛上，对他说：
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@feb14f62
+去，到史罗亚水池里洗一洗。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@f2371970
+\C[6]他就去洗了，回来时已经看见了。 || \C[6]他的邻居和以前见过他讨饭的人就问：“这不是那个常坐着讨饭的人吗？”
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@0daac241
+\C[6]现在你可以去找\C[18]一群心存疑问的犹太人。\C[6]他们在\C[18]赛马场的西边，耶路撒冷下城里。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@c447c04b
+我实实在在告诉你们……
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@7736a90e
+\I[314] 你找到了14个德纳！
+
+# Map045 — Angel
+@c89788ad
+起来！带着孩子和他的母亲逃往埃及，住在那里，直到我再告诉你，因为黑落德要寻找这孩子，把他杀掉。
+
+# Map045 — Joseph
+@70a57a0d
+玛利亚，快醒醒！我们要去埃及（以色列的西南边）。黑落德想杀害耶稣。
+
+# Map045 — \C[6]Teacher
+@899ddb34
+\C[6]这是为应验上主借先知所说的话：“我从埃及召回了我的儿子。”
+
+# Map045
+@e1d6be95
+\C[6]黑落德见自己被贤士们愚弄了，就大发忿怒。
+
+# Map045
+@f725e706
+\C[6]他派人按照他从贤士们那里查问到的时间，把白冷及其周围所有两岁及以下的男孩都杀死了。
+
+# Map045
+@cb5fefb2
+\C[6]“在辣玛听到了号哭和痛哭的声音，是辣黑耳哭她的子女，不肯受安慰，因为他们都不在了。”
+
+# Map045
+@3a0824c8
+\C[6]快！士兵们来抓你们了！逃往埃及吧。
+
+# Map046 (Egypt (Egipto)) — \C[6]Teacher
+@06d833d6
+\C[6]黑落德死后，上主的天使在埃及托梦给若瑟说：
+
+# Map046 (Egypt (Egipto))
+@e999ef6c
+\C[6]“起来！带着孩子和他的母亲，往以色列地去，因为那些谋害孩子性命的人已经死了。” || \C[6]若瑟就起来，带着孩子和他的母亲，来到了以色列地。
+
+# Map046 (Egypt (Egipto))
+@74fb519c
+\C[6]但他听说阿尔赫劳接替他父亲黑落德作了犹太王，就怕往那里去。 || \C[6]他在梦中得到指示，就退避到加里肋亚境内，去住在一座名叫纳匝肋的城里。 || \C[6]这是为应验先知们所说的话：“他将被称为纳匝肋人。”
+
+# Map046 (Egypt (Egipto)) — \C[6]Teacher
+@6870991e
+\C[6]前往纳匝肋。到了那里，就回家吧（现在会是若瑟的家，还是玛利亚的家呢？）。
+
+# Map046 (Egypt (Egipto))
+@cccd184b
+\C[6]小心蛇！它们有毒。
+
+# Map047 (Inn (Posada)) — Joseph
+@0df3b199
+我们在找住的地方。我们付得起钱。我们会住很久（直到黑落德死了，他们不再迫害我们）。
+
+# Map047 (Inn (Posada))
+@ba309e7b
+嗯……我们还剩一个房间。要预先付款：70个德纳。如果住得更久，还要另外付钱。你们要住下吗？
+
+# Map047 (Inn (Posada))
+@ca07e67e
+\C[6]你们的房间在地下室，左边最里面的那间。
+
+# Map047 (Inn (Posada)) — Slave
+@36f5f2c5
+我是奴隶，别跟我说话。
+
+# Map048 — Mary
+@b6d70088
+主，感谢你照顾我们的家庭。
+
+# Map048 — Angel
+@c8da4594
+起来！带着孩子和他的母亲，往以色列地去，因为那些谋害孩子性命的人已经死了。
+
+# Map049 (Inn (Posada)) — \C[6]Teacher
+@5608a618
+\C[6]这些事以后，耶稣和他的门徒来到犹太地区，他同他们在那里住了一些时候，并施洗。\C[18]（在约旦河边。）去那里吧。
+
+# Map050 (Jordan river (Río Jordan))
+@fad79a26
+耶稣！我想受洗。
+
+# Map050 (Jordan river (Río Jordan)) — Jesus
+@04860ef8
+欢迎你加入天主子女的大家庭。
+
+# Map050 (Jordan river (Río Jordan)) — Jesus
+@c31b15a7
+让我的一位门徒来做吧。
+
+# Map050 (Jordan river (Río Jordan)) — Jesus
+@84bf7784
+恭喜你，你受洗了。
+
+# Map050 (Jordan river (Río Jordan)) — \C[6]Teacher
+@d7112fe1
+\C[6]若翰也在靠近撒林的艾农施洗，因为那里水多，人们不断地来受洗。
+
+# Map050 (Jordan river (Río Jordan)) — \C[6]Teacher
+@4e4c4d57
+\C[6]耶稣和他的门徒施洗了一段时间。
+
+# Map050 (Jordan river (Río Jordan))
+@1329011d
+\I[314] 你找到了13个德纳！
+
+# Map051 (Aenon (Enón)) — \C[6]Teacher
+@8afe0b4a
+\C[6]若翰的门徒和一个犹太人，为了取洁礼的事起了争论。
+
+# Map051 (Aenon (Enón))
+@9c2769a7
+辣彼，你看，那曾在约旦河对岸同你在一起、你为他作过证的那一位，他也在施洗，众人都到他那里去了。
+
+# Map051 (Aenon (Enón)) — John
+@3d8c763c
+人除非由天上赐给他，否则什么也不能领受。你们自己可以为我作证，我曾说过：“我不是默西亚，而是被派遣在他前面的。”
+
+# Map051 (Aenon (Enón))
+@902eda3b
+有新娘的才是新郎；新郎的朋友站着，听见新郎的声音就非常喜乐。 || 我这喜乐现在已满全了。他必兴盛，我却必衰微。
+
+# Map051 (Aenon (Enón))
+@df5dd88b
+\C[6]若翰还用许多别的劝勉，向百姓传报喜讯。后来黑落德把若翰关进了监狱。
+
+# Map051 (Aenon (Enón)) — \C[6]Teacher
+@4441f59e
+\C[6]法利塞人听说耶稣收的门徒和施的洗比若翰还多（其实不是耶稣自己施洗，而是他的门徒）。
+
+# Map051 (Aenon (Enón))
+@fcae952c
+\C[6]耶稣知道了这事，就离开犹太，又回加里肋亚去了。
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@3fe435b9
+\C[6]那里有雅各伯井。耶稣因走路疲倦，就坐在井旁。那时大约是正午。
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@72038f13
+\C[6]有一个撒玛黎雅妇人来打水。（他的门徒到城里买食物去了。）
+
+# Map052 (Sychar (Samaria)) — Jesus
+@d08a583a
+请给我点水喝。
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@61ee5f5b
+\C[6]因为犹太人和撒玛黎雅人不相往来。
+
+# Map052 (Sychar (Samaria)) — Samaritan
+@9fa5520c
+你是犹太人，怎么向我一个撒玛黎雅妇人要水喝呢？
+
+# Map052 (Sychar (Samaria)) — Jesus
+@66cb9582
+如果你知道天主的恩赐，也知道向你说“请给我点水喝”的是谁，你或许早求了他，他也早给了你活水。
+
+# Map052 (Sychar (Samaria)) — Samaritan
+@98ce9fd2
+先生，你没有汲水的器具，井又深，你从哪里得活水呢？ || 难道你比我们的祖先雅各伯还大吗？他给了我们这口井，他自己和他的子孙以及他的牲畜，都喝过这井里的水。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@60bc8da5
+凡喝这水的，还要再渴；但谁若喝了我赐给他的水，他将永远不渴。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@85393f81
+我赐给他的水，将在他内成为涌到永生的水泉。
+
+# Map052 (Sychar (Samaria)) — Samaritan
+@a529ebd5
+先生，请给我这水吧！免得我再渴，也不用再来这里打水。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@3680356f
+去，叫你的丈夫来，再回到这里。
+
+# Map052 (Sychar (Samaria)) — Samaritan
+@78fae1e9
+我没有丈夫。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@b051cc30
+你说“我没有丈夫”，说得对。其实你有过五个丈夫，你现在有的也不是你的丈夫。你说的是实话。
+
+# Map052 (Sychar (Samaria)) — Samaritan
+@26c1ede7
+先生，我看出你是一位先知。我们的祖先在这座山上朝拜天主，你们犹太人却说，应该朝拜的地方是在耶路撒冷。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@c2e95b37
+妇人，你相信我吧！时候要到，那时你们朝拜父，既不在这座山，也不在耶路撒冷。 || 你们朝拜你们所不认识的，我们朝拜我们所认识的，因为救恩是出自犹太人。 || 但时候要到，现在就是，那些真正朝拜的人，要以心神以真理朝拜父，因为父就是要找这样朝拜他的人。 || 天主是神，朝拜他的人，应当以心神以真理去朝拜。
+
+# Map052 (Sychar (Samaria))
+@f3559831
+我知道默西亚要来。他来了，必会把一切告诉我们。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@e0be321f
+同你说话的我就是。
+
+# Map052 (Sychar (Samaria)) — \C[6]Teacher
+@200f7dbe
+\C[6]就在这时，他的门徒回来了，他们惊奇他竟和一个妇人谈话。 || \C[6]那妇人就留下水罐，回到城里，对人们说：
+
+# Map052 (Sychar (Samaria))
+@e46f8c45
+你们来看！有一个人说出了我所做过的一切。莫非他就是默西亚吗？
+
+# Map052 (Sychar (Samaria)) — James
+@afcfe598
+辣彼，吃点东西吧。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@eada0917
+我有一种食物，是你们所不知道的。
+
+# Map052 (Sychar (Samaria)) — Nathanael
+@f92b16c9
+难道有人给他拿来了吃的吗？

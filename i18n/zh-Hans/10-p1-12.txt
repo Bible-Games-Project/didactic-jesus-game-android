@@ -1,0 +1,479 @@
+# Map041 (Outside of the Temple (Exterior del Templo)) — Mary
+@57c0a99d
+孩子，为什么你这样对待我们？看，你父亲和我一直痛苦地找你。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@a616526b
+你们为什么找我？你们不知道我必须在我父的家里吗？
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@5a1d3b2d
+\C[6]他们却不明白他对他们说的这话。他就同他们下去，回到纳匝肋，听命于他们。 || \C[6]他的母亲把这一切事都默存在心中。耶稣在智慧和身量上，并在天主和人前的恩爱上，渐渐增长。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@b41ba80b
+\C[6]十八年后，在约旦河边……
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@5efddd5f
+你好，经师。你愿意让我给你讲解圣经吗？ || 依撒意亚先知书7:14写着：“看，童贞女将怀孕生子，人们将称他的名字为厄玛奴耳”（意思是“天主与我们同在”）。 || 我的母亲是因圣神的工作怀了我。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@33ebe815
+亵渎！
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@972d715f
+你好，经师。你知道耶肋米亚先知书31:15吗？那里说：“在辣玛听到了哀号和痛哭的声音， || 是辣黑耳哭她的子女，不肯受安慰，因为他们都不在了。”这说的是黑落德下令杀死白冷所有两岁以下男孩的时候。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@09396fde
+我才不在乎。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@3b5149e7
+这么聪明是从哪里来的？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@6f52a665
+你好，经师。你知道怎样解释米该亚先知书吗？ || 米该亚先知书5:2写着：“白冷厄弗辣大，你在犹大的众家族中虽然是小的， || 但将由你为我出生一位统治以色列的人；他的根源来自上古，来自永远的日子。” || 我就是生在白冷的……
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@431471dc
+你这个臭小子……想找麻烦吗？ || 别再说下去了。你不知道你可能因亵渎被定罪吗？
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@056c6c60
+\C[6]然后耶稣回到加里肋亚，\C[18]走的是羊门北边的那条路。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@3e5f1ee4
+你好，需要什么吗？
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@801981f2
+你好，需要点什么吗？
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@a9e5aa3c
+我能帮你吗？
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@0cd60d0b
+我什么都不会卖给你。纳匝肋来的人，我连水都不给。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@6a54024b
+你好，我能帮你吗？
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@467631a4
+你好，你能给我买点东西吗？
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@d2d425e7
+我有这一带最好的地图！你有兴趣吗？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@6b8999d8
+\C[6]节期过了一半，耶稣上圣殿去施教。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@1cba2492
+这人没有上过学，怎么会这样有学问呢？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@53937690
+我的教训不是我的，而是派遣我来者的。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@8acbb7e2
+这不就是他们想要杀害的那个人吗？看，他在公开讲话，他们却什么也不对他说。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@6b22692b
+难道首领们真的认定这人就是默西亚吗？可是我们知道这人是从哪里来的；默西亚来的时候，却没有人知道他是从哪里来的。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@99f16f61
+你们认识我，也知道我是从哪里来的。我不是由我自己来的，但那派遣我来的是真实的。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@fe653704
+你们不认识他，我却认识他，因为我是从他那里来的，是他派遣了我。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@c5047aae
+\C[6]法利塞人听见群众私下议论耶稣的这些事，就同司祭长们派差役去逮捕他。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@1048c9d7
+我和你们同在的时候不多了，以后我就要回到派遣我的那位那里去。你们要找我，却找不到；我所在的地方，你们不能去。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@df9cd226
+\C[6]节日的最后一天，也就是最隆重的一天，耶稣站着高声喊说：
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@143ef78e
+谁若渴了，到我这里来喝吧！信我的人，就如经上所说的：“从他的心中要流出活水的江河来。”
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@c1879071
+\C[6]他说这话，是指信他的人将要领受的圣神。 || \C[6]那时圣神还没有赐下，因为耶稣还没有受到光荣。\C[11]\N[23]，\C[6]前往橄榄山（耶路撒冷东边）。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@c65f3122
+\C[6]众百姓都到他这里来，他就坐下教训他们。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@cef67d3d
+\C[6]经师和法利塞人却带来了一个犯奸淫时被捉住的妇人，叫她站在中间，对耶稣说：
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@6a903191
+师傅，这妇人是正在犯奸淫时被捉住的。梅瑟在法律上命令我们，应该用石头砸死这样的妇人。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@7ccae52c
+那么，你说什么呢？
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@bedd6f0f
+\C[6]他们说这话，是要试探他，好找到控告他的把柄。耶稣却弯下身，用手指在地上写字。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@21e7440c
+\C[6]他们不断地追问，耶稣就直起身来，对他们说：
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@9dfabcca
+你们中间谁没有罪，谁先向她扔石头吧！
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@a92742ee
+\C[6]他又弯下身，在地上写字。他们听了这话，就从年老的开始，一个一个地都走了。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@5ed3558b
+\C[6]只剩下耶稣一人和那仍站在中间的妇人。耶稣直起身来，问她说：
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0d01c68b
+妇人，他们在哪里？没有人定你的罪吗？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Mary of Magdala
+@477a972a
+主，没有人。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@d1e5a2b2
+我也不定你的罪。去吧，从今以后不要再犯罪了。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@f3d764a6
+\C[6]你要和一位金发的犹太女子谈谈。她在圣殿市场的最上面。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@a03ea9b3
+\C[6]一直往前走，你会遇到一位司祭。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@e37de57c
+你们的父亲亚巴郎曾欢欣地盼望看到我的日子，他看见了，就高兴了。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@fbb63b62
+你还不到五十岁，就见过亚巴郎吗？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@9bdbedb7
+我实实在在告诉你们：在亚巴郎出现以前，我就有！
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@d6c9aef1
+\C[6]于是他们拿起石头来要砸他。耶稣却隐藏起来，从圣殿里出去了。\C[18]坚持30秒。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@2ac6bcae
+\C[6]做得好！\C[18]现在前往史罗亚水池，\C[6]它位于\C[18]耶路撒冷下城的南边。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@31d6e606
+\C[6]耶稣在圣殿里撒罗满的走廊下来回走着。犹太人围住他，说：
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jew
+@bf5accdf
+你使我们心悬不定，要到几时呢？你若是默西亚，就明明白白地告诉我们吧！
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@e4ed2da9
+我已经告诉了你们，你们却不信。我因我父的名所做的事，为我作证。但你们不信，因为你们不是我的羊。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@ed817b6d
+\C[6]犹太人又拿起石头来，要砸死他。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@0e1795e8
+\C[6]耶稣又往约旦河对岸去，到了若翰起初施洗的地方，就住在那里。 || \C[6]修好约旦河南边的桥，就在你受洗的地方。然后穿过山洞，到达培勒雅地区的会堂。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@3c3686e2
+\C[6]耶稣进了耶路撒冷，到了圣殿。他环视了一切以后，因为时候已晚，就同十二门徒出来，往伯达尼去了。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@311ef0cc
+\C[6]他们来到耶路撒冷，耶稣进了圣殿，就开始把在圣殿里买卖的人赶出去。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0691e263
+经上不是写着：“我的殿宇将称为万民的祈祷之所”吗？ || 你们却把它做成了“贼窝”。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@db035496
+\C[6]到了晚上，耶稣和他的门徒就出城去了。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@28ede91c
+\C[6]所有的税吏和罪人都来接近耶稣，要听他讲道。法利塞人和经师们就窃窃私议说：
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@2e373955
+这个人交接罪人，又同他们吃饭。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@7d14e594
+\C[6]耶稣就给他们讲了这个比喻：
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@eff1df4c
+很近了。
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Roman Soldier
+@ea23fce3
+我受够你们这些犹太人了……
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Roman Centurion
+@a043c567
+我们统治着这里，还有半个世界。
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@baa41939
+你是耶稣吗？我听说过你许多了不起的事！
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@85ec933e
+我爱耶路撒冷。这里人很多，吃的也好。
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — James
+@6863c35d
+师傅问：我同我的门徒吃逾越节晚餐的客房在哪里？
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@396fc748
+就在这所房子的楼上：一间宽敞的楼厅，已经布置妥当了。
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@10d222ea
+听说默西亚来了。你要是看见他，告诉我一声。
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@21fd4a9f
+我就是。跟随我吧。
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@15b1fd3d
+我好喜欢在耶路撒冷玩！
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@87e90d49
+好无聊……我爸妈太恩爱了。
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@dc72e5b2
+\C[6]一个安息日，耶稣到一位法利塞人首领的家里吃饭，在场的人都密切地注视着他。
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@095e610e
+\C[18]去耶路撒冷上城的北边。在那里你会找到那个法利塞人的家。进去和他们坐下一起吃饭。明白吗？
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@307948f1
+\C[6]那时，有一个人病了，名叫拉匝禄，住在伯达尼，就是玛利亚和她姐姐玛尔大的村庄。
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@16eec38d
+\C[6]（玛利亚就是那位将要用香液傅抹主、并用自己的头发擦干他双脚的；患病的拉匝禄是她的兄弟。） || \C[6]于是两姊妹派人到耶稣那里说：
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta))
+@dca23558
+主，你所爱的那个人病了。
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@6bb6728c
+这病不至于死，而是为了天主的光荣，使天主子因此受光荣。
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@92218dad
+\C[6]耶稣素来爱玛尔大和她的妹妹，以及拉匝禄。他听说拉匝禄病了，就在原地又住了两天。
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@fef63baa
+\C[6]然后他对门徒说：
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@b4d944a1
+我们再到犹太去吧。
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Matthew
+@7fc0fb3c
+辣彼，犹太人刚才想用石头砸你，你还要到那里去吗？
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@7ad165fc
+白天不是有十二个小时吗？人若在白天走路，不会跌倒，因为他看得见这世界的光。
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@908c48b7
+但人若在夜间走路，就会跌倒，因为他没有光。
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@b6a6af94
+我们的朋友拉匝禄睡着了，但我要去唤醒他。
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Thomas
+@d05d859c
+主，他若是睡着了，就会好起来的。
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@2f133f5a
+\C[6]他们以为耶稣说的是普通的睡眠，其实他说的是拉匝禄的死。于是耶稣就明明白白地对他们说：
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@040df36e
+拉匝禄死了。为了你们，我很高兴我不在那里，好使你们相信。我们到他那里去吧。
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Thomas
+@2fe45a68
+我们也去，同他一起死吧！
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — Jesus
+@b43bc672
+真是不幸……
+
+# Map042 (Jerusalem (upper city) / Jerusalén (ciudad alta)) — \C[6]Teacher
+@fb8147d3
+\C[18]前往耶路撒冷上城的西边。找一个站在一所房子前、旁边有个水罐的男人。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@d15a2acd
+是我派你来的！
+
+# Map043 (Capernaum (Cafarnaún)) — Levi
+@730cc1ed
+你得交税。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@3d1a396d
+肋未，跟随我吧。
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@28f13696
+\C[6]肋未加入了他们。他们到肋未家里吃饭。\C[18]（在葛法翁的西北边。）
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@f77bbc24
+\C[6]在那里，一个百夫长所器重的仆人患病快要死了。
+
+# Map043 (Capernaum (Cafarnaún)) — Roman Centurion
+@b5944b82
+他值得你为他做这件事，因为他爱护我们的民族，还为我们建造了会堂。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@bdfa8f2e
+我去。
+
+# Map043 (Capernaum (Cafarnaún))
+@cd11b842
+主，不必劳驾了，因为我不配你进到我的舍下，所以我也认为自己不配到你那里去。 || 只要你说一句话，我的仆人就会痊愈。因为我虽是一个属人权下的人，也有士兵属我权下。 || 我对这个说“去”，他就去；对那个说“来”，他就来。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@827fdb35
+我告诉你们：就是在以色列，我也没有见过这么大的信德。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@d03d46f4
+去吧！就照你所信的，给你成就吧。
+
+# Map043 (Capernaum (Cafarnaún))
+@6f986e07
+\C[6]就在那时刻，他的仆人痊愈了。
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@991d76a9
+\C[6]这以后，耶稣去了提庇黎雅。你得坐船去。
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@32cdea24
+\C[6]耶稣一上岸，看见一大群人，就对他们动了怜悯的心，因为他们好像没有牧人的羊。
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@d34f9404
+\C[6]他就开始教训他们许多事。
+
+# Map043 (Capernaum (Cafarnaún)) — Peter
+@90f9900b
+这是荒野的地方，时候也已经晚了。 || 请你遣散群众，好让他们到周围的乡村去，给自己买些吃的。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@e53fc1e7
+你们给他们吃的吧。
+
+# Map043 (Capernaum (Cafarnaún)) — James
+@adcb8111
+我们要去买两百德纳的饼，给他们所有人吃吗？
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@b999ab5c
+你们去看看有多少饼。
+
+# Map043 (Capernaum (Cafarnaún)) — Matthew
+@a005ce40
+五个，还有两条鱼。
+
+# Map043 (Capernaum (Cafarnaún))
+@2e31684a
+\C[6]耶稣就吩咐他们，叫众人一伙一伙地坐在青草地上。 || \C[6]他们就一组一组地坐下，有一百一组的，有五十一组的。
+
+# Map043 (Capernaum (Cafarnaún))
+@fdb1af99
+\C[6]耶稣拿起那五个饼和两条鱼，举目望天，说了祝福的话，把饼掰开，递给门徒，叫他们摆在众人面前。
+
+# Map043 (Capernaum (Cafarnaún))
+@bdcb0316
+\C[6]也把那两条鱼分给众人。大家都吃了，也都吃饱了。
+
+# Map043 (Capernaum (Cafarnaún))
+@e7b56df7
+\C[6]门徒们把剩下的碎饼和鱼收集起来，装满了十二筐。吃饼的男人有五千。
+
+# Map043 (Capernaum (Cafarnaún))
+@90f60696
+\C[6]耶稣随即催门徒上船，先渡到对岸的贝特赛达去，他自己遣散群众。 || \C[6]辞别了他们以后，他就上山祈祷去了。
+
+# Map043 (Capernaum (Cafarnaún)) — \C[6]Teacher
+@d8539e37
+\C[6]众人在海的对岸找到了耶稣，就问他说：
+
+# Map043 (Capernaum (Cafarnaún)) — Disciple
+@e142f5d7
+辣彼，你是什么时候到这里来的？
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@3d4c34de
+我实实在在告诉你们：你们找我，并不是因为你们看见了神迹，而是因为你们吃饼吃饱了。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@ece77c04
+你们不要为那可朽坏的食物劳碌，而要为那存留到永生的食物劳碌。

@@ -1,0 +1,359 @@
+@db:Melchior (Melchor)
+梅尔基奥
+
+@db:Gaspar
+加斯帕
+
+@db:Balthazar (Baltasar)
+巴尔塔萨
+
+@db:Philip (Felipe)
+斐理伯
+
+@db:Nathanael (Natanael)
+纳塔纳耳
+
+@db:Bartholomew (Bartolomé)
+巴尔多禄茂
+
+@db:Bird (Ave)
+鸟
+
+@db:Thief (Ladrón)
+小偷
+
+@db:Sheep (Oveja)
+绵羊
+
+@db:Farmer (Granjero)
+农夫
+
+@db:Teacher (Maestra)
+老师
+
+@db:Student
+学生
+
+@db:Salt (Sal)
+盐
+
+@db:Thomas (Tomás)
+多默
+
+@db:James son of Alphaeus (Santiago hijo de Alfeo)
+阿尔斐的儿子雅各伯
+
+@db:Thaddeus (Tadeo)
+达陡
+
+@db:Simon the Canaanite (Simón el Cananeo)
+热诚者西满
+
+@db:Judas Iscariot (Judas Iscariote)
+犹达斯依斯加略
+
+@db:Light (Luz)
+光
+
+@db:Car (Coche)
+汽车
+
+@db:Sister (Hermana)
+姐姐
+
+@db:Glorious Jesus (Jesús Glorioso)
+光荣的耶稣
+
+@db:Herod Antipas (Herodes Antipas)
+黑落德安提帕
+
+@db:The tetrarch (El Tetrarca)
+分封侯
+
+@db:Donkey (Burro)
+驴
+
+@db:Ball (Pelota)
+球
+
+@db:Alex
+亚历克斯
+
+@db:Kate
+凯特
+
+@db:Adam
+亚当
+
+@db:Mary Magdalene (María Magdalena)
+玛利亚玛达肋纳
+
+@db:King (Rey)
+国王
+
+@db:Joan (Juana)
+约安纳
+
+@db:Cuza's wife
+雇撒的妻子
+
+@db:Cuza, her husband, is Herod's steward\n(Cuza, su marido, es el administrador de Herodes)
+她的丈夫雇撒是黑落德的家宰
+
+@db:Suzanne (Susana)
+苏撒纳
+
+@db:Soldier (Soldado)
+士兵
+
+@db:Horse soldier (Soldado a cavallo)
+骑兵
+
+@db:Simon of Cyrene (Simón de Cirene)
+基勒乃人西满
+
+@db:Cross (Cruz)
+十字架
+
+@db:Anne
+安妮
+
+@db:Wise Man (Reyes Magos)
+贤士
+
+@db:Player (Jugador)
+玩家
+
+@db:Son of God (Hijo de Dios)
+天主子
+
+@db:Family of Jesus (Família de Jesús)
+耶稣的家人
+
+@db:Apostle (Apóstol)
+宗徒
+
+@db:Heavenly (Celestial)
+天上的
+
+@db:Storyteller (Narrador)
+旁白
+
+@db:Random
+随机
+
+@db:Students (Alumnos)
+学生们
+
+@db:Coke (Coca-cola)
+可乐
+
+@db:This has no effect\n(No tiene ningún efecto)
+没有任何效果
+
+@db:Chicken (Pollo)
+鸡肉
+
+@db:Bread (Pan)
+饼
+
+@db:Treasure / Tesoro
+宝藏
+
+@db:Wood (Madera)
+木材
+
+@db:This is used to repair bridges\n(Se utiliza para reparar puentes)
+用来修桥
+
+@db:Cat food (Comida para gato)
+猫粮
+
+@db:Seafood / Marisco
+海鲜
+
+@db:Heaven Shards (Fragmento del Cielo)
+天堂碎片
+
+@db:If you collect 10 Heaven Shards, you'll get a hefty prize.\n(Si consigues 10 fragmentos del Cielo, tendrás un suculento premio)
+集齐10块天堂碎片，\n就能得到丰厚的奖品。
+
+@db:Death Note
+死亡笔记
+
+@db:There is written evidence of the crime\n(Hay escritas pruebas del delito)
+上面写着犯罪的证据
+
+@db:Chandelier (Candelabro)
+烛台
+
+@db:This is necessary to see in the dark\n(Esto es necesario para ver en la oscuridad)
+在黑暗中看清东西必备
+
+@db:Map of Israel (Mapa de Israel)
+以色列地图
+
+@db:Map of Israel at the time of Jesus\n(Mapa de Israel en tiempos de Jesús)
+耶稣时代的以色列地图
+
+@db:Boat Driving License (Carné de conducir bote)
+小船驾驶执照
+
+@db:This is necessary for boat fishing\n(Necesario para pescar con bote)
+乘船捕鱼必备
+
+@db:Fish (Pescado)
+鱼
+
+@db:It can be exchanged for money\n(Se puede cambiar por dinero)
+可以换钱
+
+@db:Fruit (Fruta)
+水果
+
+@db:Vegetables (Hortalizas)
+蔬菜
+
+@db:Milk (Leche)
+牛奶
+
+@db:Botella de agua
+一瓶水
+
+@db:Wine bottle (Botella de vino)
+一瓶酒
+
+@db:Dove (Pichón)
+鸽子
+
+@db:(Animal used for sacrifice and offerings to God)\nAnimal utilizado para el sacrificio y las ofrendas a Dios
+（献给天主的祭品和供物所用的动物）
+
+@db:Pigeon (Tórtola)
+斑鸠
+
+@db:Cerdo
+猪
+
+@db:Oveja
+绵羊
+
+@db:Egypt Prison Key (Llave Prisión Egipto)
+埃及监狱钥匙
+
+@db:This is used to open the prison cells\n(Esto sirve para abrir las celdas de la prisión)
+用来打开牢房
+
+@db:Drachm (Dracma)
+德拉克马
+
+@db:Currency. Every year, each person had to pay a didrachma (= 2 drachmas) for the Temple.\n(Moneda. Cada año, cada persona tenía que pagar un didracma (= 2 dracmas) para el Templo.)
+货币。每人每年都要为圣殿缴纳\n一个双德拉克马（＝2德拉克马）。
+
+@db:Sickle (Hoz)
+镰刀
+
+@db:This is necessary to collect vegetables\n(Esto es necesario para recoger las hortalizas)
+收割蔬菜必备
+
+@db:Breast pump (Saca leches)
+挤奶器
+
+@db:This is used to get milk from animals\n(Esto se utiliza para sacar la leche de los animales)
+用来给动物挤奶
+
+@db:Net (Red)
+渔网
+
+@db:This is for catching fish\n(Sirve para pescar peces)
+用来捕鱼
+
+@db:Ax (Hacha)
+斧头
+
+@db:It is used to cut wood\n(Sirve para cortar madera)
+用来砍木头
+
+@db:Hammer (Martillo)
+锤子
+
+@db:It is used to repair things: bridges, houses...\n(Sirve para reparar cosas: puentes, casas...
+用来修理东西：桥、房子……
+
+@db:Belt (Cinturón)
+腰带
+
+@db:Good for preventing robberies from thieves\n(Bueno para evitar robos de ladrones)
+防止小偷偷东西
+
+@db:Holy water (Agua bendita)
+圣水
+
+@db:Repellent against spirits\n(Repelente contra espíritus)
+驱赶邪灵
+
+@db:Shoes (Zapatos)
+鞋子
+
+@db:Perfect for not pricking your feet\n(Perfecto para no pinchar tus pies)
+走路不扎脚
+
+@db:Wolf Breastplate (Coraza de lobos)
+防狼胸甲
+
+@db:Good for repelling wolf attacks\n(Bueno para repelar ataques de lobos)
+抵挡狼的攻击
+
+@db:Shield (Escudo)
+盾牌
+
+@db:Good against snakes\n(Bueno contra serpientes)
+对付蛇很有效
+
+@db:Face mask (Mascarilla)
+口罩
+
+@db:Repellent against leprosy: the Covid of the time\n(Repelente contra la lepra: el Covid de la época)
+防麻风病：\n当时的“新冠”
+
+@db:Lobo
+狼
+
+@db:Posesión
+附魔
+
+@db:Leví
+肋未
+
+@db:Fariseo
+法利塞人
+
+@db:Fiera desierto
+旷野野兽
+
+@db:Niña ocupa casa María
+占住玛利亚家的女孩
+
+@db:Maestro de la ley
+经师
+
+@db:Demonio
+魔鬼
+
+@db:Judío 1
+犹太男子1
+
+@db:Judío 2
+犹太男子2
+
+@db:Judía 1
+犹太女子1
+
+@db:Judía 2
+犹太女子2
+
+@db:Level (Nivel)
+等级
+
+@db:Lv.
+Lv.

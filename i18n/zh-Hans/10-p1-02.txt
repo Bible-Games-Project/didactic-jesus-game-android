@@ -1,0 +1,359 @@
+@choice:\C[18]Ok!
+\C[18]好的！
+
+@choice:\C[18]Go to Cana.
+\C[18]前往加纳。
+
+@choice:\C[18]Go to rest at the inn in Nain.
+\C[18]去纳因的客店休息。
+
+@choice:\C[18]Talk with her.
+\C[18]和她谈谈。
+
+@choice:\C[6]Heal as many sick people as you can, here in Nain.
+\C[6]在纳因这里，尽可能多地医治病人。
+
+@choice:\C[18]Go to the synagogue in Nazareth.
+\C[18]前往纳匝肋的会堂。
+
+@choice:\C[18]Talk to Levi on the lakeshore
+\C[18]去湖边和肋未谈谈
+
+@choice:It means that God does not sow evil. It is the evil one who does it.
+意思是天主不撒播恶，是恶者撒播的。
+
+@choice:It means that Jesus comes to earth to sow seed, and the devil picks it up.
+意思是耶稣来到世上撒种，魔鬼把种子捡走了。
+
+@choice:It means that the righteous and sinners live together, but we will all go to Heaven.
+意思是义人和罪人生活在一起，但我们都会上天堂。
+
+@choice:\C[18]Board the boat in Capernaum
+\C[18]在葛法翁上船
+
+@choice:\C[18]Catch the red fish!
+\C[18]抓住那条红鱼！
+
+@choice:\C[18]Pay the tax.
+\C[18]缴纳税款。
+
+@choice:Why did you make the game?
+你为什么制作这个游戏？
+
+@choice:How can I help?
+我能怎么帮忙？
+
+@choice:Who helped you?
+谁帮助了你？
+
+@choice:No, thank you.
+不用了，谢谢。
+
+@choice:Pray for me and the project:
+为我和这个项目祈祷：
+
+@choice:Follow me on social media:
+在社交媒体上关注我：
+
+@choice:Sign up with your email:
+用你的邮箱订阅：
+
+@choice:Send me suggestions, questions, requests...
+给我发建议、问题、请求……
+
+@choice:Donate to help improve the games:
+捐款帮助改进游戏：
+
+@choice:Twitter
+Twitter
+
+@choice:Instagram
+Instagram
+
+@choice:Patreon
+Patreon
+
+@choice:Tumblr
+Tumblr
+
+@choice:--Maybe another time--
+--下次再说吧--
+
+@choice:PayPal
+PayPal
+
+@choice:\C[18]Board the boat in Magadan (Magdala) and head to Capernaum
+\C[18]在玛加丹（玛达拉）上船，前往葛法翁
+
+@choice:\C[18]Let's go!
+\C[18]出发吧！
+
+@choice:\C[18]Go to Bethesda (north of Jerusalem)
+\C[18]前往贝特匝达（耶路撒冷北边）
+
+@choice:\C[18]Go to Jerusalem, in the lower city.
+\C[18]前往耶路撒冷的下城。
+
+@choice:\C[18]Go to Jerusalem, to the upper city.
+\C[18]前往耶路撒冷的上城。
+
+@choice:\C[18]Go to Bethphage (near Bethany)
+\C[18]前往贝特法革（靠近伯达尼）
+
+@choice:\C[18]Repair the Capernaum bridge
+\C[18]修好葛法翁的桥
+
+@choice:Accept the money
+接受这笔钱
+
+@choice:Don't accept the money
+不接受这笔钱
+
+@choice:Go to church whenever I can
+只要能去就去教堂
+
+@choice:Go from time to time
+偶尔去一次
+
+@choice:Only on special occasions
+只在特别的日子去
+
+@choice:Never go
+从来不去
+
+@choice:Give him the proof
+把证据交给他
+
+@choice:Keep the proof
+留着证据
+
+@choice:\C[6]Go to the church
+\C[6]去教堂
+
+@choice:I'm going to ask
+我要去问问
+
+@choice:I'd better not say anything
+我最好什么都别说
+
+@choice:Follow the footprints
+跟着脚印走
+
+@choice:Forgive
+宽恕
+
+@choice:Condemn
+定罪
+
+@choice:\C[18]Go south.
+\C[18]往南走。
+
+@choice:Girl
+女孩
+
+@choice:Boy
+男孩
+
+@choice:OK
+好的
+
+@choice:Yes. I love you, Mom.
+是的。我爱你，妈妈。
+
+@choice:Where?
+在哪里？
+
+@choice:OK. I love you, Dad.
+好的。我爱你，爸爸。
+
+@choice:I'm not sleepy...
+我还不困……
+
+@choice:Watch TV
+看电视
+
+@choice:Talk to my family
+和家人聊天
+
+@choice:\C[18]Go and talk to Mom
+\C[18]去和妈妈谈谈
+
+@choice:\C[18]Go to Thaddeus' house, here in Bethsaida
+\C[18]去达陡的家，就在贝特赛达
+
+@choice:\C[18]Go to Tyre.
+\C[18]前往提洛。
+
+@choice:\C[18]Go to Caesarea Philippi.
+\C[18]前往斐理伯的凯撒勒雅。
+
+@choice:\C[18]Talk to Bartimaeus
+\C[18]和巴尔提茂谈谈
+
+@choice:I will!
+我会的！
+
+@choice:\C[18]Perfect!
+\C[18]太好了！
+
+@choice:\C[18]Flee to the cliff (west) and heal the sick
+\C[18]逃到悬崖（西边），医治病人
+
+@choice:\C[18]Go to the mountain between Nazareth and Cana
+\C[18]前往纳匝肋和加纳之间的山
+
+@choice:\C[18]Capture the donkey
+\C[18]抓住那头驴
+
+@choice:\C[18]Go to Hebron.
+\C[18]前往赫贝龙。
+
+@choice:\C[18]Go to the Temple in Jerusalem
+\C[18]前往耶路撒冷的圣殿
+
+@choice:\C[18]Go to where Joseph used to live
+\C[18]去若瑟以前住的地方
+
+@choice:\C[18]Yes
+\C[18]是
+
+@choice:\C[18]Go to the neighbor's house.
+\C[18]去邻居家。
+
+@choice:\C[18]Go to see Joseph.
+\C[18]去见若瑟。
+
+@choice:\C[18]Go to Mary's house.
+\C[18]去玛利亚的家。
+
+@choice:\C[18]Make the offering in the Temple.
+\C[18]在圣殿里献祭。
+
+@choice:\C[18]Go to sleep at the Capernaum inn.
+\C[18]去葛法翁的客店睡觉。
+
+@choice:\C[18]Talk to Mary.
+\C[18]和玛利亚谈谈。
+
+@choice:\C[18]Go and see Jesus in the stable in Bethlehem
+\C[18]去白冷的马棚看耶稣
+
+@choice:\C[18]Meet Jesus near Nazareth
+\C[18]在纳匝肋附近与耶稣会面
+
+@choice:\C[18]Take him to Pilate
+\C[18]把他带到比拉多那里
+
+@choice:\C[18]Run away!
+\C[18]快逃！
+
+@choice:\C[18]Buy 2 doves or pigeons (in the Temple market)
+\C[18]买两只斑鸠或鸽子（在圣殿市场）
+
+@choice:\C[18]Preach to the teachers of the Law
+\C[18]向经师们宣讲
+
+@choice:\C[18]Go to the road between Jerusalem and Samaria. You will find a Pharisee spying on you.
+\C[18]去耶路撒冷和撒玛黎雅之间的路上。你会发现一个法利塞人在暗中监视你。
+
+@choice:\C[18]Go to the Mount of Olives (Gethsemane)
+\C[18]前往橄榄山（革责玛尼）
+
+@choice:\C[18]Talk to a blonde woman in the Temple market
+\C[18]和圣殿市场里一位金发女子谈谈
+
+@choice:\C[18]Go to the pool in the lower city of Jerusalem.
+\C[18]去耶路撒冷下城的水池。
+
+@choice:\C[18]Run! Save yourself!
+\C[18]快跑！保住性命！
+
+@choice:\C[18]Repair the bridge south of the Jordan
+\C[18]修好约旦河南边的桥
+
+@choice:\C[18]Go to Bethany (to the house of Martha and Mary)
+\C[18]前往伯达尼（玛尔大和玛利亚的家）
+
+@choice:\C[18]Go north
+\C[18]往北走
+
+@choice:\C[18]Go to Bethany.
+\C[18]前往伯达尼。
+
+@choice:\C[18]OK.
+\C[18]好的。
+
+@choice:Thank you!
+谢谢你！
+
+@choice:\C[18]Take the boat to Tiberias
+\C[18]坐船去提庇黎雅
+
+@choice:\C[18]Take the boat to Bethsaida
+\C[18]坐船去贝特赛达
+
+@choice:\C[18]Go to the synagogue
+\C[18]去会堂
+
+@choice:\C[18]Talk to people to get them out!
+\C[18]和人们谈谈，让他们出来！
+
+@choice:\C[18]Go up the narrow path
+\C[18]走上那条窄路
+
+@choice:\C[18]Return to Jesus
+\C[18]回到耶稣身边
+
+@choice:\C[18]Head to the Temple
+\C[18]前往圣殿
+
+@choice:\C[18]Talk to the people near the hippodrome
+\C[18]和赛马场附近的人们谈谈
+
+@choice:\C[18]Go to Egypt!
+\C[18]去埃及！
+
+@choice:\C[18]Go to Nazareth
+\C[18]前往纳匝肋
+
+@choice:\C[18]Go and baptize
+\C[18]去施洗吧
+
+@choice:\C[18]Go through Sychar (Samaria), but be careful.
+\C[18]经过息哈尔（撒玛黎雅），但要小心。
+
+@choice:\C[18]Go to the well.
+\C[18]去井边。
+
+@choice:\C[6]OK!
+\C[6]好的！
+
+@choice:\C[18]Go to Cana, south.
+\C[18]往南去加纳。
+
+@choice:\C[18]Get on the boat.
+\C[18]上船。
+
+@choice:\C[18]Now head to Gennesaret Beach.
+\C[18]现在前往革乃撒勒海滩。
+
+@choice:\C[18]Convert 5 people.
+\C[18]让5个人皈依。
+
+@choice:Try it!
+试试看！
+
+@choice:\C[18]Got it.
+\C[18]明白了。
+
+@choice:\C[18]Great!
+\C[18]太棒了！
+
+@choice:\C[18]Get on the boat at Capernaum.
+\C[18]在葛法翁上船。
+
+@choice:\C[18]Go to Bethsaida.
+\C[18]前往贝特赛达。
+
+@choice:\C[18]Go to Peter's mother-in-law's house.
+\C[18]去伯多禄岳母的家。

@@ -1,0 +1,365 @@
+@db:Life (Vida)
+生命
+
+@db:Lf.
+命
+
+@db:Mark (Nota)
+分数
+
+@db:Mrk.
+分
+
+@db:Object (Objeto)
+物品
+
+@db:Formation (Formación)
+队形
+
+@db:Save (Guardar)
+保存
+
+@db:Quit (Salir)
+退出
+
+@db:Options (Opciones)
+选项
+
+@db:Weapon (Arma)
+武器
+
+@db:Armor (Armadura)
+护具
+
+@db:Key object (Objeto clave)
+重要物品
+
+@db:Equip
+装备
+
+@db:New Game (Partida Nueva)
+新游戏
+
+@db:Continue (Continuar)
+继续
+
+@db:Go to Title (Ir al Título)
+返回标题
+
+@db:Cancel (Cancelar)
+取消
+
+@db:Buy (Comprar)
+购买
+
+@db:Sell (Vender)
+出售
+
+@db:Max. Life (Vida)
+最大生命
+
+@db:Max. Mark (Nota)
+最大分数
+
+@db:Always run (Correr siempre)
+总是奔跑
+
+@db:Recordar comando
+记住指令
+
+@db:IU táctil
+触控界面
+
+@db:(Music volume) Volumen de música 
+音乐音量
+
+@db:Environment volume (Volumen de ambiente)
+环境音量
+
+@db:Melody volume (Volumen de melodía)
+旋律音量
+
+@db:Effects volume (Volumen de efectos)
+音效音量
+
+@db:Have (Tienes)
+持有
+
+@db:Where do you want to save? (¿Dónde quieres guardar?)
+要保存在哪里？
+
+@db:Select which file to upload (Seleccione qué archivo cargar)
+选择要读取的存档
+
+@db:File (Archivo)
+存档
+
+@db:Autosave (Autoguardado)
+自动保存
+
+@db:%1 ha perdido.
+%1被打败了。
+
+@db:¡Recibes %1 %2!
+获得了%1 %2！
+
+@db:¡Obtienes %1\G!
+获得了%1\G！
+
+@db:¡Obtienes %1!
+获得了%1！
+
+@db:¡%1 está ahora a %2 %3!
+%1升到了%2 %3！
+
+@db:¡Ha aprendido %1!
+学会了%1！
+
+@db:¡%1 usa %2!
+%1使用了%2！
+
+@db:¡Un golpe impresionante!
+会心一击！
+
+@db:¡Un golpe doloroso!
+好痛的一击！
+
+@db:¡%1 ha recibido un daño de %2!
+%1受到了%2点伤害！
+
+@db:¡%1 ha recuperado %3 %2!
+%1恢复了%3点%2！
+
+@db:¡%1 ha obtenido %3 %2!
+%1获得了%3点%2！
+
+@db:¡%1 ha perdido %3 %2!
+%1失去了%3点%2！
+
+@db:¡A %1 le han drenado %3 %2!
+%1被吸走了%3点%2！
+
+@db:¡%1 no ha recibido ningún daño!
+%1没有受到伤害！
+
+@db:¡Fallo! ¡%1 no ha recibido ningún daño!
+未命中！%1没有受到伤害！
+
+@db:¡%1 ha esquivado el ataque!
+%1躲开了攻击！
+
+@db:¡%1 ha anulado la magia!
+%1抵消了魔法！
+
+@db:¡%1 ha reflejado la magia!
+%1反射了魔法！
+
+@db:¡%1 ha contraatacado!
+%1发动了反击！
+
+@db:¡%1 ha protegido a %2!
+%1保护了%2！
+
+@db:¡Ha subido %2 de %1!
+%1的%2提升了！
+
+@db:¡Ha bajado %2 de %1!
+%1的%2下降了！
+
+@db:¡%2 de %1 ha vuelto a la normalidad!
+%1的%2恢复正常了！
+
+@db:¡No ha tenido efecto en %1!
+对%1没有效果！
+
+@db:Bethany of Transjordan (Betania de Transjordania)
+约旦河对岸的伯达尼
+
+@db:Jericho Desert (Desierto de Jericó)
+耶里哥旷野
+
+@db:Nain
+纳因
+
+@db:Synagogue (Sinagoga)
+会堂
+
+@db:Inn (Posada)
+客店
+
+@db:ISRAEL
+以色列
+
+@db:Town (Pueblo)
+小镇
+
+@db:Shop (Tienda)
+商店
+
+@db:Gerash (Gerasa)
+革拉撒
+
+@db:Home (Hogar)
+家
+
+@db:Bethsaida
+贝特赛达
+
+@db:Jericho (Jericó)
+耶里哥
+
+@db:Heaven (Cielo)
+天堂
+
+@db:Cana (Caná)
+加纳
+
+@db:Inside the Temple (Interior del Templo)
+圣殿内部
+
+@db:Nazareth (Nazaret)
+纳匝肋
+
+@db:Hebron
+赫贝龙
+
+@db:Bethlehem (Belén)
+白冷
+
+@db:Herod's Palace (Palacio de Herodes)
+黑落德的王宫
+
+@db:Outside of the Temple (Exterior del Templo)
+圣殿外面
+
+@db:Jerusalem (upper city) / Jerusalén (ciudad alta)
+耶路撒冷（上城）
+
+@db:Capernaum (Cafarnaún)
+葛法翁
+
+@db:Jerusalem (Lower City) / Jerusalén (Ciudad Baja)
+耶路撒冷（下城）
+
+@db:Egypt (Egipto)
+埃及
+
+@db:Jordan river (Río Jordan)
+约旦河
+
+@db:Aenon (Enón)
+艾农
+
+@db:Sychar (Samaria)
+息哈尔（撒玛黎雅）
+
+@db:Gennesaret (Genesaret)
+革乃撒勒
+
+@db:Betzata Pool (Piscina de Betzatá)
+贝特匝达水池
+
+@db:Beatitudes (Bienaventuranzas)
+真福山
+
+@db:Gergesea
+革辣撒
+
+@db:Mount Ginosar (Monte Ginosar)
+革诺撒尔山
+
+@db:Tiberias (Tiberíades)
+提庇黎雅
+
+@db:School (Escuela)
+学校
+
+@db:Tyre (Tiro)
+提洛
+
+@db:Sidon
+漆冬
+
+@db:Magdala (Magadán)
+玛达拉（玛加丹）
+
+@db:Caesarea Philippi (Cesarea de Filip)
+斐理伯的凯撒勒雅
+
+@db:Mount Tabor (Monte Tabor)
+大博尔山
+
+@db:Hospital
+医院
+
+@db:Creepy house (Casa espeluznante)
+鬼屋
+
+@db:Church (Iglesia)
+教堂
+
+@db:Prison (Prisión)
+监狱
+
+@db:Mount of Olives (Monte de los Olivos)
+橄榄山
+
+@db:Bethany (Betania)
+伯达尼
+
+@db:House of the pharisee (Casa del fariseo)
+法利塞人的家
+
+@db:House of Caiaphas (Casa de Caifás)
+盖法的家
+
+@db:Ephraim (Efraín)
+厄弗辣因
+
+@db:Casa Simón el Fariseo
+法利塞人西满的家
+
+@db:Bethfague (Betfagué) 
+贝特法革
+
+@db:Cenacle (Cenáculo)
+晚餐厅
+
+@db:Jerusalem (New City) / Jerusalén (Ciudad Nueva)
+耶路撒冷（新城）
+
+@db:Antonia Fortress (Fortaleza Antonia)
+安东尼堡
+
+@db:Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)
+髑髅山（哥耳哥达）
+
+@db:Sheol
+阴府
+
+@db:Emmaus (Emmaús)
+厄玛乌
+
+# Common events — \C[6]Teacher
+@9dde16c8
+\C[6]你失败了……但耶稣永远不会失败。
+
+# Common events — \C[6]Teacher
+@d96ce696
+\C[6]你成功了！靠着你的祈祷和驱魔，邪灵都逃走了。现在你可以回到师傅那里了。
+
+# Common events
+@7115da02
+地震了！快找地方躲起来！
+
+# Common events
+@676d0d34
+很快就会过去的。
+
+# Common events
+@e663da25
+结束了……
+
+# Common events
+@cb5c22e9
+快点！

@@ -1,0 +1,360 @@
+# Speaker names, choices and database texts
+@speaker:\C[6]Teacher
+\C[6]老师
+
+@speaker:John the Baptist
+洗者若翰
+
+@speaker:Jesus
+耶稣
+
+@speaker:God the Father
+天父
+
+@speaker:Priest of Jerusalem
+耶路撒冷的司祭
+
+@speaker:Devil
+魔鬼
+
+@speaker:Simon
+西满
+
+@speaker:Andrew
+安德肋
+
+@speaker:John
+若望
+
+@speaker:Evil
+邪恶
+
+@speaker:Simon's mother-in-law
+西满的岳母
+
+@speaker:Teacher of the Law
+经师
+
+@speaker:Nathanael
+纳塔纳耳
+
+@speaker:Peter
+伯多禄
+
+@speaker:Joan Sabé
+霍安·萨贝
+
+@speaker:Mary
+玛利亚
+
+@speaker:James
+雅各伯
+
+@speaker:Thaddeus
+达陡
+
+@speaker:\C[6]Mother
+\C[6]妈妈
+
+@speaker:\C[6]Older Sister
+\C[6]姐姐
+
+@speaker:\C[6]Father
+\C[6]爸爸
+
+@speaker:\C[6]Police
+\C[6]警察
+
+@speaker:\C[6]Alex
+\C[6]亚历克斯
+
+@speaker:Oriol Sabé
+奥里奥尔·萨贝
+
+@speaker:\C[6]\N[23]
+\C[6]\N[23]
+
+@speaker:Man with Evil Spirits
+被邪灵附身的人
+
+@speaker:Mob
+人群
+
+@speaker:Alex
+亚历克斯
+
+@speaker:\C[6]Kate
+\C[6]凯特
+
+@speaker:\C[6]Mom
+\C[6]妈妈
+
+@speaker:\C[6]Dad
+\C[6]爸爸
+
+@speaker:Thaddeus, apostle
+宗徒达陡
+
+@speaker:Bartimaeus
+巴尔提茂
+
+@speaker:Philip
+斐理伯
+
+@speaker:Holy Spirit
+圣神
+
+@speaker:Angel Gabriel
+天使加俾额尔
+
+@speaker:Groom
+新郎
+
+@speaker:Bride
+新娘
+
+@speaker:Priest
+司祭
+
+@speaker:Government official
+王臣
+
+@speaker:Zechariah
+匝加利亚
+
+@speaker:Archangel Gabriel
+总领天使加俾额尔
+
+@speaker:Joseph
+若瑟
+
+@speaker:Anne
+亚纳
+
+@speaker:Joachim
+约雅敬
+
+@speaker:Squatter
+占屋者
+
+@speaker:Elizabeth
+依撒伯尔
+
+@speaker:Neighbor
+邻居
+
+@speaker:Angel
+天使
+
+@speaker:Angels
+天使们
+
+@speaker:Roman Soldier
+罗马士兵
+
+@speaker:Herod I, the Great
+大黑落德王
+
+@speaker:Balthazar
+巴尔塔萨
+
+@speaker:Melchior
+梅尔基奥
+
+@speaker:Herod Antipas
+黑落德安提帕
+
+@speaker:Herod's daughter
+黑落德的女儿
+
+@speaker:Herod's wife
+黑落德的妻子
+
+@speaker:Jew
+犹太人
+
+@speaker:Zechariah (priest)
+匝加利亚（司祭）
+
+@speaker:Simeon
+西默盎
+
+@speaker:Anna (daughter of Phanuel)
+亚纳（法奴耳的女儿）
+
+@speaker:Pharisee
+法利塞人
+
+@speaker:Mary of Magdala
+玛利亚玛达肋纳
+
+@speaker:Roman Centurion
+罗马百夫长
+
+@speaker:Matthew
+玛窦
+
+@speaker:Thomas
+多默
+
+@speaker:Levi
+肋未
+
+@speaker:Disciple
+门徒
+
+@speaker:Tax collector
+税吏
+
+@speaker:Slave
+奴仆
+
+@speaker:Samaritan
+撒玛黎雅人
+
+@speaker:Leper
+麻风病人
+
+@speaker:Possessed
+附魔者
+
+@speaker:\C[6]Adam
+\C[6]亚当
+
+@speaker:\C[6]Nancy
+\C[6]南希
+
+@speaker:\C[6]Oscar
+\C[6]奥斯卡
+
+@speaker:\C[29]GOD
+\C[29]天主
+
+@speaker:\C[6]Rodrigo
+\C[6]罗德里戈
+
+@speaker:\C[6]God
+\C[6]天主
+
+@speaker:Judas Iscariot
+犹达斯依斯加略
+
+@speaker:Young Jesus
+少年耶稣
+
+@speaker:Rich man
+富人
+
+@speaker:Jairus
+雅依洛
+
+@speaker:\C[6]Sister
+\C[6]姐姐
+
+@speaker:God
+天主
+
+@speaker:\C[6]Receptionist
+\C[6]前台接待
+
+@speaker:Diamond
+戴蒙德
+
+@speaker:\C[6]Anne
+\C[6]安妮
+
+@speaker:Evil Spirit
+邪灵
+
+@speaker:Police
+警察
+
+@speaker:Nurse
+护士
+
+@speaker:Zacchaeus
+匝凯
+
+@speaker:King
+国王
+
+@speaker:Martha
+玛尔大
+
+@speaker:Nicodemus
+尼苛德摩
+
+@speaker:Servant
+仆人
+
+@speaker:Caiaphas
+盖法
+
+@speaker:Judge
+法官
+
+@speaker:Simon (Pharisee)
+西满（法利塞人）
+
+@speaker:Prodigal son
+浪子
+
+@speaker:Father
+父亲
+
+@speaker:Older brother
+哥哥
+
+@speaker:Pilate
+比拉多
+
+@speaker:Joan
+霍安
+
+@speaker:Criminal
+罪犯
+
+@speaker:Dimas
+狄斯玛
+
+@speaker:Roman centurion
+罗马百夫长
+
+@speaker:...
+……
+
+@speaker:Pontius Pilate
+般雀比拉多
+
+@speaker:Cleopas
+克罗帕
+
+@speaker:\C[6]Faith educator
+\C[6]信仰辅导员
+
+@choice:Yes
+是
+
+@choice:No
+否
+
+@choice:\C[18]Go to the desert of Jericho
+\C[18]前往耶里哥的旷野
+
+@choice:Turn them into bread
+把它们变成饼
+
+@choice:Don't turn them into bread
+不把它们变成饼
+
+@choice:Jump
+跳下去
+
+@choice:Don't jump
+不跳
+
+@choice:Kneel
+跪下
+
+@choice:Stay standing
+保持站立

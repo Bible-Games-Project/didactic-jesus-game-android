@@ -1,0 +1,479 @@
+# Map036 — Elizabeth
+@4cc18433
+不！他要叫若翰。
+
+# Map036
+@da67ae51
+可是你的亲族中没有人叫这个名字啊！匝加利亚，你看呢？
+
+# Map036
+@8a8af04c
+哦，对了，你不能说话……写下来吧。
+
+# Map036 — Elizabeth
+@c91ea164
+他写的是：“他的名字是若翰。”
+
+# Map036
+@ccdfbdaa
+\C[6]匝加利亚的口立刻开了，舌头也松了，就说起话来，赞美天主。
+
+# Map036 — Zechariah
+@099d359a
+我能说话了！
+
+# Map036
+@2c57ab62
+\C[6]若翰的父亲匝加利亚充满了圣神，就预言说：
+
+# Map036
+@00687258
+上主以色列的天主，是应当赞美的，因为他眷顾并救赎了他的百姓。 || 他在他仆人达味家中，为我们兴起了大能的救主，正如他借着历代圣先知的口所说过的， || 拯救我们脱离仇敌和一切恨我们的人的手，向我们的祖先施行仁慈，记念他神圣的盟约， || 就是他向我们的祖先亚巴郎所发的誓，使我们从仇敌手中被救出来，无所畏惧地事奉他， || 一生一世在他面前，以圣德和正义事奉他。至于你，孩子，你要被称为至高者的先知； || 因为你要走在上主前面，为他准备道路，使他的百姓认识救恩，就是他们的罪得赦免， || 这是出于我们天主的慈怀怜悯，使旭日从高天临照我们， || 光照那坐在黑暗和死影中的人，引领我们的脚步走上和平的道路。
+
+# Map036 — \C[6]Teacher
+@e1eefc1c
+\C[6]玛利亚同依撒伯尔住了大约三个月，就回纳匝肋的家去了。
+
+# Map037 — \C[6]Teacher
+@f1024474
+\C[6]他正在思虑这事时，看，上主的天使在梦中显现给他说：
+
+# Map037 — Angel Gabriel
+@04d92544
+达味之子若瑟，不要怕娶你的妻子玛利亚，因为她所怀的，是出于圣神。
+
+# Map037
+@642e647a
+她要生一个儿子，你要给他起名叫耶稣，因为他要把自己的百姓从他们的罪恶中拯救出来。
+
+# Map037
+@d6ac5e94
+\C[6]这一切事的发生，是为应验上主借先知所说的话： || \C[6]“看，童贞女将怀孕生子，人们将称他的名字为厄玛奴耳”
+
+# Map037
+@6b74daad
+\C[6]（意思是“天主与我们同在”）。
+
+# Map037
+@34c30156
+\C[6]若瑟从睡梦中醒来，就照上主的天使所吩咐的，娶了他的妻子玛利亚。但在她生子以前，若瑟没有与她同房。 || \C[6]他给孩子起名叫耶稣。
+
+# Map037 — \C[6]Teacher
+@40f3bd92
+\C[6]那些日子，凯撒奥古斯都出了一道上谕，叫全国都要登记户口。 || \C[6]这是在季黎诺作叙利亚总督时，初次行的登记。
+
+# Map037
+@ff07cd9d
+\C[6]众人都各去本城登记。 || \C[6]若瑟因为是达味家族的人，也从加里肋亚的纳匝肋城，上犹太的达味城，名叫白冷的地方去， || \C[6]和他已订婚、怀了孕的妻子玛利亚一起去登记。
+
+# Map037 — Joseph
+@2158a4a4
+\C[6]我得去玛利亚家接她。然后我们就去白冷。明白吗，\C[11]\N[23]\C[6]？
+
+# Map038 (Bethlehem (Belén)) — Joseph
+@d240e5a1
+先生，打扰了。您能好心给我们一个睡觉的地方吗？
+
+# Map038 (Bethlehem (Belén))
+@965e2a19
+我家已经住满了。我只能把楼上的马棚给你们。
+
+# Map038 (Bethlehem (Belén)) — Mary
+@f2ec2337
+谢谢您，先生。
+
+# Map038 (Bethlehem (Belén)) — \C[6]Teacher
+@bc04968f
+\C[18]找个地方过夜。
+
+# Map038 (Bethlehem (Belén)) — \C[6]Teacher
+@241aa946
+\C[6]他们在白冷的时候，玛利亚的产期到了。
+
+# Map038 (Bethlehem (Belén))
+@2dd05b5d
+\C[6]她生了她的头胎儿子，用襁褓裹起来，放在马槽里，因为客店里没有他们的地方。
+
+# Map038 (Bethlehem (Belén))
+@5d12da88
+\C[6]上主的天使忽然站在他们旁边，上主的光荣环照着他们，他们就非常害怕。天使对他们说：
+
+# Map038 (Bethlehem (Belén)) — Angel
+@1d41d52e
+不要害怕！看，我给你们报告一个为全体民众的大喜讯： || 今天在达味城中，为你们诞生了一位救世者，他是主默西亚！ || 这是给你们的记号：你们将要看见一个婴儿，裹着襁褓，躺在马槽里。
+
+# Map038 (Bethlehem (Belén)) — Angels
+@d42fa5a1
+天主在天受光荣，主爱的人在世享平安！
+
+# Map038 (Bethlehem (Belén))
+@9aacc30e
+我们到白冷去，看看上主告诉我们的那件已发生的事吧。
+
+# Map038 (Bethlehem (Belén))
+@d3d84ce5
+\C[6]他们就急忙去了，找到了玛利亚和若瑟，以及躺在马槽里的婴儿。 || \C[6]他们看见以后，就把天使对他们论这孩子所说的话传扬开了。 || \C[6]凡听见的人，都惊讶牧人向他们所说的事。玛利亚却把这一切事默存在心中，反复思想。
+
+# Map038 (Bethlehem (Belén))
+@178bd208
+\C[6]牧人们回去了，为了他们所听见和看见的一切，光荣赞美天主，正如天使对他们所说的一样。
+
+# Map038 (Bethlehem (Belén))
+@2103076a
+\C[6]那时，有贤士从东方来到了耶路撒冷。
+
+# Map038 (Bethlehem (Belén)) — Roman Soldier
+@0526f27d
+每个男人都必须在出生地为家人登记户口。 || 你要登记吗？
+
+# Map038 (Bethlehem (Belén)) — \C[6]Teacher
+@2c4e2719
+\C[6]他们进了屋子，看见婴孩和他的母亲玛利亚，就俯伏朝拜了他。
+
+# Map038 (Bethlehem (Belén))
+@4ab7d676
+\C[6]然后打开自己的宝匣，给他献上了黄金、乳香和没药作为礼物。
+
+# Map038 (Bethlehem (Belén))
+@c030ca84
+\C[6]满了八天，孩子应受割损的时候，就给他起名叫耶稣，这是他在母胎成孕以前，天使所起的名字。 || \C[6]按梅瑟法律，满了他们取洁的日子，他们便带着孩子上耶路撒冷去，要把他献给上主。 || \C[6]正如上主的法律上所写的：“凡首生的男性，都应被视为是献于上主的。” || \C[6]他们去按照上主法律上所吩咐的，献上祭物：“一对斑鸠或两只雏鸽。”
+
+# Map039 — Mary
+@b1907cf7
+他们没有酒了。
+
+# Map039 — Jesus
+@617da76d
+女人，这与你我有什么关系？我的时刻还没有到。
+
+# Map039
+@37fd963a
+他无论吩咐你们什么，你们就做什么。
+
+# Map039 — \C[6]Teacher
+@481934b8
+\C[6]在那里放着六口石缸，是为犹太人取洁礼用的，每口可盛二三十加仑。
+
+# Map039 — Jesus
+@23a74f63
+你们把缸灌满水吧。
+
+# Map039
+@ee5d85f7
+太神奇了！
+
+# Map039 — Jesus
+@a71a5f3b
+现在舀出来，送给司席。
+
+# Map039
+@be423665
+\C[6]他们就送去了。司席尝了那已变成酒的水。 || \C[6]他不知道是从哪里来的，但舀水的仆人们却知道。司席便把新郎叫来，对他说：
+
+# Map039
+@1c1fa4a2
+人人都是先摆上好酒，等客人喝醉了，才摆上次的；你却把好酒留到现在！
+
+# Map039
+@68387199
+\C[6]这是耶稣所行的第一个神迹，是在加里肋亚加纳行的，显示了他的光荣，他的门徒就信了他。
+
+# Map039
+@210365dd
+\C[6]这事以后，耶稣和他的母亲、兄弟及门徒下到葛法翁，在那里住了几天。
+
+# Map039 — \C[6]Teacher
+@4b83aed9
+\C[6]耶稣的母亲在那里。
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Herod I, the Great
+@6a983f04
+欢迎你们，东方的贤士。
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Balthazar
+@e2039957
+非常感谢，陛下。
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Melchior
+@aabf28a5
+那诞生的犹太人君王在哪里？我们在东方看见了他的星，特来朝拜他。
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@b823bed6
+\C[6]黑落德王一听说，就惊慌起来，全耶路撒冷也同他一起惊慌。 || \C[6]他召集了所有司祭长和民间的经师，向他们询问：
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Herod I, the Great
+@d72b296b
+默西亚应当生在哪里？
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Priest
+@21103420
+在犹太的白冷。 || 因为先知曾这样记载：
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@f1bd4dad
+“犹大地的白冷啊！你在犹大的众首邑中，决不是最小的，因为将由你出来一位领袖，他要牧养我的百姓以色列。”
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@0c555161
+\C[6]于是黑落德暗暗地把贤士召来，向他们仔细查问了那星出现的时间。 || \C[6]然后派他们往白冷去，说：
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@e60a08e2
+你们去仔细寻访那孩子，几时找到了，就来给我报信，好让我也去朝拜他。
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@e68d9729
+\C[6]他们听了王的话，就走了。看，他们在东方所见的那颗星，在他们前面引路，直到孩子所在的地方，就停在上面。 || \C[6]他们看见了那颗星，就欢喜若狂。
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — \C[6]Teacher
+@8eec59e4
+\C[6]黑落狄雅怀恨若翰，想杀害他，却不能，因为黑落德敬畏若翰，保护他， || \C[6]知道他是一个正义圣洁的人。黑落德听了若翰的话，非常困惑，却还是乐意听他。
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@0eedfd6d
+\C[6]黑落狄雅的女儿进来跳舞，使黑落德和同席的人都很高兴。君王就对女孩说：
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Herod Antipas
+@799bc5bd
+你随意向我要什么，我必给你。我发誓：你无论向我要什么，就是我国家的一半，我也必给你！
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@8a4695a2
+\C[6]她就出去问她的母亲：
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Herod's daughter
+@637345ea
+我该要什么呢？
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Herod's wife
+@83797d27
+洗者若翰的头。
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@d00d14ff
+\C[6]她立刻急忙进到君王那里，要求说：
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@fdfe0bdd
+我要你立刻把洗者若翰的头放在盘子里给我。
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@a760c848
+\C[6]君王非常忧闷，但为了自己的誓言和同席的人，不愿拒绝她。
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@1c110c09
+\C[6]于是君王立即下令，把若翰的头拿来。
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@0a2b35db
+\C[6]他派了一个刽子手去，在狱中斩了若翰的头，把头放在盘子里带来，交给女孩，女孩又把它交给她的母亲。 || \C[6]若翰的门徒听说了，就来把他的尸体领去，安葬在坟墓里。
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@e999fc00
+\C[6]宗徒们聚集到耶稣跟前，把他们所做的和所教导的一切，都报告给他。
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@d35db4fb
+\I[314] 你找到了10个德纳！
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — \C[6]Teacher
+@63f7d316
+\C[6]黑落德看见了耶稣，非常高兴。他早就想见他，因为他听说过耶稣的事，希望看他显个奇迹。
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@09634643
+\C[6]黑落德问了他许多话，耶稣却什么也不回答。司祭长和经师们站在那里，极力控告他。
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@0cf6e6ea
+\C[6]黑落德和他的士兵也侮辱戏弄耶稣，给他穿上华丽的衣服，把他送回比拉多那里。
+
+# Map040 (Herod's Palace (Palacio de Herodes))
+@ade0381f
+\C[6]就在那一天，黑落德和比拉多成了朋友；他们从前本是仇敌。
+
+# Map040 (Herod's Palace (Palacio de Herodes)) — Roman Soldier
+@d304d4cc
+你为什么跟我说话？你想死吗？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@05e45ade
+匝加利亚，今天轮到你在天主面前供职。你要独自进入圣所焚香，我们在外面祈祷。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@fab79ce7
+你怎么去了这么久？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@e9ef659a
+发生什么事了？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@40567ff2
+他一定是见到了上主的异象！
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@51558ce3
+\C[6]他供职的日期一满，匝加利亚就回家去了。 || \C[6]这些日子以后，他的妻子依撒伯尔就怀了孕，隐居了五个月。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Zechariah
+@9494ac45
+上主在眷顾的日子这样待了我，除去了我在人间的耻辱。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@3f15e57c
+\C[6]……到了第六个月，天主派遣天使加俾额尔，往加里肋亚一座名叫纳匝肋的城去， || \C[6]到一位童贞女那里，她已与达味家族中一个名叫若瑟的男子订了婚。童贞女的名字叫玛利亚。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@e6f47fdd
+\C[6]在犹太王黑落德的时候，有一个司祭名叫匝加利亚，属于阿彼雅班。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@697e7bc8
+\C[6]他的妻子依撒伯尔是亚郎的后代。 || \C[6]他们二人在天主面前都是义人，无可指摘地遵行上主的一切诫命和规例。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@c1612bb9
+\C[6]但他们没有孩子，因为依撒伯尔不生育，两人都上了年纪。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@dcb62a97
+匝加利亚，献祭用的羔羊跑掉了。把它抓回来，马上到祭坛来。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@1497c63b
+看，你已痊愈了，不要再犯罪，免得你遭遇更不幸的事。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@3898ae88
+\C[6]那人就去告诉犹太人，治好他的是耶稣。 || \C[6]因为耶稣在安息日做了这些事，犹太人就开始迫害他。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@03260b6e
+\C[6]耶稣就回答他们说：
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@6248894e
+我父到现在一直在工作，我也在工作。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@15170293
+\C[6]因此，犹太人更想杀害他。 || \C[6]因为他不但违犯了安息日，而且还称天主是自己的父，把自己和天主平等。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jew
+@5cf67e8f
+现在来打吧！
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@e478a050
+\C[18]在时间结束之前躲开犹太人，不要离开圣殿。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Zechariah (priest)
+@ccd8d64b
+阿多乃（上主），今天我们代替把这只羔羊带来的家庭，把它的生命献给你。求你祝福这个家庭。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@78be3684
+做得好。现在进入圣所吧。司祭们在入口等你。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@7272edee
+凡首生的男性，都应被视为是献于上主的。你们必须按照上主法律上所吩咐的献上祭物：一对斑鸠或两只雏鸽。 || 去买吧。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@8a1049f6
+\C[6]那时，在耶路撒冷有一个人，名叫西默盎，是个正义虔诚的人，期待着以色列的安慰，圣神也在他身上。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@43fa4f2c
+\C[6]圣神曾启示他：他在未看见上主的默西亚以前，决不会死。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@b5d94286
+\C[6]他因圣神的感动进了圣殿。正当耶稣的父母带着孩子耶稣进来，要按法律的惯例为他行礼时……
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@d5d3107c
+\C[6]西默盎就把孩子接到怀里，赞美天主说：
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Simeon
+@87720fa7
+主宰，现在可照你的话，放你的仆人平安去了！因为我亲眼看见了你的救恩， || 就是你在万民面前所准备的：是启示异邦的光明，是你百姓以色列的光荣。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Simeon
+@f361b6fb
+看，这孩子已被立定，为使以色列中许多人跌倒和复起，并成为反对的记号， || 好使许多人心中的思念显露出来——至于你，要有一把利剑刺透你的心灵。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@812cfbe6
+\C[6]又有一位女先知亚纳，是阿协尔支派法奴耳的女儿，已经上了年纪。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@b8f14f9b
+\C[6]她出嫁后，同丈夫生活了七年就守寡，一直到八十四岁。她从不离开圣殿，以斋戒祈祷，昼夜事奉天主。 || \C[6]就在那时，她也前来称谢天主：
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Anna (daughter of Phanuel)
+@4d107606
+感谢天主赐下这个孩子！
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@60213d89
+看来你们已经买好了。现在我来献祭。你们可以走了。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@0196f622
+\C[18]玛利亚、若瑟和耶稣回到了白冷。这一次，他们住进了借给他们马棚的那个人的屋子里。\C[6]好吗？
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@75025119
+你想要什么吗？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@9b1d56bb
+爸爸，妈妈，我要去圣殿周围走走。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Mary
+@859633b5
+好的，孩子。但是要小心。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@bf69365b
+\C[6]过完了节日，他们回去的时候，孩子耶稣却留在耶路撒冷，他的父母并不知道。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@f12d4ffe
+\C[6]他们以为他在同行的人中，走了一天的路程，才在亲戚和熟人中找他。 || \C[6]因为没有找到，他们就返回耶路撒冷去找他。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@cf60344a
+我要向经师们宣讲喜讯！\C[11]\N[23]\C[0]，你能帮我吗？和你遇到的每个人谈谈，但要小心……
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0f5e72c3
+你好，经师。你愿意让我给你讲解圣经的意义吗？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@f085d8e5
+你这个臭小子……想找麻烦吗？
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@8ad0828b
+这下你该学乖了！
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2bca3692
+你们好，各位老师。你们知道吗？圣经告诉我们有一位默西亚，而那个时候已经到了。 || 欧瑟亚先知书11:1写着：“以色列幼年时，我就爱了他；我从埃及召回了我的儿子。”我出生的时候，天主带领我的家人去了埃及。你们怎么看？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@9a95798d
+说下去，多讲一些。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@73ba79b8
+\C[6]过了三天，他们才在圣殿里找到了他。他正坐在经师中间，聆听他们，也向他们发问。 || \C[6]凡听见他的人，都惊奇他的悟性和对答。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@fba68739
+\C[6]他的父母看见他，都非常惊讶。他的母亲对他说：

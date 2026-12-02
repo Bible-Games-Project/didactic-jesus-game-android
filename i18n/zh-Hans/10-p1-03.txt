@@ -1,0 +1,359 @@
+@choice:\C[18]Yes.
+\C[18]是的。
+
+@choice:\C[18]Go to the synagogue.
+\C[18]去会堂。
+
+@choice:It means that you have to water the plants well.
+意思是要好好给植物浇水。
+
+@choice:It means that many hear the message but don't follow it, so they bear no fruit.
+意思是许多人听了讯息却不遵行，所以结不出果实。
+
+@choice:It means that you have to give your time and money for the cause of Christ.
+意思是要为基督的事业献出时间和金钱。
+
+@choice:It means that Jesus is the Savior, and that only in Him can we be truly happy.
+意思是耶稣是救主，只有在他内我们才能真正幸福。
+
+@choice:Read them again
+再读一遍
+
+@choice:Go to the next session
+进入下一节
+
+@choice:Because he had to be in his Father's house.
+因为他应该在他父亲的家里。
+
+@choice:Because he was afraid of being seen with his parents.
+因为他怕被人看到和父母在一起。
+
+@choice:Because he wanted to learn more about the Scriptures from the teachers.
+因为他想向经师们多学习圣经。
+
+@choice:Because the teachers of the Law had kidnapped him.
+因为经师们绑架了他。
+
+@choice:Turn stones into bread.
+把石头变成饼。
+
+@choice:Jump off a cliff.
+从悬崖上跳下去。
+
+@choice:Swear an oath in God's name.
+以天主的名发誓。
+
+@choice:Kneel before Satan.
+跪拜撒殚。
+
+@choice:Peter, Philip, John, James.
+伯多禄、斐理伯、若望、雅各伯。
+
+@choice:Simon, Andrew, Bartholomew, John.
+西满、安德肋、巴尔多禄茂、若望。
+
+@choice:Peter, Philip, Bartholomew, Andrew.
+伯多禄、斐理伯、巴尔多禄茂、安德肋。
+
+@choice:Simon, John, Andrew, James.
+西满、若望、安德肋、雅各伯。
+
+@choice:Because he already had it planned.
+因为他早就计划好了。
+
+@choice:Because his mother asked him to.
+因为他的母亲请求他。
+
+@choice:Because he really likes wine.
+因为他非常喜欢喝酒。
+
+@choice:Because the servants asked him to.
+因为仆人们请求他。
+
+@choice:The Samaritans.
+撒玛黎雅人。
+
+@choice:The Hebrews.
+希伯来人。
+
+@choice:The Greeks.
+希腊人。
+
+@choice:The Americans.
+美国人。
+
+@choice:Great!
+太好了！
+
+@choice:What a drag... Can I do something else?
+真没劲……我能做点别的吗？
+
+@choice:To save us from our sins.
+为了把我们从罪恶中拯救出来。
+
+@choice:Because he missed us.
+因为他想念我们。
+
+@choice:To become famous.
+为了出名。
+
+@choice:To judge us.
+为了审判我们。
+
+@choice:Jesus will be born of the Virgin Mary + his cousin will have a son named Zechariah.
+耶稣将由童贞玛利亚诞生＋他的表亲将生一个名叫匝加利亚的儿子。
+
+@choice:Jesus will be conceived by the Holy Spirit + Elizabeth will have a son in her old age.
+耶稣将因圣神受孕＋依撒伯尔年老时将生一个儿子。
+
+@choice:Jesus will be born in Nazareth + Elizabeth will have a son named Zechariah.
+耶稣将生在纳匝肋＋依撒伯尔将生一个名叫匝加利亚的儿子。
+
+@choice:Jesus will be born in Bethlehem + Zechariah will have a son named Zechariah.
+耶稣将生在白冷＋匝加利亚将生一个名叫匝加利亚的儿子。
+
+@choice:Jesus: Nazareth. John: Capernaum.
+耶稣：纳匝肋。若翰：葛法翁。
+
+@choice:Jesus: Nazareth. John: Hebron.
+耶稣：纳匝肋。若翰：赫贝龙。
+
+@choice:Jesus: Bethlehem. John: Capernaum.
+耶稣：白冷。若翰：葛法翁。
+
+@choice:Jesus: Bethlehem. John: Hebron.
+耶稣：白冷。若翰：赫贝龙。
+
+@choice:Herod wanted to meet Jesus, but his family didn't want to mix with royalty.
+黑落德想见耶稣，但耶稣的家人不愿和王室来往。
+
+@choice:The wise men told Herod where Jesus was so he could kill him, in exchange for a reward.
+贤士们为了得到赏赐，告诉黑落德耶稣在哪里，好让他杀害耶稣。
+
+@choice:Herod ordered all the boys under two in and around Bethlehem to be killed.
+黑落德下令杀死白冷及其周围所有两岁以下的男孩。
+
+@choice:They didn't flee. They just wanted to see Egypt.
+他们没有逃走，只是想去看看埃及。
+
+@choice:\C[18]Go home
+\C[18]回家
+
+@choice:Methuselah (son of Noah) / Mattathias (son of Abraham) / Isaac (son of David)
+默突舍拉（诺厄的儿子）／玛塔提雅（亚巴郎的儿子）／依撒格（达味的儿子）
+
+@choice:Nahor (son of Noah) / Isaac (son of Abraham) / Terah (son of David)
+纳曷尔（诺厄的儿子）／依撒格（亚巴郎的儿子）／特辣黑（达味的儿子）
+
+@choice:Shem (son of Noah) / Isaac (son of Abraham) / Nathan (son of David)
+闪（诺厄的儿子）／依撒格（亚巴郎的儿子）／纳堂（达味的儿子）
+
+@choice:Do not be afraid. From now on you will catch men.
+不要害怕，从今以后你要捕的是人。
+
+@choice:Don't be afraid. With love, everything is possible.
+不要怕，有了爱，一切都有可能。
+
+@choice:Whoever follows me will be happy forever.
+跟随我的人将永远幸福。
+
+@choice:The boat sinks.
+船沉了。
+
+@choice:Be silent! Come out of him!
+不要作声！从他身上出来！
+
+@choice:Let us go on to the neighboring towns so I can preach there as well.
+我们到邻近的村镇去吧，好让我也在那里宣讲。
+
+@choice:See that you don't tell anyone.
+你要小心，不可告诉任何人。
+
+@choice:Your sins are forgiven.
+你的罪赦了。
+
+@choice:If one of you has a sheep and it falls into a pit on the Sabbath, will he not lift it out?
+你们中间谁有一只羊，在安息日掉进坑里，不把它拉上来呢？
+
+@choice:Here is my servant, whom I have chosen, my beloved, in whom my soul delights.
+看，我所拣选的仆人，我所爱的，我心所喜悦的。
+
+@choice:It is not the healthy who need a doctor, but the sick.
+不是健康的人需要医生，而是有病的人。
+
+@choice:He who is not with me is against me, and he who does not gather with me scatters.
+不与我在一起的，就是反对我；不与我一起收集的，就是在分散。
+
+@choice:To a mustard seed.
+芥菜种。
+
+@choice:To a hidden treasure.
+隐藏的宝藏。
+
+@choice:To a pearl of great value.
+一颗珍贵的珍珠。
+
+@choice:All the answers are correct.
+所有答案都对。
+
+@choice:Legion.
+军旅。
+
+@choice:Bastion.
+堡垒。
+
+@choice:Beelzebul.
+贝耳则布。
+
+@choice:Lucifer.
+路济弗尔。
+
+@choice:The salt of the earth and the light of the world
+地上的盐和世界的光
+
+@choice:The mustard and the light of the world
+芥菜和世界的光
+
+@choice:The salt and the seed of the world
+世界的盐和种子
+
+@choice:None of the above
+以上都不是
+
+@choice:An eye for an eye and a tooth for a tooth
+以眼还眼，以牙还牙
+
+@choice:If someone slaps you on your right cheek, turn to him the other also
+若有人打你的右脸，你把另一边也转给他
+
+@choice:Everything is yet to come
+一切都还没有到来
+
+@choice:Take revenge only for sins against the Holy Spirit
+只对得罪圣神的罪进行报复
+
+@choice:He is not welcomed
+他不受欢迎
+
+@choice:They stone him
+他们用石头砸他
+
+@choice:Everyone is amazed and learns from him
+大家都很惊奇，向他学习
+
+@choice:None of these is correct
+以上都不对
+
+@choice:I am sending you out like sheep in a pen
+我派遣你们，好像羊在羊圈里
+
+@choice:I am sending you out like angels in a world of darkness
+我派遣你们，好像天使在黑暗的世界里
+
+@choice:I am sending you out like a light in a dark place
+我派遣你们，好像光在黑暗的地方
+
+@choice:I am sending you out like sheep among wolves
+我派遣你们，好像羊进入狼群中
+
+@choice:Herod didn't like John
+黑落德不喜欢若翰
+
+@choice:Herod's wife had fallen in love with John
+黑落德的妻子爱上了若翰
+
+@choice:To keep a promise he had made to his wife's daughter
+为了遵守他向妻子的女儿许下的诺言
+
+@choice:I'll go there
+我会去那里
+
+@choice:Zipporah and Rameses
+漆颇拉和辣默色斯
+
+@choice:Abraham and Jacob
+亚巴郎和雅各伯
+
+@choice:Joseph and Isaac
+若瑟和依撒格
+
+@choice:Moses and Elijah
+梅瑟和厄里亚
+
+@choice:He bent down and began to write on the ground with his finger.
+他弯下身，用手指在地上写字。
+
+@choice:He told them: “Let him who is without sin among you be the first to cast a stone at her.”
+他对他们说：“你们中间谁没有罪，谁先向她扔石头吧。”
+
+@choice:He told the woman: “Now go and sin no more.”
+他对那妇人说：“去吧，从今以后不要再犯罪了。”
+
+@choice:All of these are correct.
+以上都对。
+
+@choice:Hidden in his room
+藏在他的房间里
+
+@choice:In the mouth of a fish
+在一条鱼的嘴里
+
+@choice:In Judas' pocket
+在犹达斯的口袋里
+
+@choice:He didn't pay the tax
+他没有交税
+
+@choice:He leaves the 99 sheep and goes looking for the lost one.
+他撇下99只羊，去寻找那只迷失的。
+
+@choice:He stays with the rest of the flock and mourns the lost one.
+他留在其余的羊群里，为失去的那只哀伤。
+
+@choice:He complains about the wolves that are killing his flock.
+他抱怨狼在杀害他的羊群。
+
+@choice:None of the above.
+以上都不是。
+
+@choice:Take only a purse, a bag and sandals.
+只带钱袋、口袋和鞋。
+
+@choice:I am sending you out like lambs among wolves.
+我派遣你们，好像羊羔进入狼群中。
+
+@choice:Whatever house you enter, begin by saying: “God bless you.”
+无论进入哪一家，先说：“愿天主祝福你。”
+
+@choice:Go and eat in the cafeteria.
+去食堂吃饭。
+
+@choice:Mary has chosen the worst portion, and it will not be taken away from her.
+玛利亚选择了最坏的一份，是不能从她夺去的。
+
+@choice:Martha, Martha, you are worried and upset about many things. Only one thing is necessary.
+玛尔大，玛尔大，你为许多事操心忙碌，其实需要的只有一件。
+
+@choice:Let him who is without sin be the first to cast a stone.
+你们中间谁没有罪，谁先扔石头吧。
+
+@choice:Jesus heals them all, but only one comes back to thank him.
+耶稣治好了他们所有人，但只有一个人回来感谢他。
+
+@choice:Jesus doesn't heal them because their hearts are hard.
+耶稣没有治好他们，因为他们心硬。
+
+@choice:Jesus looks at them sadly and takes pity on some of them.
+耶稣难过地看着他们，怜悯了其中一些人。
+
+@choice:Jesus heals them, and they throw a party for him.
+耶稣治好了他们，他们为他举办了宴会。
+
+@choice:Because he was a tax collector, and Jesus knew it.
+因为他是税吏，而耶稣知道这一点。
+
+@choice:Because the Pharisee had been harsh with him.
+因为那个法利塞人对他很严厉。
+
+@choice:Because he beat his breast and said: “God, have mercy on me, a sinner!”
+因为他捶着胸说：“天主，可怜我这个罪人吧！”
