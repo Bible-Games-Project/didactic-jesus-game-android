@@ -1,0 +1,30 @@
+You are replacing the Bible quotations in the Spanish dialogue of an RPG Maker MZ Bible game (repo = your current working directory, a git worktree of /work). Today the Spanish quotations come from a copyrighted Bible (Dios Habla Hoy (DHH)). The owner wants them replaced by a public-domain-based text, adapted to natural modern Spanish and as faithful to the original as possible. Doctrine must not change in any way. The English dialogue was already switched to the Berean Standard Bible (BSB); do the same for Spanish.
+
+SETUP (do this first): your worktree may be behind /work. Run: cp /work/data/*.json data/ && cp -r /work/scripts/i18n scripts/ && mkdir -p i18n/sources && cp /work/i18n/sources/*.txt i18n/sources/ — then your data matches /work exactly.
+Read i18n/README.md and the header of scripts/i18n/apply.mjs (batch-file format), and look at a batch in i18n/es/ for an example.
+
+SOURCE
+Base every quotation on the Santa Biblia libre para el mundo (BLM: Spain, public domain; i18n/sources/blm-es.txt, read with bible.mjs --es). It is still a draft translation: where its wording is a calque from English or clumsy (e.g. "Benditos sean" → "Dichosos"), fix it; where it differs in meaning from the BSB (which follows the Greek closely), follow the meaning of the BSB.
+
+YOUR MAPS: Map001-Map027 (every event file in that range that exists).
+Tools:
+- node scripts/i18n/bible-match.mjs es <files...> : every es run that looks like a Bible quotation (found through the English run in the same place, which is already BSB), with the reference and the BLM text of that passage. It is only a helper: the reference can be wrong or cover too few verses (check it), lines starting with "#" mean the event has a different number of English and es runs (pair them by eye), and it misses runs. Also read node scripts/i18n/extract.mjs es <files...> and node scripts/i18n/extract.mjs en <files...> side by side to see everything, including runs that continue a quotation and Old Testament quotations.
+- node scripts/i18n/bible.mjs "Luke 4:18-19" : BSB verses (English). node scripts/i18n/bible.mjs --es "Luke 4:18-19" : the Spanish Santa Biblia libre para el mundo (BLM).
+Each extract line is "@id [F|- speaker] text"; "||" separates message boxes; F = box with a face (44 chars per line), - = no face (56 chars); max 4 lines per box. apply.mjs lays your text out by itself.
+
+RULES
+- Only Bible quotations and Gospel narration change (what a character or the narrator says that comes from Scripture). The game's own text (instructions, jokes, quizzes, the kids' story, \C[18] directions) stays, except where it repeats the old Bible wording in a way that would now be inconsistent.
+- Do NOT keep the old copyrighted wording: write every quotation fresh from the source above. Short common phrases may coincide, but whole sentences must come from the source, not from the old text.
+- Cover the same verses the game uses. Keep the game's selection: if the game skips or shortens part of a verse, do the same; if a run is a free summary rather than a quotation, leave it.
+- Modern adaptation, kept minimal and faithful: natural present-day Spanish a teenager understands, no archaisms, no calques from English, but no paraphrase that adds or removes meaning. Keep standard Bible terms (escribas/mestres de la Llei as the game already uses them, fariseos/fariseus, Reino/Regne de Dios/Déu, Hijo del Hombre/Fill de l'home, etc.). Pronouns for God and Jesus in lowercase. Use the same proper names the game already uses for people and places.
+- Spanish of Spain with vosotros (as the game and the BLM do). Keep ¿ and ¡. Quotes: «…» for a quotation inside speech, “…” inside that.
+- Mt 18:22: keep "setenta veces siete" / "setanta vegades set" (the game's own story uses it).
+- Where a quotation is spoken by a character, drop the narration around it ("Jesús les dijo:") unless the game's text includes it.
+- Boxes: split at natural pauses (sentence end, or at least ; : or a clause comma) with "||" where needed; never leave one or two orphan words in a box; a sentence cut between two runs must read naturally. You may move words between two consecutive runs of the same scene (rewrite both ids).
+- Keep every control code exactly: \C[n], \I[n], \N[n], \V[n], and prefixes like "x5:" at the very start. Narrator runs start with \C[6]; after a forced "||" write the colour again (e.g. "|| \C[6]...").
+- Do not rename speakers (no @speaker lines). Change choices only if a choice quotes the old wording of a verse (keep which answer is right; max ~92 chars).
+- Only include entries you actually change. Do not touch English or the other language.
+
+WRITE your batch to i18n/es/11-biblia-001-027.txt in YOUR worktree (start it with a "# ..." comment line). TEST it there: node scripts/i18n/apply.mjs es i18n/es/11-biblia-001-027.txt && node scripts/i18n/verify.mjs es — fix every "Doesn't fit" / "Choice too long" / "Bad block" / "not found" until it applies cleanly (restore with cp /work/data/*.json data/ between tries). Do not commit.
+
+REPORT back briefly (in English): number of entries, any passage you were unsure about (reference + why), and any non-quotation text you changed.
