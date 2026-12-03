@@ -8,7 +8,8 @@
 // and talks to / steps on the goal. When nothing changes for a while it saves a screenshot and
 // writes STUCK in the log (SLOW: same objective for 3 min); with --skip N (minutes) it then turns on the step's "off" switches
 // to go on (test only: the game itself is never changed). It also refills HP below half
-// (enemies on the map), and buys up to 2 of each item when a shop opens. Log: <out>/log.txt.
+// (enemies on the map), wins battles that last over 2 min, after a game over retries from the last
+// snapshot without the events that end the game (chasers), and buys up to 2 of each item when a shop opens. Log: <out>/log.txt.
 // The last snapshot (taken at each new objective) is kept in <out>/snap.json, and the first one of each
 // objective in <out>/snap-<id>.json: --from goes on from one of them.
 import fs from "node:fs";
@@ -34,19 +35,20 @@ const stamp = () => `${String(Math.floor((Date.now() - t0) / 60000)).padStart(3)
 const log = m => { const l = `${stamp()} ${m}`; console.log(l); fs.appendFileSync(logFile, l + "\n"); };
 
 const errors = [];
-let page, close, saved = args.includes("--from") ? fs.readFileSync(opt("--from"), "utf8") : null;
+let noChase = false, page, close, saved = args.includes("--from") ? fs.readFileSync(opt("--from"), "utf8") : null;
 // (re)opens the game: a new game, or the last snapshot after the browser crashed
 async function boot() {
   ({ page, close } = await openGame(game, {
     log: m => { if (/error|Error|TypeError/.test(m) && !/Canvas2D|failed to load|Failed to load|shader|getUniformLocation|gl\.|VALIDATE|^console error: $/.test(m)) { errors.push(m); log("PAGE " + m.slice(0, 300)); } },
   }));
   await page.waitForFunction(() => window.SceneManager && SceneManager._scene && /Title|Language/.test(SceneManager._scene.constructor.name), null, { timeout: 60000 });
-  await page.evaluate(inject, [session, speed, saved]);
+  await page.evaluate(inject, [session, speed, saved, noChase]);
 }
 
 // the in-page player
-const inject = ([session, speed, saved]) => {
+const inject = ([session, speed, saved, noChase]) => {
   ConfigManager.bgpLanguage = "en";
+  window.__noChase = noChase;
   SceneManager.determineRepeatNumber = () => speed;
   const render = Graphics._app.render.bind(Graphics._app);
   let frame = 0;
@@ -84,6 +86,12 @@ const inject = ([session, speed, saved]) => {
     // enemies on the map (action battles): keep the party alive so the test can go on
     for (const a of $gameParty.members()) if (a.hp < a.mhp * 0.5) { a.setHp(a.mhp); r.heal = a.name(); }
     if (!sc || SceneManager.isSceneChanging()) return { ...r, wait: 1 };
+    // after a game over (a chase the bot cannot win): the events that end the game are erased
+    // (test only, no switch is changed), so the test can go on past the chase
+    if (window.__noChase && name === "Scene_Map" && $gameMap.mapId() !== window.__noChaseMap) {
+      window.__noChaseMap = $gameMap.mapId();
+      for (const e of $gameMap.events()) if (e.event().pages.some(p => p.list.some(c => c.code === 353))) { e.erase(); r.erased = (r.erased || 0) + 1; }
+    }
     if (name === "Scene_Name") { sc.onInputOk(); return { ...r, did: "name" }; }
     if (name === "Scene_Shop") {
       const bought = [];
@@ -187,7 +195,7 @@ const shot = async path => { try { await page.evaluate(() => (window.__draw = tr
 const press = async key => { try { await page.keyboard.down(key); await page.waitForTimeout(40); await page.keyboard.up(key); } catch {} };
 let lastSig = "", sameSince = Date.now(), stuckLogged = false, lastStep, lastMap, shots = 0, skippedFor = null, lastDid = "";
 const end = t0 + minutes * 60000;
-let crashes = 0, gameovers = 0, savedStep = null, savedAt = 0;
+let battleSince = 0, crashes = 0, gameovers = 0, savedStep = null, savedAt = 0;
 let hb = Date.now(), stepSince = Date.now(), stepShot = false;
 while (Date.now() < end) {
   let r;
@@ -204,6 +212,9 @@ while (Date.now() < end) {
   }
   if (!r) { await new Promise(ok => setTimeout(ok, 500)); continue; }
   if (r.heal && r.map !== globalThis.__healMap) { globalThis.__healMap = r.map; log(`  healed ${r.heal} (enemies here) map ${r.map}`); }
+  if (r.erased) log(`  erased ${r.erased} chasing event(s) (test only) map ${r.map}`);
+  // a battle the bot cannot win in 2 min: the enemies fall (test only)
+  if (r.scene === "Scene_Battle") { battleSince = battleSince || Date.now(); if (Date.now() - battleSince > 120000) { battleSince = Date.now(); log("  battle too long: enemies defeated by the test"); await page.evaluate(() => $gameTroop.members().forEach(e => e.die())).catch(() => {}); } } else battleSince = 0;
   if (r.ok) await press("Enter");
   if (r.cancel) await press("Escape");
   if (r.did && /choice|shop|name/.test(r.did)) log(r.did);
@@ -216,7 +227,7 @@ while (Date.now() < end) {
   }
   const sn = /^s(\d)/.exec(r.step || "");
   if (sn && Number(sn[1]) > session) { log(`SESSION DONE: the next session's first objective (${r.step}) is current`); break; }
-  if (r.step !== undefined && r.step !== lastStep) { stepSince = Date.now(); stepShot = false; log(`STEP ${r.step || "(none)"}  map ${r.map} (${r.x},${r.y})`); lastStep = r.step; }
+  if (r.step !== undefined && r.step !== lastStep) { if (r.step) noChase = false; stepSince = Date.now(); stepShot = false; log(`STEP ${r.step || "(none)"}  map ${r.map} (${r.x},${r.y})`); lastStep = r.step; }
   if (r.map !== undefined && r.map !== lastMap) { log(`  map ${r.map} (${r.x},${r.y})`); lastMap = r.map; }
   if (r.scene && r.scene !== "Scene_Map" && r.scene !== lastDid) { log("  scene " + r.scene); }
   lastDid = r.scene;
@@ -248,7 +259,8 @@ while (Date.now() < end) {
     gameovers++;
     log(`GAME OVER ${gameovers}`);
     await page.screenshot({ path: `${out}/gameover-${gameovers}.png` });
-    if (gameovers >= 4 || !saved) break;
+    if (gameovers >= 8 || !saved) break;
+    noChase = true; // the retry goes on without the chasers (until the next objective)
     await close().catch(() => {});
     try { await boot(); } catch (e) { log("BOOT " + e.message.slice(0, 150)); break; }
   }
