@@ -183,7 +183,7 @@ const shot = async path => { try { await page.evaluate(() => (window.__draw = tr
 const press = async key => { try { await page.keyboard.down(key); await page.waitForTimeout(40); await page.keyboard.up(key); } catch {} };
 let lastSig = "", sameSince = Date.now(), stuckLogged = false, lastStep, lastMap, shots = 0, skippedFor = null, lastDid = "";
 const end = t0 + minutes * 60000;
-let crashes = 0, savedStep = null, savedAt = 0;
+let crashes = 0, gameovers = 0, savedStep = null, savedAt = 0;
 let hb = Date.now(), stepSince = Date.now(), stepShot = false;
 while (Date.now() < end) {
   let r;
@@ -237,7 +237,15 @@ while (Date.now() < end) {
     sameSince = Date.now(); stuckLogged = false; stepSince = Date.now();
   }
   if (Date.now() - hb > 60000) { hb = Date.now(); log(`  . ${JSON.stringify(r).slice(0, 250)}`); }
-  if (r.scene === "Scene_Gameover") { log("GAME OVER"); await page.screenshot({ path: `${out}/gameover.png` }); break; }
+  // caught in a chase, beaten: try again from the last snapshot (a player would retry too)
+  if (r.scene === "Scene_Gameover") {
+    gameovers++;
+    log(`GAME OVER ${gameovers}`);
+    await page.screenshot({ path: `${out}/gameover-${gameovers}.png` });
+    if (gameovers >= 4 || !saved) break;
+    await close().catch(() => {});
+    try { await boot(); } catch (e) { log("BOOT " + e.message.slice(0, 150)); break; }
+  }
   await new Promise(ok => setTimeout(ok, r.wait ? 150 : 120));
 }
 log(`END step ${lastStep} map ${lastMap}; page errors: ${errors.length}`);
