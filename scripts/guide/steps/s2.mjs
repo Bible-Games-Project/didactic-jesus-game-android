@@ -14,7 +14,7 @@ export default [
   { id: "s2-exorcism1", on: [459], off: [61], map: 2 }, // fighting the first demons: no arrow in the desert
   { id: "s2-temptation1", on: [370], off: [61], map: 2, ev: 1 }, // desert of Jericho: first temptation
   { id: "s2-temptation2", on: [61], off: [372], map: 2, ev: 9 }, // second temptation (north of the desert)
-  { id: "s2-exorcism2", on: [461], off: [63], map: 2 }, // fighting the second demons: no arrow in the desert
+  { id: "s2-exorcism2", on: [461], off: [62], map: 2 }, // fighting the second demons: no arrow in the desert
   { id: "s2-cave", on: [62], off: [63], map: 3, ev: 1 }, // the cave: third temptation
   // --- 17. First disciples ------------------------------------------------------------------
   { id: "s2-peter", on: [170], off: [68], map: 12, ev: 7 }, // out of the cave, Peter on the road (-> shore Map4)
