@@ -13,6 +13,12 @@ export default [
   { id: "s7-dead-fig", on: [946], off: [949], map: 12, ev: 214 }, // the withered fig tree
   // --- 73. Prodigal son (inside the parable only the last tile; the others have no switch) ---
   { id: "s7-prodigal", on: [949], off: [950], map: 41 }, // the Temple: the Pharisees (Map41 EV326)
+  // inside the parable (Map177): each place tells a part when you step on it and sets its own A
+  { id: "s7-prodigal-journey", on: [950], off: [951], map: 177, ev: 5, untilSelf: "A" }, // leave home
+  { id: "s7-prodigal-famine", on: [950], off: [951], map: 177, ev: 13, untilSelf: "A" }, // the far country
+  { id: "s7-prodigal-work", on: [950], off: [951], map: 177, ev: 17, untilSelf: "A" }, // the man who hires him
+  { id: "s7-prodigal-pigs", on: [950], off: [951], map: 177, ev: 26, untilSelf: "A" }, // with the pigs
+  { id: "s7-prodigal-return", on: [950], off: [951], map: 177, ev: 28 }, // back home: the father runs to him
   { id: "s7-prodigal-end", on: [951], off: [952], map: 177, ev: 35 }, // the feast: the elder brother
   // --- 75. Second anointing in Bethany, Judas betrays ------------------------------------------
   { id: "s7-anointing", on: [957], off: [958], map: 154 }, // house of Martha and Mary (Map154 EV19)
