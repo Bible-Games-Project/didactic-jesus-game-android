@@ -22,6 +22,10 @@ const out = opt("--out", `/tmp/autoplay-s${session}`);
 const speed = Number(opt("--speed", 6));
 const skipMin = Number(opt("--skip", 0));
 fs.mkdirSync(out, { recursive: true });
+// its own copy of the game, so a new build while it plays does not break it
+const game = `${out}/game`;
+fs.rmSync(game, { recursive: true, force: true });
+fs.cpSync(`${ROOT}/dist`, game, { recursive: true });
 const logFile = `${out}/log.txt`;
 fs.writeFileSync(logFile, "");
 const t0 = Date.now();
@@ -32,7 +36,7 @@ const errors = [];
 let page, close, saved = args.includes("--from") ? fs.readFileSync(opt("--from"), "utf8") : null;
 // (re)opens the game: a new game, or the last snapshot after the browser crashed
 async function boot() {
-  ({ page, close } = await openGame(`${ROOT}/dist`, {
+  ({ page, close } = await openGame(game, {
     log: m => { if (/error|Error|TypeError/.test(m) && !/Canvas2D|failed to load|Failed to load|shader|getUniformLocation|gl\.|VALIDATE|^console error: $/.test(m)) { errors.push(m); log("PAGE " + m.slice(0, 300)); } },
   }));
   await page.waitForFunction(() => window.SceneManager && SceneManager._scene && /Title|Language/.test(SceneManager._scene.constructor.name), null, { timeout: 60000 });
