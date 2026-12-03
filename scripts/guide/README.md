@@ -34,7 +34,8 @@ sets its own switches: an objective must work in both cases.
 Each step: `{ id, on: [switches], off: [switches], map, ev }`. The first step whose `on`
 switches are all ON and `off` switches all OFF is the current one. Usually `on` is the switch
 that starts the task and `off` is the switch the task itself turns on, so it ends by itself.
-Without `ev`, arriving at the map is the objective (an automatic scene starts there).
+Optional `noItem: <item id>`: the step only counts while the party does not have that item
+(e.g. buy the candlestick before the cave). Without `ev`, arriving at the map is the objective (an automatic scene starts there).
 
 Check, before adding one: the `off` switch must never be turned OFF again later, and the
 session starts in Map069 must not turn on an `on` switch without its `off`.

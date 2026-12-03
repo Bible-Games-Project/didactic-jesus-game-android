@@ -17,6 +17,8 @@ export default [
   { id: "joachim", on: [159], off: [11], map: 33, ev: 1 }, // talk to Joachim
   { id: "well", on: [11], off: [10], map: 31, ev: 83 }, // the well: the Annunciation
   // --- 5. Hebron: the Visitation ------------------------------------------------------------
+  // first buy the candlestick (Nazareth shop, Map31 EV17 -> Map109): the dark cave is very hard without it
+  { id: "s1-candle", on: [160], off: [149], noItem: 42, map: 109, ev: 8 },
   { id: "s1-cave", on: [160], off: [149], map: 56, ev: 2 }, // Hebron cave: a touch tile sends you to class (Map67)
   { id: "s1-elizabeth", on: [161], off: [14], map: 35, ev: 6 }, // Zechariah's house (Map35 EV4 talk), then the guest bed
   // --- 6. Birth of John ---------------------------------------------------------------------

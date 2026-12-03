@@ -48,7 +48,8 @@
   const sw = id => $gameSwitches.value(id);
   function currentStep() {
     const steps = ($bgpGuide && $bgpGuide.steps) || [];
-    return steps.find(s => (s.on || []).every(sw) && !(s.off || []).some(sw)) || null;
+    return steps.find(s => (s.on || []).every(sw) && !(s.off || []).some(sw) &&
+      !(s.noItem && $gameParty.hasItem($dataItems[s.noItem]))) || null;
   }
 
   //---------------------------------------------------------------------------
