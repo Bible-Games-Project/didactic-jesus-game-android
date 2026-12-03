@@ -760,11 +760,11 @@
     const key = new Sprite_BgpDeleteKey(() => {
       if (input.active) input.processBack();
     });
-    key.x = edit.x + edit.width - edit.padding - DELETE_KEY.width - 4;
-    key.y = edit.y + Math.floor((edit.height - DELETE_KEY.height) / 2);
+    key.x = edit.width - edit.padding - DELETE_KEY.width - 4;
+    key.y = Math.floor((edit.height - DELETE_KEY.height) / 2);
     edit._bgpDeleteKey = key;
     edit.refresh();
-    this.addChild(key);
+    edit.addChild(key);
     // The corner back button also deleted letters: the new key replaces it.
     if (this._cancelButton) this._cancelButton.visible = false;
   };
@@ -784,6 +784,67 @@
     const rect = this.itemLineRect(index);
     this.resetTextColor();
     this.drawText(this._page === 0 ? "ÁÀÜ" : "ABC", rect.x, rect.y, rect.width, "center");
+  };
+
+  //---------------------------------------------------------------------------
+  // Long answers (the teacher's quizzes): the choice window keeps inside the screen and
+  // answers too long for one line go on two or three lines instead of being cut.
+  //---------------------------------------------------------------------------
+  const CHOICE_MARGIN = 24, CHOICE_MAX_LINES = 3;
+  const _Window_ChoiceList_windowWidth = Window_ChoiceList.prototype.windowWidth;
+  Window_ChoiceList.prototype.windowWidth = function() {
+    return Math.min(_Window_ChoiceList_windowWidth.call(this), Graphics.width - CHOICE_MARGIN);
+  };
+  Window_ChoiceList.prototype.bgpMaxTextWidth = function() {
+    return Graphics.width - CHOICE_MARGIN - this.padding * 2 - this.colSpacing() - this.itemPadding() * 2;
+  };
+  // Splits a text into lines that fit in a width (between words; inside a word only when
+  // it alone is too long, as in Chinese or Japanese). Text codes stay whole.
+  Window_ChoiceList.prototype.bgpWrap = function(text, width) {
+    const fits = s => this.textSizeEx(s).width <= width;
+    if (fits(text)) return [text];
+    const words = text.split(/(?<=\s)/);
+    const tokens = [];
+    for (const w of words) {
+      if (fits(w)) tokens.push(w);
+      else tokens.push(...(w.match(/\\[A-Za-z]+\[[^\]]*\]|\\.|[\s\S]/gu) || [w]));
+    }
+    const lines = [];
+    let line = "";
+    for (const t of tokens) {
+      if (line && !fits((line + t).trimEnd())) { lines.push(line.trimEnd()); line = t.trimStart(); }
+      else line += t;
+    }
+    if (line) lines.push(line.trimEnd());
+    return lines;
+  };
+  const _Window_ChoiceList_makeCommandList = Window_ChoiceList.prototype.makeCommandList;
+  Window_ChoiceList.prototype.makeCommandList = function() {
+    _Window_ChoiceList_makeCommandList.call(this);
+    this._bgpLines = 1;
+    const width = this.bgpMaxTextWidth();
+    for (const c of this._list) {
+      this._bgpLines = Math.max(this._bgpLines, this.bgpWrap(c.name, width).length);
+    }
+    this._bgpLines = Math.min(this._bgpLines, CHOICE_MAX_LINES);
+  };
+  const _Window_ChoiceList_itemHeight = Window_ChoiceList.prototype.itemHeight;
+  Window_ChoiceList.prototype.itemHeight = function() {
+    const lines = this._bgpLines || 1;
+    return _Window_ChoiceList_itemHeight.call(this) + (lines - 1) * this.lineHeight();
+  };
+  const _Window_ChoiceList_drawItem = Window_ChoiceList.prototype.drawItem;
+  Window_ChoiceList.prototype.drawItem = function(index) {
+    if (!(this._bgpLines > 1)) return _Window_ChoiceList_drawItem.call(this, index);
+    const rect = this.itemRectWithPadding(index);
+    const lines = this.bgpWrap(this.commandName(index), rect.width);
+    while (lines.length > this._bgpLines) lines.splice(-2, 2, lines[lines.length - 2] + " " + lines[lines.length - 1]);
+    const lh = this.lineHeight();
+    const top = rect.y + Math.floor((rect.height - lines.length * lh) / 2);
+    this.resetTextColor();
+    this.changePaintOpacity(this.isCommandEnabled(index));
+    lines.forEach((line, i) => this.drawTextEx(line, rect.x, top + i * lh, rect.width));
+    this.changePaintOpacity(true);
   };
 
   //---------------------------------------------------------------------------
