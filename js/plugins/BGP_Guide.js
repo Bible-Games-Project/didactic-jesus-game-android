@@ -132,8 +132,10 @@
     return bfs(w, h, mask, blocked, px, py, goals, round);
   }
 
-  // a page that opens or leads somewhere: a transfer, a switch, or the event moving itself
+  // a page that opens or leads somewhere: a transfer, a switch, or the event moving itself.
+  // Not when it first asks for a thing (crops need a sickle): walk around those.
   function opens(list) {
+    if (list.some(c => c.code === 111 && [8, 9, 10].includes(c.parameters[0]))) return false;
     return list.some(c => c.code === 201 || c.code === 121 || c.code === 123 ||
       (c.code === 205 && c.parameters[0] === 0));
   }

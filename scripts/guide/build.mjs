@@ -90,7 +90,9 @@ function passRuns(map) {
 function blocks(pg) {
   if (pg.priorityType !== 1 || pg.through || pg.moveType !== 0) return false;
   const name = pg.image.characterName;
-  const opens = pg.list.some(c => c.code === 201 || c.code === 121 || c.code === 123 ||
+  // (crops and the like ask for a thing first: walk around them)
+  const needsThing = pg.list.some(c => c.code === 111 && [8, 9, 10].includes(c.parameters[0]));
+  const opens = !needsThing && pg.list.some(c => c.code === 201 || c.code === 121 || c.code === 123 ||
     (c.code === 205 && c.parameters[0] === 0));
   return (name && !name.startsWith("!")) || !opens;
 }
