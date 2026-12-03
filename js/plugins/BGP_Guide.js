@@ -129,7 +129,23 @@
         if (ev.x >= 0 && ev.y >= 0 && ev.x < w && ev.y < h) blocked[ev.y * w + ev.x] = 1;
       }
     }
-    return bfs(w, h, mask, blocked, px, py, goals, round);
+    // someone behind a counter (a shop) is reached by standing in front of the counter
+    const more = [];
+    goals.forEach((g, i) => {
+      for (const [, dx, dy] of DIRS) {
+        const [cx, cy] = round(g.x + dx, g.y + dy);
+        if ($gameMap.isValid(cx, cy) && $gameMap.isCounter(cx, cy)) more.push({ x: cx, y: cy, i });
+      }
+    });
+    const r = bfs(w, h, mask, blocked, px, py, goals.concat(more), round);
+    more.forEach((m, j) => {
+      const d = r.goalDist[goals.length + j];
+      if (d >= 0 && (r.goalDist[m.i] < 0 || d + 1 < r.goalDist[m.i])) {
+        r.goalDist[m.i] = d + 1;
+        r.goalFrom[m.i] = r.goalFrom[goals.length + j];
+      }
+    });
+    return r;
   }
 
   // a page that opens or leads somewhere: a transfer, a switch, or the event moving itself.
