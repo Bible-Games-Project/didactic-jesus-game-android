@@ -249,6 +249,7 @@ s6-narrow-man = 和会堂旁的年轻人说话。
 s6-narrow-door = 去那道窄门。
 s6-upper-city = 去耶路撒冷上城。
 s6-pharisee = 去法利塞人的家。
+s6-first-seat = 去桌边的空位。
 s6-lowest-seat = 在餐桌的末座坐下。
 s6-guest-1 = 邀请第一位客人。
 s6-guest-2 = 邀请第二位客人。

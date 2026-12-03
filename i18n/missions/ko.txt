@@ -249,6 +249,7 @@ s6-narrow-man = 회당 옆의 젊은이와 이야기하세요.
 s6-narrow-door = 좁은 문으로 가세요.
 s6-upper-city = 예루살렘 윗동네로 가세요.
 s6-pharisee = 바리사이의 집으로 가세요.
+s6-first-seat = 식탁의 빈자리로 가세요.
 s6-lowest-seat = 식탁의 맨 끝자리에 앉으세요.
 s6-guest-1 = 첫 번째 손님을 초대하세요.
 s6-guest-2 = 두 번째 손님을 초대하세요.

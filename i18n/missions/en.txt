@@ -251,6 +251,7 @@ s6-narrow-man = Talk to the young man by the synagogue.
 s6-narrow-door = Go to the narrow door.
 s6-upper-city = Go to the upper city of Jerusalem.
 s6-pharisee = Go to the Pharisee's house.
+s6-first-seat = Go to the empty seat at the table.
 s6-lowest-seat = Take the last seat at the table.
 s6-guest-1 = Invite the first guest.
 s6-guest-2 = Invite the second guest.

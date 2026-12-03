@@ -25,6 +25,8 @@ export default [
   // --- 59. At a Pharisee's table: dropsy, the places at table, the great banquet ---------------
   { id: "s6-upper-city", on: [836], off: [837], map: 42 }, // Jerusalem, upper city (Map42 EV185)
   { id: "s6-pharisee", on: [837], off: [838], map: 163, ev: 8 }, // the Pharisee's house: Jesus' place
+  // first the seat at the first table (EV15): the king moves out of the way to the second table
+  { id: "s6-first-seat", on: [838], off: [839], map: 164, ev: 15, untilSelf: "A" },
   { id: "s6-lowest-seat", on: [838], off: [839], map: 164, ev: 33 }, // the wedding feast: the last seat
   { id: "s6-guest-1", on: [839], off: [842], map: 165, ev: 16 }, // the great banquet: first guest
   { id: "s6-guest-2", on: [842], off: [843], map: 165, ev: 17 }, // second guest

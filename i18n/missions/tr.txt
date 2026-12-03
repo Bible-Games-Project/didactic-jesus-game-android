@@ -251,6 +251,7 @@ s6-narrow-man = Havranın yanındaki genç adamla konuş.
 s6-narrow-door = Dar kapıya git.
 s6-upper-city = Kudüs'ün Yukarı Şehri'ne git.
 s6-pharisee = Ferisinin evine git.
+s6-first-seat = Sofradaki boş yere git.
 s6-lowest-seat = Sofrada en son yere otur.
 s6-guest-1 = Birinci konuğu davet et.
 s6-guest-2 = İkinci konuğu davet et.

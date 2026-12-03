@@ -251,6 +251,7 @@ s6-narrow-man = Habla con el joven junto a la sinagoga.
 s6-narrow-door = Ve a la puerta estrecha.
 s6-upper-city = Ve a la ciudad alta de Jerusalén.
 s6-pharisee = Ve a casa del fariseo.
+s6-first-seat = Ve al sitio libre de la mesa.
 s6-lowest-seat = Ocupa el último puesto en la mesa.
 s6-guest-1 = Invita al primer convidado.
 s6-guest-2 = Invita al segundo convidado.

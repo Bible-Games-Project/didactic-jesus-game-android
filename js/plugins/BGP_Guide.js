@@ -293,8 +293,9 @@
     const walk = walkFrom(px, py, goals);
     // on the ship: only the landings on the water can be reached (straight across the lake)
     const sailing = $gamePlayer.isInShip();
+    // (a door under the player's feet, as after arriving through it, takes a step off and back)
     const costHere = i => (sailing ? (exitsHere[i] && exitsHere[i].w ? 0 : FAR) + manhattan(px, py, goals[i].x, goals[i].y)
-      : walk.goalDist[i] >= 0 ? walk.goalDist[i] : FAR + manhattan(px, py, goals[i].x, goals[i].y));
+      : walk.goalDist[i] >= 0 ? Math.max(walk.goalDist[i], 2) : FAR + manhattan(px, py, goals[i].x, goals[i].y));
 
     // Dijkstra over (map, x, y) arrival points; "first" remembers the goal on this map
     const best = new Map();
@@ -323,10 +324,10 @@
       // arriving on a landing on the water: on the ship, only the other landings can be reached
       const afloat = all.some(ex => ex.w && ex.x === n.x && ex.y === n.y);
       // a door you arrive on that only leads back where you came from is a bounce, not a way on
-      const exs = isTargetMap ? [] : all.filter(ex =>
+      // (on the objective's map too: the objective may be on a part reached through other maps)
+      const exs = all.filter(ex =>
         !(ex.x === n.x && ex.y === n.y && ex.to.every(t => t[0] === n.from)));
-      // (on the objective's map its doors still count: stepping on one takes you away)
-      const gs = (isTargetMap ? all : exs).map(ex => ({ x: ex.x, y: ex.y }));
+      const gs = exs.map(ex => ({ x: ex.x, y: ex.y }));
       if (isTargetMap && target.x != null) gs.push({ x: target.x, y: target.y });
       const d = gs.length ? walkOther(n.map, n.x, n.y, gs) : null;
       // walked steps; a place the walk cannot reach costs a lot (it may still be possible)
@@ -336,7 +337,7 @@
       if (isTargetMap) {
         const c = n.cost + (target.x == null ? 0 : cost(gs.length - 1));
         if (!done || c < done.cost) done = { cost: c, first: n.first };
-        continue;
+        if (target.x == null) continue;
       }
       exs.forEach((ex, i) => {
         const c = cost(i);

@@ -249,6 +249,7 @@ s6-narrow-man = 会堂のそばの若者と話そう。
 s6-narrow-door = 狭い戸口へ行こう。
 s6-upper-city = エルサレムの上町へ行こう。
 s6-pharisee = ファリサイ派の人の家へ行こう。
+s6-first-seat = 食卓の空いている席へ行こう。
 s6-lowest-seat = 食卓の末席に着こう。
 s6-guest-1 = 一人目の客を招こう。
 s6-guest-2 = 二人目の客を招こう。
