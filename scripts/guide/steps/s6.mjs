@@ -45,6 +45,7 @@ export default [
   { id: "s6-james", on: [875], off: [876], map: 169, ev: 8 }, // talk to James in the inn
   // --- 62. Samaria: the ten lepers -------------------------------------------------------------
   { id: "s6-samaria", on: [879], off: [881], map: 52, ev: 82 }, // Sychar: the ten lepers
+  // S883 goes OFF when the parables end (Map171 EV19), together with S887 ON
   { id: "s6-leper", on: [881], off: [883, 887], map: 52, ev: 92 }, // the one who comes back
   // --- 63. Capernaum: parables to the children (inside the parable: no switch, no arrow) -------
   { id: "s6-children", on: [883], off: [887], map: 43, ev: 278 }, // the children by the lake
