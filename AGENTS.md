@@ -30,7 +30,7 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   the 1280x720 UI and pictures stay centred. Phones: first touch asks for full screen +
   landscape lock, and a "rotate" notice in portrait. Do not edit android/ or ios/ files: the
   console manages them and refuses commits that change them.
-- Guide arrow (Dec 2026, pilot): `js/plugins/BGP_Guide.js` + `data/Guide.json` from
+- Guide arrow (Dec 2026, all sessions): `js/plugins/BGP_Guide.js` + `data/Guide.json` from
   `scripts/guide/build.mjs`; objectives by hand in `scripts/guide/steps.mjs` (see its README).
   Routes to other maps walk the real tiles (`walk` in Guide.json: passability + blocking events
   per page), so closed roads are avoided; doors you arrive on that only lead back are ignored.
