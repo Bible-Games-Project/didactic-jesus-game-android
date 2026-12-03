@@ -249,7 +249,13 @@ while (Date.now() < end) {
   // walking in place (the path never shortens) also counts as stuck: track position per step
   if (skipMin && r.step && Math.min(stuck, Date.now() - stepSince) >= 0 && Date.now() - stepSince > skipMin * 60000 && skippedFor !== r.step) {
     skippedFor = r.step;
-    const off = await page.evaluate(id => { const s = $bgpGuide.steps.find(s => s.id === id); for (const sw of s.off || []) $gameSwitches.setValue(sw, true); return s.off; }, r.step).catch(() => "?");
+    // (a step that lasts until an event's self switch: that self switch, the story goes on)
+    const off = await page.evaluate(id => {
+      const s = $bgpGuide.steps.find(s => s.id === id);
+      if (s.untilSelf) { $gameSelfSwitches.setValue([s.map, s.ev, s.untilSelf], true); return `self ${s.untilSelf} of Map${s.map} EV${s.ev}`; }
+      for (const sw of s.off || []) $gameSwitches.setValue(sw, true);
+      return s.off;
+    }, r.step).catch(() => "?");
     log(`SKIP ${r.step}: switches ${off} turned on by the test`);
     sameSince = Date.now(); stuckLogged = false; stepSince = Date.now();
   }
