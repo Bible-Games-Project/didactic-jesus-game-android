@@ -39,4 +39,7 @@ Without `ev`, arriving at the map is the objective (an automatic scene starts th
 Check, before adding one: the `off` switch must never be turned OFF again later, and the
 session starts in Map069 must not turn on an `on` switch without its `off`.
 
-Done so far (pilot, Dec 2026): session 1 from the school to the Annunciation (chapter 4).
+Done (Dec 2026): all sessions, chapters 0–93 (307 steps). Not covered, because no switch marks
+them: fetching items (bread, wood), tasks inside parables that only set self switches, timed
+chases and fights. Test with the switches a real game has (e.g. those the Map069 session start
+sets), not just the step ones: obstacles that the story removes later block the way otherwise.
