@@ -9,7 +9,8 @@
 // writes STUCK in the log (SLOW: same objective for 3 min); with --skip N (minutes) it then turns on the step's "off" switches
 // to go on (test only: the game itself is never changed). It also refills HP below half
 // (enemies on the map), and buys up to 2 of each item when a shop opens. Log: <out>/log.txt.
-// The last snapshot (taken at each new objective) is kept in <out>/snap.json: --from goes on from it.
+// The last snapshot (taken at each new objective) is kept in <out>/snap.json, and the first one of each
+// objective in <out>/snap-<id>.json: --from goes on from one of them.
 import fs from "node:fs";
 import { openGame } from "/opt/bgp-agent/play.mjs";
 import { ROOT } from "./lib.mjs";
@@ -207,6 +208,8 @@ while (Date.now() < end) {
     saved = await page.evaluate(() => JsonEx.stringify(DataManager.makeSaveContents())).catch(() => saved);
     savedStep = r.step; savedAt = Date.now();
     if (saved) fs.writeFileSync(`${out}/snap.json`, saved);
+    // and one per objective, the first time (to look at a problem again later: --from)
+    if (saved && !fs.existsSync(`${out}/snap-${r.step}.json`)) fs.writeFileSync(`${out}/snap-${r.step}.json`, saved);
   }
   const sn = /^s(\d)/.exec(r.step || "");
   if (sn && Number(sn[1]) > session) { log(`SESSION DONE: the next session's first objective (${r.step}) is current`); break; }
