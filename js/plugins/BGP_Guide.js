@@ -13,6 +13,9 @@
  * - "steps": the objectives, in story order (scripts/guide/steps.mjs). The first one
  *   whose switches match is the current one.
  *
+ * - "missions": per language, a short text for each objective (i18n/missions/), shown
+ *   in a small line at the top of the map screen (Settings → "Mission" turns it off).
+ *
  * It only reads the game state: it never changes switches, variables or events.
  *
  * On the map, an arrow on the edge of the screen shows the way (following corridors,
@@ -30,16 +33,19 @@
   DataManager._databaseFiles.push({ name: "$bgpGuide", src: "Guide.json" });
 
   ConfigManager.bgpGuide = true;
+  ConfigManager.bgpMission = true;
   const _ConfigManager_makeData = ConfigManager.makeData;
   ConfigManager.makeData = function() {
     const config = _ConfigManager_makeData.call(this);
     config.bgpGuide = this.bgpGuide;
+    config.bgpMission = this.bgpMission;
     return config;
   };
   const _ConfigManager_applyData = ConfigManager.applyData;
   ConfigManager.applyData = function(config) {
     _ConfigManager_applyData.call(this, config);
     this.bgpGuide = config.bgpGuide !== false;
+    this.bgpMission = config.bgpMission !== false;
   };
 
   //---------------------------------------------------------------------------
@@ -437,7 +443,8 @@
     const W = Graphics.width, H = Graphics.height;
     const th = $gameMap.tileHeight();
     const m = 44; // distance from the edge of the screen
-    const inside = p => p.x >= m && p.x <= W - m && p.y >= m && p.y <= H - m;
+    const top = m + missionBottom(); // below the mission line
+    const inside = p => p.x >= m && p.x <= W - m && p.y >= top && p.y <= H - m;
     const bob = Math.sin(this._tick / 9) * 6;
     // near: the door or the person is on screen -> float above it, pointing down
     let goal = tileScreen(way.goal.x, way.goal.y);
@@ -456,11 +463,105 @@
     if (!dx && !dy) return false;
     // where the line from the player toward "aim" meets the border
     const tx = dx > 0 ? (W - m - from.x) / dx : dx < 0 ? (m - from.x) / dx : Infinity;
-    const ty = dy > 0 ? (H - m - from.y) / dy : dy < 0 ? (m - from.y) / dy : Infinity;
+    const ty = dy > 0 ? (H - m - from.y) / dy : dy < 0 ? (top - from.y) / dy : Infinity;
     const t = Math.max(0, Math.min(tx, ty));
     const x = Math.max(m, Math.min(W - m, from.x + dx * t));
-    const y = Math.max(m, Math.min(H - m, from.y + dy * t));
+    const y = Math.max(top, Math.min(H - m, from.y + dy * t));
     return this.moveTo(x, y, Math.atan2(dy, dx), 1 + Math.sin(this._tick / 8) * 0.08);
+  };
+
+  //---------------------------------------------------------------------------
+  // The mission line: the current objective in words, at the top of the screen
+  //---------------------------------------------------------------------------
+  const MISSION_H = 38, MISSION_TOP = 8;
+  let missionSprite = null;
+  const missionBottom = () => (missionSprite && missionSprite.visible ? MISSION_TOP + MISSION_H : 0);
+
+  function missionText(step) {
+    const all = ($bgpGuide && $bgpGuide.missions) || {};
+    const code = window.BGP_Translate ? BGP_Translate.currentLanguage() : "en";
+    return (all[code] && all[code][step.id]) || (all.en && all.en[step.id]) || "";
+  }
+
+  function Sprite_BgpMission() { this.initialize(...arguments); }
+  Sprite_BgpMission.prototype = Object.create(Sprite.prototype);
+  Sprite_BgpMission.prototype.constructor = Sprite_BgpMission;
+
+  Sprite_BgpMission.prototype.initialize = function() {
+    Sprite.prototype.initialize.call(this, new Bitmap(16, MISSION_H));
+    this.anchor.set(0.5, 0);
+    this.opacity = 0;
+    this.visible = false;
+    this._text = "";
+    this._wanted = "";
+    this._tick = 0;
+  };
+
+  Sprite_BgpMission.prototype.update = function() {
+    Sprite.prototype.update.call(this);
+    this._tick++;
+    const show = ConfigManager.bgpMission !== false && !!$bgpGuide && !$gameMap.isEventRunning() &&
+      !$gameMessage.isBusy() && !$gamePlayer.isTransferring();
+    if (show && (this._tick % 15 === 1 || !this._wanted)) {
+      const step = currentStep();
+      this._wanted = step ? missionText(step) : "";
+    }
+    // a new mission: the old one fades out, then the new one comes in
+    if (this._wanted !== this._text && this.opacity === 0) {
+      this._text = this._wanted;
+      this.redraw();
+    }
+    const goal = show && this._text && this._wanted === this._text ? 255 : 0;
+    this.opacity += Math.sign(goal - this.opacity) * Math.min(Math.abs(goal - this.opacity), 20);
+    this.x = Graphics.width / 2;
+    this.y = MISSION_TOP - (255 - this.opacity) / 255 * 12;
+    this.visible = this.opacity > 0;
+  };
+
+  Sprite_BgpMission.prototype.redraw = function() {
+    const size = 21, pad = 16, mark = 18;
+    const b = this.bitmap;
+    b.fontFace = $gameSystem.mainFontFace();
+    b.fontSize = size;
+    b.fontBold = false;
+    const tw = Math.ceil(b.measureTextWidth(this._text));
+    const w = Math.min(Graphics.width - 120, tw + pad * 2 + mark + 8);
+    b.resize(w, MISSION_H);
+    this.setFrame(0, 0, w, MISSION_H);
+    b.clear();
+    const ctx = b.context, r = MISSION_H / 2;
+    ctx.save();
+    ctx.fillStyle = "rgba(10, 8, 20, 0.62)";
+    ctx.beginPath();
+    ctx.moveTo(r, 0); ctx.lineTo(w - r, 0); ctx.arc(w - r, r, r, -Math.PI / 2, Math.PI / 2);
+    ctx.lineTo(r, MISSION_H); ctx.arc(r, r, r, Math.PI / 2, Math.PI * 1.5);
+    ctx.fill();
+    ctx.strokeStyle = "rgba(255, 214, 102, 0.55)";
+    ctx.lineWidth = 2;
+    ctx.stroke();
+    // a small gold diamond, like the arrow's colour
+    const rtl = window.BGP_Translate && BGP_Translate.currentLanguage() === "ar"; // diamond on the right
+    const cx = rtl ? w - (pad + mark / 2 - 2) : pad + mark / 2 - 2, cy = r;
+    ctx.fillStyle = "#ffd666";
+    ctx.beginPath();
+    ctx.moveTo(cx, cy - 7); ctx.lineTo(cx + 6, cy); ctx.lineTo(cx, cy + 7); ctx.lineTo(cx - 6, cy);
+    ctx.fill();
+    ctx.restore();
+    b.baseTexture.update();
+    b.textColor = "#ffffff";
+    b.outlineColor = "rgba(0, 0, 0, 0.6)";
+    b.outlineWidth = 3;
+    const x = pad + mark + 2;
+    if (rtl) b.drawText(this._text, pad - 4, 0, w - x - pad + 4, MISSION_H, "right");
+    else b.drawText(this._text, x, 0, w - x - pad + 4, MISSION_H, "left");
+  };
+
+  const _Scene_Map_createWindowLayer = Scene_Map.prototype.createWindowLayer;
+  Scene_Map.prototype.createWindowLayer = function() {
+    // under the windows (messages, menus), above the map
+    missionSprite = new Sprite_BgpMission();
+    this.addChild(missionSprite);
+    _Scene_Map_createWindowLayer.call(this);
   };
 
   const _Spriteset_Map_createUpperLayer = Spriteset_Map.prototype.createUpperLayer;

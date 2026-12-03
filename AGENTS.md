@@ -34,3 +34,6 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   `scripts/guide/build.mjs`; objectives by hand in `scripts/guide/steps.mjs` (see its README).
   Routes to other maps walk the real tiles (`walk` in Guide.json: passability + blocking events
   per page), so closed roads are avoided; doors you arrive on that only lead back are ignored.
+  A mission line at the top shows the objective in words: `i18n/missions/<code>.txt` (one line
+  per objective id; add one in every language when adding an objective).
+  `scripts/guide/tools/autoplay.mjs` plays a session by itself to test the guide (max 2 browsers).

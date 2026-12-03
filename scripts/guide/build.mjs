@@ -130,7 +130,22 @@ const steps = STEPS.map(s => {
   }
   return o;
 });
-const out = { exits, walk, steps };
+// mission texts (the line at the top of the screen): i18n/missions/<code>.txt, "id = text"
+const missions = {};
+const mdir = path.join(path.dirname(DATA), "i18n", "missions");
+for (const file of fs.readdirSync(mdir).filter(f => f.endsWith(".txt")).sort()) {
+  const code = file.slice(0, -4), texts = {};
+  for (const line of fs.readFileSync(path.join(mdir, file), "utf8").split("\n")) {
+    const m = /^([^#\s][^=]*?) = (.+)$/.exec(line.trim());
+    if (m) texts[m[1]] = m[2].trim();
+  }
+  const unknown = Object.keys(texts).filter(id => !STEPS.some(st => st.id === id));
+  if (unknown.length) throw new Error(`missions/${file}: no such objective: ${unknown.join(", ")}`);
+  missions[code] = texts;
+}
+const noText = STEPS.filter(st => !(missions.en || {})[st.id]).map(st => st.id);
+if (noText.length) console.warn(`objectives without a mission text in en.txt: ${noText.join(", ")}`);
+const out = { exits, walk, steps, missions };
 fs.writeFileSync(path.join(DATA, "Guide.json"), JSON.stringify(out));
 const n = Object.values(exits).reduce((a, l) => a + l.length, 0);
-console.log(`Guide.json: ${n} exits in ${Object.keys(exits).length} maps, ${STEPS.length} objectives`);
+console.log(`Guide.json: ${n} exits in ${Object.keys(exits).length} maps, ${STEPS.length} objectives, mission texts in ${Object.keys(missions).join(" ")}`);

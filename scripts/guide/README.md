@@ -45,3 +45,11 @@ Done (Dec 2026): all sessions, chapters 0–93 (307 steps). Not covered, because
 them: fetching items (bread, wood), tasks inside parables that only set self switches, timed
 chases and fights. Test with the switches a real game has (e.g. those the Map069 session start
 sets), not just the step ones: obstacles that the story removes later block the way otherwise.
+
+## Mission line
+
+A short text per objective is shown at the top of the map screen (Settings → "Mission").
+English in `i18n/missions/en.txt` (`id = text`), translations in `i18n/missions/<code>.txt`
+with the same ids; `build.mjs` puts them in `Guide.json` (`missions`) and warns about
+objectives without an English text. A new objective needs a line in every file (a missing
+translation falls back to English). Keep them short: one line, about 50 characters.
