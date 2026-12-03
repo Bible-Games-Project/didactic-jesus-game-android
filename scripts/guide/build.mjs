@@ -65,6 +65,30 @@ const tilesets = read("Tilesets.json");
 
 // Passable directions of each tile (bits 1 down, 2 left, 4 right, 8 up), as the engine does,
 // written as runs: a letter A-P for the value and the length when more than one.
+// (a tile shown by an event, below the player, comes first: bridges are such events)
+function tilePass(map, x, y, bit, top) {
+  const flags = tilesets[map.tilesetId].flags;
+  const { width: w, height: h, data } = map;
+  if (top) {
+    const f = flags[top] || 0;
+    if (!(f & 0x10)) {
+      if ((f & bit) === 0) return true;
+      if ((f & bit) === bit) return false;
+    }
+  }
+  for (let z = 3; z >= 0; z--) {
+    const f = flags[data[(z * h + y) * w + x]] || 0;
+    if (f & 0x10) continue;
+    if ((f & bit) === 0) return true;
+    if ((f & bit) === bit) return false;
+  }
+  return false;
+}
+function tileMask(map, x, y, top) {
+  let v = 0;
+  for (const b of [1, 2, 4, 8]) if (tilePass(map, x, y, b, top)) v |= b;
+  return v;
+}
 function passRuns(map) {
   const flags = tilesets[map.tilesetId].flags;
   const { width: w, height: h, data } = map;
@@ -120,7 +144,16 @@ for (const info of infos) {
     if (!ev || !ev.pages.some(blocks)) continue;
     blockers.push({ e: ev.id, x: ev.x, y: ev.y, p: ev.pages.map(pg => ({ c: conditions(pg.conditions), ...(blocks(pg) ? { b: 1 } : {}) })) });
   }
-  walk[info.id] = { w: map.width, h: map.height, r: passRuns(map), b: blockers };
+  // events that show a tile below the player change how that place is crossed (a repaired
+  // bridge): per page, the directions with that tile on top ("m"), or the map's own ("m" absent)
+  const tiles = [];
+  for (const ev of map.events) {
+    if (!ev || !ev.pages.some(pg => pg.image.tileId > 0 && pg.priorityType === 0)) continue;
+    if (ev.x < 0 || ev.y < 0 || ev.x >= map.width || ev.y >= map.height) continue;
+    tiles.push({ e: ev.id, x: ev.x, y: ev.y, p: ev.pages.map(pg => ({ c: conditions(pg.conditions),
+      ...(pg.image.tileId > 0 && pg.priorityType === 0 ? { m: tileMask(map, ev.x, ev.y, pg.image.tileId) } : {}) })) });
+  }
+  walk[info.id] = { w: map.width, h: map.height, r: passRuns(map), b: blockers, ...(tiles.length ? { t: tiles } : {}) };
 }
 
 // objectives: the place of the event to reach, from the map

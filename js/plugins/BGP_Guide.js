@@ -249,9 +249,21 @@
       if (page && page.b && bl.x < w && bl.y < h) blocked[bl.y * w + bl.x] = 1;
     }
     const goalsIn = goals.map(g => ({ x: g.x, y: g.y }));
-    const r = bfs(w, h, mask, blocked, sx, sy, goalsIn, (x, y) => [x, y]);
+    // tiles shown by events (a repaired bridge) as they are now
+    let m = mask;
+    for (const te of wk.t || []) {
+      let page = null;
+      for (let i = te.p.length - 1; i >= 0; i--) {
+        if (conditionsMet(te.p[i].c, mapId, te.e)) { page = te.p[i]; break; }
+      }
+      if (page && page.m != null) {
+        if (m === mask) m = mask.slice();
+        m[te.y * w + te.x] = page.m;
+      }
+    }
+    const r = bfs(w, h, m, blocked, sx, sy, goalsIn, (x, y) => [x, y]);
     // nowhere to walk from the arrival tile (a quirk of the map): no walking knowledge
-    const result = r.goalDist.some(d => d >= 0) || (mask[sy * w + sx] & 15) ? r.goalDist : null;
+    const result = r.goalDist.some(d => d >= 0) || (m[sy * w + sx] & 15) ? r.goalDist : null;
     walkCache.set(key, result);
     return result;
   }
