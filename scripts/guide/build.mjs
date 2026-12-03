@@ -3,6 +3,9 @@
 // - "exits": every door, stair and road between maps, taken from the events (each page with its
 //   conditions), so the game can find the way from any map to the objective's map with the
 //   doors as they are at that moment. Nothing is written by hand here.
+// - "walk": for every map with exits, which tiles can be walked in which direction (from the
+//   tileset) and the people and objects that stand in the way (with their page conditions),
+//   so the way through other maps follows the roads that are really open, not a straight line.
 // - "steps": the objectives, from scripts/guide/steps.mjs (written by hand, in story order).
 import fs from "node:fs";
 import path from "node:path";
@@ -50,7 +53,47 @@ function pageKind(pg, pages) {
 }
 
 const exits = {};
+const walk = {};
 const infos = read("MapInfos.json");
+const tilesets = read("Tilesets.json");
+
+// Passable directions of each tile (bits 1 down, 2 left, 4 right, 8 up), as the engine does,
+// written as runs: a letter A-P for the value and the length when more than one.
+function passRuns(map) {
+  const flags = tilesets[map.tilesetId].flags;
+  const { width: w, height: h, data } = map;
+  const pass = (x, y, bit) => {
+    for (let z = 3; z >= 0; z--) {
+      const f = flags[data[(z * h + y) * w + x]] || 0;
+      if (f & 0x10) continue;
+      if ((f & bit) === 0) return true;
+      if ((f & bit) === bit) return false;
+    }
+    return false;
+  };
+  let out = "", prev = -1, run = 0;
+  const flush = () => { if (prev >= 0) out += String.fromCharCode(65 + prev) + (run > 1 ? run : ""); };
+  for (let y = 0; y < h; y++) {
+    for (let x = 0; x < w; x++) {
+      let v = 0;
+      for (const b of [1, 2, 4, 8]) if (pass(x, y, b)) v |= b;
+      if (v === prev) run++;
+      else { flush(); prev = v; run = 1; }
+    }
+  }
+  flush();
+  return out;
+}
+// A page that stands in the way: a person, or a thing that does not open or lead anywhere
+// (no transfer, switch or moving itself), standing still at the player's level. The same
+// rule the plugin uses on the map the player is on.
+function blocks(pg) {
+  if (pg.priorityType !== 1 || pg.through || pg.moveType !== 0) return false;
+  const name = pg.image.characterName;
+  const opens = pg.list.some(c => c.code === 201 || c.code === 121 || c.code === 123 ||
+    (c.code === 205 && c.parameters[0] === 0));
+  return (name && !name.startsWith("!")) || !opens;
+}
 for (const info of infos) {
   if (!info) continue;
   const file = `Map${String(info.id).padStart(3, "0")}.json`;
@@ -64,6 +107,12 @@ for (const info of infos) {
     list.push({ e: ev.id, x: ev.x, y: ev.y, p: pages.map(p => (p.k ? p : { c: p.c })) });
   }
   if (list.length) exits[info.id] = list;
+  const blockers = [];
+  for (const ev of map.events) {
+    if (!ev || !ev.pages.some(blocks)) continue;
+    blockers.push({ e: ev.id, x: ev.x, y: ev.y, p: ev.pages.map(pg => ({ c: conditions(pg.conditions), ...(blocks(pg) ? { b: 1 } : {}) })) });
+  }
+  walk[info.id] = { w: map.width, h: map.height, r: passRuns(map), b: blockers };
 }
 
 // objectives: the place of the event to reach, from the map
@@ -78,7 +127,7 @@ const steps = STEPS.map(s => {
   }
   return o;
 });
-const out = { exits, steps };
+const out = { exits, walk, steps };
 fs.writeFileSync(path.join(DATA, "Guide.json"), JSON.stringify(out));
 const n = Object.values(exits).reduce((a, l) => a + l.length, 0);
 console.log(`Guide.json: ${n} exits in ${Object.keys(exits).length} maps, ${STEPS.length} objectives`);

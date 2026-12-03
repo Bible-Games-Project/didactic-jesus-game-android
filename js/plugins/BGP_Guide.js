@@ -115,18 +115,29 @@
     const t = passTable();
     const { w, h, mask } = t;
     const blocked = new Uint8Array(w * h);
-    // things that stand in the way: people and objects that do nothing (gates and doors that
-    // open when touched are not obstacles)
+    const round = (x, y) => [$gameMap.roundX(x), $gameMap.roundY(y)];
+    // things that stand in the way: people, and objects that do not open or lead anywhere
+    // (gates and doors that open when touched are not obstacles; a rock or a guard that only
+    // says "you can't pass" is)
     for (const ev of $gameMap.events()) {
       const page = ev.page();
       if (!page || !ev.isNormalPriority() || ev.isThrough() || ev._moveType !== 0) continue;
       const name = ev.characterName();
       const person = name && !name.startsWith("!");
-      const idle = !page.list.some(c => c.code !== 0);
-      if (person || idle) {
+      if (person || !opens(page.list)) {
         if (ev.x >= 0 && ev.y >= 0 && ev.x < w && ev.y < h) blocked[ev.y * w + ev.x] = 1;
       }
     }
+    return bfs(w, h, mask, blocked, px, py, goals, round);
+  }
+
+  // a page that opens or leads somewhere: a transfer, a switch, or the event moving itself
+  function opens(list) {
+    return list.some(c => c.code === 201 || c.code === 121 || c.code === 123 ||
+      (c.code === 205 && c.parameters[0] === 0));
+  }
+
+  function bfs(w, h, mask, blocked, px, py, goals, round) {
     const goalAt = new Map();
     goals.forEach((g, i) => {
       if (g.x < 0 || g.y < 0 || g.x >= w || g.y >= h) return;
@@ -152,11 +163,12 @@
       const ax = a % w, ay = (a - ax) / w;
       for (const [d, dx, dy] of DIRS) {
         if (!(mask[a] & BIT[d])) continue;
-        const bx = $gameMap.roundX(ax + dx), by = $gameMap.roundY(ay + dy);
+        const [bx, by] = round(ax + dx, ay + dy);
         if (bx < 0 || by < 0 || bx >= w || by >= h) continue;
         const b = by * w + bx;
         if (dist[b] >= 0) continue;
-        if (goalAt.has(b)) reach(b, dist[a] + 1, a);
+        // a door or road out is the end of a walk: stepping on it takes you away
+        if (goalAt.has(b)) { reach(b, dist[a] + 1, a); continue; }
         if (!(mask[b] & BIT[REVERSE[d]]) || blocked[b]) continue;
         dist[b] = dist[a] + 1;
         from[b] = a;
@@ -164,6 +176,58 @@
       }
     }
     return { dist, from, goalDist, goalFrom, w };
+  }
+
+  // Walking on another map (from Guide.json): the tiles and who stands in the way now.
+  const walkMasks = new Map();
+  function maskOf(mapId) {
+    if (walkMasks.has(mapId)) return walkMasks.get(mapId);
+    const wk = $bgpGuide.walk && $bgpGuide.walk[mapId];
+    let mask = null;
+    if (wk) {
+      mask = new Uint8Array(wk.w * wk.h);
+      let i = 0;
+      for (const [, v, n] of wk.r.matchAll(/([A-P])(\d*)/g)) {
+        const val = v.charCodeAt(0) - 65, len = n ? Number(n) : 1;
+        mask.fill(val, i, i + len);
+        i += len;
+      }
+    }
+    walkMasks.set(mapId, mask);
+    return mask;
+  }
+  // (results kept until a switch, self switch or variable changes)
+  let stateVersion = 0, walkCacheVersion = -1;
+  const walkCache = new Map();
+  for (const cls of [Game_Switches, Game_SelfSwitches, Game_Variables]) {
+    const _onChange = cls.prototype.onChange;
+    cls.prototype.onChange = function() {
+      stateVersion++;
+      _onChange.call(this);
+    };
+  }
+  function walkOther(mapId, sx, sy, goals) {
+    const wk = $bgpGuide.walk && $bgpGuide.walk[mapId];
+    const mask = maskOf(mapId);
+    if (!wk || !mask || sx < 0 || sy < 0 || sx >= wk.w || sy >= wk.h) return null;
+    if (walkCacheVersion !== stateVersion) { walkCache.clear(); walkCacheVersion = stateVersion; }
+    const key = `${mapId},${sx},${sy},${goals.map(g => g.x + ":" + g.y).join(";")}`;
+    if (walkCache.has(key)) return walkCache.get(key);
+    const { w, h } = wk;
+    const blocked = new Uint8Array(w * h);
+    for (const bl of wk.b) {
+      let page = null;
+      for (let i = bl.p.length - 1; i >= 0; i--) {
+        if (conditionsMet(bl.p[i].c, mapId, bl.e)) { page = bl.p[i]; break; }
+      }
+      if (page && page.b && bl.x < w && bl.y < h) blocked[bl.y * w + bl.x] = 1;
+    }
+    const goalsIn = goals.map(g => ({ x: g.x, y: g.y }));
+    const r = bfs(w, h, mask, blocked, sx, sy, goalsIn, (x, y) => [x, y]);
+    // nowhere to walk from the arrival tile (a quirk of the map): no walking knowledge
+    const result = r.goalDist.some(d => d >= 0) || (mask[sy * w + sx] & 15) ? r.goalDist : null;
+    walkCache.set(key, result);
+    return result;
   }
 
   //---------------------------------------------------------------------------
@@ -193,18 +257,18 @@
     // Dijkstra over (map, x, y) arrival points; "first" remembers the goal on this map
     const best = new Map();
     const open = [];
-    const push = (cost, map, x, y, first) => {
+    const push = (cost, map, x, y, first, from) => {
       const key = `${map},${x},${y}`;
       if (best.has(key) && best.get(key) <= cost) return;
       best.set(key, cost);
-      open.push({ cost, map, x, y, first });
+      open.push({ cost, map, x, y, first, from });
     };
     let done = null;
     if (here === target.map) {
       const i = goals.length - 1;
       done = { cost: costHere(i), first: i };
     }
-    exitsHere.forEach((ex, i) => ex.to.forEach(t => push(costHere(i) + HOP, t[0], t[1], t[2], i)));
+    exitsHere.forEach((ex, i) => ex.to.forEach(t => push(costHere(i) + HOP, t[0], t[1], t[2], i, here)));
     let guard = 0;
     while (open.length && guard++ < 5000) {
       let bi = 0;
@@ -212,15 +276,25 @@
       const n = open.splice(bi, 1)[0];
       if (done && n.cost >= done.cost) break;
       if (best.get(`${n.map},${n.x},${n.y}`) < n.cost) continue;
-      if (n.map === target.map) {
-        const c = n.cost + (target.x == null ? 0 : manhattan(n.x, n.y, target.x, target.y));
+      const isTargetMap = n.map === target.map;
+      // a door you arrive on that only leads back where you came from is a bounce, not a way on
+      const exs = isTargetMap ? [] : usableExits(n.map).filter(ex =>
+        !(ex.x === n.x && ex.y === n.y && ex.to.every(t => t[0] === n.from)));
+      const gs = exs.map(ex => ({ x: ex.x, y: ex.y }));
+      if (isTargetMap && target.x != null) gs.push({ x: target.x, y: target.y });
+      const d = gs.length ? walkOther(n.map, n.x, n.y, gs) : null;
+      // walked steps; a place the walk cannot reach costs a lot (it may still be possible)
+      const cost = i => (!d ? manhattan(n.x, n.y, gs[i].x, gs[i].y)
+        : d[i] >= 0 ? d[i] : FAR + manhattan(n.x, n.y, gs[i].x, gs[i].y));
+      if (isTargetMap) {
+        const c = n.cost + (target.x == null ? 0 : cost(gs.length - 1));
         if (!done || c < done.cost) done = { cost: c, first: n.first };
         continue;
       }
-      if (n.map === here) continue; // back on this map: the walk above already covers it
-      for (const ex of usableExits(n.map)) {
-        for (const t of ex.to) push(n.cost + manhattan(n.x, n.y, ex.x, ex.y) + HOP, t[0], t[1], t[2], n.first);
-      }
+      exs.forEach((ex, i) => {
+        const c = cost(i);
+        for (const t of ex.to) push(n.cost + c + HOP, t[0], t[1], t[2], n.first, n.map);
+      });
     }
     if (!done) return null;
     const g = done.first;
@@ -375,5 +449,5 @@
     this.addChild(this._bgpGuide);
   };
 
-  window.BGP_Guide = { currentStep, findWay, usableExits };
+  window.BGP_Guide = { currentStep, findWay, usableExits, walkOther };
 })();
