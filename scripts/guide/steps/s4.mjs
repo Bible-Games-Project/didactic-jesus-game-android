@@ -70,4 +70,64 @@ export default [
   { id: "s4-good-fruit", on: [275], off: [276], map: 70, ev: 119 }, // among the wolves: the good fruit
   { id: "s4-rock", on: [276], off: [278], map: 70, ev: 127 }, // through the door: the house on the rock
   { id: "s4-sermon-end", on: [278], off: [286], map: 70, ev: 129 }, // the last door: back to Jesus
+  // --- 31. Capernaum: the centurion's servant -------------------------------------------------
+  // S287 goes OFF in Jairus's house (Map80 EV3): S548 (the port of Tiberias opens) stays ON
+  { id: "s4-centurion", on: [286], off: [548], map: 43, ev: 35 }, // the centurion in Capernaum
+  // --- 32. Tiberias: the woman with the haemorrhage, Jairus's daughter ------------------------
+  { id: "s4-tiberias", on: [287], off: [288], map: 79, ev: 25 }, // by boat to Tiberias: the crowd
+  { id: "s4-jairus", on: [288], off: [290], map: 80, ev: 3 }, // Jairus's house: the girl's room
+  { id: "s4-jairus-leave", on: [292], off: [293], map: 80, ev: 11 }, // leave the house
+  // --- 33. Nain: the widow's son, the disciples of John ---------------------------------------
+  { id: "s4-widow", on: [295], off: [296], map: 5, ev: 5 }, // the widow at the funeral
+  // S297 goes OFF in the synagogue of Nain (Map6 EV2), which turns S303 ON
+  { id: "s4-inn", on: [298], off: [297, 303], map: 8, ev: 6 }, // rest at the inn in Nain
+  // S492 goes OFF when the demon is driven out, which turns S301 ON
+  { id: "s4-sick-girl", on: [299], off: [492, 301], map: 5, ev: 20 }, // heal the sick: the girl
+  { id: "s4-demon", on: [492], off: [301], map: 5, ev: 22 }, // drive out the demon
+  // --- 34. Nazareth: rejected in the synagogue ------------------------------------------------
+  { id: "s4-nazareth", on: [303], off: [306], map: 9, ev: 1 }, // the synagogue in Nazareth
+  { id: "s4-cliff-sick", on: [309], off: [308], map: 31, ev: 46 }, // flee west to the cliff: the sick
+  // --- 35. Jesus sends out the Twelve ---------------------------------------------------------
+  { id: "s4-twelve", on: [308], off: [321], map: 10, ev: 14 }, // the mountain between Nazareth and Cana
+  // mission 1: raise the dead, cleanse the leper in the cave
+  { id: "s4-m1-coffin", on: [321], off: [315, 318], map: 14, ev: 4 }, // the coffin
+  { id: "s4-m1-leper", on: [321], off: [318], map: 15, ev: 5 }, // the leper in the cave
+  { id: "s4-m1-back", on: [318], off: [319], map: 14, ev: 2 }, // end of the road: back to Jesus
+  // mission 2: persecuted by the authorities
+  { id: "s4-m2-village", on: [322], off: [378], map: 85, ev: 16 }, // through to the village
+  { id: "s4-m2-back", on: [378], off: [379], map: 85, ev: 27 }, // run from the villagers: back to Jesus
+  // mission 3: the frightened villager, holy water from the well
+  { id: "s4-m3-villager", on: [323], off: [381], map: 87, ev: 10 }, // the frightened villager
+  { id: "s4-m3-well", on: [381], off: [383], map: 87, ev: 14 }, // the well (then hold out against the demons)
+  { id: "s4-m3-back", on: [382], off: [384], map: 87, ev: 11 }, // back to Jesus
+  // mission 4: a daughter against her father
+  { id: "s4-m4-start", on: [324], off: [385, 387], map: 88, ev: 1 },
+  { id: "s4-m4-woman", on: [385], off: [387], map: 88, ev: 2 }, // the woman who thirsts for Christ
+  { id: "s4-m4-back", on: [387], off: [388], map: 88, ev: 5 }, // back to Jesus
+  // S390 goes OFF in Herod's palace (Map40 EV34), which turns S546 ON
+  { id: "s4-mission-end", on: [389], off: [390, 546], map: 10, ev: 21 }, // leave the mountain (east)
+  // --- 36. Herod's palace: John the Baptist ---------------------------------------------------
+  { id: "s4-herodias-daughter", on: [390], off: [546], map: 40, ev: 34 }, // Herodias's daughter
+  // --- 37. Feeding of the five thousand -------------------------------------------------------
+  // S393 goes OFF at the ghost boat (Map43 EV41), but S392 is already OFF by then
+  { id: "s4-jesus-nazareth", on: [392], off: [393], map: 12, ev: 105 }, // meet Jesus near Nazareth
+  // S395 goes OFF at the ghost boat together with S393 (this step's "on")
+  { id: "s4-loaves-boat", on: [393], off: [395], map: 43, ev: 38 }, // boat from Magdala to Capernaum
+  { id: "s4-loaves", on: [395], off: [398], map: 43, ev: 50 }, // the crowd: five loaves and two fish
+  // --- 38. Jesus walks on the water -----------------------------------------------------------
+  // S393 goes OFF when this boat is taken (Map43 EV41)
+  { id: "s4-ghost-boat", on: [398, 393], off: [403], map: 43, ev: 41 }, // the boat to Bethsaida
+  { id: "s4-bridge", on: [403], off: [422], map: 12, ev: 107 }, // 50 wood (Gergesea): repair the bridge
+  // --- 39. The bread of life ------------------------------------------------------------------
+  // S424 goes OFF when leaving the synagogue (Map43 EV75), which turns S426 ON
+  { id: "s4-crowd", on: [422], off: [424, 426], map: 43, ev: 67 }, // the crowd in Capernaum
+  { id: "s4-bread-of-life", on: [424], off: [426], map: 57, ev: 30 }, // the synagogue: Jesus speaks
+  { id: "s4-leave-synagogue", on: [426], off: [1058], map: 43 }, // go out (Map43 EV75): back to class
+  // --- 39. Present day: the killed dog --------------------------------------------------------
+  // S510 goes OFF at the police (Map16 EV51), which turns S512 ON
+  { id: "s4-creepy-house", on: [1060], off: [510, 512], map: 104 }, // the creepy house (the shadow)
+  { id: "s4-footprints", on: [510], off: [511], map: 107, ev: 14 }, // follow the footprints to the church
+  // the proof (item 34) is not a switch: the arrow stays on the chest until the police has it
+  { id: "s4-proof", on: [511], off: [512], map: 108, ev: 6 }, // the chest in the basement, then the police
+  { id: "s4-sleep", on: [1061], off: [205], map: 81, ev: 13 }, // go home to bed: end of session 4
 ];
