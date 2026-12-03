@@ -449,5 +449,5 @@
     this.addChild(this._bgpGuide);
   };
 
-  window.BGP_Guide = { currentStep, findWay, usableExits, walkOther };
+  window.BGP_Guide = { currentStep, findWay, usableExits, walkOther, walkFrom };
 })();
