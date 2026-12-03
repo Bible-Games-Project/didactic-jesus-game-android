@@ -290,9 +290,13 @@
     const exitsHere = usableExits(here);
     const goals = exitsHere.map(x => ({ x: x.x, y: x.y }));
     if (here === target.map) goals.push({ x: target.x, y: target.y });
+    // the ship waiting at the shore of this map: walk to it, get on, and sail to a landing
+    const sailing = $gamePlayer.isInShip();
+    const ship = $gameMap.ship();
+    const shipAt = !sailing && ship && ship._mapId === here ? goals.length : -1;
+    if (shipAt >= 0) goals.push({ x: ship.x, y: ship.y });
     const walk = walkFrom(px, py, goals);
     // on the ship: only the landings on the water can be reached (straight across the lake)
-    const sailing = $gamePlayer.isInShip();
     // (a door under the player's feet, as after arriving through it, takes a step off and back)
     const costHere = i => (sailing ? (exitsHere[i] && exitsHere[i].w ? 0 : FAR) + manhattan(px, py, goals[i].x, goals[i].y)
       : walk.goalDist[i] >= 0 ? Math.max(walk.goalDist[i], 2) : FAR + manhattan(px, py, goals[i].x, goals[i].y));
@@ -307,11 +311,15 @@
       open.push({ cost, map, x, y, first, from });
     };
     let done = null;
-    if (here === target.map) {
-      const i = goals.length - 1;
-      done = { cost: costHere(i), first: i };
-    }
+    const targetAt = here === target.map ? exitsHere.length : -1;
+    if (targetAt >= 0) done = { cost: costHere(targetAt), first: targetAt };
     exitsHere.forEach((ex, i) => ex.to.forEach(t => push(costHere(i) + ex.cost, t[0], t[1], t[2], i, here)));
+    if (shipAt >= 0 && walk.goalDist[shipAt] >= 0) {
+      const toShip = Math.max(walk.goalDist[shipAt], 2) + BOAT;
+      exitsHere.forEach(ex => {
+        if (ex.w) ex.to.forEach(t => push(toShip + manhattan(ship.x, ship.y, ex.x, ex.y) + ex.cost, t[0], t[1], t[2], shipAt, here));
+      });
+    }
     let guard = 0;
     while (open.length && guard++ < 5000) {
       let bi = 0;
@@ -355,9 +363,9 @@
     }
     const tiles = path.map(k => ({ x: k % walk.w, y: Math.floor(k / walk.w) }));
     tiles.push({ x: goals[g].x, y: goals[g].y });
-    const isTarget = here === target.map && g === goals.length - 1;
+    const isTarget = g === targetAt;
     const event = isTarget ? target.e : exitsHere[g] && exitsHere[g].e;
-    return { goal: goals[g], tiles, event, isTarget };
+    return { goal: goals[g], tiles, event, isTarget, ship: g === shipAt };
   }
 
   //---------------------------------------------------------------------------

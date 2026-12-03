@@ -139,7 +139,11 @@ const inject = ([session, speed, saved, noChase]) => {
       $gamePlayer.setDirection(d);
       const before = `${$gamePlayer.x},${$gamePlayer.y}`;
       $gamePlayer.moveStraight(d);
-      if (!$gamePlayer.isMovementSucceeded()) {
+      if (!$gamePlayer.isMovementSucceeded() && way.ship && t.length === 2) {
+        // the ship at the shore: get on, as the OK button does
+        $gamePlayer.getOnVehicle();
+        r.did = "board ship";
+      } else if (!$gamePlayer.isMovementSucceeded()) {
         $gamePlayer.checkEventTriggerThere([0, 1, 2]);
         r.did = "talk/front";
         // bumping into the same thing again and again (crops, an animal): walk around it
