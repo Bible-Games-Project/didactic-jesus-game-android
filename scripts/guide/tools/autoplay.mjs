@@ -54,7 +54,10 @@ const inject = ([session, speed, saved]) => {
   if (saved) {
     DataManager.createGameObjects();
     DataManager.extractSaveContents(JsonEx.parse(saved));
-    $gamePlayer.reserveTransfer($gameMap.mapId(), $gamePlayer.x, $gamePlayer.y, $gamePlayer._direction, 0);
+    // enter the map again as a new map (as through a door): kept events would not get their sprites
+    const mapId = $gameMap.mapId();
+    $gameMap._mapId = 0;
+    $gamePlayer.reserveTransfer(mapId, $gamePlayer.x, $gamePlayer.y, $gamePlayer._direction, 0);
   } else {
     DataManager.setupNewGame();
     $gamePlayer.reserveTransfer($dataSystem.startMapId, $dataSystem.startX, $dataSystem.startY, 2, 0);
