@@ -8,6 +8,8 @@ screen. It only reads switches; it never changes them. Settings → "Guide arrow
 
 - `exits`: every door, stair and road between maps, read from the events (each page with its
   conditions, so a door that a switch closes is not used). Automatic.
+- `walk`: per map, which tiles can be walked on and which events block the way (per page,
+  with its conditions). The plugin uses it to plan routes through the maps you are not on.
 - `steps`: the objectives, from `steps/s1.mjs` … `steps/s7b.mjs` (one per session, joined in
   `steps.mjs`), written by hand in story order. Run the build again
   after editing them (and after changing doors in the editor).

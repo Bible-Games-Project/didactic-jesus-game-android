@@ -32,4 +32,5 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   console manages them and refuses commits that change them.
 - Guide arrow (Dec 2026, pilot): `js/plugins/BGP_Guide.js` + `data/Guide.json` from
   `scripts/guide/build.mjs`; objectives by hand in `scripts/guide/steps.mjs` (see its README).
-  Covered so far: session 1 up to the Annunciation; continue chapter by chapter.
+  Routes to other maps walk the real tiles (`walk` in Guide.json: passability + blocking events
+  per page), so closed roads are avoided; doors you arrive on that only lead back are ignored.
