@@ -12,7 +12,9 @@ export default [
   // --- 56. Feast of Dedication (then run until the timer ends: no objective) -------------------
   { id: "s6-temple", on: [813], off: [814], map: 41 }, // the Temple, Solomon's porch (Map41 EV262)
   // --- 57. Perea: the crippled woman, mustard seed and leaven ----------------------------------
-  // the way may cross the broken bridge south of the Jordan (Map12 EV20: 50 wood, no switch)
+  // the only way to Perea crosses the broken bridge south of the Jordan (Map12 EV20: 50 wood and
+  // the hammer, no switch): first to the bridge, until it is repaired (its self switch A)
+  { id: "s6-bridge", on: [819], off: [821], map: 12, ev: 20, untilSelf: "A" },
   { id: "s6-perea-synagogue", on: [819], off: [821], map: 159 }, // synagogue in Perea (Map159 EV14)
   { id: "s6-demon", on: [823], off: [826], map: 159, ev: 20 }, // drive out the demon
   { id: "s6-mustard", on: [825], off: [827], map: 160, ev: 2 }, // sow the mustard seed

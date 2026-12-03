@@ -19,6 +19,8 @@ export default [
   // --- 17. First disciples ------------------------------------------------------------------
   { id: "s2-peter", on: [170], off: [68], map: 12, ev: 7 }, // out of the cave, Peter on the road (-> shore Map4)
   { id: "s2-andrew", on: [65], off: [66], map: 4, ev: 5 }, // shore: Andrew
+  // John and James at the boat: the first one stands in front of the other, so first him
+  { id: "s2-john-james-1", on: [66], off: [67], map: 4, ev: 6, untilSelf: "A" },
   { id: "s2-john-james", on: [66], off: [67], map: 4, ev: 7 }, // John and James at the boat
   { id: "s2-philip", on: [171], off: [70], map: 12, ev: 19 }, // Philip on the road (-> Map26, Philip and Nathanael)
   // --- 18-19. Wedding at Cana ---------------------------------------------------------------
