@@ -1,7 +1,7 @@
 // Plays a session by itself, following the guide arrow, to find where the guide (or the game)
 // gets stuck. Needs a build in dist/.
 //   node scripts/guide/tools/autoplay.mjs <session 1-7> [--minutes 40] [--out /tmp/autoplay-sN]
-//     [--speed 6] [--skip 4]
+//     [--speed 6] [--skip 4] [--from <out>/snap.json]
 // About 700 MB each: the container has 2.5 GB, so run at most two at once.
 // It starts a new game in English from the Map069 session menu, then each moment: answers
 // messages (OK), picks choices (quizzes: tries the answers in turn), walks the path of the arrow
@@ -9,6 +9,7 @@
 // writes STUCK in the log (SLOW: same objective for 3 min); with --skip N (minutes) it then turns on the step's "off" switches
 // to go on (test only: the game itself is never changed). It also refills HP below half
 // (enemies on the map), and buys up to 2 of each item when a shop opens. Log: <out>/log.txt.
+// The last snapshot (taken at each new objective) is kept in <out>/snap.json: --from goes on from it.
 import fs from "node:fs";
 import { openGame } from "/opt/bgp-agent/play.mjs";
 import { ROOT } from "./lib.mjs";
@@ -28,7 +29,7 @@ const stamp = () => `${String(Math.floor((Date.now() - t0) / 60000)).padStart(3)
 const log = m => { const l = `${stamp()} ${m}`; console.log(l); fs.appendFileSync(logFile, l + "\n"); };
 
 const errors = [];
-let page, close, saved = null;
+let page, close, saved = args.includes("--from") ? fs.readFileSync(opt("--from"), "utf8") : null;
 // (re)opens the game: a new game, or the last snapshot after the browser crashed
 async function boot() {
   ({ page, close } = await openGame(`${ROOT}/dist`, {
@@ -127,6 +128,13 @@ const inject = ([session, speed, saved]) => {
         const key = `${$gameMap.mapId()},${before},${d}`;
         bot.blockN = bot.blockKey === key ? (bot.blockN || 0) + 1 : 1;
         bot.blockKey = key;
+        // an animal or a person standing in a one-tile passage (it only moves at random): after a few
+        // bumps let the player walk through it (test only, like the skip; no switch is changed)
+        if (bot.blockN >= 3 && !$gameMap.isEventRunning()) {
+          const fx = $gameMap.roundXWithDirection($gamePlayer.x, d), fy = $gameMap.roundYWithDirection($gamePlayer.y, d);
+          const ev = $gameMap.eventsXyNt(fx, fy).find(e => e.isNormalPriority() && e.eventId() !== way.event);
+          if (ev) { ev.setThrough(true); r.did = "walk through event " + ev.eventId(); r.from = before; return r; }
+        }
         if (bot.blockN >= 4 && !(t.length === 2 && way.isTarget)) { bot.blockN = 0; bot.wanderN = 3 + Math.floor(Math.random() * 5); r.did = "bumped: wander"; return r; }
         if (!$gameMap.isEventRunning() && !$gameMessage.isBusy() && !(t.length === 2 && way.isTarget)) {
           bot.wanderN = 2 + Math.floor(Math.random() * 4);
@@ -192,6 +200,7 @@ while (Date.now() < end) {
   if (r.step && r.scene === "Scene_Map" && !r.event && !r.msg && (r.step !== savedStep || Date.now() - savedAt > 120000)) {
     saved = await page.evaluate(() => JsonEx.stringify(DataManager.makeSaveContents())).catch(() => saved);
     savedStep = r.step; savedAt = Date.now();
+    if (saved) fs.writeFileSync(`${out}/snap.json`, saved);
   }
   const sn = /^s(\d)/.exec(r.step || "");
   if (sn && Number(sn[1]) > session) { log(`SESSION DONE: the next session's first objective (${r.step}) is current`); break; }

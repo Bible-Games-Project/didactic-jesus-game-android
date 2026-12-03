@@ -35,8 +35,9 @@ export default [
   { id: "s1-magi", on: [36], off: [165], map: 38, ev: 37 }, // back to the stable in Bethlehem: adoration
   // --- 9. Presentation in the Temple --------------------------------------------------------
   { id: "s1-temple", on: [165], off: [167], map: 41, ev: 17 }, // Temple in Jerusalem: talk to the priest
-  // S167 (buy 2 doves at the Temple shop Map41 EV21, bring them to the priest EV17): no arrow,
-  // having the doves is not a switch.
+  // S167: buy 2 doves at the Temple shop (Map41 EV21), then bring them to the priest (EV17)
+  { id: "s1-doves", on: [167], off: [45], noItem: [66, 67], map: 41, ev: 21 },
+  { id: "s1-doves-priest", on: [167], off: [45], map: 41, ev: 17 },
   // --- 10. Flight to Egypt ------------------------------------------------------------------
   { id: "s1-bethlehem-house", on: [45], off: [166], map: 45, ev: 2 }, // Bethlehem, the innkeeper's house: Joseph's dream
   { id: "s1-egypt-inn", on: [166], off: [48], map: 47, ev: 3 }, // Egypt: the innkeeper (a room costs 70 coins)

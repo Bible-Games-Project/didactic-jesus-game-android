@@ -49,7 +49,7 @@
   function currentStep() {
     const steps = ($bgpGuide && $bgpGuide.steps) || [];
     return steps.find(s => (s.on || []).every(sw) && !(s.off || []).some(sw) &&
-      !(s.noItem && $gameParty.hasItem($dataItems[s.noItem]))) || null;
+      ![].concat(s.noItem || []).some(id => $gameParty.hasItem($dataItems[id]))) || null;
   }
 
   //---------------------------------------------------------------------------
@@ -82,7 +82,7 @@
       const page = activePage(mapId, exit);
       if (!page || !page.k) continue;
       const to = page.to.filter(t => t[0] !== mapId);
-      if (to.length) out.push({ x: exit.x, y: exit.y, e: exit.e, to });
+      if (to.length) out.push({ x: exit.x, y: exit.y, e: exit.e, to, cost: HOP + (page.v ? BOAT : 0) });
     }
     return out;
   }
@@ -237,6 +237,7 @@
   // The way: fewest steps through the maps (doors as they are now)
   //---------------------------------------------------------------------------
   const HOP = 6; // a door costs a little more than a step, so the arrow prefers fewer maps
+  const BOAT = 60; // out onto the lake by ship: only when walking is much longer
   const FAR = 400; // a goal the walk could not reach (passability quirks): still possible
   const manhattan = (ax, ay, bx, by) => Math.abs(ax - bx) + Math.abs(ay - by);
 
@@ -271,7 +272,7 @@
       const i = goals.length - 1;
       done = { cost: costHere(i), first: i };
     }
-    exitsHere.forEach((ex, i) => ex.to.forEach(t => push(costHere(i) + HOP, t[0], t[1], t[2], i, here)));
+    exitsHere.forEach((ex, i) => ex.to.forEach(t => push(costHere(i) + ex.cost, t[0], t[1], t[2], i, here)));
     let guard = 0;
     while (open.length && guard++ < 5000) {
       let bi = 0;
@@ -296,7 +297,7 @@
       }
       exs.forEach((ex, i) => {
         const c = cost(i);
-        for (const t of ex.to) push(n.cost + c + HOP, t[0], t[1], t[2], n.first, n.map);
+        for (const t of ex.to) push(n.cost + c + ex.cost, t[0], t[1], t[2], n.first, n.map);
       });
     }
     if (!done) return null;

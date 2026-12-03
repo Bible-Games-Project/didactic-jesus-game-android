@@ -39,7 +39,8 @@ function pageKind(pg, pages) {
     const c = pg.conditions;
     // an automatic page is part of a door only if it waits on the event's own switch
     if (!auto || (c.selfSwitchValid && !c.switch1Valid && !c.switch2Valid && !c.variableValid && !c.itemValid && !c.actorValid)) {
-      return { k: "t", to: transfers };
+      // v: it puts the ship on the water (out onto the lake): the arrow takes it only when needed
+      return list.some(c => c.code === 202 && c.parameters[0] === 1) ? { k: "t", to: transfers, v: 1 } : { k: "t", to: transfers };
     }
   }
   // a door that opens first (sets its own switch, a later page does the transfer)
