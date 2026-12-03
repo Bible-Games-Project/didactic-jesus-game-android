@@ -89,7 +89,7 @@
       const page = activePage(mapId, exit);
       if (!page || !page.k) continue;
       const to = page.to.filter(t => t[0] !== mapId);
-      if (to.length) out.push({ x: exit.x, y: exit.y, e: exit.e, to, cost: HOP + (page.v ? BOAT : 0) });
+      if (to.length) out.push({ x: exit.x, y: exit.y, e: exit.e, to, cost: HOP + (page.v ? BOAT : 0), w: !!page.w });
     }
     return out;
   }
@@ -279,7 +279,10 @@
     const goals = exitsHere.map(x => ({ x: x.x, y: x.y }));
     if (here === target.map) goals.push({ x: target.x, y: target.y });
     const walk = walkFrom(px, py, goals);
-    const costHere = i => (walk.goalDist[i] >= 0 ? walk.goalDist[i] : FAR + manhattan(px, py, goals[i].x, goals[i].y));
+    // on the ship: only the landings on the water can be reached (straight across the lake)
+    const sailing = $gamePlayer.isInShip();
+    const costHere = i => (sailing ? (exitsHere[i] && exitsHere[i].w ? 0 : FAR) + manhattan(px, py, goals[i].x, goals[i].y)
+      : walk.goalDist[i] >= 0 ? walk.goalDist[i] : FAR + manhattan(px, py, goals[i].x, goals[i].y));
 
     // Dijkstra over (map, x, y) arrival points; "first" remembers the goal on this map
     const best = new Map();
@@ -304,14 +307,19 @@
       if (done && n.cost >= done.cost) break;
       if (best.get(`${n.map},${n.x},${n.y}`) < n.cost) continue;
       const isTargetMap = n.map === target.map;
+      const all = usableExits(n.map);
+      // arriving on a landing on the water: on the ship, only the other landings can be reached
+      const afloat = all.some(ex => ex.w && ex.x === n.x && ex.y === n.y);
       // a door you arrive on that only leads back where you came from is a bounce, not a way on
-      const exs = isTargetMap ? [] : usableExits(n.map).filter(ex =>
+      const exs = isTargetMap ? [] : all.filter(ex =>
         !(ex.x === n.x && ex.y === n.y && ex.to.every(t => t[0] === n.from)));
-      const gs = exs.map(ex => ({ x: ex.x, y: ex.y }));
+      // (on the objective's map its doors still count: stepping on one takes you away)
+      const gs = (isTargetMap ? all : exs).map(ex => ({ x: ex.x, y: ex.y }));
       if (isTargetMap && target.x != null) gs.push({ x: target.x, y: target.y });
       const d = gs.length ? walkOther(n.map, n.x, n.y, gs) : null;
       // walked steps; a place the walk cannot reach costs a lot (it may still be possible)
-      const cost = i => (!d ? manhattan(n.x, n.y, gs[i].x, gs[i].y)
+      const cost = i => (afloat ? (exs[i] && exs[i].w ? 0 : FAR) + manhattan(n.x, n.y, gs[i].x, gs[i].y)
+        : !d ? manhattan(n.x, n.y, gs[i].x, gs[i].y)
         : d[i] >= 0 ? d[i] : FAR + manhattan(n.x, n.y, gs[i].x, gs[i].y));
       if (isTargetMap) {
         const c = n.cost + (target.x == null ? 0 : cost(gs.length - 1));

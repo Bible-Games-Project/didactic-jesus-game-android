@@ -40,7 +40,12 @@ function pageKind(pg, pages) {
     // an automatic page is part of a door only if it waits on the event's own switch
     if (!auto || (c.selfSwitchValid && !c.switch1Valid && !c.switch2Valid && !c.variableValid && !c.itemValid && !c.actorValid)) {
       // v: it puts the ship on the water (out onto the lake): the arrow takes it only when needed
-      return list.some(c => c.code === 202 && c.parameters[0] === 1) ? { k: "t", to: transfers, v: 1 } : { k: "t", to: transfers };
+      // w: a landing on the water (it gets the player off the ship): arriving on it means sailing,
+      // and from there only the other landings can be reached
+      const kind = { k: "t", to: transfers };
+      if (list.some(c => c.code === 202 && c.parameters[0] === 1)) kind.v = 1;
+      if (list.some(c => c.code === 206)) kind.w = 1;
+      return kind;
     }
   }
   // a door that opens first (sets its own switch, a later page does the transfer)
