@@ -20,7 +20,7 @@ export default [
   { id: "s7-water-jar", on: [965], off: [966], map: 42, ev: 30 }, // upper city: the man by the water jar
   { id: "s7-upper-room", on: [966], off: [968], map: 179 }, // the upper room (Map179 EV3; S967 goes OFF later)
   { id: "s7-supper", on: [968], off: [972], map: 179, ev: 16 }, // Jesus' place at the table
-  // --- 78. Gethsemane (S973-S975 go OFF together when S978 goes ON) -----------------------------
+  // --- 78. Gethsemane (S973-S975 go OFF in Map147 EV19 with S978 ON, never OFF again) ----------
   { id: "s7-gethsemane", on: [972], off: [973, 978], map: 147, ev: 11 }, // the disciples wait here
   { id: "s7-gethsemane-3", on: [972], off: [974, 978], map: 147, ev: 18 }, // Peter, James and John
   { id: "s7-pray", on: [972], off: [975, 978], map: 147, ev: 22 }, // pray alone
