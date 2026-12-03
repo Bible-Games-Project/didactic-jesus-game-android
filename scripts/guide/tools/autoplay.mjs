@@ -100,6 +100,8 @@ const inject = ([session, speed, saved]) => {
       cw.select(c.i); cw.processOk();
       return { ...r, did: `choice ${c.i} of [${c.text.slice(0, 160)}]` };
     }
+    // choices are coming: no OK now, or the key could pick the first one before the bot does
+    if ($gameMessage.isChoice()) { bot.lastMsg = ($gameMessage._texts || []).join(" "); return { ...r, msg: bot.lastMsg.slice(0, 80) }; }
     if ($gameMessage.isBusy()) { bot.lastMsg = ($gameMessage._texts || []).join(" "); return { ...r, ok: 1, msg: bot.lastMsg.slice(0, 80) }; }
     const it = $gameMap._interpreter;
     const st = BGP_Guide.currentStep();
