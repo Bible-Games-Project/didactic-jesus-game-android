@@ -72,7 +72,10 @@ export default [
   { id: "s4-owls-door", on: [269], off: [270], map: 70, ev: 78 }, // the next door
   { id: "s4-fruit", on: [270], off: [271], map: 70, ev: 86 }, // past the owls: the fruit
   { id: "s4-neighbour", on: [271], off: [272], map: 70, ev: 93 }, // through the door: the neighbour
+  // no bread yet: the bread on the table first
+  { id: "s4-son-pan", on: [272], off: [273], noItem: 16, map: 70, ev: 104, untilSelf: "A", text: "s4-son-bread" },
   { id: "s4-son-bread", on: [272], off: [273], map: 70, ev: 95 }, // the house: bread (EV104) for the son
+  { id: "s4-son-meal", on: [273], off: [274], noItem: 32, map: 70, ev: 105, untilSelf: "A", text: "s4-son-food" },
   { id: "s4-son-food", on: [273], off: [274], map: 70, ev: 103 }, // the food (EV105) for the son
   { id: "s4-son-door", on: [274], off: [275], map: 70, ev: 106 }, // the door out
   { id: "s4-good-fruit", on: [275], off: [276], map: 70, ev: 119 }, // among the wolves: the good fruit
