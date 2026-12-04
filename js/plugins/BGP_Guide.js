@@ -139,10 +139,14 @@
   // (the jump and the steps after it), or null. Same rule as scripts/guide/build.mjs.
   function jumpTo(x, y, page) {
     if (!page || page.priorityType !== 0 || (page.trigger !== 1 && page.trigger !== 2)) return null;
-    // (only that: no talk, no switches, no going elsewhere; a cutscene is not a stair)
-    if (page.list.some(c => [101, 117, 121, 122, 123, 201, 301, 302].includes(c.code))) return null;
+    // (no switches, no battle, no going elsewhere: a cutscene is not a stair)
+    if (page.list.some(c => [117, 121, 122, 201, 301, 302].includes(c.code))) return null;
     let jumped = false;
+    let branch = false;
     for (const c of page.list) {
+      // the same text in each language (one branch each): the first branch only
+      if (c.code === 111 && c.indent === 0) branch = true;
+      if (c.code === 412 && c.indent === 0 && branch) break;
       if (c.code !== 205 || c.parameters[0] !== -1) continue;
       for (const st of c.parameters[1].list) {
         if (st.code === 14) { x += st.parameters[0]; y += st.parameters[1]; if (st.parameters[0] || st.parameters[1]) jumped = true; }
