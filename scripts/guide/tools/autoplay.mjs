@@ -94,8 +94,9 @@ const inject = ([session, speed, saved, noChase, choiceTries]) => {
     // (test only, no switch is changed), so the test can go on past the chase
     if (window.__noChase && name === "Scene_Map" && $gameMap.mapId() !== window.__noChaseMap) {
       window.__noChaseMap = $gameMap.mapId();
-      // (only what touches or moves: the leper who ends the game if his money is taken stays)
-      for (const e of $gameMap.events()) if (e.event().pages.some(p => p.list.some(c => c.code === 353) && (p.trigger === 2 || p.moveType !== 0 || (p.trigger === 1 && p.priorityType !== 1)))) { e.erase(); r.erased = (r.erased || 0) + 1; }
+      // (only what touches or moves: the leper who ends the game if his money is taken stays;
+      // villagers that take a heart away on touch go too)
+      for (const e of $gameMap.events()) if (e.event().pages.some(p => p.list.some(c => c.code === 353 || (c.code === 311 && c.parameters[5])) && (p.trigger === 2 || p.moveType !== 0 || (p.trigger === 1 && p.priorityType !== 1)))) { e.erase(); r.erased = (r.erased || 0) + 1; }
     }
     // a race against the clock lost (the timer ends the game): the retry gets ten minutes
     if (window.__noChase && $gameTimer.isWorking() && $gameTimer._frames < 60 * 300) { $gameTimer._frames = 60 * 600; r.timer = "10 min"; }
