@@ -58,11 +58,14 @@ function pageKind(pg, pages, mapId) {
     const c = pg.conditions;
     // an automatic page is part of a door only if it waits on the event's own switch
     if (!auto || (c.selfSwitchValid && !c.switch1Valid && !c.switch2Valid && !c.variableValid && !c.itemValid && !c.actorValid)) {
-      // v: it puts the ship on the water (out onto the lake): the arrow takes it only when needed
+      // v: it puts the player on the ship, out on the lake (the ship set on the map they arrive on,
+      // and boarded): the arrow takes it only when needed. Not a door that only parks the ship
+      // somewhere for later (Tyre, Sidon), nor a landing that sends the ship home.
       // w: a landing on the water (it gets the player off the ship): arriving on it means sailing,
       // and from there only the other landings can be reached
       const kind = { k: "t", to: transfers };
-      if (list.some(c => c.code === 202 && c.parameters[0] === 1)) kind.v = 1;
+      if (list.some(c => c.code === 206) &&
+        list.some(c => c.code === 202 && c.parameters[0] === 1 && transfers.some(t => t[0] === c.parameters[2]))) kind.v = 1;
       if (list.some(c => c.code === 206)) kind.w = 1;
       return kind;
     }

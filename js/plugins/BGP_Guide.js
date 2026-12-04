@@ -102,7 +102,7 @@
       const away = page.to.filter(t => t[0] !== mapId);
       const to = away.length ? away : page.to;
       const room = away.length ? 0 : ROOM;
-      if (to.length) out.push({ x: exit.x, y: exit.y, e: exit.e, to, cost: HOP + room + (page.v ? BOAT : 0), w: !!page.w });
+      if (to.length) out.push({ x: exit.x, y: exit.y, e: exit.e, to, cost: HOP + room + (page.v ? BOAT : 0), w: !!page.w, v: !!page.v });
     }
     return out;
   }
@@ -412,11 +412,11 @@
     // Dijkstra over (map, x, y) arrival points; "first" remembers the goal on this map
     const best = new Map();
     const open = [];
-    const push = (cost, map, x, y, first, from) => {
+    const push = (cost, map, x, y, first, from, v) => {
       const key = `${map},${x},${y}`;
       if (best.has(key) && best.get(key) <= cost) return;
       best.set(key, cost);
-      open.push({ cost, map, x, y, first, from });
+      open.push({ cost, map, x, y, first, from, v });
     };
     let done = null;
     if (targetAt >= 0) done = { cost: costHere(targetAt), first: targetAt };
@@ -427,11 +427,11 @@
       return a && a.map === here && a.x === px && a.y === py && ex.x === px && ex.y === py &&
         ex.to.every(t => t[0] === a.from) ? FAR : 0;
     };
-    exitsHere.forEach((ex, i) => ex.to.forEach(t => push(costHere(i) + ex.cost + back(i), t[0], t[1], t[2], i, here)));
+    exitsHere.forEach((ex, i) => ex.to.forEach(t => push(costHere(i) + ex.cost + back(i), t[0], t[1], t[2], i, here, ex.v)));
     if (shipAt >= 0 && walk.goalDist[shipAt] >= 0) {
       const toShip = Math.max(walk.goalDist[shipAt], 2) + BOAT;
       exitsHere.forEach(ex => {
-        if (ex.w) ex.to.forEach(t => push(toShip + manhattan(ship.x, ship.y, ex.x, ex.y) + ex.cost, t[0], t[1], t[2], shipAt, here));
+        if (ex.w) ex.to.forEach(t => push(toShip + manhattan(ship.x, ship.y, ex.x, ex.y) + ex.cost, t[0], t[1], t[2], shipAt, here, ex.v));
       });
       if (targetAt >= 0 && target.water) {
         const c = toShip + manhattan(ship.x, ship.y, target.x, target.y);
@@ -449,7 +449,8 @@
       const all = usableExits(n.map);
       // arriving on a landing on the water: on the ship, only the other landings can be reached
       // (not on a pier, where the ship is boarded: the port of Tiberias, Map079)
-      const afloat = all.some(ex => ex.w && ex.x === n.x && ex.y === n.y) && !onFoot(n.map, n.x, n.y);
+      // (or put on the ship out on the water by the door itself: Genesaret's boat, Map055)
+      const afloat = (n.v || all.some(ex => ex.w && ex.x === n.x && ex.y === n.y)) && !onFoot(n.map, n.x, n.y);
       // a door you arrive on that only leads back where you came from is a bounce, not a way on
       // (on the objective's map too: the objective may be on a part reached through other maps)
       const exs = all.filter(ex =>
@@ -468,7 +469,7 @@
       }
       exs.forEach((ex, i) => {
         const c = cost(i);
-        for (const t of ex.to) push(n.cost + c + ex.cost, t[0], t[1], t[2], n.first, n.map);
+        for (const t of ex.to) push(n.cost + c + ex.cost, t[0], t[1], t[2], n.first, n.map, ex.v);
       });
     }
     if (!done) return null;
