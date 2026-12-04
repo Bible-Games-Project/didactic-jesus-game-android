@@ -14,6 +14,12 @@ export default [
   // --- 57. Perea: the crippled woman, mustard seed and leaven ----------------------------------
   // the only way to Perea crosses the broken bridge south of the Jordan (Map12 EV20: 50 wood and
   // the hammer, no switch): first to the bridge, until it is repaired (its self switch A)
+  // 50 wood first (the ax and the hammer come with the session start): Gethsemane, Bethany, then
+  // the lower city of Jerusalem and Jericho (piles chopped earlier grow back only while you are there)
+  { id: "s6-wood", on: [819], off: [821], doneSelf: [12, 20, "A"], needItem: [21, 50], map: 147, ev: 30, evs: [30, 31, 32, 33, 34], untilSelf: "A" }, // Gethsemane, 5 piles
+  { id: "s6-wood-bethany", on: [819], off: [821], doneSelf: [12, 20, "A"], needItem: [21, 50], map: 153, ev: 1, evs: [1, 2, 3, 113, 114, 115], untilSelf: "A", text: "s6-wood" }, // Bethany, 6 piles
+  { id: "s6-wood-jerusalem", on: [819], off: [821], doneSelf: [12, 20, "A"], needItem: [21, 50], map: 44, ev: 5, evs: [5, 6, 7, 8, 208], untilSelf: "A", text: "s6-wood" }, // lower city, 5 piles
+  { id: "s6-wood-jericho", on: [819], off: [821], doneSelf: [12, 20, "A"], needItem: [21, 50], map: 24, ev: 118, evs: [118, 119, 120], untilSelf: "A", text: "s6-wood" }, // Jericho, 3 piles
   { id: "s6-bridge", on: [819], off: [821], map: 12, ev: 20, untilSelf: "A" },
   { id: "s6-perea-synagogue", on: [819], off: [821], map: 159 }, // synagogue in Perea (Map159 EV14)
   { id: "s6-demon", on: [823], off: [826], map: 159, ev: 20 }, // drive out the demon

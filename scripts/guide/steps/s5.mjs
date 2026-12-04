@@ -11,7 +11,11 @@ export default [
   // --- 41. Tyre: the Syrophoenician woman -----------------------------------------------------
   { id: "s5-tyre", on: [434], off: [435], map: 90, ev: 3 }, // the hidden house in western Tyre
   // --- 42. Decapolis: Ephphatha, feeding of the four thousand ---------------------------------
-  { id: "s5-deaf-man", on: [438], off: [439], map: 12, ev: 113 }, // the deaf man on the road
+  // touching him takes you to Map093 (his self switch A); there Jesus takes him aside (EV2, a
+  // place to walk on), then the deaf man comes by himself (EV1)
+  { id: "s5-deaf-man", on: [438], off: [439], map: 12, ev: 113, untilSelf: "A" }, // the deaf man on the road
+  { id: "s5-deaf-aside", on: [438], off: [439], map: 93, ev: 2 },
+  { id: "s5-deaf-ephphatha", on: [439], off: [440], map: 93, ev: 1, text: "s5-deaf-man" },
   { id: "s5-blind-woman", on: [440], off: [441], map: 93, ev: 7 }, // heal the blind woman
   { id: "s5-loaves", on: [441], off: [442], map: 93, ev: 20 }, // the seven loaves (top right)
   // --- 43. Magadan: the sign of Jonah ---------------------------------------------------------
