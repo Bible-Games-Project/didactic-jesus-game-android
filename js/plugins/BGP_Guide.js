@@ -577,7 +577,8 @@
   function missionText(step) {
     const all = ($bgpGuide && $bgpGuide.missions) || {};
     const code = window.BGP_Translate ? BGP_Translate.currentLanguage() : "en";
-    return (all[code] && all[code][step.id]) || (all.en && all.en[step.id]) || "";
+    const id = step.text || step.id; // (objectives that share a text)
+    return (all[code] && all[code][id]) || (all.en && all.en[id]) || "";
   }
 
   function Sprite_BgpMission() { this.initialize(...arguments); }

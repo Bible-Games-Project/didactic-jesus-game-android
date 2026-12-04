@@ -59,6 +59,13 @@ export default [
   // I-J. Fasting, treasures in heaven
   { id: "s4-fasting", on: [265], off: [266], map: 77, ev: 9 }, // find the man who fasts
   { id: "s4-ginosar-up", on: [266], off: [717], map: 77, ev: 10 }, // back up Mount Ginosar
+  // no gold in hand: the arrow points to gold not yet picked up (the chest takes one at a time)
+  { id: "s4-gold-1", on: [717], off: [267], noItem: 20, map: 70, ev: 64, untilSelf: "A", text: "s4-treasure" },
+  { id: "s4-gold-2", on: [717], off: [267], noItem: 20, map: 70, ev: 65, untilSelf: "A", text: "s4-treasure" },
+  { id: "s4-gold-3", on: [717], off: [267], noItem: 20, map: 70, ev: 66, untilSelf: "A", text: "s4-treasure" },
+  { id: "s4-gold-4", on: [717], off: [267], noItem: 20, map: 70, ev: 67, untilSelf: "A", text: "s4-treasure" },
+  { id: "s4-gold-5", on: [717], off: [267], noItem: 20, map: 70, ev: 68, untilSelf: "A", text: "s4-treasure" },
+  { id: "s4-gold-6", on: [717], off: [267], noItem: 20, map: 70, ev: 69, untilSelf: "A", text: "s4-treasure" },
   { id: "s4-treasure", on: [717], off: [267], map: 70, ev: 70 }, // collect the gold, put it in the chest
   // K-O. Ask and it will be given, the narrow gate, good fruit, the house on the rock
   { id: "s4-father", on: [267], off: [269], map: 70, ev: 76 }, // through the door: God the Father

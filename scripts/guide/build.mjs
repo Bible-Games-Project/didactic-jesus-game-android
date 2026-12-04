@@ -249,7 +249,7 @@ for (const file of fs.readdirSync(mdir).filter(f => f.endsWith(".txt")).sort()) 
   if (unknown.length) throw new Error(`missions/${file}: no such objective: ${unknown.join(", ")}`);
   missions[code] = texts;
 }
-const noText = STEPS.filter(st => !(missions.en || {})[st.id]).map(st => st.id);
+const noText = STEPS.filter(st => !(missions.en || {})[st.text || st.id]).map(st => st.id);
 if (noText.length) console.warn(`objectives without a mission text in en.txt: ${noText.join(", ")}`);
 const out = { exits, walk, steps, missions };
 fs.writeFileSync(path.join(DATA, "Guide.json"), JSON.stringify(out));
