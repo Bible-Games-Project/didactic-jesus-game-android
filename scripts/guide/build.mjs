@@ -30,9 +30,28 @@ function conditions(c) {
 // A page the player uses to go somewhere: a transfer, no party change or battle, and not a
 // person (people who take you somewhere are part of the story, not the way).
 const isPerson = pg => pg.image.characterName && !pg.image.characterName.startsWith("!");
+// where a transfer puts the player: the place, then the steps the door makes them take
+// (a door that moves the player off it, left, may leave them on the other side of something)
+function arrivals(list) {
+  const out = [];
+  list.forEach((c, i) => {
+    if (c.code !== 201 || c.parameters[0] !== 0) return;
+    let [m, x, y] = c.parameters.slice(1, 4);
+    for (let j = i + 1; j < list.length && list[j].code !== 201; j++) {
+      const k = list[j];
+      if (k.code !== 205 || k.parameters[0] !== -1) continue;
+      for (const st of k.parameters[1].list) {
+        const d = { 1: [0, 1], 2: [-1, 0], 3: [1, 0], 4: [0, -1] }[st.code];
+        if (d) { x += d[0]; y += d[1]; }
+      }
+    }
+    out.push([m, x, y]);
+  });
+  return out;
+}
 function pageKind(pg, pages) {
   const list = pg.list;
-  const transfers = list.filter(c => c.code === 201 && c.parameters[0] === 0).map(c => c.parameters.slice(1, 4));
+  const transfers = arrivals(list);
   const story = list.some(c => [129, 301, 302].includes(c.code));
   if (transfers.length && !story && !isPerson(pg)) {
     const auto = pg.trigger === 3 || pg.trigger === 4;
@@ -53,7 +72,7 @@ function pageKind(pg, pages) {
     const sets = list.filter(c => c.code === 123 && c.parameters[1] === 0).map(c => c.parameters[0]);
     const target = pages.find(p => p.conditions.selfSwitchValid && sets.includes(p.conditions.selfSwitchCh) &&
       p.list.some(c => c.code === 201) && !p.list.some(c => [129, 301, 302].includes(c.code)));
-    if (target) return { k: "o", to: target.list.filter(c => c.code === 201 && c.parameters[0] === 0).map(c => c.parameters.slice(1, 4)) };
+    if (target) return { k: "o", to: arrivals(target.list) };
   }
   return { k: "" };
 }
