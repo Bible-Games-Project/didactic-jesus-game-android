@@ -37,16 +37,17 @@ const log = m => { const l = `${stamp()} ${m}`; console.log(l); fs.appendFileSyn
 const errors = [];
 let noChase = false, page, close, saved = args.includes("--from") ? fs.readFileSync(opt("--from"), "utf8") : null;
 // (re)opens the game: a new game, or the last snapshot after the browser crashed
+let choiceTries = {};
 async function boot() {
   ({ page, close } = await openGame(game, {
     log: m => { if (/error|Error|TypeError/.test(m) && !/Canvas2D|failed to load|Failed to load|shader|getUniformLocation|gl\.|VALIDATE|^console error: $/.test(m)) { errors.push(m); log("PAGE " + m.slice(0, 300)); } },
   }));
   await page.waitForFunction(() => window.SceneManager && SceneManager._scene && /Title|Language/.test(SceneManager._scene.constructor.name), null, { timeout: 60000 });
-  await page.evaluate(inject, [session, speed, saved, noChase]);
+  await page.evaluate(inject, [session, speed, saved, noChase, choiceTries]);
 }
 
 // the in-page player
-const inject = ([session, speed, saved, noChase]) => {
+const inject = ([session, speed, saved, noChase, choiceTries]) => {
   ConfigManager.bgpLanguage = "en";
   window.__noChase = noChase;
   SceneManager.determineRepeatNumber = () => speed;
@@ -66,7 +67,8 @@ const inject = ([session, speed, saved, noChase]) => {
   }
   SceneManager.goto(Scene_Map);
   const DIR = { "0,1": 2, "-1,0": 4, "1,0": 6, "0,-1": 8 };
-  const tries = {};
+  // (kept across a retry: a choice that ended the game is not taken again)
+  const tries = window.__tries = choiceTries || {};
   const bot = window.__bot = { session, lastStep: null, idle: 0, okWanted: false };
   bot.choose = choices => {
     const text = choices.join(" | ");
@@ -276,6 +278,7 @@ while (Date.now() < end) {
     await page.screenshot({ path: `${out}/gameover-${gameovers}.png` });
     if (gameovers >= 8 || !saved) break;
     noChase = true; // the retry goes on without the chasers (until the next objective)
+    choiceTries = await page.evaluate(() => window.__tries).catch(() => choiceTries);
     await close().catch(() => {});
     try { await boot(); } catch (e) { log("BOOT " + e.message.slice(0, 150)); break; }
   }
