@@ -83,14 +83,18 @@
     }
     return null;
   }
-  // [{x, y, to: [[map, x, y], ...]}] usable now in a map (not the ones that stay in it)
+  // [{x, y, to: [[map, x, y], ...]}] usable now in a map. One that stays in the map (a room
+  // reached through a door, Map070) costs a lot: only when walking cannot get there, so a
+  // scene that moves the player (going to bed) is not taken as a shortcut
   function usableExits(mapId) {
     const out = [];
     for (const exit of ($bgpGuide.exits[mapId] || [])) {
       const page = activePage(mapId, exit);
       if (!page || !page.k) continue;
-      const to = page.to.filter(t => t[0] !== mapId);
-      if (to.length) out.push({ x: exit.x, y: exit.y, e: exit.e, to, cost: HOP + (page.v ? BOAT : 0), w: !!page.w });
+      const away = page.to.filter(t => t[0] !== mapId);
+      const to = away.length ? away : page.to;
+      const room = away.length ? 0 : ROOM;
+      if (to.length) out.push({ x: exit.x, y: exit.y, e: exit.e, to, cost: HOP + room + (page.v ? BOAT : 0), w: !!page.w });
     }
     return out;
   }
@@ -341,6 +345,7 @@
   //---------------------------------------------------------------------------
   const HOP = 6; // a door costs a little more than a step, so the arrow prefers fewer maps
   const BOAT = 60; // out onto the lake by ship: only when walking is much longer
+  const ROOM = 200; // a door to another part of the same map (see usableExits)
   const FAR = 400; // a goal the walk could not reach (passability quirks): still possible
   const manhattan = (ax, ay, bx, by) => Math.abs(ax - bx) + Math.abs(ay - by);
 

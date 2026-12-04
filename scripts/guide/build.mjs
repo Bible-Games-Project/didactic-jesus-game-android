@@ -49,7 +49,7 @@ function arrivals(list) {
   });
   return out;
 }
-function pageKind(pg, pages) {
+function pageKind(pg, pages, mapId) {
   const list = pg.list;
   const transfers = arrivals(list);
   const story = list.some(c => [129, 301, 302].includes(c.code));
@@ -71,8 +71,12 @@ function pageKind(pg, pages) {
   if (!isPerson(pg) && pg.trigger <= 2) {
     const sets = list.filter(c => c.code === 123 && c.parameters[1] === 0).map(c => c.parameters[0]);
     const target = pages.find(p => p.conditions.selfSwitchValid && sets.includes(p.conditions.selfSwitchCh) &&
-      p.list.some(c => c.code === 201) && !p.list.some(c => [129, 301, 302].includes(c.code)));
-    if (target) return { k: "o", to: arrivals(target.list) };
+      p.list.some(c => c.code === 201) && !p.list.some(c => [301, 302].includes(c.code)));
+    // (a party change is a story scene, except into another room of the same map: the father
+    // knocks and goes into the house, Map070 EV102)
+    const to = target ? arrivals(target.list) : [];
+    if (target && (!target.list.some(c => c.code === 129) || (to.length && to.every(t => t[0] === mapId))))
+      return { k: "o", to };
   }
   return { k: "" };
 }
@@ -187,7 +191,7 @@ for (const info of infos) {
   const list = [];
   for (const ev of map.events) {
     if (!ev) continue;
-    const pages = ev.pages.map(pg => ({ c: conditions(pg.conditions), ...pageKind(pg, ev.pages) }));
+    const pages = ev.pages.map(pg => ({ c: conditions(pg.conditions), ...pageKind(pg, ev.pages, info.id) }));
     if (!pages.some(p => p.k)) continue;
     list.push({ e: ev.id, x: ev.x, y: ev.y, p: pages.map(p => (p.k ? p : { c: p.c })) });
   }
