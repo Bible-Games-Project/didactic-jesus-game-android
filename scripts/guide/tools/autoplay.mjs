@@ -99,7 +99,8 @@ const inject = ([session, speed, saved, noChase, choiceTries]) => {
       for (const e of $gameMap.events()) if (e.event().pages.some(p => p.list.some(c => c.code === 353 || (c.code === 311 && c.parameters[5])) && (p.trigger === 2 || p.moveType !== 0 || (p.trigger === 1 && p.priorityType !== 1)))) { e.erase(); r.erased = (r.erased || 0) + 1; }
     }
     // a race against the clock lost (the timer ends the game): the retry gets ten minutes
-    if (window.__noChase && $gameTimer.isWorking() && $gameTimer._frames < 60 * 300) { $gameTimer._frames = 60 * 600; r.timer = "10 min"; }
+    // (not while holding out with no objective: the demons at the well, where the clock ending is the goal)
+    if (window.__noChase && $gameTimer.isWorking() && $gameTimer._frames < 60 * 300 && BGP_Guide.currentStep()) { $gameTimer._frames = 60 * 600; r.timer = "10 min"; }
     if (name === "Scene_Name") { sc.onInputOk(); return { ...r, did: "name" }; }
     if (name === "Scene_Shop") {
       const bought = [];
