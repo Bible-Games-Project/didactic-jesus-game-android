@@ -143,7 +143,8 @@ const inject = ([session, speed, saved, noChase, choiceTries]) => {
     const t = way.tiles;
     const here = t[0];
     if (t.length >= 2 && here.x === $gamePlayer.x && here.y === $gamePlayer.y) {
-      const nx = t[1].x - here.x, ny = t[1].y - here.y;
+      // (deltaX/deltaY: on a looping map the next tile can be across the edge)
+      const nx = $gameMap.deltaX(t[1].x, here.x), ny = $gameMap.deltaY(t[1].y, here.y);
       const d = DIR[`${Math.sign(nx)},${Math.sign(ny)}`] || $gamePlayer.direction();
       $gamePlayer.setDirection(d);
       const before = `${$gamePlayer.x},${$gamePlayer.y}`;
