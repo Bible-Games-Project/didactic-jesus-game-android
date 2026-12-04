@@ -135,6 +135,23 @@
     return passMap;
   }
   const REVERSE = { 2: 8, 4: 6, 6: 4, 8: 2 };
+  // Stairs that make the player jump (a step on them, below the player): where the player lands
+  // (the jump and the steps after it), or null. Same rule as scripts/guide/build.mjs.
+  function jumpTo(x, y, page) {
+    if (!page || page.priorityType !== 0 || (page.trigger !== 1 && page.trigger !== 2)) return null;
+    // (only that: no talk, no switches, no going elsewhere; a cutscene is not a stair)
+    if (page.list.some(c => [101, 117, 121, 122, 123, 201, 301, 302].includes(c.code))) return null;
+    let jumped = false;
+    for (const c of page.list) {
+      if (c.code !== 205 || c.parameters[0] !== -1) continue;
+      for (const st of c.parameters[1].list) {
+        if (st.code === 14) { x += st.parameters[0]; y += st.parameters[1]; if (st.parameters[0] || st.parameters[1]) jumped = true; }
+        const d = { 1: [0, 1], 2: [-1, 0], 3: [1, 0], 4: [0, -1] }[st.code];
+        if (d) { x += d[0]; y += d[1]; }
+      }
+    }
+    return jumped ? [x, y] : null;
+  }
 
   // Breadth-first walk from the player. Goals (doors, people) can stand on tiles that
   // cannot be walked: they count as reached from the tile next to them.
@@ -163,7 +180,13 @@
         if ($gameMap.isValid(cx, cy) && $gameMap.isCounter(cx, cy)) more.push({ x: cx, y: cy, i });
       }
     });
-    const r = bfs(w, h, mask, blocked, px, py, goals.concat(more), round);
+    const jumps = new Map();
+    for (const ev of $gameMap.events()) {
+      const to = jumpTo(ev.x, ev.y, ev.page());
+      if (to && ev.x >= 0 && ev.y >= 0 && ev.x < w && ev.y < h && to[0] >= 0 && to[1] >= 0 && to[0] < w && to[1] < h)
+        jumps.set(ev.y * w + ev.x, to[1] * w + to[0]);
+    }
+    const r = bfs(w, h, mask, blocked, px, py, goals.concat(more), round, jumps);
     more.forEach((m, j) => {
       const d = r.goalDist[goals.length + j];
       if (d >= 0 && (r.goalDist[m.i] < 0 || d + 1 < r.goalDist[m.i])) {
@@ -182,7 +205,7 @@
       (c.code === 205 && c.parameters[0] === 0));
   }
 
-  function bfs(w, h, mask, blocked, px, py, goals, round) {
+  function bfs(w, h, mask, blocked, px, py, goals, round, jumps) {
     const goalAt = new Map();
     goals.forEach((g, i) => {
       if (g.x < 0 || g.y < 0 || g.x >= w || g.y >= h) return;
@@ -217,6 +240,16 @@
         if (!(mask[b] & BIT[REVERSE[d]]) || blocked[b]) continue;
         dist[b] = dist[a] + 1;
         from[b] = a;
+        // stairs: the step takes the player to where they land
+        const j = jumps && jumps.get(b);
+        if (j != null) {
+          if (dist[j] >= 0) continue;
+          dist[j] = dist[b] + 1;
+          from[j] = b;
+          if (goalAt.has(j)) { reach(j, dist[j], b); continue; }
+          queue.push(j);
+          continue;
+        }
         queue.push(b);
       }
     }
@@ -280,7 +313,17 @@
         m[te.y * w + te.x] = page.m;
       }
     }
-    const r = bfs(w, h, m, blocked, sx, sy, goalsIn, (x, y) => [x, y]);
+    const jumps = new Map();
+    for (const je of wk.j || []) {
+      for (let i = je.p.length - 1; i >= 0; i--) {
+        if (conditionsMet(je.p[i].c, mapId, je.e)) {
+          const to = je.p[i].to;
+          if (to && to[0] >= 0 && to[1] >= 0 && to[0] < w && to[1] < h) jumps.set(je.y * w + je.x, to[1] * w + to[0]);
+          break;
+        }
+      }
+    }
+    const r = bfs(w, h, m, blocked, sx, sy, goalsIn, (x, y) => [x, y], jumps);
     // nowhere to walk from the arrival tile (a quirk of the map): no walking knowledge
     const result = r.goalDist.some(d => d >= 0) || (m[sy * w + sx] & 15) ? r.goalDist : null;
     walkCache.set(key, result);

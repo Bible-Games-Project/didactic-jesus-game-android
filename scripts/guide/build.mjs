@@ -116,6 +116,23 @@ function routeCells(ev, page) {
   }
   return out;
 }
+// stairs that make the player jump (a step on them, below the player): where the player lands
+// (the jump and the steps after it), or null. Same rule as the plugin.
+function jumpTo(x, y, page) {
+  if (!page || page.priorityType !== 0 || (page.trigger !== 1 && page.trigger !== 2)) return null;
+  // (only that: no talk, no switches, no going elsewhere; a cutscene is not a stair)
+  if (page.list.some(c => [101, 117, 121, 122, 123, 201, 301, 302].includes(c.code))) return null;
+  let jumped = false;
+  for (const c of page.list) {
+    if (c.code !== 205 || c.parameters[0] !== -1) continue;
+    for (const st of c.parameters[1].list) {
+      if (st.code === 14) { x += st.parameters[0]; y += st.parameters[1]; if (st.parameters[0] || st.parameters[1]) jumped = true; }
+      const d = { 1: [0, 1], 2: [-1, 0], 3: [1, 0], 4: [0, -1] }[st.code];
+      if (d) { x += d[0]; y += d[1]; }
+    }
+  }
+  return jumped ? [x, y] : null;
+}
 function tileMask(map, x, y, top) {
   let v = 0;
   for (const b of [1, 2, 4, 8]) if (tilePass(map, x, y, b, top)) v |= b;
@@ -191,7 +208,17 @@ for (const info of infos) {
       tiles.push({ e: ev.id, x, y, p: ev.pages.map(pg => ({ c: conditions(pg.conditions),
         ...(pg.image.tileId > 0 && pg.priorityType === 0 ? { m: tileMask(map, x, y, pg.image.tileId) } : {}) })) });
   }
-  walk[info.id] = { w: map.width, h: map.height, r: passRuns(map), b: blockers, ...(tiles.length ? { t: tiles } : {}) };
+  // stairs the player jumps across: per page, where they land ("to")
+  const jumps = [];
+  for (const ev of map.events) {
+    if (!ev || !ev.pages.some(pg => jumpTo(ev.x, ev.y, pg))) continue;
+    jumps.push({ e: ev.id, x: ev.x, y: ev.y, p: ev.pages.map(pg => {
+      const to = jumpTo(ev.x, ev.y, pg);
+      return { c: conditions(pg.conditions), ...(to ? { to } : {}) };
+    }) });
+  }
+  walk[info.id] = { w: map.width, h: map.height, r: passRuns(map), b: blockers, ...(tiles.length ? { t: tiles } : {}),
+    ...(jumps.length ? { j: jumps } : {}) };
 }
 
 // objectives: the place of the event to reach, from the map
