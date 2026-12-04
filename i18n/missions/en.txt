@@ -184,6 +184,9 @@ s4-jesus-nazareth = Meet Jesus near Nazareth.
 s4-loaves-boat = Take the boat to Capernaum.
 s4-loaves = Go to the crowd.
 s4-ghost-boat = Take the boat to Bethsaida.
+s4-ax = Take the ax from the chest in a house in Gergesea.
+s4-wood = Chop 50 pieces of wood in Gergesea with the ax.
+s4-hammer = Take the hammer from the chest on the mountain.
 s4-bridge = Gather 50 pieces of wood and repair the bridge.
 s4-crowd = Go to the crowd in Capernaum.
 s4-bread-of-life = Go to Jesus in the synagogue.
@@ -191,6 +194,7 @@ s4-leave-synagogue = Go out of the synagogue.
 s4-creepy-house = Go to the creepy house.
 s4-footprints = Follow the footprints.
 s4-proof = Look in the chest in the basement.
+s4-police = Take the Death Note to the police.
 s4-sleep = Go home to bed.
 
 # Session 5

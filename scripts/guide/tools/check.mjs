@@ -20,6 +20,7 @@ for (const s of STEPS) {
   if (!s.off || !s.off.length) fail(`${s.id}: no "off" switch`);
   let map; try { map = readMap(s.map); } catch { fail(`${s.id}: no map ${s.map}`); continue; }
   if (s.ev && !map.events[s.ev]) fail(`${s.id}: no event ${s.ev} on map ${s.map}`);
+  for (const id of s.evs || []) if (!map.events[id]) fail(`${s.id}: no event ${id} on map ${s.map}`);
   for (const id of s.on || []) if (!setOn.has(id)) fail(`${s.id}: ${swName(id)} is never turned ON`);
   for (const id of s.off || []) {
     if (!setOn.has(id)) fail(`${s.id}: ${swName(id)} (off) is never turned ON, the step never ends`);

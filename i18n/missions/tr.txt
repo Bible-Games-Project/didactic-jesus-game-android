@@ -184,6 +184,9 @@ s4-jesus-nazareth = Nasıra yakınında İsa ile buluş.
 s4-loaves-boat = Tekneyle Kefarnahum'a git.
 s4-loaves = Kalabalığın yanına git.
 s4-ghost-boat = Tekneyle Beytsayda'ya git.
+s4-ax = Gergesa'daki bir evin sandığından baltayı al.
+s4-wood = Gergesa'da baltayla 50 parça odun kes.
+s4-hammer = Dağdaki sandıktan çekici al.
 s4-bridge = 50 parça odun topla ve köprüyü onar.
 s4-crowd = Kefarnahum'daki kalabalığa git.
 s4-bread-of-life = Havrada İsa'nın yanına git.
@@ -191,6 +194,7 @@ s4-leave-synagogue = Havradan çık.
 s4-creepy-house = Ürkütücü eve git.
 s4-footprints = Ayak izlerini izle.
 s4-proof = Bodrumdaki sandığın içine bak.
+s4-police = Death Note'u polise götür.
 s4-sleep = Eve git ve yat.
 
 # Session 5

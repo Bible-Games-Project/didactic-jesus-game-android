@@ -184,6 +184,9 @@ s4-jesus-nazareth = Troba't amb Jesús prop de Natzaret.
 s4-loaves-boat = Ves amb barca a Cafarnaüm.
 s4-loaves = Ves cap a la multitud.
 s4-ghost-boat = Ves amb barca a Betsaida.
+s4-ax = Agafa la destral del cofre d'una casa de Gergesa.
+s4-wood = Talla 50 trossos de fusta a Gergesa amb la destral.
+s4-hammer = Agafa el martell del cofre de la muntanya.
 s4-bridge = Aplega 50 trossos de fusta i repara el pont.
 s4-crowd = Ves cap a la multitud a Cafarnaüm.
 s4-bread-of-life = Troba't amb Jesús a la sinagoga.
@@ -191,6 +194,7 @@ s4-leave-synagogue = Surt de la sinagoga.
 s4-creepy-house = Ves a la casa esgarrifosa.
 s4-footprints = Segueix les petjades.
 s4-proof = Mira dins el cofre del soterrani.
+s4-police = Porta la Death Note a la policia.
 s4-sleep = Ves a casa a dormir.
 
 # Sessió 5

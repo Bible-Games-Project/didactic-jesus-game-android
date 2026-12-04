@@ -182,6 +182,9 @@ s4-jesus-nazareth = 在纳匝肋附近见耶稣。
 s4-loaves-boat = 坐船去葛法翁。
 s4-loaves = 去人群那里。
 s4-ghost-boat = 坐船去贝特赛达。
+s4-ax = 从革辣撒一间房子的箱子里拿斧头。
+s4-wood = 在革辣撒用斧头砍50块木头。
+s4-hammer = 从山上的箱子里拿锤子。
 s4-bridge = 收集50块木头，修好桥。
 s4-crowd = 去葛法翁的人群那里。
 s4-bread-of-life = 去会堂找耶稣。
@@ -189,6 +192,7 @@ s4-leave-synagogue = 走出会堂。
 s4-creepy-house = 去那座阴森的房子。
 s4-footprints = 跟着脚印走。
 s4-proof = 查看地下室里的箱子。
+s4-police = 把死亡笔记交给警察。
 s4-sleep = 回家睡觉。
 
 # Session 5

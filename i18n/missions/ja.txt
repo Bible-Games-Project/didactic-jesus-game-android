@@ -182,6 +182,9 @@ s4-jesus-nazareth = ナザレの近くでイエスに会おう。
 s4-loaves-boat = 舟でカファルナウムへ行こう。
 s4-loaves = 群衆のところへ行こう。
 s4-ghost-boat = 舟でベトサイダへ行こう。
+s4-ax = ゲルゲサの家の宝箱から斧を取ろう。
+s4-wood = ゲルゲサで斧を使って木材を50個切ろう。
+s4-hammer = 山の宝箱からハンマーを取ろう。
 s4-bridge = 木材を50個集めて橋を直そう。
 s4-crowd = カファルナウムの群衆のところへ行こう。
 s4-bread-of-life = 会堂にいるイエスのところへ行こう。
@@ -189,6 +192,7 @@ s4-leave-synagogue = 会堂から出よう。
 s4-creepy-house = 不気味な家へ行こう。
 s4-footprints = 足あとをたどろう。
 s4-proof = 地下室の箱の中を調べよう。
+s4-police = デスノートを警察に届けよう。
 s4-sleep = 家に帰って寝よう。
 
 # Session 5

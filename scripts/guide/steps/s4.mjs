@@ -130,6 +130,12 @@ export default [
   // --- 38. Jesus walks on the water -----------------------------------------------------------
   // S393 goes OFF when this boat is taken (Map43 EV41)
   { id: "s4-ghost-boat", on: [398, 393], off: [403], map: 43, ev: 41 }, // the boat to Bethsaida
+  // the bridge needs the ax (to chop wood), 50 wood and the hammer (sessions 5-7 start with the tools):
+  // the ax in a chest in a house of Gergesea, the 10 piles of wood there (5 each, they grow back),
+  // the hammer in a chest on the mountain of the mission (Map010)
+  { id: "s4-ax", on: [403], off: [422], needWeapon: 23, map: 75, ev: 21, untilSelf: "A" },
+  { id: "s4-wood", on: [403], off: [422], needItem: [21, 50], map: 74, ev: 33, evs: [33, 34, 35, 36, 37, 38, 39, 40, 41, 42], untilSelf: "A" },
+  { id: "s4-hammer", on: [403], off: [422], needWeapon: 25, map: 10, ev: 39, untilSelf: "A" },
   { id: "s4-bridge", on: [403], off: [422], map: 12, ev: 107 }, // 50 wood (Gergesea): repair the bridge
   // --- 39. The bread of life ------------------------------------------------------------------
   // S424 goes OFF when leaving the synagogue (Map43 EV75), which turns S426 ON
@@ -140,7 +146,8 @@ export default [
   // S510 goes OFF at the police (Map16 EV51), which turns S512 ON
   { id: "s4-creepy-house", on: [1060], off: [510, 512], map: 104 }, // the creepy house (the shadow)
   { id: "s4-footprints", on: [510], off: [511], map: 107, ev: 14 }, // follow the footprints to the church
-  // the proof (item 34) is not a switch: the arrow stays on the chest until the police has it
-  { id: "s4-proof", on: [511], off: [512], map: 108, ev: 6 }, // the chest in the basement, then the police
+  // the proof (item 34) is not a switch: the chest in the basement until it is in the bag, then the police
+  { id: "s4-proof", on: [511], off: [512], noItem: 34, map: 108, ev: 6, untilSelf: "A" },
+  { id: "s4-police", on: [511], off: [512], map: 16, ev: 51 },
   { id: "s4-sleep", on: [1061], off: [205], map: 81, ev: 13 }, // go home to bed: end of session 4
 ];

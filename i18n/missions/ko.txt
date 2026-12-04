@@ -182,6 +182,9 @@ s4-jesus-nazareth = 나자렛 근처에서 예수님을 만나세요.
 s4-loaves-boat = 배를 타고 카파르나움으로 가세요.
 s4-loaves = 군중에게 가세요.
 s4-ghost-boat = 배를 타고 벳사이다로 가세요.
+s4-ax = 게르게사의 집 상자에서 도끼를 가져가세요.
+s4-wood = 게르게사에서 도끼로 나무 50개를 베세요.
+s4-hammer = 산에 있는 상자에서 망치를 가져가세요.
 s4-bridge = 나무 50개를 모아 다리를 고치세요.
 s4-crowd = 카파르나움의 군중에게 가세요.
 s4-bread-of-life = 회당에 계신 예수님께 가세요.
@@ -189,6 +192,7 @@ s4-leave-synagogue = 회당에서 나가세요.
 s4-creepy-house = 으스스한 집으로 가세요.
 s4-footprints = 발자국을 따라가세요.
 s4-proof = 지하실 상자 안을 살펴보세요.
+s4-police = 데스노트를 경찰에게 가져가세요.
 s4-sleep = 집에 가서 잠자리에 드세요.
 
 # Session 5

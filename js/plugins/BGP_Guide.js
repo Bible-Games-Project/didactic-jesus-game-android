@@ -52,11 +52,18 @@
   // The current objective
   //---------------------------------------------------------------------------
   const sw = id => $gameSwitches.value(id);
+  // several events that are each the objective (wood to chop): those whose self switch is still OFF
+  function freeEvents(s) {
+    return s.evs.filter(id => !$gameSelfSwitches.value([s.map, id, s.untilSelf || "A"]));
+  }
   function currentStep() {
     const steps = ($bgpGuide && $bgpGuide.steps) || [];
     return steps.find(s => (s.on || []).every(sw) && !(s.off || []).some(sw) &&
       ![].concat(s.noItem || []).some(id => $gameParty.hasItem($dataItems[id])) &&
-      !(s.untilSelf && $gameSelfSwitches.value([s.map, s.ev, s.untilSelf])) &&
+      !(s.needItem && $gameParty.numItems($dataItems[s.needItem[0]]) >= s.needItem[1]) &&
+      !(s.needWeapon && $gameParty.hasItem($dataWeapons[s.needWeapon])) &&
+      !(s.untilSelf && !s.evs && $gameSelfSwitches.value([s.map, s.ev, s.untilSelf])) &&
+      !(s.evs && !freeEvents(s).length) &&
       !(s.onlyHere && $gameMap.mapId() !== s.map)) || null;
   }
 
@@ -360,6 +367,15 @@
     const px = $gamePlayer.x, py = $gamePlayer.y;
     // (water: the objective is on the lake, reached by boat)
     const target = { map: step.map, x: step.x, y: step.y, e: step.ev, water: !!step.water };
+    if (step.evs && here === target.map) {
+      // the nearest of them that is still there
+      let bestD = Infinity;
+      for (const id of freeEvents(step)) {
+        const ev = $gameMap.event(id);
+        const d = ev ? manhattan(px, py, ev.x, ev.y) : Infinity;
+        if (d < bestD) { bestD = d; target.e = id; }
+      }
+    }
     if (target.e && here === target.map) {
       const ev = $gameMap.event(target.e);
       if (ev) { target.x = ev.x; target.y = ev.y; }

@@ -184,6 +184,9 @@ s4-jesus-nazareth = Spotkaj Jezusa niedaleko Nazaretu.
 s4-loaves-boat = Popłyń łodzią do Kafarnaum.
 s4-loaves = Idź do tłumu.
 s4-ghost-boat = Popłyń łodzią do Betsaidy.
+s4-ax = Weź siekierę ze skrzyni w domu w Gergesie.
+s4-wood = Narąb siekierą 50 kawałków drewna w Gergesie.
+s4-hammer = Weź młotek ze skrzyni na górze.
 s4-bridge = Zbierz 50 kawałków drewna i napraw most.
 s4-crowd = Idź do tłumu w Kafarnaum.
 s4-bread-of-life = Idź do Jezusa w synagodze.
@@ -191,6 +194,7 @@ s4-leave-synagogue = Wyjdź z synagogi.
 s4-creepy-house = Idź do strasznego domu.
 s4-footprints = Idź po śladach.
 s4-proof = Zajrzyj do skrzyni w piwnicy.
+s4-police = Zanieś Death Note na policję.
 s4-sleep = Wróć do domu i idź spać.
 
 # Session 5
