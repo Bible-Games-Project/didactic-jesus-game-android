@@ -159,6 +159,7 @@ s4-jairus = 야이로의 집, 소녀의 방으로 가세요.
 s4-jairus-leave = 집에서 나가세요.
 s4-widow = 장례 행렬의 과부에게 가세요.
 s4-inn = 나인의 여관에서 쉬세요.
+s4-nain = 나인의 거리로 나가세요.
 s4-sick-girl = 아픈 소녀를 고쳐 주세요.
 s4-demon = 마귀를 쫓아내세요.
 s4-nazareth = 나자렛 회당으로 가세요.

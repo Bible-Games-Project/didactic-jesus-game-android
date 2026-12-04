@@ -159,6 +159,7 @@ s4-jairus = 去雅依洛家中女孩的房间。
 s4-jairus-leave = 离开这座房子。
 s4-widow = 去找送殡队伍中的寡妇。
 s4-inn = 在纳因的客店休息。
+s4-nain = 出去到纳因的街上。
 s4-sick-girl = 治好生病的女孩。
 s4-demon = 驱逐魔鬼。
 s4-nazareth = 去纳匝肋的会堂。

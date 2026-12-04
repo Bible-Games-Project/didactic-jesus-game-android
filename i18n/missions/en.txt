@@ -161,6 +161,7 @@ s4-jairus = Go to the girl's room in Jairus's house.
 s4-jairus-leave = Leave the house.
 s4-widow = Go to the widow at the funeral.
 s4-inn = Rest at the inn in Nain.
+s4-nain = Go out into the streets of Nain.
 s4-sick-girl = Heal the sick girl.
 s4-demon = Drive out the demon.
 s4-nazareth = Go to the synagogue in Nazareth.

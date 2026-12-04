@@ -161,6 +161,7 @@ s4-jairus = Ves a l'habitació de la nena, a casa de Jaire.
 s4-jairus-leave = Surt de la casa.
 s4-widow = Acosta't a la viuda, a l'enterrament.
 s4-inn = Descansa a l'hostal de Naïm.
+s4-nain = Surt als carrers de Naïm.
 s4-sick-girl = Guareix la nena malalta.
 s4-demon = Expulsa el dimoni.
 s4-nazareth = Ves a la sinagoga de Natzaret.

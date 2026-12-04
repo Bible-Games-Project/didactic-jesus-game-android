@@ -161,6 +161,7 @@ s4-jairus = Yair'in evinde kızın odasına git.
 s4-jairus-leave = Evden çık.
 s4-widow = Cenazedeki dul kadının yanına git.
 s4-inn = Nain'deki handa dinlen.
+s4-nain = Nain sokaklarına çık.
 s4-sick-girl = Hasta kızı iyileştir.
 s4-demon = Cini kov.
 s4-nazareth = Nasıra'daki havraya git.

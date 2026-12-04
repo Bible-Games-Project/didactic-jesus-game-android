@@ -161,6 +161,7 @@ s4-jairus = Geh ins Zimmer des Mädchens im Haus des Jaïrus.
 s4-jairus-leave = Verlass das Haus.
 s4-widow = Geh zur Witwe beim Begräbnis.
 s4-inn = Ruh dich in der Herberge in Naïn aus.
+s4-nain = Geh hinaus in die Straßen von Naïn.
 s4-sick-girl = Heile das kranke Mädchen.
 s4-demon = Treib den Dämon aus.
 s4-nazareth = Geh zur Synagoge in Nazaret.

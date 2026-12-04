@@ -92,6 +92,8 @@ export default [
   { id: "s4-widow", on: [295], off: [296], map: 5, ev: 5 }, // the widow at the funeral
   // S297 goes OFF in the synagogue of Nain (Map6 EV2), which turns S303 ON
   { id: "s4-inn", on: [298], off: [297, 303], map: 8, ev: 6 }, // rest at the inn in Nain
+  // after the night at the inn the disciples of John come in the street (Map5 EV15, by itself)
+  { id: "s4-nain", on: [297], off: [299], map: 5 },
   // S492 goes OFF when the demon is driven out, which turns S301 ON
   { id: "s4-sick-girl", on: [299], off: [492, 301], map: 5, ev: 20 }, // heal the sick: the girl
   { id: "s4-demon", on: [492], off: [301], map: 5, ev: 22 }, // drive out the demon

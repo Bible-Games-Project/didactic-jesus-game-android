@@ -159,6 +159,7 @@ s4-jairus = ヤイロの家の少女の部屋へ行こう。
 s4-jairus-leave = 家を出よう。
 s4-widow = 葬列にいるやもめのところへ行こう。
 s4-inn = ナインの宿屋で休もう。
+s4-nain = ナインの町へ出よう。
 s4-sick-girl = 病気の少女をいやそう。
 s4-demon = 悪霊を追い出そう。
 s4-nazareth = ナザレの会堂へ行こう。
