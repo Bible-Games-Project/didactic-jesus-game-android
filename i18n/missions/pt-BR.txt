@@ -140,6 +140,7 @@ s4-bride = Vá até a noiva.
 s4-bride-door = Passe pela próxima porta.
 s4-thieves = Vá até os ladrões.
 s4-poor = Compre pão e dê ao pobre.
+s4-bread = Compre pão e dê ao pobre.
 s4-pray = Entre na casa e ore em segredo.
 s4-fasting = Encontre o homem que está jejuando.
 s4-ginosar-up = Suba de novo o Monte Ginosar.

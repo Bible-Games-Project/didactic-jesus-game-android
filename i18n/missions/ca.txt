@@ -140,6 +140,7 @@ s4-bride = Acosta't a la núvia.
 s4-bride-door = Travessa la porta següent.
 s4-thieves = Acosta't als lladres.
 s4-poor = Compra pa i dona'l al pobre.
+s4-bread = Compra pa i dona'l al pobre.
 s4-pray = Entra a la casa i prega en secret.
 s4-fasting = Cerca l'home que dejuna.
 s4-ginosar-up = Torna a pujar al mont Ginosar.

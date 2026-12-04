@@ -140,6 +140,7 @@ s4-bride = Gelinin yanına git.
 s4-bride-door = Sonraki kapıdan geç.
 s4-thieves = Hırsızların yanına git.
 s4-poor = Ekmek satın al ve yoksul adama ver.
+s4-bread = Ekmek satın al ve yoksul adama ver.
 s4-pray = Eve gir ve gizlice dua et.
 s4-fasting = Oruç tutan adamı bul.
 s4-ginosar-up = Ginosar Dağı'na yeniden çık.

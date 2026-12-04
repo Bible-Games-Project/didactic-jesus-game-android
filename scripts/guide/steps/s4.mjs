@@ -53,7 +53,8 @@ export default [
   { id: "s4-bride-door", on: [256], off: [257], map: 70, ev: 39 }, // the door: back to the mountain
   // F-H. The thieves, bread for the poor, the Our Father
   { id: "s4-thieves", on: [268], off: [262], map: 70, ev: 47 }, // fight the thieves
-  { id: "s4-poor", on: [262], off: [263], map: 70, ev: 53 }, // buy bread (seller EV60), give it to the poor man
+  { id: "s4-bread", on: [262], off: [263], noItem: 16, map: 70, ev: 60 }, // no bread yet: the seller first
+  { id: "s4-poor", on: [262], off: [263], map: 70, ev: 53 }, // give the bread to the poor man
   { id: "s4-pray", on: [263], off: [264], map: 70, ev: 63 }, // into the house: pray in secret
   // I-J. Fasting, treasures in heaven
   { id: "s4-fasting", on: [265], off: [266], map: 77, ev: 9 }, // find the man who fasts

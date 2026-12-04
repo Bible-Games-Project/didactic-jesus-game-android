@@ -138,6 +138,7 @@ s4-bride = 去找新娘。
 s4-bride-door = 穿过下一扇门。
 s4-thieves = 去找那些贼。
 s4-poor = 买面包，送给那个穷人。
+s4-bread = 买面包，送给那个穷人。
 s4-pray = 进屋去，在暗中祈祷。
 s4-fasting = 找到那个禁食的人。
 s4-ginosar-up = 再登上革诺撒尔山。
