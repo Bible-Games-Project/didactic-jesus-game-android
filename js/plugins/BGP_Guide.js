@@ -268,6 +268,12 @@
 
   // Walking on another map (from Guide.json): the tiles and who stands in the way now.
   const walkMasks = new Map();
+  // a tile that can be walked out of (the walk data of that map)
+  function onFoot(mapId, x, y) {
+    const wk = $bgpGuide.walk && $bgpGuide.walk[mapId];
+    const mask = maskOf(mapId);
+    return !!(wk && mask && x >= 0 && y >= 0 && x < wk.w && y < wk.h && mask[y * wk.w + x]);
+  }
   function maskOf(mapId) {
     if (walkMasks.has(mapId)) return walkMasks.get(mapId);
     const wk = $bgpGuide.walk && $bgpGuide.walk[mapId];
@@ -409,7 +415,8 @@
       const isTargetMap = n.map === target.map;
       const all = usableExits(n.map);
       // arriving on a landing on the water: on the ship, only the other landings can be reached
-      const afloat = all.some(ex => ex.w && ex.x === n.x && ex.y === n.y);
+      // (not on a pier, where the ship is boarded: the port of Tiberias, Map079)
+      const afloat = all.some(ex => ex.w && ex.x === n.x && ex.y === n.y) && !onFoot(n.map, n.x, n.y);
       // a door you arrive on that only leads back where you came from is a bounce, not a way on
       // (on the objective's map too: the objective may be on a part reached through other maps)
       const exs = all.filter(ex =>
