@@ -212,6 +212,7 @@ s5-nathanael = ナタナエルの家のイエスのところへ行こう。
 s5-nathanael-bed = 客用のベッドへ行こう。
 s5-tabor = タボル山に登ろう。
 s5-tabor-down = 山を下りよう。
+s5-tabor-spirit = 少年から汚れた霊を追い出そう。
 s5-tabor-leave = タボル山を去ろう。
 s5-jerusalem = エルサレムへ行こう。
 s5-temple = 神殿へ行こう。

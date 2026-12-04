@@ -214,6 +214,7 @@ s5-nathanael = Idź do Jezusa w domu Natanaela.
 s5-nathanael-bed = Idź do łóżka dla gości.
 s5-tabor = Wejdź na górę Tabor.
 s5-tabor-down = Zejdź z góry.
+s5-tabor-spirit = Wypędź ducha nieczystego z chłopca.
 s5-tabor-leave = Opuść górę Tabor.
 s5-jerusalem = Idź do Jerozolimy.
 s5-temple = Idź do Świątyni.

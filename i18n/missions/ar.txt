@@ -212,6 +212,7 @@ s5-nathanael = اذهب إلى يسوع في بيت نثنائيل.
 s5-nathanael-bed = اذهب إلى سرير الضيوف.
 s5-tabor = اصعد جبل طابور.
 s5-tabor-down = انزل من الجبل.
+s5-tabor-spirit = أخرِج الروح النجس من الصبي.
 s5-tabor-leave = غادر جبل طابور.
 s5-jerusalem = اذهب إلى أورشليم.
 s5-temple = اذهب إلى الهيكل.

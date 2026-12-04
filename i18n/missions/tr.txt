@@ -214,6 +214,7 @@ s5-nathanael = Natanael'in evinde İsa'nın yanına git.
 s5-nathanael-bed = Misafir yatağına git.
 s5-tabor = Tabor Dağı'na tırman.
 s5-tabor-down = Dağdan aşağı in.
+s5-tabor-spirit = Çocuktan kirli ruhu kov.
 s5-tabor-leave = Tabor Dağı'ndan ayrıl.
 s5-jerusalem = Kudüs'e git.
 s5-temple = Tapınak'a git.

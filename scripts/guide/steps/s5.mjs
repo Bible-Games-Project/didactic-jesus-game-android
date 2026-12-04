@@ -28,6 +28,8 @@ export default [
   // --- 46-47. Mount Tabor: Transfiguration, the possessed boy ---------------------------------
   { id: "s5-tabor", on: [452], off: [525], map: 97, ev: 28 }, // up the mountain, through the cave
   { id: "s5-tabor-down", on: [525], off: [725], map: 97, ev: 65 }, // back down: the possessed boy
+  // the exorcism is a fight (Map097 EV73): the spirit (EV74) until S727
+  { id: "s5-tabor-spirit", on: [725], off: [727], map: 97, ev: 74 },
   // S727 = exorcism done; S525 goes OFF when this step's event runs (S728 is turned OFF later)
   { id: "s5-tabor-leave", on: [525, 727], off: [728], map: 97, ev: 76 }, // leave Mount Tabor
   // --- 48. Feast of Tabernacles: Jerusalem ----------------------------------------------------

@@ -79,6 +79,8 @@ export default [
   // --- 67. Bartimaeus, the workers in the vineyard ---------------------------------------------
   { id: "s6-bartimaeus-crowd", on: [906], off: [907], map: 24, ev: 116 }, // north road out of Jericho: the crowd
   { id: "s6-bartimaeus", on: [907], off: [908], map: 24, ev: 107 }, // talk to Bartimaeus
+  // the parable starts on Map174: the owner agrees a denarius with the first workers (S908)
+  { id: "s6-vineyard-hire", on: [907], off: [908], onlyHere: true, map: 174, ev: 2, text: "s6-vineyard-1" },
   // S909 and S911 go OFF at the end of the parable: S913 ends these steps for good
   { id: "s6-vineyard-1", on: [908], off: [909, 913], map: 174, ev: 3 }, // the owner hires at dawn
   { id: "s6-vineyard-2", on: [909], off: [910, 913], map: 174, ev: 5 }, // the second worker
@@ -90,6 +92,8 @@ export default [
   // S919, S920 and S922 go OFF when the exorcism ends: S1078 ends these steps for good
   { id: "s6-magdalene", on: [918], off: [919, 1078], map: 175, ev: 11 }, // Mary Magdalene
   { id: "s6-possessed-mary", on: [920], off: [922, 1078], map: 153, ev: 91 }, // Mary outside, possessed
+  // the exorcism is a fight with seven demons around her (Map153 EV92, until S1078): no arrow
+  { id: "s6-magdalene-demons", on: [922], off: [1078], map: 153, text: "s2-exorcism1" },
   // --- 68. Present day: the bullies, the church, the youth group -------------------------------
   { id: "s6-alex", on: [1079], off: [1082], map: 16, ev: 52 }, // in town: Alex and the bullies
   // S1083 and S1084 go OFF when session 7 starts (Map187 EV2): S1089 ends these steps

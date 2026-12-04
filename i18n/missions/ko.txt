@@ -212,6 +212,7 @@ s5-nathanael = 나타나엘의 집에 계신 예수님께 가세요.
 s5-nathanael-bed = 손님용 침대로 가세요.
 s5-tabor = 타보르 산에 오르세요.
 s5-tabor-down = 산에서 내려가세요.
+s5-tabor-spirit = 소년에게서 더러운 영을 쫓아내세요.
 s5-tabor-leave = 타보르 산을 떠나세요.
 s5-jerusalem = 예루살렘으로 가세요.
 s5-temple = 성전으로 가세요.

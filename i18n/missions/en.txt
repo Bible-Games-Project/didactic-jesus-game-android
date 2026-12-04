@@ -214,6 +214,7 @@ s5-nathanael = Go to Jesus in Nathanael's house.
 s5-nathanael-bed = Go to the guest bed.
 s5-tabor = Climb Mount Tabor.
 s5-tabor-down = Go back down the mountain.
+s5-tabor-spirit = Drive the unclean spirit out of the boy.
 s5-tabor-leave = Leave Mount Tabor.
 s5-jerusalem = Go to Jerusalem.
 s5-temple = Go to the Temple.

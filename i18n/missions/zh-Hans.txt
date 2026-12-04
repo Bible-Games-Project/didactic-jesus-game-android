@@ -212,6 +212,7 @@ s5-nathanael = 去纳塔纳耳家找耶稣。
 s5-nathanael-bed = 去客床那里。
 s5-tabor = 登上大博尔山。
 s5-tabor-down = 下山去。
+s5-tabor-spirit = 把污灵从孩子身上赶出去。
 s5-tabor-leave = 离开大博尔山。
 s5-jerusalem = 去耶路撒冷。
 s5-temple = 去圣殿。

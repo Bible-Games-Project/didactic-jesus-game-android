@@ -214,6 +214,7 @@ s5-nathanael = Troba't amb Jesús a casa de Natanael.
 s5-nathanael-bed = Ves al llit dels convidats.
 s5-tabor = Puja al mont Tabor.
 s5-tabor-down = Baixa de la muntanya.
+s5-tabor-spirit = Expulsa l'esperit impur del noi.
 s5-tabor-leave = Surt del mont Tabor.
 s5-jerusalem = Ves a Jerusalem.
 s5-temple = Ves al Temple.
