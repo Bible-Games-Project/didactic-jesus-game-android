@@ -50,6 +50,12 @@ export default [
   // --- 52. Capernaum: the Temple tax ----------------------------------------------------------
   { id: "s5-peter-house", on: [755], off: [757, 761], map: 43, ev: 239 }, // Peter's house
   { id: "s5-jesus-fish", on: [757], off: [758], map: 7, ev: 26 }, // talk to Jesus inside
+  // fishing needs the net (weapon 21): the chest in Peter's house (Map007 EV27)
+  { id: "s5-net", on: [758], off: [759], needWeapon: 21, map: 7, ev: 27, untilSelf: "A" },
+  // the red fish is out on the lake: the boat at Capernaum needs the boating license (S706, a side
+  // test at Gennesaret, Map053 EV130, 30 denarii). The test (Map144) is to find the winning beacon: no arrow
+  { id: "s5-licence-test", on: [758], off: [759, 706], onlyHere: true, map: 144 },
+  { id: "s5-licence", on: [758], off: [759, 706], map: 53, ev: 130 },
   { id: "s5-red-fish", on: [758], off: [759], map: 43, ev: 243 }, // catch the red fish
   { id: "s5-fish-jesus", on: [759], off: [760, 761], map: 7, ev: 26 }, // back to Jesus
   { id: "s5-pay-tax", on: [760], off: [761], map: 43, ev: 241 }, // pay the tax collector

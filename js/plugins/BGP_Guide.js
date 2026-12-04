@@ -397,15 +397,18 @@
     const goals = exitsHere.map(x => ({ x: x.x, y: x.y }));
     if (here === target.map) goals.push({ x: target.x, y: target.y });
     // the ship waiting at the shore of this map: walk to it, get on, and sail to a landing
-    const sailing = $gamePlayer.isInShip();
-    const ship = $gameMap.ship();
-    const shipAt = !sailing && ship && ship._mapId === here ? goals.length : -1;
+    // (or the small boat, Capernaum's Map043: only out to the objective on the water, not to landings)
+    const inShip = $gamePlayer.isInShip();
+    const sailing = inShip || $gamePlayer.isInBoat();
+    const ship = [$gameMap.ship(), $gameMap.boat()].find(v => v && v._mapId === here);
+    const isShip = !!ship && ship === $gameMap.ship();
+    const shipAt = !sailing && ship ? goals.length : -1;
     if (shipAt >= 0) goals.push({ x: ship.x, y: ship.y });
     const walk = walkFrom(px, py, goals);
     // on the ship: only the landings on the water can be reached (straight across the lake)
     // (a door under the player's feet, as after arriving through it, takes a step off and back)
     const targetAt = here === target.map ? exitsHere.length : -1;
-    const afloatGoal = i => (exitsHere[i] && exitsHere[i].w) || (i === targetAt && target.water);
+    const afloatGoal = i => (inShip && exitsHere[i] && exitsHere[i].w) || (i === targetAt && target.water);
     const costHere = i => (sailing ? (afloatGoal(i) ? 0 : FAR) + manhattan(px, py, goals[i].x, goals[i].y)
       : walk.goalDist[i] >= 0 ? Math.max(walk.goalDist[i], 2) : FAR + manhattan(px, py, goals[i].x, goals[i].y));
 
@@ -430,7 +433,7 @@
     exitsHere.forEach((ex, i) => ex.to.forEach(t => push(costHere(i) + ex.cost + back(i), t[0], t[1], t[2], i, here, ex.v)));
     if (shipAt >= 0 && walk.goalDist[shipAt] >= 0) {
       const toShip = Math.max(walk.goalDist[shipAt], 2) + BOAT;
-      exitsHere.forEach(ex => {
+      if (isShip) exitsHere.forEach(ex => {
         if (ex.w) ex.to.forEach(t => push(toShip + manhattan(ship.x, ship.y, ex.x, ex.y) + ex.cost, t[0], t[1], t[2], shipAt, here, ex.v));
       });
       if (targetAt >= 0 && target.water) {
