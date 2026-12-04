@@ -42,6 +42,10 @@ export default [
   { id: "s5-abraham", on: [742], off: [744], map: 41, ev: 254 }, // the person in the Temple market
   // --- 51. The man born blind, the Good Shepherd ----------------------------------------------
   { id: "s5-pool", on: [747], off: [748], map: 44, ev: 178 }, // the blind man at the pool
+  // the Good Shepherd parable on Map148: the gatekeeper at the gate (EV2), then push the sheep
+  // out through the gate (Map148 EV6 counts them, then S752): no arrow for the sheep
+  { id: "s5-sheep-gate", on: [750], off: [752], onlyHere: true, map: 148, ev: 2, untilSelf: "A" },
+  { id: "s5-sheep-out", on: [750], off: [752], onlyHere: true, map: 148 },
   { id: "s5-hippodrome", on: [750], off: [752], map: 44, ev: 195 }, // the people at the hippodrome
   // --- 52. Capernaum: the Temple tax ----------------------------------------------------------
   { id: "s5-peter-house", on: [755], off: [757, 761], map: 43, ev: 239 }, // Peter's house
