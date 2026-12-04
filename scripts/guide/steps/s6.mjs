@@ -67,10 +67,14 @@ export default [
   // --- 66. Jericho: Zacchaeus, the parable of the minas ----------------------------------------
   { id: "s6-jericho", on: [895], off: [896], map: 24 }, // go to Jericho (Map24 EV106)
   { id: "s6-zacchaeus", on: [896], off: [897], map: 24, ev: 108 }, // Zacchaeus in the tree
+  // the parable starts on Map173: the nobleman gives his servants the money (S898)
+  { id: "s6-mina-servants", on: [897], off: [898], onlyHere: true, map: 173, ev: 2 },
   { id: "s6-zacchaeus-house", on: [897], off: [898], map: 132, ev: 18 }, // Zacchaeus' house (then the first servant)
   { id: "s6-mina-king", on: [898], off: [900], map: 173, ev: 6 }, // go far away to be made king
   { id: "s6-mina-return", on: [900], off: [901], map: 173, ev: 9 }, // come back as king
   { id: "s6-mina-servant-1", on: [901], off: [903], map: 173, ev: 2 }, // the first servant's account
+  // the second servant (only his own switch: then the third comes forward)
+  { id: "s6-mina-servant-2", on: [903], off: [906], map: 173, ev: 12, untilSelf: "A" },
   { id: "s6-mina-servant-3", on: [903], off: [906], map: 173, ev: 15 }, // the servant who hid the mina
   // --- 67. Bartimaeus, the workers in the vineyard ---------------------------------------------
   { id: "s6-bartimaeus-crowd", on: [906], off: [907], map: 24, ev: 116 }, // north road out of Jericho: the crowd
