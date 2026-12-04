@@ -84,6 +84,19 @@ function tilePass(map, x, y, bit, top) {
   }
   return false;
 }
+// the places an event's own movement (custom route: down, left, right, up) takes it through
+function routeCells(ev, page) {
+  if (page.moveType !== 3) return [];
+  const out = [];
+  let x = ev.x, y = ev.y;
+  for (const c of page.moveRoute.list) {
+    const d = { 1: [0, 1], 2: [-1, 0], 3: [1, 0], 4: [0, -1] }[c.code];
+    if (!d) continue;
+    x += d[0]; y += d[1];
+    out.push([x, y]);
+  }
+  return out;
+}
 function tileMask(map, x, y, top) {
   let v = 0;
   for (const b of [1, 2, 4, 8]) if (tilePass(map, x, y, b, top)) v |= b;
@@ -146,12 +159,18 @@ for (const info of infos) {
   }
   // events that show a tile below the player change how that place is crossed (a repaired
   // bridge): per page, the directions with that tile on top ("m"), or the map's own ("m" absent)
+  // (a tile that moves to and fro, as the platforms in Gethsemane: every place on its way counts,
+  // the player waits for it)
   const tiles = [];
   for (const ev of map.events) {
     if (!ev || !ev.pages.some(pg => pg.image.tileId > 0 && pg.priorityType === 0)) continue;
     if (ev.x < 0 || ev.y < 0 || ev.x >= map.width || ev.y >= map.height) continue;
-    tiles.push({ e: ev.id, x: ev.x, y: ev.y, p: ev.pages.map(pg => ({ c: conditions(pg.conditions),
-      ...(pg.image.tileId > 0 && pg.priorityType === 0 ? { m: tileMask(map, ev.x, ev.y, pg.image.tileId) } : {}) })) });
+    const cells = [[ev.x, ev.y]];
+    for (const pg of ev.pages) if (pg.image.tileId > 0 && pg.priorityType === 0) for (const c of routeCells(ev, pg))
+      if (!cells.some(k => k[0] === c[0] && k[1] === c[1]) && c[0] >= 0 && c[1] >= 0 && c[0] < map.width && c[1] < map.height) cells.push(c);
+    for (const [x, y] of cells)
+      tiles.push({ e: ev.id, x, y, p: ev.pages.map(pg => ({ c: conditions(pg.conditions),
+        ...(pg.image.tileId > 0 && pg.priorityType === 0 ? { m: tileMask(map, x, y, pg.image.tileId) } : {}) })) });
   }
   walk[info.id] = { w: map.width, h: map.height, r: passRuns(map), b: blockers, ...(tiles.length ? { t: tiles } : {}) };
 }

@@ -113,6 +113,24 @@
         mask[y * w + x] = m;
       }
     }
+    // tiles that move to and fro (platforms): every place on their way counts (the player waits)
+    const flags = $gameMap.tilesetFlags();
+    for (const ev of $gameMap.events()) {
+      const page = ev.page();
+      if (!page || page.priorityType !== 0 || !(page.image.tileId > 0) || page.moveType !== 3) continue;
+      const f = flags[page.image.tileId] || 0;
+      if (f & 0x10) continue;
+      let m = 0;
+      for (const [d] of DIRS) if (!(f & BIT[d])) m |= BIT[d];
+      let x = ev.event().x, y = ev.event().y;
+      if (x >= 0 && y >= 0 && x < w && y < h) mask[y * w + x] = m;
+      for (const c of page.moveRoute.list) {
+        const d = { 1: [0, 1], 2: [-1, 0], 3: [1, 0], 4: [0, -1] }[c.code];
+        if (!d) continue;
+        x += d[0]; y += d[1];
+        if (x >= 0 && y >= 0 && x < w && y < h) mask[y * w + x] = m;
+      }
+    }
     passMap = { id, w, h, mask };
     return passMap;
   }

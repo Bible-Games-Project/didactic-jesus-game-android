@@ -9,7 +9,7 @@
 // writes STUCK in the log (SLOW: same objective for 3 min); with --skip N (minutes) it then turns on the step's "off" switches
 // to go on (test only: the game itself is never changed). It also refills HP below half
 // (enemies on the map), wins battles that last over 2 min, after a game over retries from the last
-// snapshot without the events that end the game (chasers) and without the timer (races), keeps 500-1000 denarii, and buys up to 2 of each item when a shop opens. Log: <out>/log.txt.
+// snapshot without the events that end the game (chasers) and with a long timer (races), keeps 500-1000 denarii, and buys up to 2 of each item when a shop opens. Log: <out>/log.txt.
 // The last snapshot (taken at each new objective) is kept in <out>/snap.json, and the first one of each
 // objective in <out>/snap-<id>.json: --from goes on from one of them.
 import fs from "node:fs";
@@ -94,8 +94,8 @@ const inject = ([session, speed, saved, noChase]) => {
       window.__noChaseMap = $gameMap.mapId();
       for (const e of $gameMap.events()) if (e.event().pages.some(p => p.list.some(c => c.code === 353))) { e.erase(); r.erased = (r.erased || 0) + 1; }
     }
-    // a race against the clock lost (the timer ends the game): the retry goes on without the timer
-    if (window.__noChase && $gameTimer.isWorking()) { $gameTimer.stop(); r.timer = "stopped"; }
+    // a race against the clock lost (the timer ends the game): the retry gets ten minutes
+    if (window.__noChase && $gameTimer.isWorking() && $gameTimer._frames < 60 * 300) { $gameTimer._frames = 60 * 600; r.timer = "10 min"; }
     if (name === "Scene_Name") { sc.onInputOk(); return { ...r, did: "name" }; }
     if (name === "Scene_Shop") {
       const bought = [];
@@ -226,7 +226,7 @@ while (Date.now() < end) {
   if (r.ok) await press("Enter");
   if (r.cancel) await press("Escape");
   if (r.did && /choice|shop|name/.test(r.did)) log(r.did);
-  if (r.step && r.scene === "Scene_Map" && !r.event && !r.msg && (r.step !== savedStep || Date.now() - savedAt > 120000)) {
+  if (r.step && r.scene === "Scene_Map" && r.map > 0 && !r.event && !r.msg && (r.step !== savedStep || Date.now() - savedAt > 120000)) {
     saved = await page.evaluate(() => JsonEx.stringify(DataManager.makeSaveContents())).catch(() => saved);
     savedStep = r.step; savedAt = Date.now();
     if (saved) fs.writeFileSync(`${out}/snap.json`, saved);
