@@ -24,7 +24,7 @@ export default [
   { id: "s5-blind-man", on: [445], off: [447], map: 23, ev: 21 }, // the blind man on the road
   // --- 45. Caesarea Philippi: Peter's confession ----------------------------------------------
   { id: "s5-nathanael", on: [447], off: [450], map: 96, ev: 2 }, // Nathanael's house: Jesus
-  { id: "s5-nathanael-bed", on: [450], off: [452], map: 96, ev: 12 }, // the guest bed
+  { id: "s5-nathanael-bed", on: [450], off: [452, 727], map: 96, ev: 12 }, // the guest bed (S452 goes OFF again after Tabor: S727 = exorcism done)
   // --- 46-47. Mount Tabor: Transfiguration, the possessed boy ---------------------------------
   { id: "s5-tabor", on: [452], off: [525], map: 97, ev: 28 }, // up the mountain, through the cave
   { id: "s5-tabor-down", on: [525], off: [725], map: 97, ev: 65 }, // back down: the possessed boy
