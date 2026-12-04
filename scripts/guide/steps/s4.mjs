@@ -132,10 +132,11 @@ export default [
   { id: "s4-ghost-boat", on: [398, 393], off: [403], map: 43, ev: 41 }, // the boat to Bethsaida
   // the bridge needs the ax (to chop wood), 50 wood and the hammer (sessions 5-7 start with the tools):
   // the ax in a chest in a house of Gergesea, the 10 piles of wood there (5 each, they grow back),
-  // the hammer in a chest on the mountain of the mission (Map010)
-  { id: "s4-ax", on: [403], off: [422], needWeapon: 23, map: 75, ev: 21, untilSelf: "A" },
-  { id: "s4-wood", on: [403], off: [422], needItem: [21, 50], map: 74, ev: 33, evs: [33, 34, 35, 36, 37, 38, 39, 40, 41, 42], untilSelf: "A" },
-  { id: "s4-hammer", on: [403], off: [422], needWeapon: 25, map: 10, ev: 39, untilSelf: "A" },
+  // the hammer in a chest on the mountain of the mission (Map010); not while the bridge is being
+  // repaired (the wood is gone before S422 goes ON)
+  { id: "s4-ax", on: [403], off: [422], doneSelf: [12, 107, "A"], needWeapon: 23, map: 75, ev: 21, untilSelf: "A" },
+  { id: "s4-wood", on: [403], off: [422], doneSelf: [12, 107, "A"], needItem: [21, 50], map: 74, ev: 33, evs: [33, 34, 35, 36, 37, 38, 39, 40, 41, 42], untilSelf: "A" },
+  { id: "s4-hammer", on: [403], off: [422], doneSelf: [12, 107, "A"], needWeapon: 25, map: 10, ev: 39, untilSelf: "A" },
   { id: "s4-bridge", on: [403], off: [422], map: 12, ev: 107 }, // 50 wood (Gergesea): repair the bridge
   // --- 39. The bread of life ------------------------------------------------------------------
   // S424 goes OFF when leaving the synagogue (Map43 EV75), which turns S426 ON

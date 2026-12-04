@@ -64,6 +64,7 @@
       !(s.needWeapon && $gameParty.hasItem($dataWeapons[s.needWeapon])) &&
       !(s.untilSelf && !s.evs && $gameSelfSwitches.value([s.map, s.ev, s.untilSelf])) &&
       !(s.evs && !freeEvents(s).length) &&
+      !(s.doneSelf && $gameSelfSwitches.value(s.doneSelf)) &&
       !(s.onlyHere && $gameMap.mapId() !== s.map)) || null;
   }
 
@@ -368,13 +369,14 @@
     // (water: the objective is on the lake, reached by boat)
     const target = { map: step.map, x: step.x, y: step.y, e: step.ev, water: !!step.water };
     if (step.evs && here === target.map) {
-      // the nearest of them that is still there
+      // the nearest of them that is still there, on foot (some are only reached after chopping another)
+      const evs = freeEvents(step).map(id => $gameMap.event(id)).filter(Boolean);
+      const d = walkFrom(px, py, evs.map(ev => ({ x: ev.x, y: ev.y }))).goalDist;
       let bestD = Infinity;
-      for (const id of freeEvents(step)) {
-        const ev = $gameMap.event(id);
-        const d = ev ? manhattan(px, py, ev.x, ev.y) : Infinity;
-        if (d < bestD) { bestD = d; target.e = id; }
-      }
+      evs.forEach((ev, i) => {
+        const c = d[i] >= 0 ? d[i] : FAR + manhattan(px, py, ev.x, ev.y);
+        if (c < bestD) { bestD = c; target.e = ev.eventId(); }
+      });
     }
     if (target.e && here === target.map) {
       const ev = $gameMap.event(target.e);
