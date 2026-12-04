@@ -178,7 +178,9 @@
     }
     // someone behind a counter (a shop) is reached by standing in front of the counter
     const more = [];
+    // (not a place stepped on, below the player: the table in Emmaus is walked around)
     goals.forEach((g, i) => {
+      if (!$gameMap.eventsXy(g.x, g.y).some(e => e.page() && e.isNormalPriority())) return;
       for (const [, dx, dy] of DIRS) {
         const [cx, cy] = round(g.x + dx, g.y + dy);
         if ($gameMap.isValid(cx, cy) && $gameMap.isCounter(cx, cy)) more.push({ x: cx, y: cy, i });
