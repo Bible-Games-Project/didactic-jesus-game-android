@@ -34,7 +34,7 @@ export default [
   { id: "s5-tabor-leave", on: [525, 727], off: [728], map: 97, ev: 76 }, // leave Mount Tabor
   // --- 48. Feast of Tabernacles: Jerusalem ----------------------------------------------------
   { id: "s5-jerusalem", on: [731], off: [734], map: 44 }, // lower city (Map44 EV175)
-  { id: "s5-temple", on: [734], off: [737], map: 41 }, // the Temple (Map41 EV216)
+  { id: "s5-temple", on: [734], off: [737, 740], map: 41 }, // the Temple (Map41 EV216; S737 goes OFF again on the Mount of Olives, which turns S740 ON)
   // --- 49. Mount of Olives, the woman caught in adultery --------------------------------------
   { id: "s5-olives", on: [737], off: [740], map: 147, ev: 9 }, // pray on the Mount of Olives
   { id: "s5-olives-temple", on: [740], off: [742], map: 41 }, // back to the Temple (Map41 EV232)
