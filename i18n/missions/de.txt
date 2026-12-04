@@ -270,6 +270,7 @@ s6-ephraim-inn = Geh zur Herberge in Efraim.
 s6-james = Sprich mit Jakobus.
 s6-samaria = Geh nach Sychar.
 s6-leper = Geh zu dem Aussätzigen, der zurückkam.
+s6-judge = Hör das Gleichnis: Sprich mit dem Richter.
 s6-children = Geh zu den Kindern am See.
 s6-perea = Geh nach Peräa.
 s6-twelve = Geh mit den Zwölf den Weg weiter.

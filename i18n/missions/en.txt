@@ -270,6 +270,7 @@ s6-ephraim-inn = Go to the inn in Ephraim.
 s6-james = Talk to James.
 s6-samaria = Go to Sychar.
 s6-leper = Go to the leper who came back.
+s6-judge = Listen to the parable: talk to the judge.
 s6-children = Go to the children by the lake.
 s6-perea = Go to Perea.
 s6-twelve = Go on along the road with the Twelve.

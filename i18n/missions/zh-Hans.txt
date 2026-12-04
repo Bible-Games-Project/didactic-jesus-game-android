@@ -268,6 +268,7 @@ s6-ephraim-inn = 去厄弗辣因的客店。
 s6-james = 和雅各伯说话。
 s6-samaria = 去息哈尔。
 s6-leper = 去找回来的那个麻风病人。
+s6-judge = 听比喻：和法官说话。
 s6-children = 去湖边找孩子们。
 s6-perea = 去培勒雅。
 s6-twelve = 和十二门徒一起沿路继续走。

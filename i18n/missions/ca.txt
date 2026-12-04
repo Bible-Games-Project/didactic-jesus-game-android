@@ -270,6 +270,7 @@ s6-ephraim-inn = Ves a l'hostal d'Efraïm.
 s6-james = Parla amb Jaume.
 s6-samaria = Ves a Sicar.
 s6-leper = Acosta't al leprós que va tornar.
+s6-judge = Escolta la paràbola: parla amb el jutge.
 s6-children = Acosta't als nens de vora el llac.
 s6-perea = Ves a Perea.
 s6-twelve = Segueix el camí amb els Dotze.

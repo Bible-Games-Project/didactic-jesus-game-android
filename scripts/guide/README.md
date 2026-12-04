@@ -36,7 +36,8 @@ switches are all ON and `off` switches all OFF is the current one. Usually `on` 
 that starts the task and `off` is the switch the task itself turns on, so it ends by itself.
 Optional `noItem: <item id>` (or a list of ids): the step only counts while the party has none of those items
 (e.g. buy the candlestick before the cave). Optional `untilSelf: "A"`: the step only counts while that self
-switch of its own event is OFF (story walks inside a parable, where each place sets its own switch). Without `ev`, arriving at the map is the objective (an automatic scene starts there).
+switch of its own event is OFF (story walks inside a parable, where each place sets its own switch). Optional `onlyHere: true`: the step only counts while the player is on its map (a parable map the
+story takes you to, put before the step that sends you there). Without `ev`, arriving at the map is the objective (an automatic scene starts there).
 
 Check, before adding one: the `off` switch must never be turned OFF again later, and the
 session starts in Map069 must not turn on an `on` switch without its `off`.

@@ -270,6 +270,7 @@ s6-ephraim-inn = Va à l'auberge d'Éphraïm.
 s6-james = Parle à Jacques.
 s6-samaria = Va à Sychar.
 s6-leper = Va voir le lépreux qui est revenu.
+s6-judge = Écoute la parabole : parle au juge.
 s6-children = Va vers les enfants au bord du lac.
 s6-perea = Va en Pérée.
 s6-twelve = Continue la route avec les Douze.

@@ -270,6 +270,7 @@ s6-ephraim-inn = Efrayim'deki hana git.
 s6-james = Yakup ile konuş.
 s6-samaria = Sihar'a git.
 s6-leper = Geri dönen cüzamlının yanına git.
+s6-judge = Benzetmeyi dinle: yargıçla konuş.
 s6-children = Göl kıyısındaki çocukların yanına git.
 s6-perea = Perea'ya git.
 s6-twelve = Onikiler'le birlikte yolda ilerle.

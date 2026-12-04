@@ -9,7 +9,7 @@
 // writes STUCK in the log (SLOW: same objective for 3 min); with --skip N (minutes) it then turns on the step's "off" switches
 // to go on (test only: the game itself is never changed). It also refills HP below half
 // (enemies on the map), wins battles that last over 2 min, after a game over retries from the last
-// snapshot without the events that end the game (chasers), and buys up to 2 of each item when a shop opens. Log: <out>/log.txt.
+// snapshot without the events that end the game (chasers), keeps 500-1000 denarii, and buys up to 2 of each item when a shop opens. Log: <out>/log.txt.
 // The last snapshot (taken at each new objective) is kept in <out>/snap.json, and the first one of each
 // objective in <out>/snap-<id>.json: --from goes on from one of them.
 import fs from "node:fs";
@@ -85,6 +85,8 @@ const inject = ([session, speed, saved, noChase]) => {
     const r = { scene: name };
     // enemies on the map (action battles): keep the party alive so the test can go on
     for (const a of $gameParty.members()) if (a.hp < a.mhp * 0.5) { a.setHp(a.mhp); r.heal = a.name(); }
+    // plenty of money (inns, shops): a real player earns it from chests, milk, selling...
+    if ($gameParty && $gameParty.gold() < 500) { $gameParty.gainGold(1000 - $gameParty.gold()); r.gold = 1000; }
     if (!sc || SceneManager.isSceneChanging()) return { ...r, wait: 1 };
     // after a game over (a chase the bot cannot win): the events that end the game are erased
     // (test only, no switch is changed), so the test can go on past the chase

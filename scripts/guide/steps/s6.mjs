@@ -52,6 +52,7 @@ export default [
   // S883 goes OFF when the parables end (Map171 EV19), together with S887 ON
   { id: "s6-leper", on: [881], off: [883, 887], map: 52, ev: 92 }, // the one who comes back
   // --- 63. Capernaum: parables to the children (inside the parable: no switch, no arrow) -------
+  { id: "s6-judge", on: [883], off: [887], map: 170, ev: 4, onlyHere: true }, // the parable of the judge (after the child)
   { id: "s6-children", on: [883], off: [887], map: 43, ev: 278 }, // the children by the lake
   // --- 64. Perea: divorce, the rich young man --------------------------------------------------
   { id: "s6-perea", on: [887], off: [890], map: 158 }, // go to Perea (Map158 EV13)

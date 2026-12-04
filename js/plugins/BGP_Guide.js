@@ -56,7 +56,8 @@
     const steps = ($bgpGuide && $bgpGuide.steps) || [];
     return steps.find(s => (s.on || []).every(sw) && !(s.off || []).some(sw) &&
       ![].concat(s.noItem || []).some(id => $gameParty.hasItem($dataItems[id])) &&
-      !(s.untilSelf && $gameSelfSwitches.value([s.map, s.ev, s.untilSelf]))) || null;
+      !(s.untilSelf && $gameSelfSwitches.value([s.map, s.ev, s.untilSelf])) &&
+      !(s.onlyHere && $gameMap.mapId() !== s.map)) || null;
   }
 
   //---------------------------------------------------------------------------

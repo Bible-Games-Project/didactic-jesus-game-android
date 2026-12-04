@@ -270,6 +270,7 @@ s6-ephraim-inn = Idź do gospody w Efraim.
 s6-james = Porozmawiaj z Jakubem.
 s6-samaria = Idź do Sychar.
 s6-leper = Idź do trędowatego, który wrócił.
+s6-judge = Posłuchaj przypowieści: porozmawiaj z sędzią.
 s6-children = Idź do dzieci nad jeziorem.
 s6-perea = Idź do Perei.
 s6-twelve = Idź dalej drogą z Dwunastoma.
