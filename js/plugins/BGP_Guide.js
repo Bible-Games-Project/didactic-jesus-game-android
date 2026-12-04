@@ -363,6 +363,14 @@
   const FAR = 400; // a goal the walk could not reach (passability quirks): still possible
   const manhattan = (ax, ay, bx, by) => Math.abs(ax - bx) + Math.abs(ay - by);
 
+  // where the player came from on the last transfer, and the tile they arrived on
+  const _performTransfer = Game_Player.prototype.performTransfer;
+  Game_Player.prototype.performTransfer = function() {
+    const from = $gameMap.mapId(), moving = this.isTransferring();
+    _performTransfer.call(this);
+    if (moving) this._bgpArrived = { from, map: $gameMap.mapId(), x: this.x, y: this.y };
+  };
+
   function findWay(step) {
     const here = $gameMap.mapId();
     const px = $gamePlayer.x, py = $gamePlayer.y;
@@ -412,7 +420,14 @@
     };
     let done = null;
     if (targetAt >= 0) done = { cost: costHere(targetAt), first: targetAt };
-    exitsHere.forEach((ex, i) => ex.to.forEach(t => push(costHere(i) + ex.cost, t[0], t[1], t[2], i, here)));
+    // the door the player has just arrived on and not stepped off yet, when it only leads back where
+    // they came from: a way on only if there is no other (Capernaum's boat to the lake and back)
+    const back = i => {
+      const ex = exitsHere[i], a = $gamePlayer._bgpArrived;
+      return a && a.map === here && a.x === px && a.y === py && ex.x === px && ex.y === py &&
+        ex.to.every(t => t[0] === a.from) ? FAR : 0;
+    };
+    exitsHere.forEach((ex, i) => ex.to.forEach(t => push(costHere(i) + ex.cost + back(i), t[0], t[1], t[2], i, here)));
     if (shipAt >= 0 && walk.goalDist[shipAt] >= 0) {
       const toShip = Math.max(walk.goalDist[shipAt], 2) + BOAT;
       exitsHere.forEach(ex => {
