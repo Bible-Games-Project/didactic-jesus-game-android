@@ -165,6 +165,9 @@ const steps = STEPS.map(s => {
     if (!ev) throw new Error(`step ${s.id}: no event ${s.ev} on map ${s.map}`);
     o.x = ev.x;
     o.y = ev.y;
+    // out on the water (the ship can sail there, and no one walks there or next to it): reached by boat
+    const walkable = (x, y) => x >= 0 && y >= 0 && x < map.width && y < map.height && tileMask(map, x, y) !== 0;
+    if (tilePass(map, ev.x, ev.y, 0x400) && [[0, 0], [0, -1], [0, 1], [-1, 0], [1, 0]].every(([dx, dy]) => !walkable(ev.x + dx, ev.y + dy))) o.water = 1;
   }
   return o;
 });

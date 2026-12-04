@@ -280,7 +280,8 @@
   function findWay(step) {
     const here = $gameMap.mapId();
     const px = $gamePlayer.x, py = $gamePlayer.y;
-    const target = { map: step.map, x: step.x, y: step.y, e: step.ev };
+    // (water: the objective is on the lake, reached by boat)
+    const target = { map: step.map, x: step.x, y: step.y, e: step.ev, water: !!step.water };
     if (target.e && here === target.map) {
       const ev = $gameMap.event(target.e);
       if (ev) { target.x = ev.x; target.y = ev.y; }
@@ -299,7 +300,9 @@
     const walk = walkFrom(px, py, goals);
     // on the ship: only the landings on the water can be reached (straight across the lake)
     // (a door under the player's feet, as after arriving through it, takes a step off and back)
-    const costHere = i => (sailing ? (exitsHere[i] && exitsHere[i].w ? 0 : FAR) + manhattan(px, py, goals[i].x, goals[i].y)
+    const targetAt = here === target.map ? exitsHere.length : -1;
+    const afloatGoal = i => (exitsHere[i] && exitsHere[i].w) || (i === targetAt && target.water);
+    const costHere = i => (sailing ? (afloatGoal(i) ? 0 : FAR) + manhattan(px, py, goals[i].x, goals[i].y)
       : walk.goalDist[i] >= 0 ? Math.max(walk.goalDist[i], 2) : FAR + manhattan(px, py, goals[i].x, goals[i].y));
 
     // Dijkstra over (map, x, y) arrival points; "first" remembers the goal on this map
@@ -312,7 +315,6 @@
       open.push({ cost, map, x, y, first, from });
     };
     let done = null;
-    const targetAt = here === target.map ? exitsHere.length : -1;
     if (targetAt >= 0) done = { cost: costHere(targetAt), first: targetAt };
     exitsHere.forEach((ex, i) => ex.to.forEach(t => push(costHere(i) + ex.cost, t[0], t[1], t[2], i, here)));
     if (shipAt >= 0 && walk.goalDist[shipAt] >= 0) {
@@ -320,6 +322,10 @@
       exitsHere.forEach(ex => {
         if (ex.w) ex.to.forEach(t => push(toShip + manhattan(ship.x, ship.y, ex.x, ex.y) + ex.cost, t[0], t[1], t[2], shipAt, here));
       });
+      if (targetAt >= 0 && target.water) {
+        const c = toShip + manhattan(ship.x, ship.y, target.x, target.y);
+        if (c < done.cost) done = { cost: c, first: shipAt };
+      }
     }
     let guard = 0;
     while (open.length && guard++ < 5000) {
@@ -340,7 +346,7 @@
       if (isTargetMap && target.x != null) gs.push({ x: target.x, y: target.y });
       const d = gs.length ? walkOther(n.map, n.x, n.y, gs) : null;
       // walked steps; a place the walk cannot reach costs a lot (it may still be possible)
-      const cost = i => (afloat ? (exs[i] && exs[i].w ? 0 : FAR) + manhattan(n.x, n.y, gs[i].x, gs[i].y)
+      const cost = i => (afloat ? ((exs[i] && exs[i].w) || (isTargetMap && i === exs.length && target.water) ? 0 : FAR) + manhattan(n.x, n.y, gs[i].x, gs[i].y)
         : !d ? manhattan(n.x, n.y, gs[i].x, gs[i].y)
         : d[i] >= 0 ? d[i] : FAR + manhattan(n.x, n.y, gs[i].x, gs[i].y));
       if (isTargetMap) {
