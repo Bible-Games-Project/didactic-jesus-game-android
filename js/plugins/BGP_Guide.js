@@ -371,6 +371,43 @@
     if (moving) this._bgpArrived = { from, map: $gameMap.mapId(), x: this.x, y: this.y };
   };
 
+  // where the player got into the small boat (to lead them back there to land)
+  const _getOnVehicle = Game_Player.prototype.getOnVehicle;
+  Game_Player.prototype.getOnVehicle = function() {
+    const at = { map: $gameMap.mapId(), x: this.x, y: this.y };
+    const r = _getOnVehicle.call(this);
+    if (this.isInBoat()) this._bgpBoarded = at;
+    return r;
+  };
+
+  // In the small boat with the objective on land: back to where the boat was boarded, over the water
+  // (the ship lands by its landings; the boat is only taken out to something on the water)
+  function landWay(b) {
+    const w = $gameMap.width(), h = $gameMap.height();
+    const px = $gamePlayer.x, py = $gamePlayer.y;
+    const from = new Int32Array(w * h).fill(-2);
+    const q = [py * w + px];
+    from[q[0]] = -1;
+    let end = -1;
+    for (let i = 0; i < q.length && end < 0; i++) {
+      const k = q[i], x = k % w, y = Math.floor(k / w);
+      if (manhattan(x, y, b.x, b.y) === 1) { end = k; break; }
+      for (const [dx, dy] of [[0, 1], [-1, 0], [1, 0], [0, -1]]) {
+        const nx = $gameMap.roundX(x + dx), ny = $gameMap.roundY(y + dy);
+        if (!$gameMap.isValid(nx, ny) || !$gameMap.isBoatPassable(nx, ny)) continue;
+        const nk = ny * w + nx;
+        if (from[nk] !== -2) continue;
+        from[nk] = k;
+        q.push(nk);
+      }
+    }
+    const tiles = [];
+    for (let k = end; k >= 0; k = from[k]) tiles.unshift({ x: k % w, y: Math.floor(k / w) });
+    if (!tiles.length) tiles.push({ x: px, y: py });
+    tiles.push({ x: b.x, y: b.y });
+    return { goal: { x: b.x, y: b.y }, tiles, event: 0, isTarget: false, land: true };
+  }
+
   function findWay(step) {
     const here = $gameMap.mapId();
     const px = $gamePlayer.x, py = $gamePlayer.y;
@@ -391,6 +428,8 @@
       if (ev) { target.x = ev.x; target.y = ev.y; }
     }
     if (here === target.map && target.x == null) return null; // already there
+    const boarded = $gamePlayer.isInBoat() && $gamePlayer._bgpBoarded;
+    if (boarded && boarded.map === here && !(here === target.map && target.water)) return landWay(boarded);
 
     // goals on this map: its usable exits, and the objective if it is here
     const exitsHere = usableExits(here);

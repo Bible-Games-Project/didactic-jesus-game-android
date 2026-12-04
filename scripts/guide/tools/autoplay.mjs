@@ -149,7 +149,11 @@ const inject = ([session, speed, saved, noChase, choiceTries]) => {
       $gamePlayer.setDirection(d);
       const before = `${$gamePlayer.x},${$gamePlayer.y}`;
       $gamePlayer.moveStraight(d);
-      if (!$gamePlayer.isMovementSucceeded() && way.ship && t.length === 2) {
+      if (!$gamePlayer.isMovementSucceeded() && way.land && t.length === 2) {
+        // in the small boat, next to where it was boarded: get off, as the OK button does
+        $gamePlayer.getOffVehicle();
+        r.did = "land";
+      } else if (!$gamePlayer.isMovementSucceeded() && way.ship && t.length === 2) {
         // the ship at the shore: get on, as the OK button does
         $gamePlayer.getOnVehicle();
         r.did = "board ship";
