@@ -1,0 +1,167 @@
+# Speaker names, choices and database texts
+@speaker:Healed blind man
+눈을 뜬 사람
+
+@speaker:Seller
+상인
+
+@choice:Look at it
+본다
+
+@choice:Don't look
+보지 않는다
+
+@choice:Read something?
+뭔가 읽을까?
+
+# Map002 (Jericho Desert (Desierto de Jericó))
+@adc7c245
+이 광야에는 나를 두렵게 하면서도 끌어당기는 힘이 있어요. 유혹을 느껴요. 어떻게 해야 할지 모르겠어요.
+
+# Map012 (ISRAEL)
+@54580a8e
+엠마오
+
+# Map012 (ISRAEL)
+@7d75ff97
+코라진
+
+# Map016 (Town (Pueblo)) — \C[6]\N[23]
+@5d8dfe2e
+\C[6]학교가 닫힌 것 같아.
+
+# Map024 (Jericho (Jericó))
+@13fcc930
+x1:\I[278] 채소
+
+# Map031 (Nazareth (Nazaret))
+@21af4ed5
+일하는 건 정말 힘들어... 그렇지?
+
+# Map034 (Hebron) — Mary
+@f3f152a0
+즈카르야의 이웃들은 집에 없는 것 같아요...
+
+# Map034 (Hebron)
+@3fd71149
+이 많은 개구리가 다 어디서 나왔지...?
+
+# Map038 (Bethlehem (Belén)) — Joseph
+@d5caa85b
+부디 하룻밤만 댁에서 묵게 해 주시겠습니까? 제 아내가 곧 아기를 낳으려 합니다!
+
+# Map038 (Bethlehem (Belén))
+@24a2e592
+방해하지 마시오, 너무 늦었소!
+
+# Map038 (Bethlehem (Belén)) — Joseph
+@67e63704
+참 인심 좋은 마을이군...
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@d4cc5b17
+내가 너희를 아버지께 고소하리라고 생각하지 마라. 너희를 고소하는 이는 너희가 희망을 걸어 온 모세이다. || 너희가 모세를 믿었더라면 나를 믿었을 것이다. 그가 나에 관하여 기록하였기 때문이다. 그러나 그가 기록한 것을 믿지 않는다면, 내 말을 어떻게 믿겠느냐?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@a24c456c
+나를 물리치고 내 말을 받아들이지 않는 자를 심판하는 것이 따로 있다. 내가 한 바로 그 말이 마지막 날에 그를 심판할 것이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@c6f8687c
+나는 스스로 말하지 않았다. 나를 보내신 아버지께서 내가 무엇을 말하고 무엇을 이야기해야 할지 친히 명령하셨다. 나는 그분의 명령이 영원한 생명임을 안다. || 그래서 내가 하는 말은 아버지께서 나에게 말씀하신 그대로 하는 말이다.
+
+# Map043 (Capernaum (Cafarnaún))
+@d1bdac46
+고맙습니다, 예수님.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@2756d61b
+너는 사람의 아들을 믿느냐?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@d2ec35ef
+선생님, 그분이 누구입니까? 제가 그분을 믿을 수 있도록 말씀해 주십시오.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@1977cf73
+너는 이미 그를 보았다. 너와 말하는 사람이 바로 그이다.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@058ff51b
+주님, 저는 믿습니다!
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@90d579a5
+나는 심판하러 이 세상에 왔다. 보지 못하는 이들은 보고, 보는 이들은 눈먼 자가 되게 하려는 것이다.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@bf65e17e
+우리도 눈먼 자라는 말이오?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@fc8a72ee
+너희가 눈먼 사람이라면 오히려 죄가 없을 것이다. 그러나 지금 '우리는 잘 본다.' 하고 있으니, 너희 죄는 그대로 남아 있다.
+
+# Map047 (Inn (Posada)) — Slave
+@05a59e2b
+저는 노예예요. 저에게 말 걸지 마세요.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@1e62b12f
+10데나리온을 찾았어!
+
+# Map075 — Levi
+@82f02cb4
+스승님, 밖으로 나가시는 게 좋겠습니다. 이 집은 사람들로 가득합니다. 쉬셔야 합니다.
+
+# Map080
+@916faef0
+예수님께서는 그곳을 떠나 고향으로 가셨는데, 제자들도 그분을 따라갔다.
+
+# Map083
+@c766f77e
+\C[6]안녕, \N[23]!
+
+# Map087
+@d4df474b
+무서워요... 이 근처에 악령들이 돌아다녀요.
+
+# Map095 (Caesarea Philippi (Cesarea de Filip))
+@5d9d9fba
+여기 유다인은 오지 마시오!
+
+# Map101
+@72a534e9
+\C[6]많이 아프구나... 저 아이 어머니의 믿음이 정말 놀라워. 예수님은 정말 계신 걸까?
+
+# Map103
+@c185fd1f
+\C[6]내가 천국에 갈 수 있을 것 같아?
+
+# Map107 (Church (Iglesia)) — \C[6]\N[23]
+@a475d942
+\C[6]이 발자국... 무서운 집에 있던 것과 비슷해. 그 집에서 본 수상한 사람이 이 근처에 있는 건 아닐까...?
+
+# Map109 (Shop (Tienda)) — Seller
+@1f45ec5b
+지도를 보고 싶니? 그래, 보렴. 원하면 하나 팔아 줄게.
+
+# Map132
+@4d73d2f1
+토끼가 정말 많네!
+
+# Map137 (Inn (Posada))
+@f28ee058
+안에는 아무것도 없어...
+
+# Map163 (House of the pharisee (Casa del fariseo)) — Jesus
+@559cf4ba
+네가 점심이나 저녁 식사를 베풀 때, 네 친구나 형제나 친척이나 부유한 이웃을 부르지 마라. || 그러면 그들도 다시 너를 초대하여 네가 보답을 받게 된다.
+
+# Map163 (House of the pharisee (Casa del fariseo)) — Jesus
+@d5fd82c4
+네가 잔치를 베풀 때에는 오히려 가난한 이들, 장애인들, 다리저는 이들, 눈먼 이들을 초대하여라. 그러면 너는 행복할 것이다. || 그들이 너에게 갚을 수 없기 때문이다. 의인들이 부활할 때에 네가 보답을 받을 것이다.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Roman Soldier
+@2ec7db29
+유다인들의 임금 만세!

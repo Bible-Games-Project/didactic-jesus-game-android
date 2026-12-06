@@ -32,7 +32,7 @@ for (const f of eventFiles()) {
     for (const r of runs(list, "en")) {
       const t = runText(r.boxes), id = idOf(t);
       if (r.params[4]) names.add(norm(r.params[4]));
-      if (seen.has(id) || done.has(`@${id}`)) continue;
+      if (!t || seen.has(id) || done.has(`@${id}`)) continue; // an empty box (a picture shown) needs no text
       seen.add(id);
       runsOut.push({ text: `# ${label}${r.params[4] ? ` — ${norm(r.params[4])}` : ""}\n@${id}\n${shown(r.boxes)}\n`, size: t.length });
     }

@@ -1,0 +1,167 @@
+# Speaker names, choices and database texts
+@speaker:Healed blind man
+复明的人
+
+@speaker:Seller
+商人
+
+@choice:Look at it
+看看
+
+@choice:Don't look
+不看
+
+@choice:Read something?
+读点什么？
+
+# Map002 (Jericho Desert (Desierto de Jericó))
+@adc7c245
+这片旷野里有一些力量让我害怕，却又同时吸引着我。我感到受诱惑，不知道该怎么办。
+
+# Map012 (ISRAEL)
+@54580a8e
+厄玛乌
+
+# Map012 (ISRAEL)
+@7d75ff97
+苛辣匝
+
+# Map016 (Town (Pueblo)) — \C[6]\N[23]
+@5d8dfe2e
+\C[6]学校好像关门了。
+
+# Map024 (Jericho (Jericó))
+@13fcc930
+x1:\I[278] 蔬菜
+
+# Map031 (Nazareth (Nazaret))
+@21af4ed5
+干活真辛苦啊……是不是？
+
+# Map034 (Hebron) — Mary
+@f3f152a0
+匝加利亚的邻居好像不在家……
+
+# Map034 (Hebron)
+@3fd71149
+这么多青蛙是从哪儿冒出来的……？
+
+# Map038 (Bethlehem (Belén)) — Joseph
+@d5caa85b
+求求你们，能让我们在你们家里住一晚吗？我的妻子快要生了！
+
+# Map038 (Bethlehem (Belén))
+@24a2e592
+别打扰了，太晚了！
+
+# Map038 (Bethlehem (Belén)) — Joseph
+@67e63704
+真是个好客的小镇……
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@d4cc5b17
+不要以为我要在父面前控告你们；控告你们的，是你们所寄望的梅瑟。|| 如果你们相信梅瑟，也必会相信我，因为他是指着我而写的。但如果你们不相信他所写的，怎能相信我的话呢？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@a24c456c
+拒绝我、不接受我话的人，自有审判他的：我所讲的这道理，在末日要审判他。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@c6f8687c
+因为我不是凭我自己讲的，而是派遣我来的父，他给我出了命，叫我该说什么，该讲什么。我知道他的命令就是永生。|| 所以，我所讲论的，就是照父对我所说的而讲论的。
+
+# Map043 (Capernaum (Cafarnaún))
+@d1bdac46
+谢谢你，耶稣。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@2756d61b
+你信人子吗？
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@d2ec35ef
+主，是谁，好叫我信他呢？
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@1977cf73
+你已看见了他，同你讲话的就是他。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@058ff51b
+主，我信！
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@90d579a5
+我是为审判才到这世界上来的，为使那些看不见的，看得见；看得见的，反而成为瞎子。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@bf65e17e
+难道我们也是瞎子吗？
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@fc8a72ee
+如果你们是瞎子，就没有罪了；但你们如今说：我们看得见，你们的罪仍然存在。
+
+# Map047 (Inn (Posada)) — Slave
+@05a59e2b
+我是个婢女，别跟我说话。
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@1e62b12f
+你找到了10个德纳！
+
+# Map075 — Levi
+@82f02cb4
+老师，我们最好出去。这房子挤满了人。你需要休息。
+
+# Map080
+@916faef0
+耶稣从那里起身，来到自己的家乡，他的门徒都跟随着他。
+
+# Map083
+@c766f77e
+\C[6]你好，\N[23]！
+
+# Map087
+@d4df474b
+我好害怕……这附近有邪恶的灵在游荡。
+
+# Map095 (Caesarea Philippi (Cesarea de Filip))
+@5d9d9fba
+我们这里不要犹太人！
+
+# Map101
+@72a534e9
+\C[6]他病得很重……他母亲的信德让我很感动。耶稣是真的吗？
+
+# Map103
+@c185fd1f
+\C[6]你觉得我会上天堂吗？
+
+# Map107 (Church (Iglesia)) — \C[6]\N[23]
+@a475d942
+\C[6]这些脚印……跟那座恐怖房子里的很像。我在房子里看见的那个可疑的人，会不会就在这附近……？
+
+# Map109 (Shop (Tienda)) — Seller
+@1f45ec5b
+想看看地图吗？请看吧，你要的话我卖你一张。
+
+# Map132
+@4d73d2f1
+好多兔子！
+
+# Map137 (Inn (Posada))
+@f28ee058
+里面什么也没有……
+
+# Map163 (House of the pharisee (Casa del fariseo)) — Jesus
+@559cf4ba
+你设午宴或晚宴时，不要请你的朋友、兄弟、亲戚或富有的邻人，|| 怕他们也要回请你，而还报了你。
+
+# Map163 (House of the pharisee (Casa del fariseo)) — Jesus
+@d5fd82c4
+但你设宴时，要请贫穷的、残废的、瘸腿的和瞎眼的人，你便是有福的，|| 因为他们没有可还报你的；在义人复活时，你必获得还报。
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Roman Soldier
+@2ec7db29
+犹太人的君王万岁！

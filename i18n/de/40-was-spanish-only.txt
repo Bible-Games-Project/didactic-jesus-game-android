@@ -1,0 +1,167 @@
+# Speaker names, choices and database texts
+@speaker:Healed blind man
+Geheilter Blinder
+
+@speaker:Seller
+Verkäufer
+
+@choice:Look at it
+Ansehen
+
+@choice:Don't look
+Nicht ansehen
+
+@choice:Read something?
+Etwas lesen?
+
+# Map002 (Jericho Desert (Desierto de Jericó))
+@adc7c245
+In dieser Wüste gibt es Kräfte, die mir Angst machen und mich zugleich anziehen. Ich fühle mich versucht, ich weiß nicht, was ich tun soll.
+
+# Map012 (ISRAEL)
+@54580a8e
+Emmaus
+
+# Map012 (ISRAEL)
+@7d75ff97
+Chorazin
+
+# Map016 (Town (Pueblo)) — \C[6]\N[23]
+@5d8dfe2e
+\C[6]Sieht aus, als wäre die Schule geschlossen.
+
+# Map024 (Jericho (Jericó))
+@13fcc930
+x1:\I[278] Gemüse
+
+# Map031 (Nazareth (Nazaret))
+@21af4ed5
+Arbeiten ist wirklich hart... nicht wahr?
+
+# Map034 (Hebron) — Mary
+@f3f152a0
+Es sieht so aus, als wären die Nachbarn von Zacharias nicht da...
+
+# Map034 (Hebron)
+@3fd71149
+Wo kommen bloß all diese Frösche her...?
+
+# Map038 (Bethlehem (Belén)) — Joseph
+@d5caa85b
+Bitte, könnten Sie uns eine Nacht in Ihrem Haus schlafen lassen? Meine Frau bekommt gleich ihr Kind!
+
+# Map038 (Bethlehem (Belén))
+@24a2e592
+Stören Sie nicht, es ist schon sehr spät!
+
+# Map038 (Bethlehem (Belén)) — Joseph
+@67e63704
+Was für ein gastfreundliches Dorf...
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@d4cc5b17
+Denkt nicht, dass ich euch beim Vater anklagen werde. Euer Ankläger ist Mose, auf den ihr eure Hoffnung gesetzt habt. || Wenn ihr Mose glauben würdet, würdet ihr auch mir glauben, denn er hat über mich geschrieben. Wenn ihr aber seinen Schriften nicht glaubt, wie werdet ihr dann meinen Worten glauben?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@a24c456c
+Wer mich ablehnt und meine Worte nicht annimmt, der hat schon seinen Richter: Das Wort, das ich gesprochen habe, wird ihn richten am Letzten Tag.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@c6f8687c
+Denn ich habe nicht aus mir selbst gesprochen, sondern der Vater, der mich gesandt hat, hat mir aufgetragen, was ich sagen und wie ich reden soll. Und ich weiß, dass sein Auftrag ewiges Leben ist. || Was ich also sage, sage ich so, wie der Vater es mir gesagt hat.
+
+# Map043 (Capernaum (Cafarnaún))
+@d1bdac46
+Danke, Jesus.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@2756d61b
+Glaubst du an den Menschensohn?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@d2ec35ef
+Wer ist es, Herr? Sag es mir, damit ich an ihn glaube.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@1977cf73
+Du hast ihn schon gesehen: Er ist es, der mit dir redet.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@058ff51b
+Ich glaube, Herr!
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@90d579a5
+Zum Gericht bin ich in diese Welt gekommen: damit die Blinden sehen und die Sehenden blind werden.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@bf65e17e
+Sind etwa auch wir blind?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@fc8a72ee
+Wenn ihr blind wärt, hättet ihr keine Sünde. Weil ihr aber sagt: „Wir sehen“, bleibt eure Sünde.
+
+# Map047 (Inn (Posada)) — Slave
+@05a59e2b
+Ich bin eine Sklavin, sprich nicht mit mir.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@1e62b12f
+Du findest 10 Denare!
+
+# Map075 — Levi
+@82f02cb4
+Meister, es wäre gut hinauszugehen. Dieses Haus ist voll. Du musst dich ausruhen.
+
+# Map080
+@916faef0
+Jesus ging von dort weg und kam in seine Heimatstadt; seine Jünger begleiteten ihn.
+
+# Map083
+@c766f77e
+\C[6]Hallo, \N[23]!
+
+# Map087
+@d4df474b
+Ich habe Angst... hier treiben sich böse Geister herum.
+
+# Map095 (Caesarea Philippi (Cesarea de Filip))
+@5d9d9fba
+Wir wollen hier keine Juden!
+
+# Map101
+@72a534e9
+\C[6]Er ist sehr krank... der Glaube seiner Mutter beeindruckt mich. Ob es Jesus wirklich gibt?
+
+# Map103
+@c185fd1f
+\C[6]Glaubst du, dass ich in den Himmel komme?
+
+# Map107 (Church (Iglesia)) — \C[6]\N[23]
+@a475d942
+\C[6]Diese Fußspuren... sie sehen aus wie die im unheimlichen Haus. Ist die verdächtige Person, die ich im Haus gesehen habe, etwa hier in der Nähe...?
+
+# Map109 (Shop (Tienda)) — Seller
+@1f45ec5b
+Willst du dir die Karte ansehen? Nur zu, wenn du willst, verkaufe ich dir eine.
+
+# Map132
+@4d73d2f1
+So viele Kaninchen!
+
+# Map137 (Inn (Posada))
+@f28ee058
+Hier drin ist nichts...
+
+# Map163 (House of the pharisee (Casa del fariseo)) — Jesus
+@559cf4ba
+Wenn du ein Mittag- oder Abendessen gibst, dann lade nicht deine Freunde, Brüder, Verwandten oder reichen Nachbarn ein. || Sonst laden sie dich ebenfalls ein, und es wird dir vergolten.
+
+# Map163 (House of the pharisee (Casa del fariseo)) — Jesus
+@d5fd82c4
+Sondern wenn du ein Festmahl gibst, dann lade Arme, Verkrüppelte, Lahme und Blinde ein, und du wirst glücklich sein. || Weil sie es dir nicht vergelten können, wird es dir vergolten werden bei der Auferstehung der Gerechten.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Roman Soldier
+@2ec7db29
+Es lebe der König der Juden!

@@ -1,0 +1,167 @@
+# Speaker names, choices and database texts
+@speaker:Healed blind man
+الأعمى الذي شُفي
+
+@speaker:Seller
+البائع
+
+@choice:Look at it
+أنظر إليها
+
+@choice:Don't look
+لا أنظر
+
+@choice:Read something?
+أأقرأ شيئًا؟
+
+# Map002 (Jericho Desert (Desierto de Jericó))
+@adc7c245
+في هذه البرية قوى تخيفني، لكنها تجذبني في الوقت نفسه. أشعر بالتجربة، ولا أعرف ماذا عليّ أن أفعل.
+
+# Map012 (ISRAEL)
+@54580a8e
+عمواس
+
+# Map012 (ISRAEL)
+@7d75ff97
+كورزين
+
+# Map016 (Town (Pueblo)) — \C[6]\N[23]
+@5d8dfe2e
+\C[6]يبدو أن المدرسة مغلقة.
+
+# Map024 (Jericho (Jericó))
+@13fcc930
+x1:\I[278] خضار
+
+# Map031 (Nazareth (Nazaret))
+@21af4ed5
+العمل شاقّ جدًا... أليس كذلك؟
+
+# Map034 (Hebron) — Mary
+@f3f152a0
+يبدو أن جيران زكريا ليسوا في البيت...
+
+# Map034 (Hebron)
+@3fd71149
+من أين جاءت كل هذه الضفادع...؟
+
+# Map038 (Bethlehem (Belén)) — Joseph
+@d5caa85b
+من فضلكم، هل تسمحون لنا بأن ننام ليلة واحدة في بيتكم؟ امرأتي على وشك أن تلد!
+
+# Map038 (Bethlehem (Belén))
+@24a2e592
+لا تزعجونا، الوقت متأخر جدًا!
+
+# Map038 (Bethlehem (Belén)) — Joseph
+@67e63704
+يا لها من بلدة مضيافة...
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@d4cc5b17
+لا تظنوا أني أشكوكم إلى الآب. يوجد الذي يشكوكم، وهو موسى الذي عليه رجاؤكم. || لأنكم لو كنتم تصدقون موسى لكنتم تصدقونني، لأنه هو كتب عني. فإن كنتم لستم تصدقون كتب ذاك، فكيف تصدقون كلامي؟
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@a24c456c
+من رذلني ولم يقبل كلامي فله من يدينه. الكلام الذي تكلمت به هو يدينه في اليوم الأخير.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@c6f8687c
+لأني لم أتكلم من نفسي، لكن الآب الذي أرسلني هو أعطاني وصية: ماذا أقول وبماذا أتكلم. وأنا أعلم أن وصيته هي حياة أبدية. || فما أتكلم أنا به، فكما قال لي الآب هكذا أتكلم.
+
+# Map043 (Capernaum (Cafarnaún))
+@d1bdac46
+شكرًا يا يسوع.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@2756d61b
+أتؤمن بابن الإنسان؟
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@d2ec35ef
+من هو يا سيد لأؤمن به؟
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@1977cf73
+قد رأيته، والذي يتكلم معك هو هو.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@058ff51b
+أؤمن يا سيد!
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@90d579a5
+لدينونة أتيت أنا إلى هذا العالم، حتى يبصر الذين لا يبصرون، ويعمى الذين يبصرون.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@bf65e17e
+ألعلنا نحن أيضًا عميان؟
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Jesus
+@fc8a72ee
+لو كنتم عميانًا لما كانت لكم خطية. ولكن الآن تقولون إننا نبصر، فخطيتكم باقية.
+
+# Map047 (Inn (Posada)) — Slave
+@05a59e2b
+أنا جارية، لا {تكلّمني|تكلّميني}.
+
+# Map070 (Beatitudes (Bienaventuranzas))
+@1e62b12f
+{وجدتَ|وجدتِ} 10 دنانير!
+
+# Map075 — Levi
+@82f02cb4
+يا معلّم، من الأفضل أن نخرج. هذا البيت مزدحم. أنت بحاجة إلى الراحة.
+
+# Map080
+@916faef0
+وخرج يسوع من هناك وجاء إلى وطنه، وتبعه تلاميذه.
+
+# Map083
+@c766f77e
+\C[6]مرحبًا يا \N[23]!
+
+# Map087
+@d4df474b
+أنا خائف... هنا تتجول أرواح شريرة.
+
+# Map095 (Caesarea Philippi (Cesarea de Filip))
+@5d9d9fba
+لا نريد يهودًا هنا!
+
+# Map101
+@72a534e9
+\C[6]إنه مريض جدًا... إيمان أمه يدهشني. هل يسوع حقيقي يا ترى؟
+
+# Map103
+@c185fd1f
+\C[6]{أتظن|أتظنين} أني سأذهب إلى السماء؟
+
+# Map107 (Church (Iglesia)) — \C[6]\N[23]
+@a475d942
+\C[6]هذه الآثار... تشبه آثار البيت المخيف. أيكون الشخص المريب الذي رأيته في البيت هنا في مكان ما...؟
+
+# Map109 (Shop (Tienda)) — Seller
+@1f45ec5b
+{أتريد|أتريدين} أن {تنظر|تنظري} إلى الخريطة؟ {تفضّل|تفضّلي}، وإن {شئتَ|شئتِ} أبيعك واحدة.
+
+# Map132
+@4d73d2f1
+ما أكثر الأرانب!
+
+# Map137 (Inn (Posada))
+@f28ee058
+لا يوجد شيء هنا في الداخل...
+
+# Map163 (House of the pharisee (Casa del fariseo)) — Jesus
+@559cf4ba
+إذا صنعت غداءً أو عشاءً فلا تدعُ أصدقاءك ولا إخوتك ولا أقرباءك ولا الجيران الأغنياء، || لئلا يدعوك هم أيضًا، فتكون لك مكافأة.
+
+# Map163 (House of the pharisee (Casa del fariseo)) — Jesus
+@d5fd82c4
+بل إذا صنعت ضيافة فادعُ المساكين والجدع والعرج والعمي، فيكون لك الطوبى، || إذ ليس لهم حتى يكافئوك، لأنك تُكافى في قيامة الأبرار.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Roman Soldier
+@2ec7db29
+يعيش ملك اليهود!
