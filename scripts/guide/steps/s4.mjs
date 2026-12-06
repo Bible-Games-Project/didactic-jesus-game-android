@@ -8,6 +8,7 @@ export default [
   // (then run away from the Jews for a minute: no objective)
   // --- 27. Grain on the Sabbath ---------------------------------------------------------------
   // S180 = the Temple chase is over; Map12 EV83 turns it OFF when it takes you to the field
+  { id: "s4-pharisee-here", on: [181, 180], off: [182], onlyHere: true, map: 71, ev: 27, text: "s4-pharisee" }, // already in the wheat field: the spot that starts it
   { id: "s4-pharisee", on: [181, 180], off: [182], map: 12, ev: 83 }, // the Pharisee on the road
   { id: "s4-grain", on: [181], off: [182], map: 71, ev: 27 }, // pick the heads of wheat
   { id: "s4-followers", on: [184], off: [185], map: 12, ev: 89 }, // people between Gennesaret and Magdala
@@ -58,6 +59,7 @@ export default [
   { id: "s4-pray", on: [263], off: [264], map: 70, ev: 63 }, // into the house: pray in secret
   // I-J. Fasting, treasures in heaven
   { id: "s4-fasting", on: [265], off: [266], map: 77, ev: 9 }, // find the man who fasts
+  { id: "s4-ginosar-up-here", on: [266], off: [717], onlyHere: true, map: 70, ev: 70, text: "s4-ginosar-up" }, // already up the mountain: the place of the talk
   { id: "s4-ginosar-up", on: [266], off: [717], map: 77, ev: 10 }, // back up Mount Ginosar
   // no gold in hand: the arrow points to gold not yet picked up (the chest takes one at a time)
   { id: "s4-gold-1", on: [717], off: [267], noItem: 20, map: 70, ev: 64, untilSelf: "A", text: "s4-treasure" },

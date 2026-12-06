@@ -17,11 +17,13 @@ export default [
   { id: "s2-exorcism2", on: [461], off: [62], map: 2 }, // fighting the second demons: no arrow in the desert
   { id: "s2-cave", on: [62], off: [63], map: 3, ev: 1 }, // the cave: third temptation
   // --- 17. First disciples ------------------------------------------------------------------
+  { id: "s2-peter-shore", on: [170], off: [68], onlyHere: true, map: 4, ev: 4, text: "s2-peter" }, // already on the shore: Simon Peter there
   { id: "s2-peter", on: [170], off: [68], map: 12, ev: 7 }, // out of the cave, Peter on the road (-> shore Map4)
   { id: "s2-andrew", on: [65], off: [66], map: 4, ev: 5 }, // shore: Andrew
   // John and James at the boat: the first one stands in front of the other, so first him
   { id: "s2-john-james-1", on: [66], off: [67], map: 4, ev: 6, untilSelf: "A" },
   { id: "s2-john-james", on: [66], off: [67], map: 4, ev: 7 }, // John and James at the boat
+  { id: "s2-philip-here", on: [171], off: [70], onlyHere: true, map: 26, ev: 1, text: "s2-philip" }, // already past the road: Philip there
   { id: "s2-philip", on: [171], off: [70], map: 12, ev: 19 }, // Philip on the road (-> Map26, Philip and Nathanael)
   // --- 18-19. Wedding at Cana ---------------------------------------------------------------
   { id: "s2-cana", on: [172], off: [71], map: 29, ev: 12 }, // Cana: the wedding (north entrance)

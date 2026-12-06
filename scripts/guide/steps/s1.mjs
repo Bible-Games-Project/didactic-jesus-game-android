@@ -24,6 +24,7 @@ export default [
   // --- 6. Birth of John ---------------------------------------------------------------------
   { id: "s1-neighbour", on: [17], off: [18], map: 36, ev: 7 }, // the neighbour's house (Map34 EV22): circumcision
   // --- 7. Joseph ----------------------------------------------------------------------------
+  { id: "s1-joseph-house", on: [18, 15], off: [21], onlyHere: true, map: 37, ev: 2, text: "s1-joseph" }, // already in his house: Joseph there
   { id: "s1-joseph", on: [18, 15], off: [21], map: 31, ev: 87 }, // Nazareth: talk to Joseph (takes you into his house)
   { id: "s1-joseph-dream", on: [18], off: [21], map: 37, ev: 2 }, // Joseph's house: the angel in the dream
   { id: "s1-joseph-leave", on: [21], off: [22, 457], map: 37, ev: 4 }, // walk towards the way out (narration)
