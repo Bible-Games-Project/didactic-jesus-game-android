@@ -1,0 +1,1691 @@
+# Speaker names, choices and database texts
+@speaker:Peter's mother-in-law
+Sogra de Pedro
+
+@speaker:Samaritan woman
+Samaritana
+
+@speaker:Freed man
+Homem libertado
+
+@speaker:Single woman
+Mulher solteira
+
+@speaker:Waiter
+Garçom
+
+@speaker:Anna
+Ana
+
+@speaker:Temple guard
+Guarda do Templo
+
+@speaker:Nicodemus (priest)
+Nicodemos (sacerdote)
+
+@speaker:Jewish woman
+Judia
+
+@speaker:Blind man's mother
+Mãe do cego
+
+@speaker:Healed leper
+Leproso curado
+
+@speaker:Jairus's daughter
+Filha de Jairo
+
+@speaker:James the Less
+Tiago Menor
+
+@speaker:Sister of Simon the Zealot
+Irmã de Simão, o Zelote
+
+@speaker:Mary of Bethany
+Maria de Betânia
+
+@speaker:Lazarus
+Lázaro
+
+@speaker:Judas Thaddaeus
+Judas Tadeu
+
+@choice:No, sorry.
+Não, desculpe.
+
+@choice:No, I don't know this town.
+Não, não conheço este povoado.
+
+@choice:Sorry
+Desculpe
+
+@choice:I won't do it again
+Não vou fazer de novo
+
+@choice:Take a bath
+Tomar banho
+
+@choice:Don't take a bath
+Não tomar banho
+
+@choice:I'll tell
+Vou contar
+
+@choice:I won't tell
+Não vou contar
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@a8e9a2f8
+O machado já está posto à raiz das árvores, e toda árvore que não der bom fruto será cortada e lançada ao fogo. || Eu batizo vocês com água para o arrependimento, mas aquele que vem depois de mim os batizará com o Espírito Santo e com fogo. || Ele traz a pá na mão para limpar a sua eira e recolher o trigo no celeiro; mas queimará a palha com fogo que nunca se apaga.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@19c29821
+O que devemos fazer?
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@2457d76a
+Quem tem duas túnicas reparta com quem não tem nenhuma, e quem tem comida faça o mesmo.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — Tax collector
+@1f0af6ec
+Mestre, o que devemos fazer?
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@249eb4d9
+Não cobrem nada além do que foi fixado para vocês.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@81c98c72
+Entre na fila, eu sou o primeiro.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@4a16adf9
+Eu fui batizado!
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — Roman Soldier
+@021bc315
+E nós, o que devemos fazer?
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@68b7d2e4
+Não tomem dinheiro de ninguém à força nem com falsas acusações. Contentem-se com o seu salário.
+
+# Map002 (Jericho Desert (Desierto de Jericó)) — Angel
+@17c85f91
+Senhor, vim para servir-te. Devolvo-te uma vida.
+
+# Map002 (Jericho Desert (Desierto de Jericó)) — Angel
+@89798601
+Senhor, vim para servir-te. Devolvo-te duas vidas.
+
+# Map004 — Simon's mother-in-law
+@eded4a1c
+Meu genro, Simão, é um pouco teimoso, mas eu gosto muito dele.
+
+# Map004
+@b8556bbf
+Os peixes da Galileia são os melhores de Israel.
+
+# Map005 (Nain)
+@3b090d66
+Não há nada melhor do que estar com Deus.
+
+# Map005 (Nain)
+@dd283a21
+Há tantos doentes e mortos neste povoado... Acho que vou morar em outro lugar.
+
+# Map006 (Synagogue (Sinagoga)) — Priest
+@6aeccd82
+Não há nada mais alto, nada maior, do que estar aos teus pés, Senhor.
+
+# Map007 — Peter's mother-in-law
+@b7019b50
+Obrigada, Jesus. Tu me curaste.
+
+# Map007 — Simon
+@a996557e
+Jesus, ninguém se compara a ti.
+
+# Map007
+@f2d2780d
+Nunca vimos nada igual!
+
+# Map007
+@00d21183
+A sogra de Simão é a melhor cozinheira da Galileia.
+
+# Map009 (Synagogue (Sinagoga)) — Jesus
+@ccf65490
+Mas eu lhes digo a verdade: havia muitas viúvas em Israel no tempo de Elias, || quando o céu ficou fechado por três anos e meio e houve uma grande fome em toda a terra. || Mas Elias não foi enviado a nenhuma delas, e sim a uma viúva de Sarepta, na região de Sidom.
+
+# Map009 (Synagogue (Sinagoga)) — Jesus
+@63a69cb4
+E havia muitos leprosos em Israel no tempo do profeta Eliseu. Mas nenhum deles foi purificado, a não ser Naamã, o sírio.
+
+# Map009 (Synagogue (Sinagoga))
+@36f5fbcd
+Este não é o carpinteiro, o filho de Maria e irmão de Tiago, José, Judas e Simão? As irmãs dele não estão aqui conosco?
+
+# Map009 (Synagogue (Sinagoga))
+@81f76e6d
+De onde este homem tirou essas coisas? Que sabedoria é essa que lhe foi dada? E como ele consegue fazer tais milagres?
+
+# Map012 (ISRAEL)
+@ed504168
+O que aconteceu aqui? Não dá para passar...
+
+# Map012 (ISRAEL)
+@64828a94
+É uma aldeia perigosa... Melhor não chegar perto.
+
+# Map012 (ISRAEL) — Samaritan woman
+@a8ddcd59
+Não nos incomodem. Não queremos vocês, judeus, aqui.
+
+# Map012 (ISRAEL) — Mary
+@7f56f24c
+Tem uma pedra no caminho... Não consigo movê-la sozinha.
+
+# Map012 (ISRAEL)
+@4296bc8d
+Que medo! Melhor ir por outro caminho.
+
+# Map012 (ISRAEL) — Leper
+@bb718e64
+Eu tenho lepra... cuidado.
+
+# Map012 (ISRAEL) — Leper
+@cac029db
+Se você quer ir a Cafarnaum, vai ter que dar a volta por Caná.
+
+# Map012 (ISRAEL) — Jesus
+@5a36aec4
+Tem uma vaca no caminho...
+
+# Map012 (ISRAEL)
+@7e1b6121
+Desculpe, estou acampado aqui e você não pode passar. O monte Genesaré é lindo e eu quero morar perto dele.
+
+# Map012 (ISRAEL) — Pharisee
+@72b60554
+Saia daqui e vá embora, porque Herodes quer matar você.
+
+# Map012 (ISRAEL) — Jesus
+@a71fda32
+Vão dizer àquela raposa: “Eu continuarei expulsando demônios e curando pessoas hoje e amanhã, e no terceiro dia alcançarei o meu objetivo.”
+
+# Map012 (ISRAEL) — Jesus
+@daf03dac
+Mesmo assim, preciso continuar o meu caminho hoje, amanhã e depois de amanhã, pois não é possível que um profeta morra fora de Jerusalém.
+
+# Map012 (ISRAEL) — Jesus
+@2291f26b
+Eis que a casa de vocês ficará abandonada. E eu lhes digo que vocês não me verão mais até que digam: “Bendito o que vem em nome do Senhor.”
+
+# Map012 (ISRAEL) — Jesus
+@4014a152
+Jerusalém, Jerusalém, que mata os profetas e apedreja os que lhe são enviados!
+
+# Map012 (ISRAEL) — Jesus
+@f519ecac
+Quantas vezes eu quis reunir os seus filhos, como a galinha reúne os seus pintinhos debaixo das asas, mas vocês não quiseram!
+
+# Map012 (ISRAEL) — Samaritan
+@852daa36
+Samaria não é para vocês. Voltem para o seu povoado e não nos incomodem.
+
+# Map012 (ISRAEL)
+@c2fef875
+Você é Jesus?
+
+# Map018 (Gerash (Gerasa)) — Freed man
+@010d5c50
+Obrigado, Jesus! Tu me libertaste. Deixa-me ir contigo.
+
+# Map018 (Gerash (Gerasa)) — Jesus
+@d98486a6
+Vá para casa, para a sua gente, e conte a eles quanto o Senhor fez por você e como teve misericórdia de você.
+
+# Map023 (Bethsaida) — Jesus
+@d6535f9c
+Ai de você, Corazim! Ai de você, Betsaida! || Porque, se os milagres que foram feitos em vocês tivessem sido feitos em Tiro e Sidom, há muito tempo elas teriam se arrependido, vestidas de pano de saco e cobertas de cinza.
+
+# Map023 (Bethsaida) — Jesus
+@eba3d9a2
+Mas eu lhes digo que, no dia do juízo, haverá menos rigor para Tiro e Sidom do que para vocês.
+
+# Map023 (Bethsaida) — Jesus
+@1a85ac53
+Vocês sabem muito bem deixar de lado o mandamento de Deus para guardar a sua própria tradição. || Pois Moisés disse: “Honre seu pai e sua mãe” e “Quem amaldiçoar seu pai ou sua mãe deve ser morto.” || Mas vocês dizem que, se alguém disser a seu pai ou a sua mãe: “Aquilo que você receberia de mim é Corbã” (isto é, uma oferta dedicada a Deus), || esse já não tem permissão de fazer nada por seu pai ou por sua mãe.
+
+# Map023 (Bethsaida) — Jesus
+@506d87a9
+Assim vocês anulam a palavra de Deus pela tradição que vocês mesmos transmitem. E fazem muitas outras coisas parecidas.
+
+# Map023 (Bethsaida) — Teacher of the Law
+@3b813d3d
+Por que os teus discípulos não vivem conforme a tradição dos antigos? Em vez disso, comem com as mãos impuras.
+
+# Map023 (Bethsaida) — Jesus
+@0be96b25
+Isaías profetizou bem a respeito de vocês, hipócritas, como está escrito: “Este povo me honra com os lábios, mas o seu coração está longe de mim. || Em vão me adoram; os seus ensinamentos não passam de regras humanas.” Vocês abandonaram o mandamento de Deus para guardar a tradição dos homens.
+
+# Map023 (Bethsaida)
+@d8bbe28b
+O seu rosto não me é estranho...
+
+# Map024 (Jericho (Jericó))
+@ae353cf7
+Que buraco...
+
+# Map024 (Jericho (Jericó)) — Jesus
+@0434ed1b
+Nas Escrituras podemos ler: “Não matarás.” E você faz o contrário. Parece que você não entende nada.
+
+# Map029 (Cana (Caná)) — Single woman
+@9f2e1ae2
+Eu também quero me casar um dia. Não sei se vou encontrar a pessoa perfeita... O que tu achas?
+
+# Map029 (Cana (Caná)) — Jesus
+@a3a51b97
+Só existe uma pessoa perfeita. Mas, se você prestar atenção, pode encontrar alguém que a ajude a chegar ao Céu.
+
+# Map029 (Cana (Caná))
+@80e676ba
+Quer brincar comigo?
+
+# Map029 (Cana (Caná)) — Roman Soldier
+@2430e148
+É aqui que prendemos quem não cumpre a Lei. Você também quer acabar na prisão?
+
+# Map032 — Mary
+@bc6f2829
+Esta é a carta que José me escreveu... Ele é tão romântico!
+
+# Map033 — Joachim
+@cf201717
+Você é uma filha muito boa.
+
+# Map035
+@64a6cdf8
+Isabel é muito bonita.
+
+# Map036 — Neighbor
+@cca92535
+Que virá a ser, então, este menino?
+
+# Map038 (Bethlehem (Belén))
+@f3c56ef7
+Vocês são de Belém?
+
+# Map038 (Bethlehem (Belén))
+@6e91397c
+Para falar a verdade, nunca vi vocês antes...
+
+# Map038 (Bethlehem (Belén))
+@d920d7d6
+Então podem voltar por onde vieram.
+
+# Map038 (Bethlehem (Belén))
+@2cc1c844
+Meu irmãozinho não gosta de mim...
+
+# Map038 (Bethlehem (Belén))
+@d9ba15a6
+Procurando um lugar para dormir? Pois a minha casa eu não ofereço: vocês vão ter que se virar sozinhos.
+
+# Map038 (Bethlehem (Belén))
+@d456c52d
+Vocês querem passar a noite na minha casa?
+
+# Map038 (Bethlehem (Belén))
+@05d177b4
+De jeito nenhum.
+
+# Map038 (Bethlehem (Belén))
+@6a6848eb
+Que árvore linda!
+
+# Map039
+@504c787d
+Se não tem vinho na festa... não é festa.
+
+# Map039
+@d8d4716a
+Acho que o vinho acabou...
+
+# Map039
+@afdcddb2
+Esta comida está deliciosa.
+
+# Map039 — Waiter
+@ec00a3b6
+Sou o seu garçom. Precisando de qualquer coisa, é só pedir.
+
+# Map039 — Waiter
+@16203adc
+Sou o seu garçom. Aqui temos as melhores sobremesas de Israel.
+
+# Map039 — Waiter
+@709a4abc
+É importante que o vinho não acabe.
+
+# Map039 — Waiter
+@7599e2e0
+O vinho acabou! Que desastre.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@7c72ca02
+Obrigado, Senhor.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Anna
+@b6225171
+Eu conheci o Salvador!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@a8df3f00
+De onde ele tira tanta inteligência?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@0a5900ad
+Será que é mesmo ele?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@80ebe674
+Por que vocês não o trouxeram?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Eunuch
+@4f2c26d4
+Ninguém jamais falou como este homem!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@1c14ad60
+Será que vocês também foram enganados? Por acaso algum dos chefes ou dos fariseus creu nele? Mas essa gente que não conhece a Lei é maldita.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Nicodemus (priest)
+@7b51c4cd
+Será que a nossa Lei condena alguém sem primeiro ouvi-lo e saber o que ele fez?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@7865f901
+Você também é da Galileia? Examine e verá que da Galileia não surge profeta.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@91ab8857
+Estou rezando ao meu Senhor. Quer se juntar a mim?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@36460ec9
+Que ótimo! Feche os olhos e conte a ele tudo o que preocupa você. Deus vai ouvir você; ele nunca falha.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@79a8c725
+Você é que perde...
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@8c6db425
+Psiu! Estamos rezando diante do templo.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@25aa78f2
+Moisés não deu a Lei a vocês? No entanto, nenhum de vocês a cumpre. Por que vocês procuram me matar?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@eca62064
+Você está endemoninhado! Quem está procurando matar você?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@e233875f
+Eu sou a luz do mundo. Quem me segue nunca andará nas trevas, mas terá a luz da vida.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@b465d1cc
+Você está dando testemunho de si mesmo; o seu testemunho não é válido.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@8cf3a7fe
+Mesmo que eu dê testemunho de mim mesmo, o meu testemunho é válido, porque sei de onde vim e para onde vou. Mas vocês não sabem de onde venho nem para onde vou. || Vocês julgam segundo a carne; eu não julgo ninguém. E, mesmo que eu julgue, o meu julgamento é verdadeiro, porque não estou sozinho: estou com o Pai que me enviou.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@5705f989
+Na própria Lei de vocês está escrito que o testemunho de duas pessoas é válido. || Eu dou testemunho de mim mesmo, e o Pai, que me enviou, também dá testemunho de mim.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@dc689806
+Onde está o teu Pai?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@dba89fd6
+Vocês não conhecem nem a mim nem a meu Pai. Se vocês me conhecessem, conheceriam também a meu Pai.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@592e9e94
+\C[6]Jesus disse essas palavras enquanto ensinava no templo, perto do lugar das ofertas. Mas ninguém o prendeu, porque a sua hora ainda não tinha chegado.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@b6bc3126
+Vocês são daqui de baixo; eu sou do alto. Vocês são deste mundo; eu não sou deste mundo.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@f05e0181
+Foi por isso que eu disse que vocês morrerão nos seus pecados. Pois, se não crerem que Eu Sou, vocês morrerão nos seus pecados.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@33fdd24d
+Exatamente o que venho dizendo a vocês desde o princípio. || Tenho muitas coisas a dizer e a julgar a respeito de vocês. Mas aquele que me enviou é verdadeiro, e o que ouvi dele, isso eu digo ao mundo.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@e58f9d6d
+\C[6]Mas eles não entenderam que ele lhes falava do Pai.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@fc5af6dd
+Quando vocês levantarem o Filho do Homem, então saberão que Eu Sou, e que nada faço por mim mesmo, mas falo exatamente o que o Pai me ensinou.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@f0f4cd3a
+Aquele que me enviou está comigo. Ele não me deixou sozinho, porque eu sempre faço o que lhe agrada.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@29d3f595
+\C[6]Enquanto ele dizia essas coisas, muitos creram nele.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@d041fee7
+Vocês pertencem ao pai de vocês, o diabo, e querem realizar os desejos dele. Ele foi assassino desde o princípio.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@7a84797e
+Ele não se manteve na verdade, porque nele não há verdade. Quando mente, fala a sua própria língua, pois é mentiroso e pai da mentira.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@32595952
+Vocês não o conhecem, mas eu o conheço. Se eu dissesse que não o conheço, seria mentiroso como vocês. Mas eu o conheço e guardo a sua palavra.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@7fb5c8a1
+Meu Pai, que as deu para mim, é maior do que todos. Ninguém pode arrancá-las da mão de meu Pai. Eu e o Pai somos um.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@188273c1
+As minhas ovelhas ouvem a minha voz; eu as conheço, e elas me seguem. Eu lhes dou a vida eterna, e elas jamais perecerão. Ninguém pode arrancá-las da minha mão.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@9ae063a8
+Eu lhes mostrei muitas boas obras da parte do Pai. Por qual delas vocês querem me apedrejar?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@4c241dad
+Não queremos apedrejar você por nenhuma boa obra, mas por blasfêmia, porque você, sendo homem, se faz Deus.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0066d838
+Não está escrito na Lei de vocês: “Eu disse: vocês são deuses”? Se ele chamou deuses aqueles a quem veio a palavra de Deus (e a Escritura não pode ser anulada),
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@7a45eccb
+o que dizer daquele que o Pai santificou e enviou ao mundo? Como vocês podem me acusar de blasfêmia porque eu disse que sou o Filho de Deus? || Se eu não faço as obras de meu Pai, não acreditem em mim.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@50a062aa
+Mas, se eu as faço, mesmo que não acreditem em mim, acreditem nas obras, para que vocês saibam e entendam que o Pai está em mim, e eu estou no Pai.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@f9e67924
+\C[6]Entre os que tinham subido para adorar a Deus na festa, havia alguns gregos. || \C[6]Eles se aproximaram de Filipe, que era de Betsaida da Galileia, e lhe pediram:
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@a22d86f9
+Senhor, queremos ver Jesus.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@541f9e60
+\C[6]Filipe foi contar a André, e os dois foram contar a Jesus. Jesus respondeu:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@a4a0b90c
+Chegou a hora de o Filho do Homem ser glorificado.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@c6f67a75
+Em verdade, em verdade lhes digo: se o grão de trigo não cair na terra e não morrer, continuará sendo apenas uma semente. Mas, se morrer, dará muito fruto.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@cbe17e72
+Quem ama a sua vida vai perdê-la, mas quem odeia a sua vida neste mundo vai guardá-la para a vida eterna.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@8134162b
+Se alguém me serve, siga-me; e onde eu estiver, ali também estará o meu servo. Se alguém me serve, o Pai o honrará.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2853c860
+Agora a minha alma está perturbada, e o que direi? “Pai, salva-me desta hora”? Não, foi justamente para isto que eu vim a esta hora. || Pai, glorifica o teu nome!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@9ac4d66f
+\C[6]Então veio uma voz do céu: “Eu já o glorifiquei e o glorificarei de novo.”
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@c51aa00f
+\C[6]A multidão que estava ali ouviu e disse que tinha trovejado. Outros diziam:
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@f70fd258
+Um anjo falou com ele.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@654b603c
+Esta voz não veio por minha causa, mas por causa de vocês. Agora é o julgamento deste mundo.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@692a30ea
+Agora o príncipe deste mundo será expulso! E eu, quando for levantado da terra, atrairei todos a mim.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@f44811a5
+Nós ouvimos da Lei que o Cristo permanecerá para sempre. Então como você pode dizer que o Filho do Homem precisa ser levantado? Quem é esse Filho do Homem?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@bf207dfe
+Por mais um pouco de tempo a Luz estará entre vocês. || Andem enquanto vocês têm a Luz, para que as trevas não os surpreendam. Quem anda nas trevas não sabe para onde vai.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@b79b4713
+Enquanto vocês têm a Luz, creiam na Luz, para que se tornem filhos da luz.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@ddcf1b04
+Havia um homem rico que se vestia de púrpura e de linho fino e vivia todos os dias no luxo e na festa.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2a0970c6
+E um mendigo chamado Lázaro ficava deitado à porta dele, coberto de feridas. || Ele desejava matar a fome com as migalhas que caíam da mesa do rico. Até os cães vinham lamber as suas feridas.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@66fb45c8
+Um dia o mendigo morreu e foi levado pelos anjos para junto de Abraão. O rico também morreu e foi sepultado.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@ba20f1d5
+No Hades, o lugar dos mortos, onde estava em tormento, ele ergueu os olhos e viu de longe Abraão, com Lázaro a seu lado. || Então gritou: “Pai Abraão, tem misericórdia de mim!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@673b2dcc
+Manda Lázaro molhar a ponta do dedo na água e refrescar a minha língua, porque estou sofrendo muito neste fogo.” || Mas Abraão respondeu: “Filho, lembre-se de que durante a sua vida você recebeu os seus bens, enquanto Lázaro recebeu males. || Agora, porém, ele é consolado aqui, e você está em sofrimento.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@8fb07a75
+Além disso, entre nós e vocês há um grande abismo, de modo que os que querem passar daqui para vocês não podem, nem ninguém pode passar de lá para nós.”
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@7be59472
+Se o seu irmão pecar, repreenda-o; e, se ele se arrepender, perdoe-o.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@b3dab25d
+Mesmo que ele peque contra você sete vezes num dia, e sete vezes volte a você dizendo: “Estou arrependido”, você deve perdoá-lo.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@6af8d6be
+Qual é o mais importante de todos os mandamentos?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@b90eb017
+O mais importante é este: “Ouça, ó Israel: o Senhor, nosso Deus, o Senhor é o único. || Ame o Senhor, seu Deus, de todo o seu coração, de toda a sua alma, de todo o seu entendimento e de todas as suas forças.”
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2df4f299
+O segundo é este: “Ame o seu próximo como a si mesmo.” Não existe mandamento maior do que estes.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@955790a4
+Muito bem, Mestre. Disseste com razão que Deus é único e que não há outro além dele, || e que amá-lo de todo o coração, de todo o entendimento e de todas as forças, || e amar o próximo como a si mesmo vale mais do que todos os holocaustos e sacrifícios.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0ff1c94d
+Você não está longe do Reino de Deus.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@8ca3b0d0
+\C[6]Jesus sentou-se em frente ao lugar das ofertas e observava a multidão colocando dinheiro ali. E muitos ricos davam grandes quantias.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@3de9a0ad
+\C[6]Então veio uma viúva pobre e colocou duas moedinhas de cobre, de muito pouco valor.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2841a036
+Em verdade lhes digo: esta viúva pobre colocou nas ofertas mais do que todos os outros. || Pois todos deram do que lhes sobrava, mas ela, da sua pobreza, deu tudo o que tinha para viver.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@5708c959
+Tenham cuidado, para que o coração de vocês não fique pesado com a farra, a bebedeira e as preocupações desta vida,
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@da1532f2
+e aquele dia não caia de repente sobre vocês como uma armadilha. Pois ele virá sobre todos os que vivem na face de toda a terra.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@8085c2ac
+Por isso, vigiem o tempo todo e orem para que tenham força para escapar de tudo o que está para acontecer e para ficar de pé diante do Filho do Homem.
+
+# Map043 (Capernaum (Cafarnaún))
+@7da97151
+Jesus é o maior!
+
+# Map043 (Capernaum (Cafarnaún))
+@dc94cd09
+Jesus! Você não é ninguém.
+
+# Map043 (Capernaum (Cafarnaún)) — Evil
+@eafa2dbb
+Você não tem poder nenhum!
+
+# Map043 (Capernaum (Cafarnaún)) — Evil
+@a3485c29
+Você se acha melhor do que nós?
+
+# Map043 (Capernaum (Cafarnaún)) — Levi
+@ec6c4ee9
+Eu perdoo a sua dívida...
+
+# Map043 (Capernaum (Cafarnaún)) — Disciple
+@23180f1b
+O que devemos fazer para realizar as obras de Deus?
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@30be518a
+A obra de Deus é esta: crer naquele que ele enviou.
+
+# Map043 (Capernaum (Cafarnaún)) — Priest
+@72502667
+Não há lugar melhor para rezar do que Jerusalém.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@dabc166d
+Em qualquer casa em que entrarem, digam primeiro: “Paz a esta casa.” || Se ali houver alguém de paz, a paz de vocês repousará sobre ele; se não, ela voltará para vocês.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@6a390265
+Fiquem na mesma casa, comendo e bebendo o que lhes oferecerem, pois o trabalhador merece o seu salário. Não fiquem mudando de casa em casa.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@96d96fee
+Se o seu irmão pecar contra você, vá e fale com ele a sós. Se ele ouvir você, você ganhou o seu irmão.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@82b4ab95
+Mas, se ele não ouvir, leve com você mais uma ou duas pessoas, para que “toda questão seja confirmada pelo depoimento de duas ou três testemunhas”.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@5f656e4e
+Se ele se recusar a ouvi-las, conte à igreja. || E, se ele se recusar a ouvir até mesmo a igreja, trate-o como um pagão ou um cobrador de impostos.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@80afdc8e
+E você, Cafarnaum, será elevada até o céu? Não, você descerá até o Hades! || Porque, se os milagres que foram feitos em você tivessem sido feitos em Sodoma, ela teria permanecido até hoje.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@2a9d60ad
+Mas eu lhes digo que, no dia do juízo, haverá menos rigor para Sodoma do que para você.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@fa71cd3b
+Não é este o homem que ficava sentado pedindo esmola?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@923d0636
+Sim, sou eu.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@d4f97807
+Então, como os seus olhos foram abertos?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@1fabec8e
+O homem chamado Jesus fez um pouco de lama, passou nos meus olhos e me disse para ir a Siloé e me lavar. Então eu fui, me lavei e passei a enxergar.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@e3eaeeab
+Onde ele está?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@50703f54
+Não sei.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@37e14fd4
+\C[6]Levaram aos fariseus o homem que tinha sido cego. Ora, o dia em que Jesus tinha feito a lama e aberto os olhos dele era um sábado.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@6ee572b7
+\C[6]Então os fariseus também lhe perguntaram como ele tinha passado a enxergar. O homem respondeu:
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@380de87a
+Ele pôs lama nos meus olhos, eu me lavei, e agora enxergo.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@eee1748e
+Esse homem não vem de Deus, pois não guarda o sábado.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@368d4310
+Como um homem pecador pode fazer sinais como esses?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@7dc54ac3
+O que você diz dele, já que foram os seus olhos que ele abriu?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@a0e8505e
+Ele é um profeta.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@225d9585
+\C[6]Os judeus continuaram sem acreditar que ele tinha sido cego e passado a enxergar, até que chamaram os pais dele e perguntaram:
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@dfd3570c
+Este é o filho de vocês, que vocês dizem que nasceu cego? Como é que agora ele enxerga?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Blind man's mother
+@568aec3b
+Sabemos que ele é nosso filho e que nasceu cego. Mas como agora enxerga ou quem abriu os olhos dele, nós não sabemos. || Ele já tem idade. Perguntem a ele.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@91154754
+\C[6]Os pais dele disseram isso porque tinham medo dos judeus. || \C[6]Pois os judeus já tinham decidido que quem reconhecesse Jesus como o Cristo seria expulso da sinagoga.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@442a7ece
+Dê glória a Deus! Nós sabemos que esse homem é pecador.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@a114c672
+Se ele é pecador, não sei. Uma coisa eu sei: eu era cego, e agora enxergo!
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@bb5c0d26
+O que ele fez com você? Como abriu os seus olhos?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@f6dfb5de
+Eu já contei, e vocês não me ouviram. Por que querem ouvir de novo? Será que vocês também querem se tornar discípulos dele?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@ad1d064d
+Discípulo dele é você; nós somos discípulos de Moisés. Sabemos que Deus falou a Moisés, mas esse aí nem sabemos de onde é.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@b69b46b0
+Isso é mesmo incrível! Vocês não sabem de onde ele é, e no entanto ele abriu os meus olhos. || Sabemos que Deus não ouve os pecadores, mas ouve quem o adora e faz a sua vontade. || Nunca se ouviu dizer que alguém tenha aberto os olhos de um cego de nascença. Se esse homem não viesse de Deus, não poderia fazer nada.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@be2ccd6e
+Você nasceu cheio de pecado, e vem nos ensinar?
+
+# Map045
+@46e16599
+Está trancado...
+
+# Map045
+@f7f8de3e
+Aqui não há nada que me interesse.
+
+# Map047 (Inn (Posada))
+@70670869
+Esta comida é apimentada demais para mim...
+
+# Map049 (Inn (Posada))
+@cac8d1c7
+Há um mapa de Israel aqui. Quer vê-lo?
+
+# Map049 (Inn (Posada))
+@a610f82b
+Este dinheiro não é seu.
+
+# Map050 (Jordan river (Río Jordan))
+@859bfd32
+Depois que João foi preso, Jesus foi para a Galileia anunciando o evangelho de Deus. Ele dizia: “O tempo se cumpriu, e o Reino de Deus está próximo. || Arrependam-se e creiam no evangelho!” || Ele precisava passar pela Samaria. Então chegou a uma cidade da Samaria chamada Sicar, perto do terreno que Jacó tinha dado a seu filho José.
+
+# Map052 (Sychar (Samaria)) — Samaritan woman
+@99111a2d
+Jesus é a água viva!
+
+# Map052 (Sychar (Samaria)) — Jesus
+@732b7706
+A minha comida é fazer a vontade daquele que me enviou e completar a sua obra. || Vocês não dizem: “Ainda faltam quatro meses para a colheita”? Eu lhes digo: levantem os olhos e vejam os campos, pois já estão maduros para a colheita. || Quem colhe já recebe o seu salário e junta fruto para a vida eterna, para que se alegrem juntos o que semeia e o que colhe. || Pois nisto é verdadeiro o ditado: “Um semeia, e outro colhe.” Eu enviei vocês para colher aquilo em que não trabalharam; || outros fizeram o trabalho duro, e vocês entraram no trabalho deles.
+
+# Map052 (Sychar (Samaria))
+@c25bda6c
+Tu és verdadeiramente o Salvador do mundo.
+
+# Map052 (Sychar (Samaria))
+@3a8aae01
+Agora não cremos mais só por causa das suas palavras; nós mesmos ouvimos e sabemos que este homem é de fato o Salvador do mundo.
+
+# Map052 (Sychar (Samaria)) — Samaritan woman
+@6bfaa8b7
+Saiam da nossa casa!
+
+# Map052 (Sychar (Samaria)) — Samaritan
+@39792910
+Não queremos vocês aqui!
+
+# Map052 (Sychar (Samaria)) — Jesus
+@0d6cef6a
+O Reino de Deus não vem de modo que se possa observar. Nem se dirá: “Ele está aqui” ou “Está ali”. Pois o Reino de Deus está no meio de vocês.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@d28a43ca
+Pois, assim como o relâmpago brilha e ilumina o céu de uma ponta à outra, assim será o Filho do Homem no seu dia.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@6f37d01a
+Mas antes é preciso que ele sofra muitas coisas e seja rejeitado por esta geração.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@5660ab1a
+Assim como foi nos dias de Noé, também será nos dias do Filho do Homem.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@4070c6db
+As pessoas comiam e bebiam, casavam e davam-se em casamento, até o dia em que Noé entrou na arca. Então veio o dilúvio e destruiu a todos.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@3ded0aae
+Foi assim também nos dias de Ló: as pessoas comiam e bebiam, compravam e vendiam, plantavam e construíam. || Mas, no dia em que Ló saiu de Sodoma, choveu fogo e enxofre do céu e destruiu a todos.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@de5cc286
+No dia em que o Filho do Homem se manifestar, quem estiver no terraço, com os seus bens dentro de casa, não desça para pegá-los; || do mesmo modo, quem estiver no campo não volte para trás.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@13b8b861
+Lembrem-se da mulher de Ló! Quem procurar salvar a sua vida vai perdê-la, mas quem perder a sua vida vai preservá-la.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@d6c26057
+Eu lhes digo: naquela noite, duas pessoas estarão numa cama: uma será levada e a outra deixada. || Duas mulheres estarão moendo trigo juntas: uma será levada e a outra deixada.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@0fdacdee
+Duas pessoas estarão no campo: uma será levada e a outra deixada.
+
+# Map052 (Sychar (Samaria)) — Pharisee
+@f74068d7
+Onde, Senhor?
+
+# Map052 (Sychar (Samaria)) — Jesus
+@b1043968
+Onde houver um cadáver, ali se juntarão os abutres.
+
+# Map053 (Gennesaret (Genesaret))
+@540e295f
+Não sobrou água para a purificação...
+
+# Map057 (Synagogue (Sinagoga)) — Freed man
+@eb9e31f0
+Estou meio tonto...
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@475a6dd0
+\C[6]Adoro ver que você se interessa pelas partes da sinagoga, \C[11]\N[23]\C[6]. Esta plataforma se chama Bimá, e é nela que o rabino lê a Torá.
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@94422f8a
+\C[6]Isto aqui se chama Menorá: é o candelabro de sete braços.
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@757c08ea
+\C[6]É aqui que se guardam os rolos sagrados da Torá. Este espaço se chama Arca.
+
+# Map057 (Synagogue (Sinagoga)) — Priest
+@55eb196e
+Este não é Jesus, o filho de José? Nós conhecemos o pai e a mãe dele. Como é que agora ele diz: ‘Eu desci do céu’?
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@83cd9378
+Parem de murmurar entre vocês. Ninguém pode vir a mim se o Pai, que me enviou, não o atrair; e eu o ressuscitarei no último dia. || Está escrito nos Profetas: ‘E todos serão ensinados por Deus.’
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@c9e1b89c
+Todo aquele que ouviu o Pai e aprendeu dele vem a mim.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@8f68aed5
+Não que alguém tenha visto o Pai; só aquele que vem de Deus viu o Pai. Em verdade, em verdade lhes digo: quem crê tem a vida eterna. || Eu sou o pão da vida.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@6aa5fdf8
+Os pais de vocês comeram o maná no deserto e, mesmo assim, morreram. Mas este é o pão que desce do céu, para que quem dele comer não morra.
+
+# Map057 (Synagogue (Sinagoga)) — Priest
+@5ef2aaa0
+Como este homem pode nos dar a sua carne para comer?
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@04e9dfab
+Em verdade, em verdade lhes digo: se vocês não comerem a carne do Filho do Homem e não beberem o seu sangue, não terão vida em vocês. || Quem come a minha carne e bebe o meu sangue tem a vida eterna, e eu o ressuscitarei no último dia.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@089c592b
+Pois a minha carne é verdadeira comida, e o meu sangue é verdadeira bebida. Quem come a minha carne e bebe o meu sangue permanece em mim, e eu nele.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@65bd3657
+Assim como o Pai, que vive, me enviou, e eu vivo por causa do Pai, assim também quem se alimenta de mim viverá por minha causa.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@cf7eb245
+Este é o pão que desceu do céu. Não é como o maná que os pais de vocês comeram e, mesmo assim, morreram. || Quem come deste pão viverá para sempre.
+
+# Map057 (Synagogue (Sinagoga))
+@dc204e74
+Este ensinamento é difícil. Quem consegue aceitá-lo?
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@05611db8
+Isso escandaliza vocês? E se vocês virem o Filho do Homem subir para onde estava antes? || O Espírito é que dá vida; a carne não serve para nada.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@2d14c1db
+As palavras que eu lhes disse são espírito e são vida. Mas há alguns de vocês que não creem. || É por isso que eu lhes disse que ninguém pode vir a mim, a não ser que isso lhe seja concedido pelo Pai.
+
+# Map057 (Synagogue (Sinagoga))
+@3c207b9f
+Tem um buraco.
+
+# Map058 — Leper
+@1f239052
+Eu vou morrer...
+
+# Map058 — Leper
+@72d2a7e9
+Que vida dura!
+
+# Map058 — Leper
+@f05e3587
+Vamos todos morrer.
+
+# Map058 — Leper
+@3982a991
+O que será de nós? Puseram a gente em cavernas, longe de todo mundo...
+
+# Map058 — Jesus
+@e0648a90
+A lepra é uma doença contagiosa... não chegue perto.
+
+# Map058 — Healed leper
+@aa070e43
+Jesus me curou! Mas não conte a ninguém: ele não quer que as pessoas saibam. Ah... mas é você... Ops!
+
+# Map059 — Jesus
+@8eb818a0
+Ninguém costura um remendo de pano novo numa roupa velha. Se fizer isso, o remendo novo repuxa a roupa velha, e o rasgo fica pior.
+
+# Map059 — Jesus
+@a443d159
+E ninguém põe vinho novo em odres velhos. Se fizer isso, o vinho rebentará os odres, e tanto o vinho como os odres se perderão. || Vinho novo se põe em odres novos.
+
+# Map059 — \C[6]Teacher
+@ee8180fc
+\C[6]Os discípulos de João e os fariseus jejuavam com frequência. Algumas pessoas foram perguntar a Jesus:
+
+# Map059
+@e37a319a
+Por que os teus discípulos não jejuam, como os discípulos de João e os dos fariseus?
+
+# Map059 — Jesus
+@0bcfda8e
+Como podem os convidados do casamento jejuar enquanto o noivo está com eles? Enquanto têm o noivo com eles, não podem jejuar.
+
+# Map059 — Jesus
+@b3726eed
+Mas chegará o tempo em que o noivo lhes será tirado; então eles jejuarão.
+
+# Map059 — Mary
+@684d271d
+Jesus, senta-te para jantar com os fariseus e os mestres da Lei. Mas toma cuidado...
+
+# Map059
+@eb999c04
+Que quadro lindo!
+
+# Map059
+@cd0c3530
+Nesta casa nunca falta comida.
+
+# Map059 — Jesus
+@15d5f8c4
+Levi (Mateus) será um apóstolo muito importante. É um homem muito culto; acho que ele poderia escrever um livro contando tudo o que eu vim mostrar às pessoas.
+
+# Map060 — Disciple
+@1054dac8
+Mestre, podes me explicar de novo a parábola do semeador?
+
+# Map060 — Jesus
+@ef63407d
+O semeador semeia a palavra. || Alguns são como as sementes à beira do caminho, onde a palavra é semeada. Assim que a ouvem, Satanás vem e tira a palavra que foi semeada neles. || Outros são como as sementes semeadas em terreno pedregoso. Ouvem a palavra e logo a recebem com alegria, || mas não têm raiz e duram pouco tempo. Quando chega a dificuldade ou a perseguição por causa da palavra, logo desistem. || Outros são como as sementes semeadas entre os espinhos. Ouvem a palavra, || mas as preocupações desta vida, a ilusão das riquezas e o desejo de outras coisas entram e sufocam a palavra, e ela não dá fruto. || Outros ainda são como as sementes semeadas em terra boa. Ouvem a palavra, a recebem e dão fruto: trinta, sessenta e até cem vezes mais.
+
+# Map060 — Jesus
+@e26cbcf4
+Alguém traz uma lamparina para pô-la debaixo de um cesto ou debaixo da cama? Não a coloca num suporte?
+
+# Map060 — Jesus
+@09ee5228
+Pois não há nada escondido que não venha a ser revelado, nem nada oculto que não venha à luz. Quem tem ouvidos para ouvir, ouça.
+
+# Map060 — Jesus
+@ac0e379c
+Prestem atenção ao que vocês ouvem. Com a medida com que medirem, vocês serão medidos, e ainda mais lhes será acrescentado.
+
+# Map060 — Jesus
+@c9658c96
+Pois a quem tem, mais será dado. Mas de quem não tem, até o que tem lhe será tirado.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@17ad35dc
+Portanto, não se preocupem, dizendo: ‘Que vamos comer?’ ou ‘Que vamos beber?’ ou ‘Que vamos vestir?’
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@19b69c10
+Pois os pagãos é que correm atrás de todas essas coisas, e o Pai de vocês, que está nos céus, sabe que vocês precisam delas.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@c1a383c7
+Busquem em primeiro lugar o Reino de Deus e a sua justiça, e todas essas coisas lhes serão acrescentadas. || Portanto, não se preocupem com o amanhã, pois o amanhã trará as suas próprias preocupações. Basta a cada dia o seu próprio mal.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@007b5b84
+E por que vocês se preocupam com a roupa? Vejam como crescem os lírios do campo: eles não trabalham nem fiam. || Mas eu lhes digo que nem Salomão, em toda a sua glória, se vestiu como um deles. || Se Deus veste assim a erva do campo, que hoje existe e amanhã é lançada ao forno, não vestirá muito mais a vocês, gente de pouca fé?
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@6eee1f32
+Vocês não valem muito mais do que elas? Quem de vocês, por mais que se preocupe, pode acrescentar uma única hora à sua vida?
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Young Jesus
+@e7761231
+Mãe, você é a melhor!
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@98132a6a
+Qual de vocês, se o filho lhe pedir pão, lhe dará uma pedra? Ou, se pedir um peixe, lhe dará uma cobra? || Se vocês, que são maus, sabem dar coisas boas aos seus filhos, quanto mais o Pai de vocês, que está nos céus, dará coisas boas aos que lhe pedirem!
+
+# Map075 — Levi
+@c5068330
+Mestre, seria bom sair. Esta casa está cheia. Tu precisas descansar.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@a22107fe
+E por que vocês não julgam por si mesmos o que é justo? || Quando você estiver indo com o seu adversário ao magistrado, faça todo o esforço para entrar em acordo com ele no caminho. Do contrário, ele poderá arrastar você ao juiz,
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@492427a0
+o juiz poderá entregar você ao guarda, e o guarda poderá jogar você na prisão. Eu lhe digo: você não sairá de lá enquanto não pagar o último centavo.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Disciple
+@0bdb53f3
+Como vamos conseguir nos defender dos fariseus e dos mestres da Lei?
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@ba0d109f
+Quando levarem vocês às sinagogas, aos governantes e às autoridades, não se preocupem com a maneira de se defender nem com o que dizer;
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@317871c1
+pois naquela hora o Espírito Santo lhes ensinará o que devem dizer.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@be5d14d0
+Estejam prontos para servir e mantenham as lamparinas acesas. || Sejam como servos que esperam o seu senhor voltar da festa de casamento, para que, quando ele chegar e bater, possam abrir-lhe a porta imediatamente.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@cd5a0d66
+Felizes os servos que o senhor encontrar vigiando quando voltar. || Em verdade lhes digo: ele mesmo se vestirá para servir, os fará sentar à mesa e virá servi-los.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@2c05ce5d
+Mesmo que ele chegue à meia-noite ou de madrugada e os encontre atentos, felizes serão esses servos!
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@a6a6c45e
+Mas entendam isto: se o dono da casa soubesse a que hora viria o ladrão, não deixaria que a sua casa fosse arrombada. || Vocês também precisam estar prontos, porque o Filho do Homem virá numa hora em que vocês não esperam.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Disciple
+@3866ce66
+Senhor, contas essa parábola para nós ou para todos?
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@ee0981e8
+Quem é, então, o administrador fiel e sensato, a quem o senhor encarrega dos seus servos para lhes dar a sua porção de comida no tempo certo?
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@1ee72fdf
+Feliz aquele servo que o seu senhor encontrar fazendo assim quando voltar. Em verdade lhes digo: ele o encarregará de todos os seus bens.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@39fdb0af
+Mas suponham que esse servo diga em seu coração: ‘Meu senhor está demorando a chegar’, e comece a bater nos criados e nas criadas, e a comer, a beber e a se embriagar. || O senhor daquele servo virá num dia em que ele não espera e numa hora que ele não sabe, e o castigará severamente.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@92132f70
+E lhe dará um lugar junto com os infiéis.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Disciple
+@db7e7112
+Jesus, eu te admiro.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@3dfba4a9
+Eu vim lançar fogo sobre a terra, e como gostaria que já estivesse aceso! || Mas tenho de passar por um batismo, e como estou angustiado até que ele se cumpra!
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@b807a2e6
+Vocês pensam que eu vim trazer paz à terra? Não, eu lhes digo, mas divisão. || De agora em diante, cinco pessoas numa mesma casa estarão divididas, três contra duas e duas contra três.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@0c323f11
+Estarão divididos pai contra filho e filho contra pai, mãe contra filha e filha contra mãe, sogra contra nora e nora contra sogra.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@dd5f99b9
+Quando vocês veem uma nuvem subindo no oeste, logo dizem: ‘Vem chuva’, e assim acontece. || E, quando sopra o vento sul, dizem: ‘Vai fazer calor’, e assim é. Hipócritas!
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@a5918d53
+Vocês sabem interpretar o aspecto da terra e do céu. Como é que não sabem interpretar o tempo presente?
+
+# Map079 (Tiberias (Tiberíades))
+@9396d19e
+Fazer o serviço de casa cansa...
+
+# Map079 (Tiberias (Tiberíades))
+@3b85850f
+Quero comprar uma coisa, mas não tenho dinheiro suficiente...
+
+# Map080 — Jairus's daughter
+@5eead8e8
+Foi Jesus!
+
+# Map080
+@0779d3ff
+Ela está viva!
+
+# Map088
+@4f53351f
+Viva Jesus!
+
+# Map089 — Jesus
+@93f2f82e
+O que sai do homem, isso é o que o torna impuro. || Pois é de dentro do coração dos homens que saem os maus pensamentos, as imoralidades sexuais, os roubos, os homicídios, os adultérios, || as cobiças, as maldades, o engano, a devassidão, a inveja, a calúnia, o orgulho e a insensatez. || Todos esses males vêm de dentro, e são eles que tornam o homem impuro.
+
+# Map089
+@1b6fec0d
+Na casa de Tadeu dá para ver como ele é estudioso.
+
+# Map090 (Tyre (Tiro))
+@1be7479d
+Parece que a hospedaria está cheia... Vamos ter que procurar outro lugar.
+
+# Map090 (Tyre (Tiro))
+@95ce0ec4
+Estou perdida, não me lembro onde fica a minha casa... Você pode me ajudar?
+
+# Map091 — Jesus
+@a3e2eee9
+Quando me olho no espelho, estou vendo o próprio Deus.
+
+# Map091 — Jesus
+@ccbb7d13
+O que você está procurando, Judas?
+
+# Map091 — Judas Iscariot
+@c09b6042
+Hum... nada.
+
+# Map094 (Magdala (Magadán)) — Jesus
+@af53b00d
+Os homens de Nínive se levantarão no juízo com esta geração e a condenarão;
+
+# Map094 (Magdala (Magadán)) — Jesus
+@1f575bb2
+porque eles se arrependeram com a pregação de Jonas, e aqui está quem é maior do que Jonas.
+
+# Map094 (Magdala (Magadán)) — Jesus
+@9e0e7af9
+A Rainha do Sul se levantará no juízo com esta geração e a condenará;
+
+# Map094 (Magdala (Magadán)) — Jesus
+@336bb4cb
+porque ela veio dos confins da terra para ouvir a sabedoria de Salomão, e aqui está quem é maior do que Salomão.
+
+# Map094 (Magdala (Magadán)) — Jesus
+@ee5d79f3
+Quando um espírito impuro sai de um homem, passa por lugares áridos procurando descanso e não encontra. Então diz: ‘Voltarei para a casa de onde saí.’
+
+# Map094 (Magdala (Magadán)) — Jesus
+@10dd9673
+Ao voltar, encontra a casa vazia, varrida e arrumada.
+
+# Map094 (Magdala (Magadán)) — Jesus
+@da43ddd5
+Então vai e traz consigo outros sete espíritos piores do que ele, e eles entram e passam a morar ali. E o estado final daquele homem fica pior do que o primeiro. || Assim acontecerá com esta geração perversa.
+
+# Map095 (Caesarea Philippi (Cesarea de Filip)) — Roman Soldier
+@d987e2b9
+Não queremos gente como vocês aqui. Mal posso esperar pelo dia em que a religião de vocês desapareça.
+
+# Map096 — Jesus
+@587d01ab
+De que adianta a alguém ganhar o mundo inteiro e perder a sua alma? Ou o que alguém pode dar em troca da sua alma?
+
+# Map096 — Jesus
+@b4b3ac61
+Se alguém se envergonhar de mim e das minhas palavras nesta geração adúltera e pecadora,
+
+# Map096 — Jesus
+@2387c42e
+o Filho do Homem também se envergonhará dele quando vier na glória de seu Pai com os santos anjos.
+
+# Map097 (Mount Tabor (Monte Tabor)) — Philip
+@30661742
+Vamos esperar por ti aqui, Jesus.
+
+# Map097 (Mount Tabor (Monte Tabor)) — Nathanael
+@70728332
+Se precisares de alguma coisa, sabes onde estamos.
+
+# Map097 (Mount Tabor (Monte Tabor)) — Nathanael
+@26129d5a
+Por que nós não conseguimos expulsá-lo?
+
+# Map097 (Mount Tabor (Monte Tabor)) — Jesus
+@84dd3934
+Esta espécie não pode sair a não ser pela oração.
+
+# Map097 (Mount Tabor (Monte Tabor)) — Andrew
+@effdb78d
+Vejo que vais levar o meu irmão Pedro contigo. Se quiseres, eu também posso ir.
+
+# Map118 (Inn (Posada))
+@00cf48dc
+A melhor hospedaria da Galileia, sem dúvida nenhuma.
+
+# Map120 — James the Less
+@a2a68667
+Jesus, esta é a minha casa, e de agora em diante é tua também. Eu te seguirei aonde quer que fores.
+
+# Map120 — James the Less
+@77ff5969
+Olá, eu sou Tiago, filho de Alfeu, e desejo de todo o coração conhecer um dia o Messias, o Salvador.
+
+# Map130
+@ffdd29f4
+A Torá diz: “Não cobiçarás a mulher do teu próximo.” Então por que você está me olhando?
+
+# Map130
+@6f2d65e8
+Eu não sei nadar! Ah, espere, a água não passa da minha cabeça. Deixa pra lá...
+
+# Map130
+@d69ab421
+Estou com vergonha... Não sei se tomo banho. Não gosto do meu corpo... E você, o que vai fazer?
+
+# Map131 (Inn (Posada))
+@5623f931
+Espero conhecer o Messias um dia. Você consegue imaginar?
+
+# Map131 (Inn (Posada)) — Jesus
+@09c737bb
+Sou eu. Prazer em conhecer você. Siga-me e você conhecerá o caminho, a verdade e a vida.
+
+# Map131 (Inn (Posada)) — Roman Centurion
+@d2fb7a0c
+Por que você está falando comigo? Eu poderia mandar crucificar você!
+
+# Map132
+@d30a5c84
+Quanta comida!
+
+# Map132
+@a1115e4b
+Há livros muito interessantes aqui.
+
+# Map132
+@af15309c
+A gaveta está trancada.
+
+# Map133 — Jesus
+@d034477c
+Estes são os escritos de Simão, o Zelote. Ele será um ótimo discípulo.
+
+# Map133 — Sister of Simon the Zealot
+@b275e78a
+Se Simão for contigo, quer dizer que ele nunca mais vai voltar?
+
+# Map133 — Jesus
+@9aab6178
+Simão irá comigo até os confins da terra. Ele dará a vida e morrerá por minha causa, na Jordânia. Sinto muito... Psiu! Por favor, não conte a ele.
+
+# Map133 — Jesus
+@2ac89c93
+Hummm...
+
+# Map133
+@27d611e1
+Está trancado.
+
+# Map134 (Prison (Prisión))
+@c5ca3353
+O guarda romano tem muito ouro!
+
+# Map135 — Jesus
+@a714bd83
+Uma ampulheta! Ela me faz pensar que não sabemos nem o dia nem a hora da nossa morte. Precisamos estar prontos. E você, \C[11]\N[23]\C[0], está {pronto|pronta}?
+
+# Map135 — Jesus
+@dce3ec9a
+É isso que eu gosto de ouvir!
+
+# Map135 — Jesus
+@09ce501a
+Não se preocupe, isso é normal. Ninguém quer a morte física. Mas a vida eterna nos espera!
+
+# Map138
+@b42eb52e
+Adoro tomar banho!
+
+# Map140 (Synagogue (Sinagoga)) — Priest
+@15095d07
+Não me incomode. Nem rezar em paz a gente pode mais...
+
+# Map143
+@185e2ada
+Você não pode subir. É um quarto particular.
+
+# Map143
+@1ec3b53b
+Está procurando Maria Madalena? Acho que ela trabalha aqui, no andar de cima.
+
+# Map143
+@4e52b59e
+Bebi demais...
+
+# Map143
+@b048da60
+Está tudo tão gostoso!
+
+# Map153 (Bethany (Betania))
+@0a563ab6
+Vejam como ele o amava!
+
+# Map153 (Bethany (Betania))
+@256921f1
+Este homem, que abriu os olhos do cego, não poderia também ter impedido que Lázaro morresse?
+
+# Map153 (Bethany (Betania)) — Jesus
+@9d2ebce4
+Tirem a pedra.
+
+# Map153 (Bethany (Betania)) — Martha
+@a5a20fb8
+Senhor, ele já cheira mal. Já faz quatro dias.
+
+# Map153 (Bethany (Betania)) — Jesus
+@3c69cfc1
+Eu não lhe disse que, se você cresse, veria a glória de Deus?
+
+# Map153 (Bethany (Betania)) — \C[6]Teacher
+@ebd8065e
+\C[6]Aconselho você a comprar um castiçal. É perigoso andar no escuro.
+
+# Map153 (Bethany (Betania))
+@720c0445
+Simão, o fariseu, mora a leste de Betânia, perto do rio.
+
+# Map153 (Bethany (Betania)) — Jesus
+@ed612eef
+Qual de vocês, querendo construir uma torre, não se senta primeiro para calcular o custo e ver se tem o necessário para terminá-la?
+
+# Map153 (Bethany (Betania)) — Jesus
+@1e15a22d
+Senão, se lançar o alicerce e não conseguir terminar a obra, todos os que virem começarão a zombar dele, || dizendo: ‘Este homem começou a construir e não conseguiu terminar.’
+
+# Map153 (Bethany (Betania)) — Jesus
+@38d5a6f7
+Ou qual rei, indo guerrear contra outro rei, não se senta primeiro para pensar se pode enfrentar com dez mil homens aquele que vem contra ele com vinte mil? || Se não puder, enviará uma comitiva enquanto o outro ainda está longe, para pedir condições de paz.
+
+# Map153 (Bethany (Betania)) — Jesus
+@5e8b9294
+Do mesmo modo, qualquer um de vocês que não renunciar a tudo o que tem não pode ser meu discípulo.
+
+# Map154 — Martha
+@da8f03a6
+Não gosto de cozinhar...
+
+# Map154 — Mary of Bethany
+@b789cd4e
+Adoro aprender!
+
+# Map154 — Lazarus
+@a8016ea2
+Estou com fome...
+
+# Map154 — Judas Iscariot
+@7be2ee2e
+Não estou fazendo nada, só estou olhando...
+
+# Map154 — Nicodemus
+@d77dd988
+Como pode ser isso?
+
+# Map154 — Jesus
+@3aa09ed4
+Você é mestre em Israel e não entende essas coisas? || Em verdade, em verdade lhe digo: nós falamos do que sabemos e damos testemunho do que vimos, e mesmo assim vocês não aceitam o nosso testemunho.
+
+# Map154 — Jesus
+@68a13913
+Se eu lhes falei de coisas terrenas e vocês não creem, como crerão se eu lhes falar de coisas celestiais?
+
+# Map154 — Jesus
+@a8edbfb9
+Ninguém subiu ao céu, a não ser aquele que desceu do céu: o Filho do Homem.
+
+# Map154 — Jesus
+@216f59cc
+Assim como Moisés levantou a serpente no deserto, assim também é necessário que o Filho do Homem seja levantado, para que todo aquele que nele crer tenha a vida eterna.
+
+# Map154 — Jesus
+@8567c999
+Porque Deus amou tanto o mundo que deu o seu Filho único, para que todo aquele que nele crer não pereça, mas tenha a vida eterna.
+
+# Map154 — Jesus
+@4f388919
+Pois Deus não enviou o seu Filho ao mundo para condenar o mundo, mas para que o mundo seja salvo por meio dele.
+
+# Map154 — Jesus
+@36292586
+Quem crê nele não é condenado, mas quem não crê já está condenado, porque não creu no nome do Filho único de Deus.
+
+# Map154 — Jesus
+@8b78696e
+E o julgamento é este: a Luz veio ao mundo, mas os homens amaram mais as trevas do que a Luz, porque as suas obras eram más.
+
+# Map154 — Jesus
+@922ce144
+Todo aquele que faz o mal odeia a Luz e não se aproxima da Luz, para que as suas obras não sejam expostas.
+
+# Map154 — Jesus
+@1c7ed7a5
+Mas quem pratica a verdade se aproxima da Luz, para que se veja claramente que as suas obras são feitas em Deus.
+
+# Map158 — Jesus
+@5291ef54
+Quem se divorcia da sua mulher e se casa com outra comete adultério contra ela. E, se a mulher se divorciar do seu marido e se casar com outro, comete adultério.
+
+# Map158 — Jesus
+@f0cfaa92
+Eu abençoo você.
+
+# Map158 — \C[6]Teacher
+@5d0a0fb5
+\C[6]Traziam crianças a Jesus para que ele pusesse as mãos sobre elas, e os discípulos repreendiam quem as trazia.
+
+# Map158 — Jesus
+@a4556854
+Deixem as crianças virem a mim e não as impeçam! Pois o Reino de Deus pertence aos que são como elas.
+
+# Map158 — \C[6]Teacher
+@ebe9f338
+\C[6]“Em verdade lhes digo: quem não receber o Reino de Deus como uma criança, de modo nenhum entrará nele.” || \C[6]E ele tomou as crianças nos braços, pôs as mãos sobre elas e as abençoou.
+
+# Map158
+@92cee34c
+Bom Mestre, o que devo fazer para herdar a vida eterna?
+
+# Map158 — Jesus
+@6fcd0d48
+Por que você me chama de bom? Ninguém é bom, a não ser um só: Deus.
+
+# Map158 — Jesus
+@91ea80f4
+Você conhece os mandamentos: ‘Não mate, não cometa adultério, não roube, não dê falso testemunho, não engane ninguém, honre seu pai e sua mãe.’
+
+# Map158
+@966bf972
+Mestre, tudo isso eu tenho cumprido desde a minha juventude.
+
+# Map158 — Jesus
+@3d64739c
+Falta uma coisa para você: vá, venda tudo o que tem e dê aos pobres, e você terá um tesouro no céu. Depois venha e siga-me.
+
+# Map158 — \C[6]Teacher
+@eda33e52
+\C[6]Mas o homem ficou abatido com essas palavras e foi embora triste, porque tinha muitos bens.
+
+# Map158 — Jesus
+@b410d4bf
+Como é difícil para os ricos entrar no Reino de Deus!
+
+# Map158 — Jesus
+@15e87ba1
+Filhos, como é difícil entrar no Reino de Deus! || É mais fácil um camelo passar pelo buraco de uma agulha do que um rico entrar no Reino de Deus.
+
+# Map158
+@ab327e02
+Então, quem pode ser salvo?
+
+# Map158 — Jesus
+@b8414cd2
+Para os homens é impossível, mas não para Deus. Pois para Deus tudo é possível.
+
+# Map168 (Ephraim (Efraín))
+@6b167a38
+Senhor, eu te seguirei aonde quer que fores.
+
+# Map168 (Ephraim (Efraín)) — Jesus
+@45b033be
+Deixe que os mortos sepultem os seus próprios mortos. Você, porém, vá e anuncie o Reino de Deus.
+
+# Map168 (Ephraim (Efraín))
+@72a8dcbe
+Eu te seguirei, Senhor; mas deixa-me primeiro despedir-me da minha família.
+
+# Map168 (Ephraim (Efraín)) — Jesus
+@0d85b705
+Ninguém que põe a mão no arado e olha para trás é apto para o Reino de Deus.
+
+# Map168 (Ephraim (Efraín))
+@0f0b9243
+Jesus! Toma, estou te dando 20 denários.
+
+# Map168 (Ephraim (Efraín))
+@da5770c2
+x20: \I[314] Denários
+
+# Map172 — Jesus
+@1fc8a256
+Vocês sabem que aqueles que são considerados governantes das nações as dominam, e os seus grandes exercem autoridade sobre elas.
+
+# Map172 — Jesus
+@269ef5eb
+Mas entre vocês não será assim.
+
+# Map172 — Jesus
+@30f22f28
+Quem quiser tornar-se grande entre vocês deverá ser o seu servo, e quem quiser ser o primeiro deverá ser escravo de todos.
+
+# Map172 — Jesus
+@36839cdd
+Pois nem mesmo o Filho do Homem veio para ser servido, mas para servir e dar a sua vida em resgate por muitos.
+
+# Map175 (Casa Simón el Fariseo) — Jesus
+@16a93679
+Você está vendo esta mulher? Quando entrei na sua casa, você não me deu água para os pés, mas ela molhou os meus pés com as suas lágrimas e os enxugou com os seus cabelos.
+
+# Map175 (Casa Simón el Fariseo) — Jesus
+@a8487e5e
+Você não me saudou com um beijo, mas ela, desde que entrei, não parou de beijar os meus pés. || Você não ungiu a minha cabeça com óleo, mas ela ungiu os meus pés com perfume. || Por isso eu lhe digo: os muitos pecados dela foram perdoados, pois ela amou muito. Mas aquele a quem pouco se perdoa, pouco ama.
+
+# Map179 — Judas Thaddaeus
+@420dd4fe
+Senhor, por que vais te revelar a nós e não ao mundo?
+
+# Map179 — Jesus
+@90863a5c
+Se alguém me ama, guardará a minha palavra. Meu Pai o amará, e nós viremos a ele e faremos nele a nossa morada. Quem não me ama não guarda as minhas palavras.
+
+# Map179 — Jesus
+@5e4bfef4
+A palavra que vocês ouvem não é minha, mas do Pai que me enviou.
+
+# Map180 (Jerusalem (New City) / Jerusalén (Ciudad Nueva)) — Jesus
+@a3d526af
+Filhas de Jerusalém, não chorem por mim; chorem por vocês mesmas e por seus filhos.
+
+# Map180 (Jerusalem (New City) / Jerusalén (Ciudad Nueva)) — Jesus
+@db93bf57
+Pois virão dias em que se dirá: ‘Felizes as estéreis, os ventres que nunca geraram e os seios que nunca amamentaram!’
+
+# Map180 (Jerusalem (New City) / Jerusalén (Ciudad Nueva)) — Jesus
+@7370b911
+Então começarão a dizer aos montes: ‘Caiam sobre nós!’ e às colinas: ‘Cubram-nos!’ Pois, se fazem isso com a árvore verde, o que acontecerá com a seca?
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Pontius Pilate
+@7bc5e7f6
+De onde você é?
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Pontius Pilate
+@86433961
+Você se recusa a falar comigo? Não sabe que eu tenho autoridade para soltar você e autoridade para crucificar você?
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Jesus
+@3a5fd4b4
+Você não teria nenhuma autoridade sobre mim, se ela não lhe fosse dada do alto. Por isso, aquele que me entregou a você é culpado de um pecado maior.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Roman Soldier
+@809850a2
+Salve, Rei dos Judeus!
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Roman Centurion
+@b779dac5
+Certamente este homem era justo!
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — \C[6]Teacher
+@4b90c345
+\C[6]Enquanto as mulheres estavam a caminho, alguns dos guardas foram à cidade e contaram aos chefes dos sacerdotes tudo o que tinha acontecido.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — \C[6]Teacher
+@2097b340
+\C[6]Depois de se reunirem com os anciãos e fazerem um plano, os chefes dos sacerdotes deram aos soldados uma grande quantia de dinheiro e lhes disseram:
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Priest
+@90b070cd
+Vocês devem dizer: ‘Os discípulos dele vieram de noite e o roubaram enquanto estávamos dormindo.’ Se isso chegar aos ouvidos do governador, nós o convenceremos e livraremos vocês de problemas.
+
+# Map184 (Emmaus (Emmaús))
+@0e3f73b2
+Nós esperávamos que fosse ele quem iria libertar Israel. E, além de tudo isso, já é o terceiro dia desde que essas coisas aconteceram. || Além disso, algumas mulheres do nosso grupo nos deixaram espantados. Elas foram ao túmulo hoje de madrugada, || mas não encontraram o corpo dele. Voltaram dizendo que tinham visto uma visão de anjos, que disseram que ele está vivo. || Depois, alguns dos nossos companheiros foram ao túmulo e encontraram tudo como as mulheres tinham dito. Mas a ele não viram.

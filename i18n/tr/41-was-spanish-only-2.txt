@@ -1,0 +1,1691 @@
+# Speaker names, choices and database texts
+@speaker:Peter's mother-in-law
+Petrus'un kayınvalidesi
+
+@speaker:Samaritan woman
+Samiriyeli kadın
+
+@speaker:Freed man
+Kurtulan adam
+
+@speaker:Single woman
+Bekâr kadın
+
+@speaker:Waiter
+Garson
+
+@speaker:Anna
+Anna
+
+@speaker:Temple guard
+Tapınak muhafızı
+
+@speaker:Nicodemus (priest)
+Nikodim (kâhin)
+
+@speaker:Jewish woman
+Yahudi kadın
+
+@speaker:Blind man's mother
+Kör adamın annesi
+
+@speaker:Healed leper
+İyileşen cüzamlı
+
+@speaker:Jairus's daughter
+Yair'in kızı
+
+@speaker:James the Less
+Küçük Yakup
+
+@speaker:Sister of Simon the Zealot
+Gayretli Simun'un kız kardeşi
+
+@speaker:Mary of Bethany
+Beytanyalı Meryem
+
+@speaker:Lazarus
+Lazar
+
+@speaker:Judas Thaddaeus
+Yahuda Taday
+
+@choice:No, sorry.
+Hayır, kusura bakma.
+
+@choice:No, I don't know this town.
+Hayır, bu kasabayı tanımıyorum.
+
+@choice:Sorry
+Özür dilerim
+
+@choice:I won't do it again
+Bir daha yapmam
+
+@choice:Take a bath
+Yıkan
+
+@choice:Don't take a bath
+Yıkanma
+
+@choice:I'll tell
+Söyleyeceğim
+
+@choice:I won't tell
+Söylemeyeceğim
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@a8e9a2f8
+Balta ağaçların köküne dayanmış bile. İyi meyve vermeyen her ağaç kesilip ateşe atılacak. || Ben sizi tövbe için suyla vaftiz ediyorum, ama benden sonra gelen sizi Kutsal Ruh'la ve ateşle vaftiz edecek. || Yabası elindedir; harman yerini temizleyecek, buğdayını ambara toplayacak, samanı ise sönmeyen ateşte yakacak.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@19c29821
+Ne yapmalıyız?
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@2457d76a
+İki mintanı olan, hiç olmayanla paylaşsın; yiyeceği olan da aynısını yapsın.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — Tax collector
+@1f0af6ec
+Öğretmenim, biz ne yapmalıyız?
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@249eb4d9
+Size verilen yetkiden fazlasını toplamayın.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@81c98c72
+Sıraya gir, ilk ben geldim.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@4a16adf9
+Vaftiz oldum!
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — Roman Soldier
+@021bc315
+Peki biz ne yapmalıyız?
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@68b7d2e4
+Kimsenin parasını zorla ya da haksız yere suçlayarak almayın. Aldığınız ücretle yetinin.
+
+# Map002 (Jericho Desert (Desierto de Jericó)) — Angel
+@17c85f91
+Rab, sana hizmet etmeye geldim. Sana bir can geri veriyorum.
+
+# Map002 (Jericho Desert (Desierto de Jericó)) — Angel
+@89798601
+Rab, sana hizmet etmeye geldim. Sana iki can geri veriyorum.
+
+# Map004 — Simon's mother-in-law
+@eded4a1c
+Damadım Simun biraz inatçıdır, ama onu çok severim.
+
+# Map004
+@b8556bbf
+İsrail'in en iyi balıkları Celile'nin balıklarıdır.
+
+# Map005 (Nain)
+@3b090d66
+Tanrı'yla birlikte olmaktan daha güzel bir şey yok.
+
+# Map005 (Nain)
+@dd283a21
+Bu kasabada o kadar çok hasta ve ölü var ki... Sanırım başka bir yere gidip yaşamalıyım.
+
+# Map006 (Synagogue (Sinagoga)) — Priest
+@6aeccd82
+Senin ayaklarının dibinde olmaktan daha yüce, daha büyük bir şey yok, Rab.
+
+# Map007 — Peter's mother-in-law
+@b7019b50
+Teşekkür ederim, İsa. Beni iyileştirdin.
+
+# Map007 — Simon
+@a996557e
+İsa, hiç kimse seninle kıyaslanamaz.
+
+# Map007
+@f2d2780d
+Böyle bir şeyi hiç görmedik!
+
+# Map007
+@00d21183
+Simun'un kayınvalidesi Celile'nin en iyi aşçısıdır.
+
+# Map009 (Synagogue (Sinagoga)) — Jesus
+@ccf65490
+Ama size doğrusunu söyleyeyim, İlyas'ın zamanında İsrail'de çok dul kadın vardı. || O zaman gök üç buçuk yıl kapalı kalmış, bütün ülkede büyük bir kıtlık olmuştu. || Yine de İlyas bunların hiçbirine değil, yalnızca Sayda bölgesindeki Sarepta kentinde yaşayan dul bir kadına gönderildi.
+
+# Map009 (Synagogue (Sinagoga)) — Jesus
+@63a69cb4
+Peygamber Elişa'nın zamanında da İsrail'de birçok cüzamlı vardı. Ama bunların hiçbiri temiz kılınmadı, yalnızca Suriyeli Naaman temiz kılındı.
+
+# Map009 (Synagogue (Sinagoga))
+@36f5fbcd
+Bu, Meryem'in oğlu, Yakup'un, Yose'nin, Yahuda'nın ve Simun'un kardeşi olan marangoz değil mi? Kız kardeşleri de burada, aramızda değil mi?
+
+# Map009 (Synagogue (Sinagoga))
+@81f76e6d
+Bu adam bu düşünceleri nereden aldı? Ona verilen bu bilgelik nedir? Böyle mucizeleri nasıl yapabiliyor?
+
+# Map012 (ISRAEL)
+@ed504168
+Burada ne olmuş? Geçilmiyor...
+
+# Map012 (ISRAEL)
+@64828a94
+Tehlikeli bir köy... En iyisi yaklaşmamak.
+
+# Map012 (ISRAEL) — Samaritan woman
+@a8ddcd59
+Bizi rahatsız etmeyin. Siz Yahudileri burada istemiyoruz.
+
+# Map012 (ISRAEL) — Mary
+@7f56f24c
+Yolda bir taş var... Tek başıma yerinden oynatamıyorum.
+
+# Map012 (ISRAEL)
+@4296bc8d
+Ne korkunç! En iyisi başka bir yoldan gitmek.
+
+# Map012 (ISRAEL) — Leper
+@bb718e64
+Cüzamlıyım... dikkat et.
+
+# Map012 (ISRAEL) — Leper
+@cac029db
+Kefarnahum'a gitmek istiyorsan Kana'dan dolaşman gerekecek.
+
+# Map012 (ISRAEL) — Jesus
+@5a36aec4
+Yolda bir inek var...
+
+# Map012 (ISRAEL)
+@7e1b6121
+Kusura bakma, burada kamp kurdum, geçemezsin. Gennesaret Dağı çok güzel, onun yakınında yaşamak istiyorum.
+
+# Map012 (ISRAEL) — Pharisee
+@72b60554
+Buradan ayrılıp uzaklaş, çünkü Hirodes seni öldürmek istiyor.
+
+# Map012 (ISRAEL) — Jesus
+@a71fda32
+Gidin, o tilkiye şunu söyleyin: “Bak, bugün ve yarın cinleri kovmaya ve insanları iyileştirmeye devam edeceğim, üçüncü gün de amacıma ulaşacağım.”
+
+# Map012 (ISRAEL) — Jesus
+@daf03dac
+Yine de bugün, yarın ve ertesi gün yoluma devam etmeliyim. Çünkü bir peygamberin Yeruşalim'in dışında ölmesi olacak şey değil.
+
+# Map012 (ISRAEL) — Jesus
+@2291f26b
+İşte, eviniz size ıssız bırakılıyor. Size şunu söyleyeyim, “Rab'bin adıyla gelene övgüler olsun!” diyeceğiniz zamana dek beni bir daha görmeyeceksiniz.
+
+# Map012 (ISRAEL) — Jesus
+@4014a152
+Ey Yeruşalim, Yeruşalim! Peygamberleri öldüren, kendisine gönderilenleri taşlayan kent!
+
+# Map012 (ISRAEL) — Jesus
+@f519ecac
+Tavuk civcivlerini kanatlarının altına nasıl toplarsa, ben de kaç kez senin çocuklarını öyle toplamak istedim, ama siz istemediniz!
+
+# Map012 (ISRAEL) — Samaritan
+@852daa36
+Samiriye size göre değil. Kendi kasabanıza dönün ve bizi rahatsız etmeyin.
+
+# Map012 (ISRAEL)
+@c2fef875
+Sen İsa mısın?
+
+# Map018 (Gerash (Gerasa)) — Freed man
+@010d5c50
+Teşekkür ederim, İsa! Beni özgür kıldın. Bırak seninle geleyim.
+
+# Map018 (Gerash (Gerasa)) — Jesus
+@d98486a6
+Evine, kendi halkının yanına dön. Rab'bin senin için neler yaptığını ve sana nasıl merhamet gösterdiğini onlara anlat.
+
+# Map023 (Bethsaida) — Jesus
+@d6535f9c
+Vay haline, Horazin! Vay haline, Beytsayda! || Sizde yapılan mucizeler Sur'da ve Sayda'da yapılmış olsaydı, oranın halkı çoktan çul kuşanıp kül içinde oturarak tövbe ederdi.
+
+# Map023 (Bethsaida) — Jesus
+@eba3d9a2
+Ama size şunu söyleyeyim, yargı günü Sur'un ve Sayda'nın hali sizinkinden daha dayanılır olacak.
+
+# Map023 (Bethsaida) — Jesus
+@1a85ac53
+Kendi geleneğinizi korumak için Tanrı'nın buyruğunu ustaca bir yana bırakıyorsunuz! || Çünkü Musa, “Annene babana saygı göster” ve “Annesine ya da babasına söven kesinlikle öldürülmelidir” dedi. || Ama siz diyorsunuz ki, bir adam annesine ya da babasına, “Benden alacağın her şey Korban'dır (yani Tanrı'ya adanmış bir armağandır)” derse, || artık annesi ya da babası için hiçbir şey yapmasına izin verilmez.
+
+# Map023 (Bethsaida) — Jesus
+@506d87a9
+Böylece kuşaktan kuşağa aktardığınız gelenekle Tanrı'nın sözünü geçersiz kılıyorsunuz. Buna benzer daha birçok şey yapıyorsunuz.
+
+# Map023 (Bethsaida) — Teacher of the Law
+@3b813d3d
+Öğrencilerin neden atalarımızın geleneğine uymuyor da kirli ellerle yemek yiyorlar?
+
+# Map023 (Bethsaida) — Jesus
+@0be96b25
+Yeşaya siz ikiyüzlüler için ne doğru peygamberlik etmiş! Yazılmış olduğu gibi: “Bu halk dudaklarıyla beni sayar, ama yürekleri benden uzak. || Bana boşuna taparlar; öğrettikleri, insan buyruklarıdır.” Siz Tanrı'nın buyruğunu bir yana bırakıp insan geleneğine sarılıyorsunuz.
+
+# Map023 (Bethsaida)
+@d8bbe28b
+Yüzün tanıdık geliyor...
+
+# Map024 (Jericho (Jericó))
+@ae353cf7
+Ne berbat bir yer...
+
+# Map024 (Jericho (Jericó)) — Jesus
+@0434ed1b
+Kutsal Yazılar'da şunu okuyoruz: “Adam öldürmeyeceksin.” Siz ise tam tersini yapıyorsunuz. Hiçbir şey anlamamışsınız gibi görünüyor.
+
+# Map029 (Cana (Caná)) — Single woman
+@9f2e1ae2
+Ben de bir gün evlenmek istiyorum. Mükemmel kişiyi bulabilir miyim bilmiyorum... Sen ne dersin?
+
+# Map029 (Cana (Caná)) — Jesus
+@a3a51b97
+Mükemmel olan yalnızca bir kişi var. Ama dikkat edersen, Cennet'e gitmene yardım edecek birini bulabilirsin.
+
+# Map029 (Cana (Caná))
+@80e676ba
+Benimle oynamak ister misin?
+
+# Map029 (Cana (Caná)) — Roman Soldier
+@2430e148
+Yasa'ya uymayanları burada kapatıyoruz. Sen de hapse girmek mi istiyorsun?
+
+# Map032 — Mary
+@bc6f2829
+Bu, Yusuf'un bana yazdığı mektup... Ne kadar romantik!
+
+# Map033 — Joachim
+@cf201717
+Sen çok iyi bir kızsın.
+
+# Map035
+@64a6cdf8
+Elizabet çok güzel.
+
+# Map036 — Neighbor
+@cca92535
+Bu çocuk acaba ne olacak?
+
+# Map038 (Bethlehem (Belén))
+@f3c56ef7
+Beytlehemli misiniz?
+
+# Map038 (Bethlehem (Belén))
+@6e91397c
+Doğrusu, sizi daha önce hiç görmedim...
+
+# Map038 (Bethlehem (Belén))
+@d920d7d6
+O zaman geldiğiniz yoldan geri dönebilirsiniz.
+
+# Map038 (Bethlehem (Belén))
+@2cc1c844
+Küçük kardeşim beni sevmiyor...
+
+# Map038 (Bethlehem (Belén))
+@d9ba15a6
+Kalacak yer mi arıyorsunuz? Ben size evimi açmam; başınızın çaresine bakın.
+
+# Map038 (Bethlehem (Belén))
+@d456c52d
+Geceyi benim evimde geçirmek ister misiniz?
+
+# Map038 (Bethlehem (Belén))
+@05d177b4
+Asla olmaz.
+
+# Map038 (Bethlehem (Belén))
+@6a6848eb
+Ne güzel bir ağaç!
+
+# Map039
+@504c787d
+Bir şölende şarap yoksa... o şölen sayılmaz.
+
+# Map039
+@d8d4716a
+Sanırım şarap kalmadı...
+
+# Map039
+@afdcddb2
+Bu yemek çok lezzetli.
+
+# Map039 — Waiter
+@ec00a3b6
+Ben garsonunuzum. Neye ihtiyacınız olursa söylemeniz yeter.
+
+# Map039 — Waiter
+@16203adc
+Ben garsonunuzum. İsrail'in en güzel tatlıları burada.
+
+# Map039 — Waiter
+@709a4abc
+Şarabın bitmemesi çok önemli.
+
+# Map039 — Waiter
+@7599e2e0
+Şarap bitti! Bu bir felaket.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@7c72ca02
+Teşekkürler, Rab.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Anna
+@b6225171
+Kurtarıcı'yla tanıştım!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@a8df3f00
+Bu anlayışı nereden alıyor?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@0a5900ad
+Gerçekten o olabilir mi?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@80ebe674
+Onu neden getirmediniz?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Eunuch
+@4f2c26d4
+Hiç kimse bu adam gibi konuşmadı!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@1c14ad60
+Siz de mi aldandınız? Yöneticilerden ya da Ferisiler'den ona iman eden oldu mu? Ama Yasa'yı bilmeyen bu halk lanetlidir.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Nicodemus (priest)
+@7b51c4cd
+Yasamız, bir adamı önce dinlemeden ve ne yaptığını öğrenmeden yargılar mı?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@7865f901
+Yoksa sen de mi Celilelisin? Araştır, Celile'den hiçbir peygamber çıkmadığını göreceksin.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@91ab8857
+Rabbime dua ediyorum. Sen de bana katılmak ister misin?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@36460ec9
+Harika! Gözlerini kapat ve seni kaygılandıran her şeyi ona anlat. Tanrı seni dinler; o hiç yüzüstü bırakmaz.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@79a8c725
+Sen bilirsin...
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@8c6db425
+Şşşt! Tapınağın önünde dua ediyoruz.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@25aa78f2
+Musa size Yasa'yı vermedi mi? Yine de hiçbiriniz Yasa'yı yerine getirmiyor. Neden beni öldürmeye çalışıyorsunuz?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@eca62064
+Sende cin var! Kim seni öldürmeye çalışıyor?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@e233875f
+Dünyanın ışığı benim. Ardımdan gelen asla karanlıkta yürümez, yaşam ışığına sahip olur.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@b465d1cc
+Sen kendin hakkında tanıklık ediyorsun; tanıklığın geçerli değil.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@8cf3a7fe
+Kendim hakkında tanıklık etsem de tanıklığım geçerlidir, çünkü nereden geldiğimi ve nereye gittiğimi biliyorum. Ama siz nereden geldiğimi ya da nereye gittiğimi bilmiyorsunuz. || Siz insan ölçüsüyle yargılıyorsunuz; ben kimseyi yargılamıyorum. Ama yargılasam bile yargım doğrudur, çünkü yalnız değilim; beni gönderen Baba benimle birliktedir.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@5705f989
+Kendi Yasanız'da bile iki kişinin tanıklığının geçerli olduğu yazılıdır. || Kendi hakkımda tanıklık eden biri benim, beni gönderen Baba da benim hakkımda tanıklık ediyor.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@dc689806
+Baban nerede?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@dba89fd6
+Ne beni tanıyorsunuz ne de Babamı. Beni tanısaydınız, Babamı da tanırdınız.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@592e9e94
+\C[6]İsa bu sözleri tapınakta öğretirken, bağış toplanan yerin yakınında söyledi. Yine de kimse onu yakalamadı, çünkü saati henüz gelmemişti.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@b6bc3126
+Siz aşağıdansınız, ben yukarıdanım. Siz bu dünyadansınız, ben bu dünyadan değilim.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@f05e0181
+Bu yüzden size, günahlarınız içinde öleceksiniz dedim. Çünkü benim O olduğuma iman etmezseniz, günahlarınız içinde öleceksiniz.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@33fdd24d
+Başından beri size söylediğim kişiyim. || Sizin hakkınızda söyleyecek ve yargılayacak çok şeyim var. Ama beni gönderen doğrudur ve ondan ne duyduysam, dünyaya onu söylüyorum.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@e58f9d6d
+\C[6]Ama onlar İsa'nın kendilerine Baba'dan söz ettiğini anlamadılar.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@fc5af6dd
+İnsanoğlu'nu yukarı kaldırdığınızda, benim O olduğumu, kendiliğimden hiçbir şey yapmadığımı, Baba bana ne öğrettiyse tam onu söylediğimi anlayacaksınız.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@f0f4cd3a
+Beni gönderen benimledir. Beni yalnız bırakmadı, çünkü ben her zaman onu hoşnut eden şeyleri yaparım.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@29d3f595
+\C[6]İsa bunları söylerken birçokları ona iman etti.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@d041fee7
+Siz babanız İblis'e aitsiniz ve onun isteklerini yerine getirmek istiyorsunuz. O başından beri katildi.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@7a84797e
+Gerçeğe bağlı kalmadı, çünkü onda gerçek yoktur. Yalan söylediğinde kendi dilini konuşur, çünkü o yalancıdır ve yalanın babasıdır.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@32595952
+Siz onu tanımıyorsunuz, ama ben onu tanıyorum. Onu tanımıyorum deseydim, sizin gibi yalancı olurdum. Ama onu tanıyorum ve sözüne uyuyorum.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@7fb5c8a1
+Onları bana veren Babam her şeyden büyüktür. Kimse onları Babamın elinden kapamaz. Ben ve Baba biriz.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@188273c1
+Koyunlarım sesimi dinler; ben onları tanırım, onlar da ardımdan gelir. Onlara sonsuz yaşam veririm; asla mahvolmayacaklar. Kimse onları elimden kapamaz.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@9ae063a8
+Size Baba'dan gelen birçok iyi iş gösterdim. Bunlardan hangisi için beni taşlıyorsunuz?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@4c241dad
+Seni iyi bir iş için değil, küfür ettiğin için taşlıyoruz. Çünkü sen bir insan olduğun halde kendini Tanrı yapıyorsun.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0066d838
+Yasanız'da, “Tanrılarsınız dedim” diye yazılmamış mı? Tanrı'nın sözü kendilerine gelenlere tanrılar dediyse (ve Kutsal Yazı geçersiz kılınamaz),
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@7a45eccb
+Baba'nın kutsal kılıp dünyaya gönderdiği kişiye ne diyeceksiniz? “Ben Tanrı'nın Oğlu'yum” dediğim için beni nasıl küfürle suçlayabilirsiniz? || Babamın işlerini yapmıyorsam, bana inanmayın.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@50a062aa
+Ama yapıyorsam, bana inanmasanız bile işlerin kendisine inanın. Öyle ki, Baba'nın bende, benim de Baba'da olduğumu bilip anlayasınız.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@f9e67924
+\C[6]Bayramda tapınmak için gidenler arasında bazı Grekler vardı. || \C[6]Bunlar Celile'nin Beytsayda kentinden olan Filipus'a gelip ondan şunu istediler:
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@a22d86f9
+Efendim, İsa'yı görmek istiyoruz.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@541f9e60
+\C[6]Filipus gidip Andreas'a söyledi; ikisi birlikte gidip İsa'ya söylediler. İsa şöyle karşılık verdi:
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@a4a0b90c
+İnsanoğlu'nun yüceltileceği saat geldi.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@c6f67a75
+Size doğrusunu söyleyeyim, buğday tanesi toprağa düşüp ölmedikçe yalnızca bir tohum olarak kalır. Ama ölürse çok ürün verir.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@cbe17e72
+Canını seven onu yitirir, ama bu dünyada canından nefret eden onu sonsuz yaşam için korur.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@8134162b
+Bana hizmet eden ardımdan gelsin. Ben neredeysem, hizmetkârım da orada olacak. Bana hizmet edeni Baba onurlandıracak.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2853c860
+Şimdi yüreğim sıkıntılı. Ne diyeyim? “Baba, beni bu saatten kurtar” mı? Hayır, ben bunun için bu saate geldim. || Baba, adını yücelt!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@9ac4d66f
+\C[6]O zaman gökten bir ses geldi: “Onu yücelttim, yine yücelteceğim.”
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@c51aa00f
+\C[6]Orada duran kalabalık sesi duyunca gök gürledi dedi. Başkaları ise şöyle dedi:
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@f70fd258
+Ona bir melek konuştu.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@654b603c
+Bu ses benim için değil, sizin için geldi. Şimdi bu dünyanın yargılanma zamanıdır.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@692a30ea
+Şimdi bu dünyanın egemeni dışarı atılacak! Ben de yerden yukarı kaldırıldığımda herkesi kendime çekeceğim.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@f44811a5
+Yasa'dan Mesih'in sonsuza dek kalacağını duyduk. Sen nasıl olur da İnsanoğlu yukarı kaldırılmalı diyorsun? Kim bu İnsanoğlu?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@bf207dfe
+Işık az bir süre daha aranızda olacak. || Karanlık sizi yakalamasın diye, ışık sizdeyken yürüyün. Karanlıkta yürüyen nereye gittiğini bilmez.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@b79b4713
+Işık sizdeyken ışığa iman edin ki ışığın oğulları olasınız.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@ddcf1b04
+Mor giysiler ve ince keten giyen, her gün büyük bir görkem içinde eğlenen zengin bir adam vardı.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2a0970c6
+Kapısının önünde ise Lazar adında, her yanı yaralarla kaplı bir dilenci yatardı. || Zenginin sofrasından düşen kırıntılarla karnını doyurmayı çok isterdi. Köpekler bile gelip yaralarını yalardı.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@66fb45c8
+Bir gün dilenci öldü ve melekler onu İbrahim'in yanına götürdü. Zengin adam da öldü ve gömüldü.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@ba20f1d5
+Ölüler diyarında, acı çektiği yerde başını kaldırdı ve uzaktan İbrahim'i, yanında da Lazar'ı gördü. || Bunun üzerine şöyle bağırdı: “İbrahim babamız, bana acı!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@673b2dcc
+Lazar'ı gönder de parmağının ucunu suya batırıp dilimi serinletsin. Çünkü bu ateşte acı çekiyorum.” || Ama İbrahim şöyle karşılık verdi: “Oğlum, hatırla ki sen yaşamın boyunca iyi şeyler aldın, Lazar ise kötü şeyler. || Ama şimdi o burada teselli buluyor, sen ise acı çekiyorsun.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@8fb07a75
+Bütün bunlardan başka, bizimle sizin aranıza büyük bir uçurum konmuştur. Öyle ki, buradan size geçmek isteyenler geçemez, oradan da kimse bize geçemez.”
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@7be59472
+Kardeşin günah işlerse onu uyar; tövbe ederse onu bağışla.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@b3dab25d
+Sana karşı günde yedi kez günah işler ve yedi kez dönüp “Tövbe ediyorum” derse, onu bağışlamalısın.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@6af8d6be
+Buyrukların en önemlisi hangisidir?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@b90eb017
+En önemlisi şudur: “Dinle, ey İsrail! Tanrımız Rab tek Rab'dir. || Tanrın Rab'bi bütün yüreğinle, bütün canınla, bütün aklınla ve bütün gücünle seveceksin.”
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2df4f299
+İkincisi de şudur: “Komşunu kendin gibi seveceksin.” Bunlardan daha büyük bir buyruk yoktur.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@955790a4
+Doğru, Öğretmenim. Tanrı'nın bir olduğunu, ondan başkasının olmadığını söylemekle gerçeği söyledin. || Onu bütün yürekle, bütün anlayışla ve bütün güçle sevmek, || ve komşuyu insanın kendisi gibi sevmek, bütün yakmalık sunulardan ve kurbanlardan daha önemlidir.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0ff1c94d
+Sen Tanrı'nın Egemenliği'nden uzak değilsin.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@8ca3b0d0
+\C[6]İsa bağış toplanan yerin karşısına oturmuş, halkın oraya nasıl para attığını izliyordu. Birçok zengin bol para attı.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@3de9a0ad
+\C[6]Sonra yoksul bir dul kadın geldi ve çok az değeri olan iki küçük bakır para attı.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2841a036
+Size doğrusunu söyleyeyim, bu yoksul dul kadın bağış yerine herkesten daha çok para attı. || Çünkü onların hepsi artanlarından verdi, ama o yoksulluğu içinde geçinmek için neyi varsa hepsini verdi.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@5708c959
+Kendinize dikkat edin! Yoksa yürekleriniz sefahatle, sarhoşlukla ve yaşamın kaygılarıyla ağırlaşır,
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@da1532f2
+ve o gün bir tuzak gibi ansızın üzerinize gelir. Çünkü o gün bütün yeryüzünde yaşayan herkesin üzerine gelecek.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@8085c2ac
+Bu yüzden her zaman uyanık durun ve dua edin ki, olacak bütün bu şeylerden kurtulmaya ve İnsanoğlu'nun önünde durmaya gücünüz olsun.
+
+# Map043 (Capernaum (Cafarnaún))
+@7da97151
+İsa en büyüğü!
+
+# Map043 (Capernaum (Cafarnaún))
+@dc94cd09
+İsa! Sen bir hiçsin.
+
+# Map043 (Capernaum (Cafarnaún)) — Evil
+@eafa2dbb
+Senin hiçbir gücün yok!
+
+# Map043 (Capernaum (Cafarnaún)) — Evil
+@a3485c29
+Kendini bizden daha iyi mi sanıyorsun?
+
+# Map043 (Capernaum (Cafarnaún)) — Levi
+@ec6c4ee9
+Borcunu bağışlıyorum...
+
+# Map043 (Capernaum (Cafarnaún)) — Disciple
+@23180f1b
+Tanrı'nın işlerini yapmak için ne yapmalıyız?
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@30be518a
+Tanrı'nın işi şudur: Onun gönderdiği kişiye iman etmeniz.
+
+# Map043 (Capernaum (Cafarnaún)) — Priest
+@72502667
+Dua etmek için Kudüs'ten daha iyi bir yer yok.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@dabc166d
+Hangi eve girerseniz, önce “Bu eve esenlik olsun” deyin. || Orada esenlik insanı biri varsa, esenliğiniz onun üzerinde kalır; yoksa size geri döner.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@6a390265
+Size ne verilirse yiyip içerek aynı evde kalın. Çünkü işçi ücretini hak eder. Evden eve dolaşmayın.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@96d96fee
+Kardeşin sana karşı günah işlerse, git, ikiniz yalnızken onu uyar. Seni dinlerse, kardeşini kazanmış olursun.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@82b4ab95
+Ama dinlemezse, yanına bir iki kişi daha al ki, “her sorun iki ya da üç tanığın sözüyle doğrulansın.”
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@5f656e4e
+Onları da dinlemezse, durumu kiliseye bildir. || Kiliseyi de dinlemezse, onu putperest ya da vergi görevlisi gibi say.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@80afdc8e
+Ya sen, Kefarnahum, göğe mi yükseltileceksin? Hayır, ölüler diyarına indirileceksin! || Çünkü sende yapılan mucizeler Sodom'da yapılmış olsaydı, Sodom bugüne dek dururdu.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@2a9d60ad
+Ama size şunu söyleyeyim, yargı günü Sodom'un hali seninkinden daha dayanılır olacak.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@fa71cd3b
+Bu, oturup dilenen adam değil mi?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@923d0636
+Evet, benim.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@d4f97807
+Peki gözlerin nasıl açıldı?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@1fabec8e
+İsa denen adam biraz çamur yaptı, gözlerime sürdü ve bana Siloam'a gidip yıkanmamı söyledi. Ben de gidip yıkandım ve görmeye başladım.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@e3eaeeab
+O nerede?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@50703f54
+Bilmiyorum.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@37e14fd4
+\C[6]Daha önce kör olan adamı Ferisiler'e götürdüler. İsa'nın çamur yapıp adamın gözlerini açtığı gün Şabat günüydü.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@6ee572b7
+\C[6]Ferisiler de adama nasıl görmeye başladığını sordular. Adam şöyle karşılık verdi:
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@380de87a
+Gözlerime çamur sürdü, yıkandım, şimdi görüyorum.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@eee1748e
+Bu adam Tanrı'dan değil, çünkü Şabat'ı tutmuyor.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@368d4310
+Günahkâr bir adam böyle belirtiler nasıl gösterebilir?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@7dc54ac3
+Senin gözlerini açtığına göre, sen onun hakkında ne diyorsun?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@a0e8505e
+O bir peygamberdir.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@225d9585
+\C[6]Yahudiler, adamın kör olduğuna ve görmeye başladığına yine de inanmadılar. Sonunda anne babasını çağırıp onlara sordular:
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@dfd3570c
+Kör doğduğunu söylediğiniz oğlunuz bu mu? Peki şimdi nasıl görebiliyor?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Blind man's mother
+@568aec3b
+Onun oğlumuz olduğunu ve kör doğduğunu biliyoruz. Ama şimdi nasıl görebildiğini ya da gözlerini kimin açtığını bilmiyoruz. || Kendisi yetişkin. Ona sorun.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@91154754
+\C[6]Anne babası bunu Yahudiler'den korktukları için söyledi. || \C[6]Çünkü Yahudiler, İsa'nın Mesih olduğunu açıkça söyleyen herkesin sinagogdan atılmasına çoktan karar vermişlerdi.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@442a7ece
+Tanrı'yı yücelt! Biz bu adamın günahkâr olduğunu biliyoruz.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@a114c672
+Günahkâr olup olmadığını bilmiyorum. Bildiğim bir şey var: Kördüm, ama şimdi görüyorum!
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@bb5c0d26
+Sana ne yaptı? Gözlerini nasıl açtı?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@f6dfb5de
+Size zaten söyledim, ama dinlemediniz. Neden yeniden duymak istiyorsunuz? Yoksa siz de mi onun öğrencisi olmak istiyorsunuz?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@ad1d064d
+Onun öğrencisi sensin; biz Musa'nın öğrencileriyiz. Tanrı'nın Musa'yla konuştuğunu biliyoruz, ama bu adamın nereden geldiğini bilmiyoruz.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@b69b46b0
+Bu gerçekten şaşılacak şey! Onun nereden geldiğini bilmiyorsunuz, ama o benim gözlerimi açtı. || Biliyoruz ki Tanrı günahkârları dinlemez, ama kendisine tapan ve isteğini yerine getiren kişiyi dinler. || Doğuştan kör bir adamın gözlerinin açıldığı hiç duyulmamıştır. Bu adam Tanrı'dan olmasaydı, böyle bir şey yapamazdı.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@be2ccd6e
+Sen baştan aşağı günah içinde doğmuşsun, bir de bize mi ders veriyorsun?
+
+# Map045
+@46e16599
+Kilitli...
+
+# Map045
+@f7f8de3e
+Burada ilgimi çeken bir şey yok.
+
+# Map047 (Inn (Posada))
+@70670869
+Bu yemek bana fazla acı...
+
+# Map049 (Inn (Posada))
+@cac8d1c7
+Burada bir İsrail haritası var. Bakmak ister misin?
+
+# Map049 (Inn (Posada))
+@a610f82b
+Bu para senin değil.
+
+# Map050 (Jordan river (Río Jordan))
+@859bfd32
+Yahya tutuklandıktan sonra İsa Celile'ye gitti ve Tanrı'nın Müjdesi'ni duyurdu. Şöyle diyordu: “Zaman doldu, Tanrı'nın Egemenliği yaklaştı. || Tövbe edin ve Müjde'ye iman edin!” || Samiriye'den geçmesi gerekiyordu. Böylece Samiriye'nin Sihar adlı kentine geldi. Bu kent, Yakup'un oğlu Yusuf'a verdiği toprağın yakınındaydı.
+
+# Map052 (Sychar (Samaria)) — Samaritan woman
+@99111a2d
+İsa yaşam suyudur!
+
+# Map052 (Sychar (Samaria)) — Jesus
+@732b7706
+Benim yemeğim, beni gönderenin isteğini yerine getirmek ve onun işini tamamlamaktır. || Siz, “Hasada daha dört ay var” demiyor musunuz? Size şunu söyleyeyim, başınızı kaldırıp tarlalara bakın, ekinler biçilmeye hazır. || Biçen şimdiden ücretini alıyor ve sonsuz yaşam için ürün topluyor. Öyle ki, eken de biçen de birlikte sevinsin. || Çünkü “Biri eker, öbürü biçer” sözü burada doğrudur. Ben sizi emek vermediğiniz ürünü biçmeye gönderdim; || başkaları emek verdi, siz de onların emeğine ortak oldunuz.
+
+# Map052 (Sychar (Samaria))
+@c25bda6c
+Sen gerçekten dünyanın Kurtarıcısı'sın.
+
+# Map052 (Sychar (Samaria))
+@3a8aae01
+Artık yalnızca senin sözlerin yüzünden iman etmiyoruz; kendimiz duyduk ve bu adamın gerçekten dünyanın Kurtarıcısı olduğunu biliyoruz.
+
+# Map052 (Sychar (Samaria)) — Samaritan woman
+@6bfaa8b7
+Evimizden çıkın!
+
+# Map052 (Sychar (Samaria)) — Samaritan
+@39792910
+Sizi burada istemiyoruz!
+
+# Map052 (Sychar (Samaria)) — Jesus
+@0d6cef6a
+Tanrı'nın Egemenliği gözle görülür belirtilerle gelmeyecek. İnsanlar da “İşte burada” ya da “İşte orada” demeyecekler. Çünkü Tanrı'nın Egemenliği aranızdadır.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@d28a43ca
+Şimşek çakıp göğü bir uçtan öbür uca nasıl aydınlatırsa, İnsanoğlu da kendi gününde öyle olacak.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@6f37d01a
+Ama önce onun çok acı çekmesi ve bu kuşak tarafından reddedilmesi gerekiyor.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@5660ab1a
+Nuh'un günlerinde nasıl olduysa, İnsanoğlu'nun günlerinde de öyle olacak.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@4070c6db
+Nuh'un gemiye bindiği güne dek insanlar yiyip içiyor, evlenip evlendiriliyorlardı. Sonra tufan geldi ve hepsini yok etti.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@3ded0aae
+Lut'un günlerinde de aynısı oldu: İnsanlar yiyip içiyor, alıp satıyor, fidan dikiyor, ev yapıyorlardı. || Ama Lut'un Sodom'dan çıktığı gün gökten ateş ve kükürt yağdı ve hepsini yok etti.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@de5cc286
+İnsanoğlu'nun ortaya çıkacağı gün, damda olan, eşyaları evin içinde olsa bile onları almak için aşağı inmesin; || aynı şekilde tarlada olan da geri dönmesin.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@13b8b861
+Lut'un karısını hatırlayın! Canını kurtarmaya çalışan onu yitirecek, canını yitiren ise onu koruyacak.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@d6c26057
+Size şunu söyleyeyim, o gece bir yatakta iki kişi olacak: Biri alınacak, öbürü bırakılacak. || İki kadın birlikte buğday öğütecek: Biri alınacak, öbürü bırakılacak.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@0fdacdee
+Tarlada iki kişi olacak: Biri alınacak, öbürü bırakılacak.
+
+# Map052 (Sychar (Samaria)) — Pharisee
+@f74068d7
+Nerede, Rab?
+
+# Map052 (Sychar (Samaria)) — Jesus
+@b1043968
+Leş neredeyse, akbabalar oraya toplanır.
+
+# Map053 (Gennesaret (Genesaret))
+@540e295f
+Arınma için su kalmadı...
+
+# Map057 (Synagogue (Sinagoga)) — Freed man
+@eb9e31f0
+Sersemlemiş gibiyim...
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@475a6dd0
+\C[6]Bir sinagogun bölümlerini merak etmene çok sevindim, \C[11]\N[23]\C[6]. Bu kürsünün adı Bima'dır; haham Tora'yı burada okur.
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@94422f8a
+\C[6]Buna Menora denir: yedi kollu kandillik.
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@757c08ea
+\C[6]Tora'nın kutsal tomarları burada saklanır. Bu bölümün adı Kutsal Sandık'tır.
+
+# Map057 (Synagogue (Sinagoga)) — Priest
+@55eb196e
+Bu, Yusuf'un oğlu İsa değil mi? Annesini babasını tanıyoruz. Şimdi nasıl ‘Gökten indim’ diyebilir?
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@83cd9378
+Kendi aranızda söylenmeyi bırakın. Beni gönderen Baba onu çekmedikçe kimse bana gelemez; ben de onu son günde dirilteceğim. || Peygamberlerin kitaplarında şöyle yazılmıştır: ‘Hepsi Tanrı tarafından eğitilecek.’
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@c9e1b89c
+Baba'yı dinleyip ondan öğrenen herkes bana gelir.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@8f68aed5
+Baba'yı gören olmamıştır; yalnızca Tanrı'dan gelen Baba'yı görmüştür. Size doğrusunu söyleyeyim, iman edenin sonsuz yaşamı vardır. || Yaşam ekmeği benim.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@6aa5fdf8
+Atalarınız çölde man yediler, yine de öldüler. Ama gökten inen ekmek budur; kim bu ekmekten yerse ölmez.
+
+# Map057 (Synagogue (Sinagoga)) — Priest
+@5ef2aaa0
+Bu adam bize kendi bedenini yemek için nasıl verebilir?
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@04e9dfab
+Size doğrusunu söyleyeyim, İnsanoğlu'nun bedenini yemez ve kanını içmezseniz, sizde yaşam olmaz. || Bedenimi yiyen ve kanımı içenin sonsuz yaşamı vardır; ben de onu son günde dirilteceğim.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@089c592b
+Çünkü bedenim gerçek yiyecek, kanım gerçek içecektir. Bedenimi yiyen ve kanımı içen bende kalır, ben de onda.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@65bd3657
+Yaşayan Baba beni gönderdiği ve ben Baba sayesinde yaşadığım gibi, beni yiyen de benim sayemde yaşayacak.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@cf7eb245
+Gökten inen ekmek budur. Atalarınızın yiyip de öldüğü man gibi değildir. || Bu ekmeği yiyen sonsuza dek yaşayacak.
+
+# Map057 (Synagogue (Sinagoga))
+@dc204e74
+Bu öğreti çok zor. Kim bunu kabul edebilir?
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@05611db8
+Bu sizi gücendiriyor mu? Peki, İnsanoğlu'nun daha önce bulunduğu yere çıktığını görseniz ne olacak? || Yaşam veren Ruh'tur; beden hiçbir yarar sağlamaz.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@2d14c1db
+Size söylediğim sözler ruhtur ve yaşamdır. Ama aranızda iman etmeyenler var. || Bu yüzden size, Baba izin vermedikçe kimse bana gelemez dedim.
+
+# Map057 (Synagogue (Sinagoga))
+@3c207b9f
+Bir delik var.
+
+# Map058 — Leper
+@1f239052
+Öleceğim...
+
+# Map058 — Leper
+@72d2a7e9
+Ne zor bir hayat!
+
+# Map058 — Leper
+@f05e3587
+Hepimiz öleceğiz.
+
+# Map058 — Leper
+@3982a991
+Bize ne olacak? Bizi herkesten uzak mağaralara koydular...
+
+# Map058 — Jesus
+@e0648a90
+Cüzam bulaşıcı bir hastalıktır... yaklaşmayın.
+
+# Map058 — Healed leper
+@aa070e43
+İsa beni iyileştirdi! Ama kimseye söyleme: insanların bilmesini istemiyor. Ah... ama bu sensin... Eyvah!
+
+# Map059 — Jesus
+@8eb818a0
+Kimse eski bir giysiye çekmemiş kumaştan yama dikmez. Dikerse, yeni yama eskisini çeker ve yırtık daha da kötü olur.
+
+# Map059 — Jesus
+@a443d159
+Kimse yeni şarabı eski tulumlara koymaz. Koyarsa şarap tulumları patlatır; hem şarap hem tulumlar mahvolur. || Yeni şarap yeni tulumlara konur.
+
+# Map059 — \C[6]Teacher
+@ee8180fc
+\C[6]Yahya'nın öğrencileri ve Ferisiler sık sık oruç tutuyordu. Bazı kişiler gelip İsa'ya şunu sordu:
+
+# Map059
+@e37a319a
+Neden senin öğrencilerin Yahya'nın ve Ferisiler'in öğrencileri gibi oruç tutmuyor?
+
+# Map059 — Jesus
+@0bcfda8e
+Güvey aralarındayken düğün konukları oruç tutabilir mi? Güvey yanlarında olduğu sürece oruç tutamazlar.
+
+# Map059 — Jesus
+@b3726eed
+Ama güveyin aralarından alınacağı zaman gelecek; o zaman oruç tutacaklar.
+
+# Map059 — Mary
+@684d271d
+İsa, Ferisiler ve din bilginleriyle sofraya otur. Ama dikkatli ol...
+
+# Map059
+@eb999c04
+Ne güzel bir tablo!
+
+# Map059
+@cd0c3530
+Bu evde yemek hiç eksik olmaz.
+
+# Map059 — Jesus
+@15d5f8c4
+Levi (Matta) çok önemli bir havari olacak. Çok bilgili bir adam; sanırım insanlara göstermeye geldiğim her şeyi anlatan bir kitap yazabilir.
+
+# Map060 — Disciple
+@1054dac8
+Öğretmenim, ekinci benzetmesini bana yeniden açıklar mısın?
+
+# Map060 — Jesus
+@ef63407d
+Ekinci sözü eker. || Bazıları sözün ekildiği yol kenarına düşen tohumlara benzer. Sözü duyar duymaz Şeytan gelir ve içlerine ekilen sözü alıp götürür. || Bazıları da kayalık yerlere ekilen tohumlara benzer. Sözü duyar duymaz sevinçle kabul ederler, || ama kök salmadıkları için kısa bir süre dayanırlar. Söz yüzünden sıkıntı ya da zulüm gelince hemen sendelerler. || Başkaları dikenler arasına ekilen tohumlara benzer. Sözü duyarlar, || ama bu dünyanın kaygıları, zenginliğin aldatıcılığı ve başka şeylere duyulan istek içlerine girip sözü boğar ve söz meyvesiz kalır. || Başkaları da iyi toprağa ekilen tohumlara benzer. Sözü duyar, kabul eder ve ürün verirler: kimi otuz, kimi altmış, kimi yüz kat.
+
+# Map060 — Jesus
+@e26cbcf4
+Kandil, sepetin ya da yatağın altına konmak için mi getirilir? Kandilliğin üzerine konmaz mı?
+
+# Map060 — Jesus
+@09ee5228
+Çünkü açığa çıkmayacak gizli bir şey, ışığa çıkarılmayacak saklı bir şey yoktur. Kimin işitecek kulağı varsa işitsin.
+
+# Map060 — Jesus
+@ac0e379c
+Ne duyduğunuza dikkat edin. Hangi ölçüyle ölçerseniz, size de o ölçüyle ölçülecek, hatta size daha fazlası eklenecek.
+
+# Map060 — Jesus
+@c9658c96
+Çünkü kimde varsa, ona daha çok verilecek. Ama kimde yoksa, elindeki de alınacak.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@17ad35dc
+Bu yüzden ‘Ne yiyeceğiz?’ ya da ‘Ne içeceğiz?’ ya da ‘Ne giyeceğiz?’ diyerek kaygılanmayın.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@19b69c10
+Çünkü putperestler bütün bunların peşinden koşar. Göksel Babanız ise bunlara ihtiyacınız olduğunu bilir.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@c1a383c7
+Siz önce Tanrı'nın Egemenliği'nin ve onun doğruluğunun ardından gidin; bütün bunlar size ayrıca verilecek. || Bu yüzden yarın için kaygılanmayın; yarın kendi kaygısını çekecek. Her günün derdi kendine yeter.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@007b5b84
+Giysi için neden kaygılanıyorsunuz? Kırdaki zambakların nasıl büyüdüğüne bakın: Ne çalışırlar ne de iplik eğirirler. || Ama size şunu söyleyeyim, bütün görkemi içinde Süleyman bile bunlardan biri gibi giyinmemişti. || Tanrı bugün var olan, yarın ocağa atılan kır otunu böyle giydirirse, ey kıt imanlılar, sizi çok daha iyi giydirmez mi?
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@6eee1f32
+Siz onlardan çok daha değerli değil misiniz? Hanginiz kaygılanarak ömrüne bir saat ekleyebilir?
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Young Jesus
+@e7761231
+Anneciğim, sen en iyisisin!
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@98132a6a
+Hanginiz, oğlu ekmek isteyince ona taş verir? Ya da balık isteyince yılan verir? || Siz kötü olduğunuz halde çocuklarınıza iyi armağanlar vermeyi biliyorsanız, göklerdeki Babanız kendisinden isteyenlere çok daha iyi şeyler vermez mi!
+
+# Map075 — Levi
+@c5068330
+Öğretmenim, dışarı çıksak iyi olur. Bu ev çok kalabalık. Dinlenmen gerek.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@a22107fe
+Neden neyin doğru olduğuna kendiniz karar vermiyorsunuz? || Hasmınla birlikte yargıcın önüne giderken, yolda onunla barışmak için elinden geleni yap. Yoksa seni yargıcın önüne sürükler,
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@492427a0
+yargıç da seni görevliye teslim eder, görevli de seni hapse atar. Sana şunu söyleyeyim, son kuruşu ödemeden oradan çıkamazsın.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Disciple
+@0bdb53f3
+Ferisilere ve din bilginlerine karşı kendimizi nasıl savunabileceğiz?
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@ba0d109f
+Sizi sinagoglara, yöneticilerin ve yetkililerin önüne getirdiklerinde, kendinizi nasıl savunacağınız ya da ne söyleyeceğiniz konusunda kaygılanmayın;
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@317871c1
+çünkü söylemeniz gerekeni o anda Kutsal Ruh size öğretecek.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@be5d14d0
+Hizmete hazır olun, kandilleriniz yanık dursun. || Düğün şöleninden dönecek efendilerini bekleyen hizmetkârlar gibi olun; öyle ki, o gelip kapıyı çalınca hemen ona açsınlar.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@cd5a0d66
+Efendisi döndüğünde uyanık bulacağı hizmetkârlara ne mutlu! || Size doğrusunu söyleyeyim, efendileri hizmet için kuşanacak, onları sofraya oturtacak ve gelip onlara hizmet edecek.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@2c05ce5d
+Gece yarısı ya da şafaktan önce gelip onları uyanık bulursa, o hizmetkârlara ne mutlu!
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@a6a6c45e
+Şunu bilin ki, ev sahibi hırsızın hangi saatte geleceğini bilseydi, evinin soyulmasına izin vermezdi. || Siz de hazır olun, çünkü İnsanoğlu beklemediğiniz bir saatte gelecek.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Disciple
+@3866ce66
+Rab, bu benzetmeyi bize mi, yoksa herkese mi anlatıyorsun?
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@ee0981e8
+Efendisinin, hizmetkârlarına zamanında paylarını vermek için başlarına atadığı sadık ve akıllı kâhya kimdir?
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@1ee72fdf
+Efendisi döndüğünde onu böyle yaparken bulacağı hizmetkâra ne mutlu! Size doğrusunu söyleyeyim, efendisi onu bütün malının başına atayacak.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@39fdb0af
+Ama o hizmetkâr içinden, ‘Efendim gecikiyor’ der ve erkek ve kadın hizmetkârları dövmeye, yiyip içip sarhoş olmaya başlarsa, o hizmetkârın efendisi beklemediği bir günde ve bilmediği bir saatte gelecek ve onu ağır biçimde cezalandıracak.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@92132f70
+Ona imansızlarla aynı yeri verecek.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Disciple
+@db7e7112
+İsa, sana hayranım.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@3dfba4a9
+Ben yeryüzüne ateş yakmaya geldim; keşke şimdiden tutuşmuş olsaydı! || Ama almam gereken bir vaftiz var; o gerçekleşene dek ne kadar sıkıntı çekiyorum!
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@b807a2e6
+Yeryüzüne barış getirmeye geldiğimi mi sanıyorsunuz? Hayır, size şunu söyleyeyim, ayrılık getirmeye geldim. || Bundan böyle bir evdeki beş kişi bölünecek: üçü ikiye, ikisi üçe karşı.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@0c323f11
+Bölünecekler: Baba oğula, oğul babaya karşı; anne kıza, kız anneye karşı; kaynana geline, gelin kaynanaya karşı.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@dd5f99b9
+Batıdan bir bulutun yükseldiğini görür görmez, ‘Sağanak geliyor’ dersiniz, öyle de olur. || Güney rüzgârı esince de ‘Sıcak olacak’ dersiniz, öyle de olur. İkiyüzlüler!
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@a5918d53
+Yerin ve göğün görünüşünü yorumlamayı biliyorsunuz. Peki, bu zamanı neden yorumlamayı bilmiyorsunuz?
+
+# Map079 (Tiberias (Tiberíades))
+@9396d19e
+Ev işleri insanı yoruyor...
+
+# Map079 (Tiberias (Tiberíades))
+@3b85850f
+Bir şey almak istiyorum ama yeterli param yok...
+
+# Map080 — Jairus's daughter
+@5eead8e8
+O İsa'ydı!
+
+# Map080
+@0779d3ff
+Yaşıyor!
+
+# Map088
+@4f53351f
+Yaşasın İsa!
+
+# Map089 — Jesus
+@93f2f82e
+İnsanı kirleten, insanın içinden çıkandır. || Çünkü kötü düşünceler, cinsel ahlaksızlık, hırsızlık, cinayet, zina, || açgözlülük, kötülük, hile, sefahat, kıskançlık, iftira, kibir ve akılsızlık içeriden, insanların yüreğinden çıkar. || Bütün bu kötülükler içeriden çıkar ve insanı kirleten bunlardır.
+
+# Map089
+@1b6fec0d
+Taday'ın evinde onun ne kadar çalışkan olduğunu görebilirsin.
+
+# Map090 (Tyre (Tiro))
+@1be7479d
+Görünüşe göre han dolu... Başka bir yer bulmamız gerekecek.
+
+# Map090 (Tyre (Tiro))
+@95ce0ec4
+Kayboldum, evimin nerede olduğunu hatırlamıyorum... Bana yardım eder misin?
+
+# Map091 — Jesus
+@a3e2eee9
+Aynaya baktığımda Tanrı'nın kendisini görüyorum.
+
+# Map091 — Jesus
+@ccbb7d13
+Ne arıyorsun, Yahuda?
+
+# Map091 — Judas Iscariot
+@c09b6042
+Hmm... hiçbir şey.
+
+# Map094 (Magdala (Magadán)) — Jesus
+@af53b00d
+Ninova halkı yargı günü bu kuşakla birlikte kalkıp onu suçlu çıkaracak;
+
+# Map094 (Magdala (Magadán)) — Jesus
+@1f575bb2
+çünkü onlar Yunus'un vaazı üzerine tövbe ettiler. Ve şimdi burada Yunus'tan daha büyüğü var.
+
+# Map094 (Magdala (Magadán)) — Jesus
+@9e0e7af9
+Güney Kraliçesi yargı günü bu kuşakla birlikte kalkıp onu suçlu çıkaracak;
+
+# Map094 (Magdala (Magadán)) — Jesus
+@336bb4cb
+çünkü o, Süleyman'ın bilgeliğini dinlemek için dünyanın öbür ucundan geldi. Ve şimdi burada Süleyman'dan daha büyüğü var.
+
+# Map094 (Magdala (Magadán)) — Jesus
+@ee5d79f3
+Kötü ruh bir insandan çıkınca, kurak yerlerde dolaşarak dinlenecek yer arar, ama bulamaz. Sonra, ‘Çıktığım eve döneyim’ der.
+
+# Map094 (Magdala (Magadán)) — Jesus
+@10dd9673
+Döndüğünde evi boş, süpürülmüş ve düzene konmuş bulur.
+
+# Map094 (Magdala (Magadán)) — Jesus
+@da43ddd5
+Sonra gidip kendisinden daha kötü yedi ruhu yanına alır; içeri girip orada yaşarlar. O adamın son durumu ilkinden beter olur. || Bu kötü kuşağın durumu da böyle olacak.
+
+# Map095 (Caesarea Philippi (Cesarea de Filip)) — Roman Soldier
+@d987e2b9
+Sizin gibileri burada istemiyoruz. Dininizin yok olacağı günü sabırsızlıkla bekliyorum.
+
+# Map096 — Jesus
+@587d01ab
+İnsan bütün dünyayı kazanıp da canını yitirirse, bunun ona ne yararı olur? Ya da insan canına karşılık ne verebilir?
+
+# Map096 — Jesus
+@b4b3ac61
+Bu vefasız ve günahkâr kuşak arasında kim benden ve sözlerimden utanırsa,
+
+# Map096 — Jesus
+@2387c42e
+İnsanoğlu da Babası'nın yüceliği içinde kutsal meleklerle birlikte geldiğinde ondan utanacak.
+
+# Map097 (Mount Tabor (Monte Tabor)) — Philip
+@30661742
+Seni burada bekleyeceğiz, İsa.
+
+# Map097 (Mount Tabor (Monte Tabor)) — Nathanael
+@70728332
+Bir şeye ihtiyacın olursa nerede olduğumuzu biliyorsun.
+
+# Map097 (Mount Tabor (Monte Tabor)) — Nathanael
+@26129d5a
+Biz onu neden kovamadık?
+
+# Map097 (Mount Tabor (Monte Tabor)) — Jesus
+@84dd3934
+Bu tür ancak duayla çıkar.
+
+# Map097 (Mount Tabor (Monte Tabor)) — Andrew
+@effdb78d
+Kardeşim Petrus'u yanına aldığını görüyorum. İstersen ben de gelebilirim.
+
+# Map118 (Inn (Posada))
+@00cf48dc
+Celile'nin en iyi hanı, hiç kuşkusuz.
+
+# Map120 — James the Less
+@a2a68667
+İsa, burası benim evim, bundan böyle senin de evin. Nereye gidersen gideyim seni izleyeceğim.
+
+# Map120 — James the Less
+@77ff5969
+Merhaba, ben Alfay oğlu Yakup. Bir gün Mesih'le, Kurtarıcı'yla tanışmayı bütün yüreğimle özlüyorum.
+
+# Map130
+@ffdd29f4
+Tora, “Komşunun karısına göz dikmeyeceksin” der. O zaman neden bana bakıyorsun?
+
+# Map130
+@6f2d65e8
+Yüzme bilmiyorum! Ah, dur, su boyumu aşmıyor. Boş ver...
+
+# Map130
+@d69ab421
+Utanıyorum... Yıkanmalı mıyım bilmiyorum. Bedenimi beğenmiyorum... Sen ne yapacaksın?
+
+# Map131 (Inn (Posada))
+@5623f931
+Umarım bir gün Mesih'le tanışırım. Düşünebiliyor musun?
+
+# Map131 (Inn (Posada)) — Jesus
+@09c737bb
+O benim. Tanıştığımıza memnun oldum. Ardımdan gel, yolu, gerçeği ve yaşamı tanıyacaksın.
+
+# Map131 (Inn (Posada)) — Roman Centurion
+@d2fb7a0c
+Neden benimle konuşuyorsun? Seni çarmıha gerdirebilirim!
+
+# Map132
+@d30a5c84
+Ne çok yiyecek!
+
+# Map132
+@a1115e4b
+Burada çok ilginç kitaplar var.
+
+# Map132
+@af15309c
+Çekmece kilitli.
+
+# Map133 — Jesus
+@d034477c
+Bunlar Gayretli Simun'un yazıları. Çok iyi bir öğrenci olacak.
+
+# Map133 — Sister of Simon the Zealot
+@b275e78a
+Simun seninle gelirse, bir daha hiç geri dönmeyecek mi?
+
+# Map133 — Jesus
+@9aab6178
+Simun benimle dünyanın öbür ucuna kadar gelecek. Benim uğruma canını verip ölecek, Ürdün'de. Üzgünüm... Şşşt! Lütfen ona söyleme.
+
+# Map133 — Jesus
+@2ac89c93
+Hımm...
+
+# Map133
+@27d611e1
+Kilitli.
+
+# Map134 (Prison (Prisión))
+@c5ca3353
+Romalı muhafızın çok altını var!
+
+# Map135 — Jesus
+@a714bd83
+Bir kum saati! Bana, ölümümüzün ne gününü ne de saatini bildiğimizi düşündürüyor. Hazır olmalıyız. Peki sen, \C[11]\N[23]\C[0], hazır mısın?
+
+# Map135 — Jesus
+@dce3ec9a
+İşte duymak istediğim bu!
+
+# Map135 — Jesus
+@09ce501a
+Merak etme, bu normal. Kimse bedenin ölümünü istemez. Ama bizi sonsuz yaşam bekliyor!
+
+# Map138
+@b42eb52e
+Yıkanmayı çok seviyorum!
+
+# Map140 (Synagogue (Sinagoga)) — Priest
+@15095d07
+Beni rahatsız etme. İnsan artık dua bile edemiyor...
+
+# Map143
+@185e2ada
+Yukarı çıkamazsın. Orası özel bir oda.
+
+# Map143
+@1ec3b53b
+Mecdelli Meryem'i mi arıyorsun? Sanırım burada, üst katta çalışıyor.
+
+# Map143
+@4e52b59e
+Fazla içtim...
+
+# Map143
+@b048da60
+Her şey çok güzel!
+
+# Map153 (Bethany (Betania))
+@0a563ab6
+Bakın, onu ne çok severmiş!
+
+# Map153 (Bethany (Betania))
+@256921f1
+Körün gözlerini açan bu adam, Lazar'ın ölmesini de önleyemez miydi?
+
+# Map153 (Bethany (Betania)) — Jesus
+@9d2ebce4
+Taşı kaldırın.
+
+# Map153 (Bethany (Betania)) — Martha
+@a5a20fb8
+Rab, artık kokmuştur. Dört gün oldu.
+
+# Map153 (Bethany (Betania)) — Jesus
+@3c69cfc1
+Sana, iman edersen Tanrı'nın yüceliğini göreceksin demedim mi?
+
+# Map153 (Bethany (Betania)) — \C[6]Teacher
+@ebd8065e
+\C[6]Bir şamdan almanı öneririm. Karanlıkta dolaşmak tehlikeli.
+
+# Map153 (Bethany (Betania))
+@720c0445
+Ferisi Simun, Beytanya'nın doğusunda, ırmağın yanında yaşıyor.
+
+# Map153 (Bethany (Betania)) — Jesus
+@ed612eef
+Hanginiz bir kule yapmak isterse, önce oturup tamamlamaya gücünün yetip yetmeyeceğini görmek için masrafını hesaplamaz?
+
+# Map153 (Bethany (Betania)) — Jesus
+@1e15a22d
+Yoksa temeli atıp işi bitiremezse, bunu gören herkes onunla alay eder || ve ‘Bu adam yapmaya başladığını bitiremedi’ der.
+
+# Map153 (Bethany (Betania)) — Jesus
+@38d5a6f7
+Ya da hangi kral başka bir kralla savaşmaya giderken önce oturup on bin askerle, yirmi bin askerle üzerine gelen kralı karşılayıp karşılayamayacağını düşünmez? || Eğer karşılayamayacaksa, öbür kral daha uzaktayken elçiler gönderip barış koşullarını sorar.
+
+# Map153 (Bethany (Betania)) — Jesus
+@5e8b9294
+Aynı şekilde, sizden her şeyinden vazgeçmeyen kimse benim öğrencim olamaz.
+
+# Map154 — Martha
+@da8f03a6
+Yemek yapmayı sevmiyorum...
+
+# Map154 — Mary of Bethany
+@b789cd4e
+Öğrenmeyi çok seviyorum!
+
+# Map154 — Lazarus
+@a8016ea2
+Acıktım...
+
+# Map154 — Judas Iscariot
+@7be2ee2e
+Hiçbir şey yapmıyorum, sadece bakıyorum...
+
+# Map154 — Nicodemus
+@d77dd988
+Bu nasıl olabilir?
+
+# Map154 — Jesus
+@3aa09ed4
+Sen İsrail'in öğretmenisin, bunları anlamıyor musun? || Size doğrusunu söyleyeyim, biz bildiğimizi söylüyor, gördüğümüze tanıklık ediyoruz. Ama siz tanıklığımızı kabul etmiyorsunuz.
+
+# Map154 — Jesus
+@68a13913
+Size dünyasal şeyleri anlattığımda inanmıyorsanız, göksel şeyleri anlatırsam nasıl inanacaksınız?
+
+# Map154 — Jesus
+@a8edbfb9
+Gökten inenden, yani İnsanoğlu'ndan başka hiç kimse göğe çıkmamıştır.
+
+# Map154 — Jesus
+@216f59cc
+Musa çölde yılanı nasıl yukarı kaldırdıysa, İnsanoğlu'nun da öyle yukarı kaldırılması gerekir. Öyle ki, ona iman eden herkes sonsuz yaşama kavuşsun.
+
+# Map154 — Jesus
+@8567c999
+Çünkü Tanrı dünyayı o kadar çok sevdi ki, biricik Oğlu'nu verdi. Öyle ki, ona iman edenlerin hiçbiri mahvolmasın, hepsi sonsuz yaşama kavuşsun.
+
+# Map154 — Jesus
+@4f388919
+Çünkü Tanrı Oğlu'nu dünyayı yargılamak için değil, dünya onun aracılığıyla kurtulsun diye gönderdi.
+
+# Map154 — Jesus
+@36292586
+Ona iman eden yargılanmaz, ama iman etmeyen zaten yargılanmıştır. Çünkü Tanrı'nın biricik Oğlu'nun adına iman etmemiştir.
+
+# Map154 — Jesus
+@8b78696e
+Yargı da şudur: Işık dünyaya geldi, ama insanlar karanlığı ışıktan daha çok sevdiler, çünkü yaptıkları kötüydü.
+
+# Map154 — Jesus
+@922ce144
+Kötülük yapan herkes ışıktan nefret eder ve yaptıkları açığa çıkmasın diye ışığa gelmez.
+
+# Map154 — Jesus
+@1c7ed7a5
+Ama gerçeği uygulayan, yaptıklarının Tanrı'da yapıldığı açıkça görülsün diye ışığa gelir.
+
+# Map158 — Jesus
+@5291ef54
+Karısını boşayıp başka bir kadınla evlenen, karısına karşı zina etmiş olur. Kadın da kocasını boşayıp başka bir adamla evlenirse zina etmiş olur.
+
+# Map158 — Jesus
+@f0cfaa92
+Seni kutsuyorum.
+
+# Map158 — \C[6]Teacher
+@5d0a0fb5
+\C[6]İnsanlar, İsa ellerini üzerlerine koysun diye küçük çocukları ona getiriyordu. Öğrenciler ise onları getirenleri azarladılar.
+
+# Map158 — Jesus
+@a4556854
+Bırakın, küçük çocuklar bana gelsin, onlara engel olmayın! Çünkü Tanrı'nın Egemenliği böylelerinindir.
+
+# Map158 — \C[6]Teacher
+@ebe9f338
+\C[6]“Size doğrusunu söyleyeyim, Tanrı'nın Egemenliği'ni küçük bir çocuk gibi kabul etmeyen, oraya asla giremez.” || \C[6]Sonra çocukları kucağına aldı, ellerini üzerlerine koyup onları kutsadı.
+
+# Map158
+@92cee34c
+İyi Öğretmen, sonsuz yaşamı miras almak için ne yapmalıyım?
+
+# Map158 — Jesus
+@6fcd0d48
+Neden bana iyi diyorsun? Tanrı'dan başka iyi olan yoktur.
+
+# Map158 — Jesus
+@91ea80f4
+Buyrukları biliyorsun: ‘Adam öldürmeyeceksin, zina etmeyeceksin, çalmayacaksın, yalan yere tanıklık etmeyeceksin, kimseyi dolandırmayacaksın, annene babana saygı göstereceksin.’
+
+# Map158
+@966bf972
+Öğretmenim, bunların hepsini gençliğimden beri yerine getirdim.
+
+# Map158 — Jesus
+@3d64739c
+Bir eksiğin var: Git, neyin varsa sat, parasını yoksullara ver; böylece göklerde hazinen olur. Sonra gel, ardımdan yürü.
+
+# Map158 — \C[6]Teacher
+@eda33e52
+\C[6]Ama adam bu sözlere üzüldü ve kederli bir şekilde gitti, çünkü çok zengindi.
+
+# Map158 — Jesus
+@b410d4bf
+Zenginlerin Tanrı'nın Egemenliği'ne girmesi ne kadar zor!
+
+# Map158 — Jesus
+@15e87ba1
+Çocuklar, Tanrı'nın Egemenliği'ne girmek ne kadar zor! || Devenin iğne deliğinden geçmesi, zenginin Tanrı'nın Egemenliği'ne girmesinden daha kolaydır.
+
+# Map158
+@ab327e02
+Öyleyse kim kurtulabilir?
+
+# Map158 — Jesus
+@b8414cd2
+İnsanlar için bu olanaksız, ama Tanrı için değil. Çünkü Tanrı için her şey olanaklıdır.
+
+# Map168 (Ephraim (Efraín))
+@6b167a38
+Rab, nereye gidersen seni izleyeceğim.
+
+# Map168 (Ephraim (Efraín)) — Jesus
+@45b033be
+Bırak, ölüleri kendi ölüleri gömsün. Sen ise git, Tanrı'nın Egemenliği'ni duyur.
+
+# Map168 (Ephraim (Efraín))
+@72a8dcbe
+Seni izleyeceğim, Rab; ama önce ailemle vedalaşmama izin ver.
+
+# Map168 (Ephraim (Efraín)) — Jesus
+@0d85b705
+Elini sabanın üzerine koyup geriye bakan hiç kimse Tanrı'nın Egemenliği'ne yaraşmaz.
+
+# Map168 (Ephraim (Efraín))
+@0f0b9243
+İsa! Al, sana 20 dinar veriyorum.
+
+# Map168 (Ephraim (Efraín))
+@da5770c2
+x20: \I[314] Dinar
+
+# Map172 — Jesus
+@1fc8a256
+Biliyorsunuz, uluslara egemen sayılanlar onlara efendilik eder, büyükleri de onlar üzerinde yetki kullanır.
+
+# Map172 — Jesus
+@269ef5eb
+Ama aranızda böyle olmayacak.
+
+# Map172 — Jesus
+@30f22f28
+Aranızda büyük olmak isteyen, hizmetkârınız olsun. Birinci olmak isteyen, herkesin kölesi olsun.
+
+# Map172 — Jesus
+@36839cdd
+Çünkü İnsanoğlu bile hizmet edilmeye değil, hizmet etmeye ve canını birçokları için fidye olarak vermeye geldi.
+
+# Map175 (Casa Simón el Fariseo) — Jesus
+@16a93679
+Bu kadını görüyor musun? Evine girdiğimde ayaklarım için su vermedin, ama o gözyaşlarıyla ayaklarımı ıslattı ve saçlarıyla kuruladı.
+
+# Map175 (Casa Simón el Fariseo) — Jesus
+@a8487e5e
+Sen beni öpücükle karşılamadın, ama o, geldiğimden beri ayaklarımı öpüp duruyor. || Sen başıma yağ sürmedin, ama o ayaklarıma güzel koku sürdü. || Bu yüzden sana şunu söyleyeyim, onun birçok günahı bağışlandı, çünkü çok sevdi. Ama az bağışlanan az sever.
+
+# Map179 — Judas Thaddaeus
+@420dd4fe
+Rab, neden kendini dünyaya değil de bize göstereceksin?
+
+# Map179 — Jesus
+@90863a5c
+Beni seven sözüme uyar. Babam da onu sever; biz de ona gelip onunla birlikte yaşarız. Beni sevmeyen sözlerime uymaz.
+
+# Map179 — Jesus
+@5e4bfef4
+Duyduğunuz söz benim değil, beni gönderen Baba'nındır.
+
+# Map180 (Jerusalem (New City) / Jerusalén (Ciudad Nueva)) — Jesus
+@a3d526af
+Ey Yeruşalim kızları, benim için ağlamayın; kendiniz ve çocuklarınız için ağlayın.
+
+# Map180 (Jerusalem (New City) / Jerusalén (Ciudad Nueva)) — Jesus
+@db93bf57
+Bakın, öyle günler geliyor ki, insanlar ‘Ne mutlu kısır kadınlara, hiç doğurmamış rahimlere ve hiç emzirmemiş göğüslere!’ diyecekler.
+
+# Map180 (Jerusalem (New City) / Jerusalén (Ciudad Nueva)) — Jesus
+@7370b911
+O zaman dağlara, ‘Üzerimize düşün!’, tepelere, ‘Bizi örtün!’ diyecekler. Çünkü ağaç yeşilken bunları yapanlar, ağaç kuruyunca neler yapmaz?
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Pontius Pilate
+@7bc5e7f6
+Sen nerelisin?
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Pontius Pilate
+@86433961
+Benimle konuşmuyor musun? Seni serbest bırakmaya da çarmıha germeye de yetkim olduğunu bilmiyor musun?
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Jesus
+@3a5fd4b4
+Sana yukarıdan verilmemiş olsaydı, benim üzerimde hiçbir yetkin olmazdı. Bu yüzden beni sana teslim edenin günahı daha büyüktür.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Roman Soldier
+@809850a2
+Selam sana, Yahudiler'in Kralı!
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Roman Centurion
+@b779dac5
+Bu adam gerçekten doğru biriydi!
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — \C[6]Teacher
+@4b90c345
+\C[6]Kadınlar yoldayken, muhafızlardan bazıları kente gidip olup biten her şeyi başkâhinlere bildirdi.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — \C[6]Teacher
+@2097b340
+\C[6]Başkâhinler ileri gelenlerle toplanıp bir plan yaptıktan sonra askerlere bol para verdiler ve onlara şöyle dediler:
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Priest
+@90b070cd
+Şöyle diyeceksiniz: ‘Biz uyurken onun öğrencileri gece gelip onu çaldılar.’ Bu haber valinin kulağına giderse, biz onu ikna eder, sizi de beladan kurtarırız.
+
+# Map184 (Emmaus (Emmaús))
+@0e3f73b2
+Biz de İsrail'i kurtaracak olanın o olduğunu umuyorduk. Üstelik bütün bunlar olalı üç gün oldu. || Dahası, aramızdan bazı kadınlar bizi şaşkına çevirdi. Bu sabah erkenden mezara gitmişler, || ama cesedini bulamamışlar. Gelip bize melekler görümü gördüklerini, meleklerin de onun yaşadığını söylediğini anlattılar. || Sonra arkadaşlarımızdan bazıları mezara gitti ve her şeyi kadınların anlattığı gibi buldu. Ama onu görmediler.

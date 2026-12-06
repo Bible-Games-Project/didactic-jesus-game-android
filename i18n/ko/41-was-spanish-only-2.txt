@@ -1,0 +1,1691 @@
+# Speaker names, choices and database texts
+@speaker:Peter's mother-in-law
+베드로의 장모
+
+@speaker:Samaritan woman
+사마리아 여자
+
+@speaker:Freed man
+풀려난 사람
+
+@speaker:Single woman
+미혼 여성
+
+@speaker:Waiter
+종업원
+
+@speaker:Anna
+한나
+
+@speaker:Temple guard
+성전 경비병
+
+@speaker:Nicodemus (priest)
+니코데모 (사제)
+
+@speaker:Jewish woman
+유다인 여자
+
+@speaker:Blind man's mother
+눈먼 이의 어머니
+
+@speaker:Healed leper
+나은 나병 환자
+
+@speaker:Jairus's daughter
+야이로의 딸
+
+@speaker:James the Less
+작은 야고보
+
+@speaker:Sister of Simon the Zealot
+열혈당원 시몬의 누이
+
+@speaker:Mary of Bethany
+베타니아의 마리아
+
+@speaker:Lazarus
+라자로
+
+@speaker:Judas Thaddaeus
+유다 타대오
+
+@choice:No, sorry.
+아니요, 미안해요.
+
+@choice:No, I don't know this town.
+아니요, 이 마을은 잘 몰라요.
+
+@choice:Sorry
+미안해요
+
+@choice:I won't do it again
+다시는 안 그럴게요
+
+@choice:Take a bath
+목욕한다
+
+@choice:Don't take a bath
+목욕하지 않는다
+
+@choice:I'll tell
+말해 준다
+
+@choice:I won't tell
+말하지 않는다
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@a8e9a2f8
+도끼가 이미 나무뿌리에 놓여 있습니다. 좋은 열매를 맺지 않는 나무는 모두 찍혀서 불 속에 던져질 것입니다. || 나는 여러분이 회개하도록 물로 세례를 줍니다. 그러나 내 뒤에 오시는 분은 여러분에게 성령과 불로 세례를 주실 것입니다. || 그분은 손에 키를 드시고 타작마당을 깨끗이 하시어, 알곡은 곳간에 모아들이시고 쭉정이는 꺼지지 않는 불에 태워 버리실 것입니다.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@19c29821
+그러면 저희는 어떻게 해야 합니까?
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@2457d76a
+옷을 두 벌 가진 사람은 없는 사람에게 나누어 주고, 먹을 것을 가진 사람도 그렇게 하십시오.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — Tax collector
+@1f0af6ec
+스승님, 저희는 어떻게 해야 합니까?
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@249eb4d9
+정해진 것보다 더 받아 내지 마십시오.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@81c98c72
+줄 서세요, 내가 먼저예요.
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@4a16adf9
+나 세례 받았어요!
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — Roman Soldier
+@021bc315
+우리는 어떻게 해야 하오?
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@68b7d2e4
+아무것도 강탈하거나 거짓으로 고발하지 말고, 여러분의 봉급으로 만족하십시오.
+
+# Map002 (Jericho Desert (Desierto de Jericó)) — Angel
+@17c85f91
+주님, 주님을 섬기러 왔습니다. 생명을 하나 돌려 드립니다.
+
+# Map002 (Jericho Desert (Desierto de Jericó)) — Angel
+@89798601
+주님, 주님을 섬기러 왔습니다. 생명을 두 개 돌려 드립니다.
+
+# Map004 — Simon's mother-in-law
+@eded4a1c
+내 사위 시몬은 고집이 좀 세지만, 나는 그 애를 정말 사랑해요.
+
+# Map004
+@b8556bbf
+갈릴래아 물고기가 이스라엘에서 제일 맛있어요.
+
+# Map005 (Nain)
+@3b090d66
+하느님과 함께 있는 것보다 좋은 건 없어요.
+
+# Map005 (Nain)
+@dd283a21
+이 마을에는 아픈 사람도 죽은 사람도 너무 많아요... 다른 곳으로 이사 가야 할까 봐요.
+
+# Map006 (Synagogue (Sinagoga)) — Priest
+@6aeccd82
+주님, 당신 발치에 있는 것보다 더 높고 더 위대한 것은 없습니다.
+
+# Map007 — Peter's mother-in-law
+@b7019b50
+고맙습니다, 예수님. 저를 고쳐 주셨군요.
+
+# Map007 — Simon
+@a996557e
+예수님, 아무도 당신과 견줄 수 없습니다.
+
+# Map007
+@f2d2780d
+이런 일은 처음 봐요!
+
+# Map007
+@00d21183
+시몬의 장모님은 갈릴래아 최고의 요리사예요.
+
+# Map009 (Synagogue (Sinagoga)) — Jesus
+@ccf65490
+내가 너희에게 진실로 말한다. 엘리야 시대에 이스라엘에는 과부가 많이 있었다. || 그때 하늘이 삼 년 육 개월 동안 닫혀 온 땅에 큰 기근이 들었다. || 그러나 엘리야는 그들 가운데 아무에게도 파견되지 않고, 시돈 지방 사렙타의 과부에게만 파견되었다.
+
+# Map009 (Synagogue (Sinagoga)) — Jesus
+@63a69cb4
+또 엘리사 예언자 시대에 이스라엘에는 나병 환자가 많이 있었지만, 그들 가운데 아무도 깨끗해지지 않고 시리아 사람 나아만만 깨끗해졌다.
+
+# Map009 (Synagogue (Sinagoga))
+@36f5fbcd
+저 사람은 목수로서 마리아의 아들이며, 야고보, 요세, 유다, 시몬과 형제간이 아닌가? 그의 누이들도 여기 우리와 함께 있지 않은가?
+
+# Map009 (Synagogue (Sinagoga))
+@81f76e6d
+저 사람이 어디서 저런 생각을 얻었을까? 저런 지혜를 어떻게 받았을까? 저런 기적들은 어떻게 일으키는 걸까?
+
+# Map012 (ISRAEL)
+@ed504168
+여기 무슨 일이 있었지? 지나갈 수가 없어...
+
+# Map012 (ISRAEL)
+@64828a94
+위험한 마을이야... 가까이 가지 않는 게 좋겠어.
+
+# Map012 (ISRAEL) — Samaritan woman
+@a8ddcd59
+우리를 귀찮게 하지 마시오. 유다인은 여기 오지 마시오.
+
+# Map012 (ISRAEL) — Mary
+@7f56f24c
+길에 돌이 있네... 나 혼자서는 못 옮기겠어.
+
+# Map012 (ISRAEL)
+@4296bc8d
+무서워라! 다른 길로 가는 게 좋겠어.
+
+# Map012 (ISRAEL) — Leper
+@bb718e64
+나는 나병에 걸렸어요... 조심하세요.
+
+# Map012 (ISRAEL) — Leper
+@cac029db
+카파르나움에 가려면 가나를 거쳐 돌아가야 해요.
+
+# Map012 (ISRAEL) — Jesus
+@5a36aec4
+길에 소가 있네...
+
+# Map012 (ISRAEL)
+@7e1b6121
+미안하지만 내가 여기서 야영하고 있어서 지나갈 수 없어요. 겐네사렛 산이 아름다워서 그 근처에 살고 싶거든요.
+
+# Map012 (ISRAEL) — Pharisee
+@72b60554
+어서 이곳을 떠나가시오. 헤로데가 당신을 죽이려고 하오.
+
+# Map012 (ISRAEL) — Jesus
+@a71fda32
+가서 그 여우에게 전하여라. “보라, 나는 오늘도 내일도 마귀들을 쫓아내고 병자들을 고쳐 주며, 사흗날에는 내 일을 마친다.”
+
+# Map012 (ISRAEL) — Jesus
+@daf03dac
+그러나 오늘도 내일도 그다음 날도 나는 내 길을 계속 가야 한다. 예언자가 예루살렘이 아닌 다른 곳에서 죽을 수는 없기 때문이다.
+
+# Map012 (ISRAEL) — Jesus
+@2291f26b
+보라, 너희 집은 버려질 것이다. 내가 너희에게 말한다. “주님의 이름으로 오시는 분은 복되시어라!” 하고 너희가 말할 때까지, 너희는 나를 다시 보지 못할 것이다.
+
+# Map012 (ISRAEL) — Jesus
+@4014a152
+예루살렘아, 예루살렘아! 너는 예언자들을 죽이고 너에게 파견된 이들에게 돌을 던지는구나!
+
+# Map012 (ISRAEL) — Jesus
+@f519ecac
+암탉이 제 병아리들을 날개 밑으로 모으듯, 내가 몇 번이나 너의 자녀들을 모으려고 하였던가? 그러나 너희는 원하지 않았다!
+
+# Map012 (ISRAEL) — Samaritan
+@852daa36
+사마리아는 당신네가 올 곳이 아니오. 당신 동네로 돌아가고 우리를 귀찮게 하지 마시오.
+
+# Map012 (ISRAEL)
+@c2fef875
+혹시 예수님이세요?
+
+# Map018 (Gerash (Gerasa)) — Freed man
+@010d5c50
+고맙습니다, 예수님! 저를 자유롭게 해 주셨어요. 저도 함께 가게 해 주십시오.
+
+# Map018 (Gerash (Gerasa)) — Jesus
+@d98486a6
+집으로 네 가족에게 돌아가, 주님께서 너에게 얼마나 큰 일을 해 주셨는지, 너에게 어떻게 자비를 베푸셨는지 알려라.
+
+# Map023 (Bethsaida) — Jesus
+@d6535f9c
+불행하여라, 너 코라진아! 불행하여라, 너 벳사이다야! || 너희에게서 일어난 기적들이 티로와 시돈에서 일어났더라면, 그들은 벌써 자루옷을 입고 재를 뒤집어쓰고서 회개하였을 것이다.
+
+# Map023 (Bethsaida) — Jesus
+@eba3d9a2
+그러나 내가 너희에게 말한다. 심판 날에는 티로와 시돈이 너희보다 견디기 쉬울 것이다.
+
+# Map023 (Bethsaida) — Jesus
+@1a85ac53
+너희는 너희의 전통을 지키려고 하느님의 계명을 잘도 저버린다. || 모세는 “네 아버지와 어머니를 공경하여라.” 그리고 “아버지나 어머니를 저주하는 자는 사형을 받아야 한다.” 하고 말하였다. || 그런데 너희는, 누가 아버지나 어머니에게 “제가 드릴 공양은 코르반, 곧 하느님께 바치는 예물입니다.” 하고 말하면, || 그 사람은 더 이상 아버지나 어머니에게 아무것도 해 드리지 않아도 된다고 한다.
+
+# Map023 (Bethsaida) — Jesus
+@506d87a9
+너희는 너희가 전하는 전통으로 하느님의 말씀을 폐기하는 것이다. 너희는 이와 비슷한 일들을 많이 한다.
+
+# Map023 (Bethsaida) — Teacher of the Law
+@3b813d3d
+어찌하여 당신의 제자들은 조상들의 전통을 따르지 않고, 더러운 손으로 음식을 먹습니까?
+
+# Map023 (Bethsaida) — Jesus
+@0be96b25
+이사야가 너희 위선자들을 두고 옳게 예언하였다. 성경에 이렇게 기록되어 있다. “이 백성은 입술로는 나를 공경하지만 그 마음은 나에게서 멀리 떨어져 있다. || 그들은 사람의 규정을 교리로 가르치며 나를 헛되이 섬긴다.” 너희는 하느님의 계명을 버리고 사람의 전통을 지키고 있다.
+
+# Map023 (Bethsaida)
+@d8bbe28b
+얼굴이 낯익은데...
+
+# Map024 (Jericho (Jericó))
+@ae353cf7
+정말 형편없는 곳이네...
+
+# Map024 (Jericho (Jericó)) — Jesus
+@0434ed1b
+성경에는 “살인해서는 안 된다.”라고 적혀 있다. 그런데 너희는 그와 반대로 하고 있구나. 아무것도 깨닫지 못하는 것 같구나.
+
+# Map029 (Cana (Caná)) — Single woman
+@9f2e1ae2
+나도 언젠가 결혼하고 싶어요. 완벽한 사람을 찾을 수 있을지 모르겠어요... 어떻게 생각하세요?
+
+# Map029 (Cana (Caná)) — Jesus
+@a3a51b97
+완벽한 이는 오직 한 분뿐이다. 하지만 잘 살펴보면, 네가 천국에 가도록 도와줄 사람을 찾을 수 있을 것이다.
+
+# Map029 (Cana (Caná))
+@80e676ba
+나랑 같이 놀래?
+
+# Map029 (Cana (Caná)) — Roman Soldier
+@2430e148
+여기는 율법을 지키지 않는 자들을 가두는 곳이다. 너도 감옥에 들어가고 싶으냐?
+
+# Map032 — Mary
+@bc6f2829
+요셉이 나에게 쓴 편지야... 정말 낭만적이야!
+
+# Map033 — Joachim
+@cf201717
+너는 정말 착한 딸이구나.
+
+# Map035
+@64a6cdf8
+엘리사벳은 정말 아름다워요.
+
+# Map036 — Neighbor
+@cca92535
+이 아기가 대체 무엇이 될까?
+
+# Map038 (Bethlehem (Belén))
+@f3c56ef7
+베들레헴 사람이오?
+
+# Map038 (Bethlehem (Belén))
+@6e91397c
+솔직히 당신을 본 적이 없는데...
+
+# Map038 (Bethlehem (Belén))
+@d920d7d6
+그럼 왔던 길로 돌아가시오.
+
+# Map038 (Bethlehem (Belén))
+@2cc1c844
+내 동생은 나를 안 좋아해...
+
+# Map038 (Bethlehem (Belén))
+@d9ba15a6
+잘 곳을 찾소? 글쎄, 내 집은 안 되오. 알아서 해결하시오.
+
+# Map038 (Bethlehem (Belén))
+@d456c52d
+우리 집에서 하룻밤 묵겠소?
+
+# Map038 (Bethlehem (Belén))
+@05d177b4
+절대 안 돼.
+
+# Map038 (Bethlehem (Belén))
+@6a6848eb
+정말 아름다운 나무야!
+
+# Map039
+@504c787d
+잔치에 포도주가 없으면... 잔치가 아니지.
+
+# Map039
+@d8d4716a
+포도주가 다 떨어진 것 같은데...
+
+# Map039
+@afdcddb2
+이 음식 정말 맛있다.
+
+# Map039 — Waiter
+@ec00a3b6
+저는 여러분의 시중을 드는 종업원입니다. 필요한 것이 있으면 말씀만 하세요.
+
+# Map039 — Waiter
+@16203adc
+저는 종업원입니다. 여기에는 이스라엘 최고의 디저트가 있어요.
+
+# Map039 — Waiter
+@709a4abc
+포도주가 떨어지지 않게 하는 것이 중요해요.
+
+# Map039 — Waiter
+@7599e2e0
+포도주가 떨어졌어요! 큰일 났어요.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@7c72ca02
+고맙습니다, 주님.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Anna
+@b6225171
+제가 구세주를 만났어요!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@a8df3f00
+저런 슬기를 어디서 얻었을까?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@0a5900ad
+정말 그분일까?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@80ebe674
+왜 그자를 데려오지 않았느냐?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Eunuch
+@4f2c26d4
+지금까지 그 사람처럼 말한 이는 아무도 없었습니다!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@1c14ad60
+너희도 속은 것이냐? 지도자들이나 바리사이들 가운데 그를 믿는 이가 어디 있느냐? 율법을 모르는 저 군중은 저주받은 자들이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Nicodemus (priest)
+@7b51c4cd
+우리 율법에는 먼저 본인의 말을 들어 보고 그가 무엇을 하였는지 알아보고 나서야 그 사람을 심판하게 되어 있지 않습니까?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@7865f901
+당신도 갈릴래아 출신이오? 잘 살펴보시오. 갈릴래아에서는 예언자가 나지 않는다는 것을 알게 될 것이오.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@91ab8857
+나는 주님께 기도하고 있어요. 함께 기도할래요?
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@36460ec9
+좋아요! 눈을 감고 걱정되는 것을 모두 말씀드리세요. 하느님께서 들어 주실 거예요. 그분은 절대 저버리지 않으세요.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@79a8c725
+본인 손해지요...
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@8c6db425
+쉿! 우리는 성전 앞에서 기도하고 있어요.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@25aa78f2
+모세가 너희에게 율법을 주지 않았느냐? 그런데 너희 가운데 율법을 지키는 사람은 하나도 없다. 너희는 어찌하여 나를 죽이려고 하느냐?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@eca62064
+당신은 마귀가 들렸소! 누가 당신을 죽이려 한다는 말이오?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@e233875f
+나는 세상의 빛이다. 나를 따르는 이는 어둠 속을 걷지 않고 생명의 빛을 얻을 것이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@b465d1cc
+당신이 자신에 관하여 증언하고 있으니, 당신의 증언은 유효하지 않소.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@8cf3a7fe
+내가 나 자신에 관하여 증언하여도 나의 증언은 유효하다. 나는 내가 어디에서 왔고 어디로 가는지 알고 있기 때문이다. || 그러나 너희는 내가 어디에서 왔고 어디로 가는지 모른다. 너희는 사람의 기준으로 심판하지만 나는 아무도 심판하지 않는다. || 내가 심판하더라도 나의 심판은 참되다. 나 혼자가 아니라 나를 보내신 아버지와 함께 있기 때문이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@5705f989
+너희 율법에도 두 사람의 증언은 유효하다고 기록되어 있다. || 나 자신이 나에 관하여 증언하고, 나를 보내신 아버지께서도 나에 관하여 증언하신다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@dc689806
+당신 아버지는 어디 있소?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@dba89fd6
+너희는 나도 모르고 내 아버지도 모른다. 너희가 나를 알았더라면 내 아버지도 알았을 것이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@592e9e94
+\C[6]예수님은 성전 헌금함 곁에서 가르치실 때 이 말씀을 하셨어. 그러나 아무도 그분을 붙잡지 않았어. 그분의 때가 아직 오지 않았기 때문이야.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@b6bc3126
+너희는 아래에서 왔고 나는 위에서 왔다. 너희는 이 세상에 속하지만 나는 이 세상에 속하지 않는다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@f05e0181
+그래서 너희는 너희 죄 속에서 죽을 것이라고 내가 말하였다. 내가 나임을 믿지 않으면, 너희는 너희 죄 속에서 죽을 것이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@33fdd24d
+내가 처음부터 너희에게 말해 온 그대로다. || 나는 너희에 관하여 할 말도 많고 심판할 것도 많다. 그러나 나를 보내신 분은 참되시며, 나는 그분에게서 들은 것을 세상에 이야기한다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@e58f9d6d
+\C[6]그러나 그들은 예수님께서 아버지를 두고 말씀하신다는 것을 깨닫지 못했어.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@fc5af6dd
+너희는 사람의 아들을 들어 올린 뒤에야 내가 나임을 깨달을 것이다. || 또 내가 스스로는 아무것도 하지 않고, 아버지께서 가르쳐 주신 대로만 말한다는 것을 깨달을 것이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@f0f4cd3a
+나를 보내신 분은 나와 함께 계시고 나를 혼자 버려두지 않으신다. 내가 언제나 그분 마음에 드는 일을 하기 때문이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@29d3f595
+\C[6]예수님께서 이렇게 말씀하시자 많은 사람이 그분을 믿었어.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@d041fee7
+너희는 너희 아비인 악마에게서 났고, 너희 아비의 욕망대로 하려고 한다. 그는 처음부터 살인자였다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@7a84797e
+그는 진리 편에 서 본 적이 없다. 그 안에 진리가 없기 때문이다. || 그는 거짓말을 할 때 본성에서 우러나오는 말을 한다. 그는 거짓말쟁이이며 거짓의 아비이기 때문이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@32595952
+너희는 그분을 알지 못하지만 나는 그분을 안다. 내가 그분을 알지 못한다고 말하면 나도 너희처럼 거짓말쟁이가 될 것이다. || 그러나 나는 그분을 알고 있으며 그분의 말씀을 지킨다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@7fb5c8a1
+그들을 나에게 주신 내 아버지께서는 누구보다도 위대하시어, 아무도 그들을 아버지의 손에서 빼앗아 갈 수 없다. 나와 아버지는 하나이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@188273c1
+내 양들은 내 목소리를 알아듣는다. 나는 그들을 알고, 그들은 나를 따른다. || 나는 그들에게 영원한 생명을 준다. 그리하여 그들은 영원히 멸망하지 않을 것이며, 아무도 그들을 내 손에서 빼앗아 가지 못할 것이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@9ae063a8
+나는 아버지에게서 받은 좋은 일을 너희에게 많이 보여 주었다. 그 가운데 어떤 일로 나에게 돌을 던지려고 하느냐?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@4c241dad
+좋은 일 때문이 아니라 하느님을 모독하였기 때문에 당신에게 돌을 던지려는 것이오. 당신은 사람이면서 하느님으로 자처하고 있소.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0066d838
+너희 율법에 “내가 이르건대 너희는 신이다.”라고 기록되어 있지 않으냐? 하느님의 말씀을 받은 이들을 신이라고 불렀다면 (성경 말씀은 폐기될 수 없다),
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@7a45eccb
+아버지께서 거룩하게 하시어 세상에 보내신 내가 하느님의 아들이라고 말하였다고 해서, 너희는 어떻게 내가 하느님을 모독한다고 할 수 있느냐? || 내가 내 아버지의 일을 하고 있지 않다면 나를 믿지 마라.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@50a062aa
+그러나 내가 그 일을 하고 있다면, 나를 믿지 않더라도 그 일은 믿어라. 그러면 아버지께서 내 안에 계시고 내가 아버지 안에 있다는 것을 너희가 알고 깨닫게 될 것이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@f9e67924
+\C[6]축제 때에 예배를 드리러 올라온 사람들 가운데 그리스 사람들도 몇 명 있었어. || \C[6]그들이 갈릴래아 벳사이다 출신 필립보에게 다가가 부탁했어.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@a22d86f9
+선생님, 저희가 예수님을 뵙고 싶습니다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@541f9e60
+\C[6]필립보는 안드레아에게 가서 말하고, 안드레아와 필립보는 예수님께 가서 말씀드렸어. 예수님께서 대답하셨어.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@a4a0b90c
+사람의 아들이 영광스럽게 될 때가 왔다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@c6f67a75
+내가 진실로 진실로 너희에게 말한다. 밀알 하나가 땅에 떨어져 죽지 않으면 한 알 그대로 남고, 죽으면 많은 열매를 맺는다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@cbe17e72
+자기 목숨을 사랑하는 사람은 목숨을 잃고, 이 세상에서 자기 목숨을 미워하는 사람은 영원한 생명을 위하여 목숨을 간직할 것이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@8134162b
+누구든지 나를 섬기려면 나를 따라야 한다. 내가 있는 곳에 나를 섬기는 사람도 함께 있을 것이다. 누구든지 나를 섬기면 아버지께서 그를 존중해 주실 것이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2853c860
+지금 내 마음이 산란하구나. 무슨 말을 해야 할까? “아버지, 이때를 벗어나게 해 주십시오.” 하고 말할까? || 아니다. 나는 바로 이때를 위하여 온 것이다. 아버지, 아버지의 이름을 영광스럽게 드러내십시오!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@9ac4d66f
+\C[6]그때 하늘에서 소리가 들려왔어. “나는 이미 영광스럽게 하였고 또다시 영광스럽게 하겠다.”
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@c51aa00f
+\C[6]곁에 서 있던 군중은 그 소리를 듣고 천둥이 울렸다고 했어. 다른 사람들은 이렇게 말했어.
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@f70fd258
+천사가 저분에게 말을 한 거야.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@654b603c
+그 소리는 나를 위해서가 아니라 너희를 위해서 울린 것이다. 지금이 이 세상이 심판받을 때다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@692a30ea
+이제 이 세상의 우두머리가 밖으로 쫓겨날 것이다! 그리고 나는 땅에서 들어 올려지면 모든 사람을 나에게 이끌어 들일 것이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@f44811a5
+우리는 율법에서 메시아께서 영원히 계실 것이라고 들었소. 그런데 당신은 어째서 사람의 아들이 들어 올려져야 한다고 말하오? 그 사람의 아들이 누구요?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@bf207dfe
+빛이 너희 곁에 있는 것도 잠시뿐이다. || 빛이 너희 곁에 있는 동안에 걸어가, 어둠이 너희를 덮치지 못하게 하여라. 어둠 속을 걷는 사람은 자기가 어디로 가는지 모른다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@b79b4713
+빛이 너희 곁에 있는 동안 빛을 믿어, 빛의 자녀가 되어라.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@ddcf1b04
+어떤 부자가 있었는데, 그는 자주색 옷과 고운 아마포 옷을 입고 날마다 즐겁고 호화롭게 살았다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2a0970c6
+그의 대문 앞에는 라자로라는 가난한 이가 종기투성이 몸으로 누워 있었다. || 그는 부자의 식탁에서 떨어지는 부스러기로 배를 채우기를 간절히 바랐다. 개들까지 와서 그의 종기를 핥곤 하였다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@66fb45c8
+그러다 그 가난한 이가 죽자 천사들이 그를 아브라함 곁으로 데려갔다. 부자도 죽어 묻혔다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@ba20f1d5
+부자가 죽은 이들이 가는 저승에서 고통을 받다가 눈을 드니, 멀리 아브라함과 그 곁에 있는 라자로가 보였다. || 그래서 그가 소리를 질러 말하였다. “아브라함 할아버지, 저에게 자비를 베푸십시오!
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@673b2dcc
+라자로를 보내시어 그 손가락 끝에 물을 찍어 제 혀를 식히게 해 주십시오. 제가 이 불길 속에서 고초를 겪고 있습니다.” || 그러자 아브라함이 대답하였다. “얘야, 너는 살아 있을 동안에 좋은 것들을 받았고, 라자로는 나쁜 것들을 받았음을 기억하여라. || 그래서 그는 이제 여기에서 위로를 받고 너는 고초를 겪는 것이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@8fb07a75
+게다가 우리와 너희 사이에는 큰 구렁이 가로놓여 있어, 여기에서 너희 쪽으로 건너가려 해도 갈 수 없고, 거기에서 우리 쪽으로 건너오려 해도 올 수 없다.”
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@7be59472
+너의 형제가 죄를 지으면 꾸짖고, 회개하면 용서하여라.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@b3dab25d
+그가 너에게 하루에 일곱 번 죄를 짓고 일곱 번 돌아와 “회개합니다.” 하면, 너는 용서해 주어야 한다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@6af8d6be
+모든 계명 가운데 첫째가는 계명은 무엇입니까?
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@b90eb017
+첫째는 이것이다. “이스라엘아, 들어라! 주 우리 하느님은 한 분이신 주님이시다. || 그러므로 너는 마음을 다하고 목숨을 다하고 정신을 다하고 힘을 다하여 주 너의 하느님을 사랑해야 한다.”
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2df4f299
+둘째는 이것이다. “네 이웃을 너 자신처럼 사랑해야 한다.” 이보다 더 큰 계명은 없다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@955790a4
+훌륭하십니다, 스승님. 하느님은 한 분뿐이시고 그분 밖에 다른 이가 없다고 하신 말씀은 옳습니다. || 그리고 마음을 다하고 슬기를 다하고 힘을 다하여 그분을 사랑하는 것과, || 이웃을 자기 자신처럼 사랑하는 것이 모든 번제물과 희생 제물보다 낫습니다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0ff1c94d
+너는 하느님의 나라에서 멀리 있지 않다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@8ca3b0d0
+\C[6]예수님께서 헌금함 맞은쪽에 앉으시어, 사람들이 헌금함에 돈을 넣는 모습을 지켜보셨어. 많은 부자가 큰돈을 넣었어.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@3de9a0ad
+\C[6]그런데 가난한 과부 한 사람이 와서 작은 구리 동전 두 닢을 넣었어. 아주 적은 돈이었지.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2841a036
+내가 진실로 너희에게 말한다. 이 가난한 과부가 헌금함에 돈을 넣은 어떤 사람보다 더 많이 넣었다. || 모두 풍족한 데에서 얼마씩 넣었지만, 이 과부는 궁핍한 가운데에서 가진 것을, 곧 생활비를 모두 다 넣었다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@5708c959
+너희는 스스로 조심하여, 방탕과 만취와 일상의 근심으로 너희 마음이 무디어지지 않게 하여라.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@da1532f2
+그날이 너희를 덫처럼 갑자기 덮치지 않게 하여라. 그날은 온 땅 위에 사는 모든 사람에게 들이닥칠 것이다.
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@8085c2ac
+그러니 앞으로 일어날 그 모든 일에서 벗어나 사람의 아들 앞에 설 수 있는 힘을 지니도록 늘 깨어 기도하여라.
+
+# Map043 (Capernaum (Cafarnaún))
+@7da97151
+예수님이 최고야!
+
+# Map043 (Capernaum (Cafarnaún))
+@dc94cd09
+예수! 넌 아무것도 아니야.
+
+# Map043 (Capernaum (Cafarnaún)) — Evil
+@eafa2dbb
+너에게는 아무 힘도 없어!
+
+# Map043 (Capernaum (Cafarnaún)) — Evil
+@a3485c29
+네가 우리보다 잘났다고 생각하냐?
+
+# Map043 (Capernaum (Cafarnaún)) — Levi
+@ec6c4ee9
+당신 빚을 탕감해 주겠소...
+
+# Map043 (Capernaum (Cafarnaún)) — Disciple
+@23180f1b
+하느님의 일을 하려면 저희가 무엇을 해야 합니까?
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@30be518a
+하느님의 일은 그분께서 보내신 이를 너희가 믿는 것이다.
+
+# Map043 (Capernaum (Cafarnaún)) — Priest
+@72502667
+기도하기에는 예루살렘보다 좋은 곳이 없소.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@dabc166d
+어떤 집에 들어가거든 먼저 “이 집에 평화를 빕니다.” 하고 말하여라. || 그 집에 평화를 받을 사람이 있으면 너희의 평화가 그 사람 위에 머무르고, 그렇지 않으면 너희에게 되돌아올 것이다.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@6a390265
+같은 집에 머무르면서 주는 것을 먹고 마셔라. 일꾼이 품삯을 받는 것은 당연하다. 이 집 저 집으로 옮겨 다니지 마라.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@96d96fee
+네 형제가 너에게 죄를 지으면, 가서 단둘이 만나 그를 타일러라. 그가 네 말을 들으면 네가 그 형제를 얻은 것이다.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@82b4ab95
+그러나 그가 네 말을 듣지 않으면 한두 사람을 더 데리고 가거라. “모든 일을 두세 증인의 말로 확정 지어야” 하기 때문이다.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@5f656e4e
+그가 그들의 말도 들으려고 하지 않으면 교회에 알려라. || 교회의 말조차 들으려고 하지 않으면 그를 다른 민족 사람이나 세리처럼 여겨라.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@80afdc8e
+그리고 너 카파르나움아, 네가 하늘까지 오를 성싶으냐? 아니다, 저승까지 떨어질 것이다! || 너에게서 일어난 기적들이 소돔에서 일어났더라면, 그 도시는 오늘날까지 남아 있을 것이다.
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@2a9d60ad
+그러나 내가 너희에게 말한다. 심판 날에는 소돔 땅이 너보다 견디기 쉬울 것이다.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@fa71cd3b
+저 사람은 앉아서 구걸하던 이가 아닌가?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@923d0636
+네, 제가 그 사람입니다.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@d4f97807
+그러면 네 눈이 어떻게 뜨이게 되었느냐?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@1fabec8e
+예수라는 분이 진흙을 개어 제 눈에 바르신 다음, 실로암에 가서 씻으라고 하셨습니다. 그래서 가서 씻었더니 보게 되었습니다.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@e3eaeeab
+그 사람은 어디 있느냐?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@50703f54
+모르겠습니다.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@37e14fd4
+\C[6]사람들은 전에 눈이 멀었던 그 사람을 바리사이들에게 데리고 갔어. 예수님께서 진흙을 개어 그의 눈을 뜨게 하신 날은 안식일이었어.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@6ee572b7
+\C[6]그래서 바리사이들도 그에게 어떻게 보게 되었는지 물었어. 그 사람이 대답했어.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@380de87a
+그분이 제 눈에 진흙을 붙여 주셔서, 제가 씻었더니 이렇게 보게 되었습니다.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@eee1748e
+그자는 안식일을 지키지 않으니 하느님에게서 온 사람이 아니다.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@368d4310
+죄인이 어떻게 이런 표징을 일으킬 수 있겠는가?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@7dc54ac3
+그가 네 눈을 뜨게 해 주었는데, 너는 그를 어떻게 생각하느냐?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@a0e8505e
+그분은 예언자이십니다.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@225d9585
+\C[6]유다인들은 그가 눈이 멀었다가 보게 되었다는 것을 믿지 않았어. 그래서 그의 부모를 불러 물었어.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@dfd3570c
+이 사람이 날 때부터 눈이 멀었다는 너희 아들이냐? 그런데 지금은 어떻게 보게 되었느냐?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Blind man's mother
+@568aec3b
+이 아이가 저희 아들이라는 것과 날 때부터 눈이 멀었다는 것은 저희가 압니다. || 그러나 지금 어떻게 보게 되었는지, 누가 눈을 뜨게 해 주었는지는 모릅니다. 그 아이도 다 컸으니 그에게 물어보십시오.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@91154754
+\C[6]그의 부모는 유다인들이 두려워서 이렇게 말했어. || \C[6]누구든지 예수님을 그리스도라고 고백하면 회당에서 내쫓기로 유다인들이 이미 합의했기 때문이야.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@442a7ece
+하느님께 영광을 드려라! 우리는 그자가 죄인이라는 것을 알고 있다.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@a114c672
+그분이 죄인인지 아닌지 저는 모릅니다. 다만 한 가지는 압니다. 제가 눈이 멀었는데 이제는 본다는 것입니다!
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@bb5c0d26
+그가 너에게 무엇을 하였느냐? 어떻게 네 눈을 뜨게 하였느냐?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@f6dfb5de
+이미 말씀드렸는데 듣지 않으셨습니다. 왜 다시 들으려고 하십니까? 여러분도 그분의 제자가 되려고 하십니까?
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@ad1d064d
+너는 그자의 제자지만 우리는 모세의 제자다. 우리는 하느님께서 모세에게 말씀하셨다는 것을 알고 있다. 그러나 그자가 어디에서 왔는지는 모른다.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@b69b46b0
+그분이 어디에서 오셨는지 여러분이 모르신다니, 참 놀라운 일입니다. 그분은 제 눈을 뜨게 해 주셨습니다. || 하느님께서는 죄인들의 말은 들어주지 않으시지만, 하느님을 공경하고 그분의 뜻을 실천하는 이의 말은 들어 주신다는 것을 우리는 압니다. || 태어날 때부터 눈먼 사람의 눈을 누가 뜨게 해 주었다는 말은 이제껏 들어 본 적이 없습니다. 그분이 하느님에게서 오지 않았다면 아무것도 하실 수 없었을 것입니다.
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@be2ccd6e
+너는 완전히 죄 중에 태어났으면서 우리를 가르치려 드느냐?
+
+# Map045
+@46e16599
+잠겨 있어...
+
+# Map045
+@f7f8de3e
+여기에는 관심 가는 게 없어.
+
+# Map047 (Inn (Posada))
+@70670869
+이 음식은 나한테 너무 매워...
+
+# Map049 (Inn (Posada))
+@cac8d1c7
+여기 이스라엘 지도가 있어. 볼래?
+
+# Map049 (Inn (Posada))
+@a610f82b
+이 돈은 네 것이 아니야.
+
+# Map050 (Jordan river (Río Jordan))
+@859bfd32
+요한이 잡힌 뒤에 예수님께서는 갈릴래아로 가시어 하느님의 복음을 선포하셨다. “때가 차서 하느님의 나라가 가까이 왔다. || 회개하고 복음을 믿어라.” || 예수님께서는 사마리아를 거쳐 가셔야 했다. 그렇게 하여 시카르라는 사마리아의 한 고을에 이르셨는데, 그곳은 야곱이 자기 아들 요셉에게 준 땅에서 가까웠다.
+
+# Map052 (Sychar (Samaria)) — Samaritan woman
+@99111a2d
+예수님은 생명의 물이세요!
+
+# Map052 (Sychar (Samaria)) — Jesus
+@732b7706
+내 양식은 나를 보내신 분의 뜻을 실천하고, 그분의 일을 완수하는 것이다. || 너희는 “아직 넉 달이 지나야 수확 때가 온다.” 하고 말하지 않느냐? || 자, 내가 너희에게 말한다. 눈을 들어 저 밭들을 보아라. 곡식이 다 익어 수확할 때가 되었다. || 거두는 이는 이미 삯을 받으며 영원한 생명에 들어갈 열매를 거두어들인다. 그리하여 뿌리는 이와 거두는 이가 함께 기뻐하게 된다. || 과연 “한 사람은 뿌리고 다른 사람은 거둔다.”는 말이 옳다. 나는 너희가 수고하지 않은 것을 거두라고 너희를 보냈다. || 사실 수고는 다른 이들이 하였는데, 너희는 그들의 수고의 열매를 거두는 것이다.
+
+# Map052 (Sychar (Samaria))
+@c25bda6c
+당신은 참으로 세상의 구원자이십니다.
+
+# Map052 (Sychar (Samaria))
+@3a8aae01
+우리가 믿는 것은 이제 당신의 말 때문만이 아니오. 우리가 직접 듣고, 이분이 참으로 세상의 구원자이심을 알게 되었기 때문이오.
+
+# Map052 (Sychar (Samaria)) — Samaritan woman
+@6bfaa8b7
+우리 집에서 나가요!
+
+# Map052 (Sychar (Samaria)) — Samaritan
+@39792910
+당신들은 여기서 환영받지 못하오!
+
+# Map052 (Sychar (Samaria)) — Jesus
+@0d6cef6a
+하느님의 나라는 눈에 보이는 표징과 함께 오지 않는다. 또 “보라, 여기에 있다.”, 또는 “저기에 있다.” 하고 말하지도 않을 것이다. || 보라, 하느님의 나라는 너희 가운데에 있다.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@d28a43ca
+번개가 하늘 이쪽 끝에서 번쩍하여 하늘 저쪽 끝까지 비추는 것처럼, 사람의 아들도 자기의 날에 그러할 것이다.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@6f37d01a
+그러나 그는 먼저 많은 고난을 겪고 이 세대에게 배척을 받아야 한다.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@5660ab1a
+노아 때처럼 사람의 아들의 날에도 그러할 것이다.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@4070c6db
+노아가 방주에 들어가는 날까지 사람들은 먹고 마시고 장가들고 시집갔다. 그러다가 홍수가 나서 그들을 모두 멸망시켜 버렸다.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@3ded0aae
+롯 때에도 마찬가지였다. 사람들은 먹고 마시고 사고팔고 심고 짓고 하였다. || 그러나 롯이 소돔을 떠난 날, 하늘에서 불과 유황이 비 오듯 쏟아져 그들을 모두 멸망시켜 버렸다.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@de5cc286
+사람의 아들이 나타나는 날, 지붕 위에 있는 사람은 세간이 집 안에 있더라도 그것을 가지러 내려가지 마라. || 들에 있는 사람도 마찬가지로 뒤돌아서지 마라.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@13b8b861
+롯의 아내를 기억하여라! 제 목숨을 보존하려고 애쓰는 사람은 목숨을 잃고, 목숨을 잃는 사람은 목숨을 살릴 것이다.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@d6c26057
+내가 너희에게 말한다. 그날 밤에 두 사람이 한 침상에 있으면, 하나는 데려가고 하나는 버려둘 것이다. || 두 여자가 함께 맷돌질을 하고 있으면, 하나는 데려가고 하나는 버려둘 것이다.
+
+# Map052 (Sychar (Samaria)) — Jesus
+@0fdacdee
+두 사람이 밭에 있으면, 하나는 데려가고 하나는 버려둘 것이다.
+
+# Map052 (Sychar (Samaria)) — Pharisee
+@f74068d7
+주님, 어디에서 말입니까?
+
+# Map052 (Sychar (Samaria)) — Jesus
+@b1043968
+주검이 있는 곳에 독수리들이 모여든다.
+
+# Map053 (Gennesaret (Genesaret))
+@540e295f
+정결례에 쓸 물이 다 떨어졌어...
+
+# Map057 (Synagogue (Sinagoga)) — Freed man
+@eb9e31f0
+정신이 멍해요...
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@475a6dd0
+\C[6]네가 회당의 여러 부분에 관심을 가지니 정말 기뻐, \C[11]\N[23]\C[6]. 이 단은 비마라고 하는데, 랍비가 토라를 읽는 곳이야.
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@94422f8a
+\C[6]이건 메노라라고 해. 가지가 일곱 개 달린 등잔대야.
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@757c08ea
+\C[6]여기는 토라의 거룩한 두루마리를 보관하는 곳이야. 이 공간을 ‘궤’라고 불러.
+
+# Map057 (Synagogue (Sinagoga)) — Priest
+@55eb196e
+저 사람은 요셉의 아들 예수가 아닌가? 그의 아버지와 어머니도 우리가 알고 있지 않은가? 그런데 이제 어떻게 ‘나는 하늘에서 내려왔다.’ 하고 말할 수 있단 말인가?
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@83cd9378
+너희끼리 수군거리지 마라. 나를 보내신 아버지께서 이끌어 주지 않으시면 아무도 나에게 올 수 없다. 그리고 나는 그를 마지막 날에 다시 살릴 것이다. || 예언서에 ‘그들은 모두 하느님에게서 가르침을 받을 것이다.’라고 기록되어 있다.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@c9e1b89c
+아버지에게서 듣고 배운 사람은 누구나 나에게 온다.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@8f68aed5
+아무도 아버지를 보지 못하였다. 다만 하느님에게서 온 이만 아버지를 보았다. 내가 진실로 진실로 너희에게 말한다. 믿는 이는 영원한 생명을 얻는다. || 나는 생명의 빵이다.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@6aa5fdf8
+너희 조상들은 광야에서 만나를 먹었지만 죽었다. 그러나 이것은 하늘에서 내려오는 빵으로, 누구든지 이 빵을 먹으면 죽지 않는다.
+
+# Map057 (Synagogue (Sinagoga)) — Priest
+@5ef2aaa0
+저 사람이 어떻게 자기 살을 우리에게 먹으라고 줄 수 있단 말인가?
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@04e9dfab
+내가 진실로 진실로 너희에게 말한다. 너희가 사람의 아들의 살을 먹지 않고 그의 피를 마시지 않으면, 너희는 생명을 얻지 못한다. || 내 살을 먹고 내 피를 마시는 사람은 영원한 생명을 얻고, 나도 마지막 날에 그를 다시 살릴 것이다.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@089c592b
+내 살은 참된 양식이고 내 피는 참된 음료다. 내 살을 먹고 내 피를 마시는 사람은 내 안에 머무르고, 나도 그 사람 안에 머무른다.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@65bd3657
+살아 계신 아버지께서 나를 보내셨고 내가 아버지로 말미암아 사는 것처럼, 나를 먹는 사람도 나로 말미암아 살 것이다.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@cf7eb245
+이것이 하늘에서 내려온 빵이다. 너희 조상들이 먹고서도 죽은 그런 것이 아니다. || 이 빵을 먹는 사람은 영원히 살 것이다.
+
+# Map057 (Synagogue (Sinagoga))
+@dc204e74
+이것은 어려운 가르침이다. 누가 받아들일 수 있겠는가?
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@05611db8
+이 말이 너희에게 걸림돌이 되느냐? 사람의 아들이 전에 있던 곳으로 올라가는 것을 보게 되면 어떻게 하겠느냐? || 영은 생명을 준다. 그러나 육은 아무 쓸모가 없다.
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@2d14c1db
+내가 너희에게 한 말은 영이며 생명이다. 그러나 너희 가운데에는 믿지 않는 자들이 있다. || 그래서 내가 너희에게 말하였다. 아버지께서 허락하지 않으시면 아무도 나에게 올 수 없다.
+
+# Map057 (Synagogue (Sinagoga))
+@3c207b9f
+구멍이 있어.
+
+# Map058 — Leper
+@1f239052
+나는 곧 죽을 거야...
+
+# Map058 — Leper
+@72d2a7e9
+정말 힘든 삶이야!
+
+# Map058 — Leper
+@f05e3587
+우리는 모두 죽을 거야.
+
+# Map058 — Leper
+@3982a991
+우리는 어떻게 될까? 사람들이 우리를 모두에게서 멀리 떨어진 동굴에 몰아넣었어...
+
+# Map058 — Jesus
+@e0648a90
+나병은 옮는 병이란다... 가까이 가지 마라.
+
+# Map058 — Healed leper
+@aa070e43
+예수님께서 저를 고쳐 주셨어요! 그런데 아무에게도 말하지 마세요. 그분은 사람들이 아는 걸 원하지 않으세요. 아... 그런데 당신이시군요... 이런!
+
+# Map059 — Jesus
+@8eb818a0
+아무도 새 천 조각을 헌 옷에 대고 깁지 않는다. 그렇게 하면 새 조각이 헌 옷을 당겨 더 심하게 찢어진다.
+
+# Map059 — Jesus
+@a443d159
+또한 아무도 새 포도주를 헌 가죽 부대에 담지 않는다. 그렇게 하면 포도주가 부대를 터뜨려 포도주도 부대도 버리게 된다. || 새 포도주는 새 부대에 담는다.
+
+# Map059 — \C[6]Teacher
+@ee8180fc
+\C[6]요한의 제자들과 바리사이들은 자주 단식하고 있었어. 어떤 사람들이 예수님께 와서 물었어.
+
+# Map059
+@e37a319a
+요한의 제자들과 바리사이들의 제자들은 단식하는데, 어째서 당신의 제자들은 단식하지 않습니까?
+
+# Map059 — Jesus
+@0bcfda8e
+혼인 잔치 손님들이 신랑과 함께 있는 동안에 단식할 수야 없지 않으냐? 신랑이 그들과 함께 있는 동안에는 단식할 수 없다.
+
+# Map059 — Jesus
+@b3726eed
+그러나 그들이 신랑을 빼앗길 날이 올 것이다. 그때에는 그들도 단식할 것이다.
+
+# Map059 — Mary
+@684d271d
+예수야, 바리사이들과 율법 학자들과 함께 저녁 식사 자리에 앉으렴. 하지만 조심하거라...
+
+# Map059
+@eb999c04
+정말 아름다운 그림이야!
+
+# Map059
+@cd0c3530
+이 집에는 음식이 떨어지는 법이 없어.
+
+# Map059 — Jesus
+@15d5f8c4
+레위(마태오)는 아주 중요한 사도가 될 것이다. 그는 학식이 많은 사람이라, 내가 사람들에게 보여 주러 온 모든 것을 이야기하는 책을 쓸 수 있을 것 같구나.
+
+# Map060 — Disciple
+@1054dac8
+스승님, 씨 뿌리는 사람의 비유를 다시 설명해 주시겠습니까?
+
+# Map060 — Jesus
+@ef63407d
+씨 뿌리는 사람은 말씀을 뿌리는 것이다. || 말씀이 길에 뿌려졌다는 것은 이런 사람들을 가리킨다. 그들이 말씀을 듣자마자 사탄이 와서 그들 안에 뿌려진 말씀을 앗아 간다. || 돌밭에 뿌려진 씨와 같은 사람들도 있다. 그들은 말씀을 들으면 곧 기쁘게 받아들이지만, || 뿌리가 없어 잠시 머무를 뿐이다. 그래서 말씀 때문에 환난이나 박해가 일어나면 곧 걸려 넘어진다. || 가시덤불 속에 뿌려진 씨와 같은 사람들도 있다. 그들은 말씀을 듣기는 하지만, || 이 세상 걱정과 재물의 유혹과 그 밖의 여러 가지 욕심이 들어가 말씀을 숨 막히게 하여 열매를 맺지 못한다. || 좋은 땅에 뿌려진 씨와 같은 사람들도 있다. 그들은 말씀을 듣고 받아들여 열매를 맺는데, 어떤 이는 서른 배, 어떤 이는 예순 배, 어떤 이는 백 배를 맺는다.
+
+# Map060 — Jesus
+@e26cbcf4
+등불을 가져다가 함지 속이나 침상 밑에 두겠느냐? 등경 위에 놓지 않느냐?
+
+# Map060 — Jesus
+@09ee5228
+숨겨진 것도 드러나기 마련이고, 감추어진 것도 드러나기 마련이다. 누구든지 들을 귀가 있으면 들어라.
+
+# Map060 — Jesus
+@ac0e379c
+너희는 새겨들어라. 너희가 되어 주는 그 되로 너희도 받고 더 받을 것이다.
+
+# Map060 — Jesus
+@c9658c96
+가진 사람은 더 받고, 가진 것이 없는 사람은 가진 것마저 빼앗길 것이다.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@17ad35dc
+그러므로 ‘무엇을 먹을까?’, ‘무엇을 마실까?’, ‘무엇을 입을까?’ 하며 걱정하지 마라.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@19b69c10
+이런 것들은 모두 다른 민족들이 애써 찾는 것이다. 너희의 하늘 아버지께서는 이 모든 것이 너희에게 필요함을 아신다.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@c1a383c7
+너희는 먼저 하느님의 나라와 그분의 의로움을 찾아라. 그러면 이 모든 것도 곁들여 받게 될 것이다. || 그러므로 내일을 걱정하지 마라. 내일 걱정은 내일이 할 것이다. 그날 고생은 그날로 충분하다.
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@007b5b84
+그리고 너희는 왜 옷 걱정을 하느냐? 들에 핀 나리꽃들이 어떻게 자라는지 지켜보아라. 그것들은 애쓰지도 않고 길쌈도 하지 않는다. || 그러나 내가 너희에게 말한다. 솔로몬도 그 온갖 영화 속에서 이 꽃 하나만큼 차려입지 못하였다. || 오늘 서 있다가도 내일이면 아궁이에 던져질 들풀까지 하느님께서 이처럼 입히시거든, 너희야 훨씬 더 잘 입히시지 않겠느냐? 이 믿음이 약한 자들아!
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@6eee1f32
+너희는 그것들보다 훨씬 귀하지 않으냐? 너희 가운데 누가 걱정한다고 해서 제 수명을 한 시간이라도 늘릴 수 있느냐?
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Young Jesus
+@e7761231
+엄마, 엄마가 최고예요!
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@98132a6a
+너희 가운데 아들이 빵을 청하는데 돌을 줄 사람이 어디 있느냐? 생선을 청하는데 뱀을 줄 사람이 어디 있느냐? || 너희가 악해도 자녀들에게는 좋은 것을 줄 줄 알거든, 하늘에 계신 너희 아버지께서야 당신께 청하는 이들에게 더 좋은 것을 주시지 않겠느냐!
+
+# Map075 — Levi
+@c5068330
+스승님, 밖으로 나가시는 게 좋겠습니다. 이 집은 사람들로 가득합니다. 쉬셔야 합니다.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@a22107fe
+너희는 왜 무엇이 옳은지 스스로 판단하지 않느냐? || 너를 고소하는 사람과 함께 관리에게 갈 때, 도중에 그와 화해하도록 힘써라. 그렇지 않으면 그가 너를 재판관에게 끌고 갈 것이고,
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@492427a0
+재판관은 너를 형리에게 넘기고, 형리는 너를 감옥에 가둘 것이다. 내가 너에게 말한다. 마지막 한 푼까지 갚기 전에는 결코 그곳에서 나오지 못할 것이다.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Disciple
+@0bdb53f3
+바리사이들과 율법 학자들에게서 저희를 어떻게 변호할 수 있을까요?
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@ba0d109f
+사람들이 너희를 회당이나 관청이나 권력자들 앞으로 끌고 가거든, 어떻게 답변하고 무엇을 말할까 걱정하지 마라.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@317871c1
+그때에 성령께서 너희가 해야 할 말을 가르쳐 주실 것이기 때문이다.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@be5d14d0
+너희는 허리에 띠를 매고 등불을 켜 놓고 있어라. || 혼인 잔치에서 돌아오는 주인이 와서 문을 두드리면 곧바로 열어 주려고 기다리는 종들처럼 되어라.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@cd5a0d66
+행복하여라, 주인이 돌아와서 볼 때에 깨어 있는 종들! || 내가 진실로 너희에게 말한다. 그 주인은 띠를 매고 그들을 식탁에 앉게 한 다음, 그들 곁으로 가서 시중을 들 것이다.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@2c05ce5d
+주인이 한밤중에 오든 새벽에 오든 종들이 깨어 있는 것을 보게 되면, 그 종들은 행복하다!
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@a6a6c45e
+이것을 명심하여라. 도둑이 몇 시에 올지 집주인이 알면, 자기 집을 뚫고 들어오도록 내버려 두지 않을 것이다. || 너희도 준비하고 있어라. 생각하지도 않은 때에 사람의 아들이 올 것이다.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Disciple
+@3866ce66
+주님, 이 비유를 저희에게 말씀하시는 것입니까? 아니면 모든 사람에게 말씀하시는 것입니까?
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@ee0981e8
+주인이 자기 종들을 맡겨 제때에 정해진 양식을 내주게 할 충실하고 슬기로운 집사는 누구이겠느냐?
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@1ee72fdf
+행복하여라, 주인이 돌아와서 볼 때에 그렇게 일하고 있는 종! 내가 진실로 너희에게 말한다. 주인은 자기의 모든 재산을 그에게 맡길 것이다.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@39fdb0af
+그러나 그 종이 마음속으로 ‘주인이 늦게 오는구나.’ 하고 생각하며, 남종들과 여종들을 때리고 먹고 마시며 술에 취하기 시작하면, 그 종의 주인이 예상하지 못한 날, 짐작하지 못한 시간에 와서 그를 엄하게 벌할 것이다.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@92132f70
+그리고 그를 믿지 않는 자들과 같은 운명에 처하게 할 것이다.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Disciple
+@db7e7112
+예수님, 저는 당신을 존경합니다.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@3dfba4a9
+나는 세상에 불을 지르러 왔다. 그 불이 이미 타올랐으면 얼마나 좋으랴! || 내가 받아야 할 세례가 있다. 그 일이 다 이루어질 때까지 내가 얼마나 짓눌릴 것인가!
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@b807a2e6
+너희는 내가 세상에 평화를 주러 왔다고 생각하느냐? 아니다, 내가 너희에게 말한다. 오히려 분열을 일으키러 왔다. || 이제부터는 한 집안의 다섯 식구가 서로 갈라져, 세 사람이 두 사람에게 맞서고 두 사람이 세 사람에게 맞설 것이다.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@0c323f11
+아버지가 아들에게, 아들이 아버지에게, 어머니가 딸에게, 딸이 어머니에게, 시어머니가 며느리에게, 며느리가 시어머니에게 맞서 갈라질 것이다.
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@dd5f99b9
+너희는 구름이 서쪽에서 올라오는 것을 보면 곧 ‘비가 오겠다.’ 하는데, 과연 그렇게 된다. || 또 남풍이 불면 ‘더워지겠다.’ 하는데, 과연 그렇게 된다. 위선자들아!
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@a5918d53
+너희는 땅과 하늘의 징조는 풀이할 줄 알면서, 어째서 이 시대는 풀이할 줄 모르느냐?
+
+# Map079 (Tiberias (Tiberíades))
+@9396d19e
+집안일은 정말 힘들어...
+
+# Map079 (Tiberias (Tiberíades))
+@3b85850f
+뭘 좀 사고 싶은데 돈이 모자라...
+
+# Map080 — Jairus's daughter
+@5eead8e8
+예수님이셨어요!
+
+# Map080
+@0779d3ff
+아이가 살아났어요!
+
+# Map088
+@4f53351f
+예수님 만세!
+
+# Map089 — Jesus
+@93f2f82e
+사람에게서 나오는 것, 그것이 사람을 더럽힌다. || 안에서, 곧 사람의 마음에서 나쁜 생각들이 나온다. 불륜, 도둑질, 살인, 간음, || 탐욕, 악의, 사기, 방탕, 시기, 중상, 교만, 어리석음이다. || 이런 악한 것들이 모두 안에서 나와 사람을 더럽힌다.
+
+# Map089
+@1b6fec0d
+타대오의 집을 보면 그가 얼마나 공부를 열심히 하는지 알 수 있어.
+
+# Map090 (Tyre (Tiro))
+@1be7479d
+여관이 꽉 찬 것 같아... 다른 곳을 찾아봐야겠어.
+
+# Map090 (Tyre (Tiro))
+@95ce0ec4
+길을 잃었어요. 우리 집이 어디인지 기억이 안 나요... 도와주실 수 있어요?
+
+# Map091 — Jesus
+@a3e2eee9
+거울을 볼 때, 나는 바로 하느님을 보고 있는 것이다.
+
+# Map091 — Jesus
+@ccbb7d13
+유다야, 무엇을 찾고 있느냐?
+
+# Map091 — Judas Iscariot
+@c09b6042
+음... 아무것도 아닙니다.
+
+# Map094 (Magdala (Magadán)) — Jesus
+@af53b00d
+심판 때에 니네베 사람들이 이 세대와 함께 되살아나 이 세대를 단죄할 것이다.
+
+# Map094 (Magdala (Magadán)) — Jesus
+@1f575bb2
+그들은 요나의 설교를 듣고 회개하였기 때문이다. 그런데 보라, 요나보다 더 큰 이가 여기에 있다.
+
+# Map094 (Magdala (Magadán)) — Jesus
+@9e0e7af9
+심판 때에 남방 여왕이 이 세대와 함께 되살아나 이 세대를 단죄할 것이다.
+
+# Map094 (Magdala (Magadán)) — Jesus
+@336bb4cb
+그 여왕은 솔로몬의 지혜를 들으려고 땅끝에서 왔기 때문이다. 그런데 보라, 솔로몬보다 더 큰 이가 여기에 있다.
+
+# Map094 (Magdala (Magadán)) — Jesus
+@ee5d79f3
+더러운 영이 사람에게서 나가면, 쉴 곳을 찾아 물 없는 곳을 돌아다니지만 찾지 못한다. 그러면 ‘내가 나온 집으로 돌아가야지.’ 하고 말한다.
+
+# Map094 (Magdala (Magadán)) — Jesus
+@10dd9673
+그러고는 돌아와서 그 집이 비어 있고 깨끗이 치워지고 정돈되어 있는 것을 본다.
+
+# Map094 (Magdala (Magadán)) — Jesus
+@da43ddd5
+그러면 다시 가서 자기보다 더 악한 영 일곱을 데리고 와서, 그 집에 들어가 자리를 잡고 산다. 그래서 그 사람의 끝이 처음보다 더 나빠진다. || 이 악한 세대도 그렇게 될 것이다.
+
+# Map095 (Caesarea Philippi (Cesarea de Filip)) — Roman Soldier
+@d987e2b9
+당신네 같은 자들은 여기 필요 없소. 당신네 종교가 사라지는 날이 어서 왔으면 좋겠소.
+
+# Map096 — Jesus
+@587d01ab
+사람이 온 세상을 얻고도 제 영혼을 잃으면 무슨 소용이 있느냐? 사람이 제 영혼을 되찾는 대가로 무엇을 내놓을 수 있겠느냐?
+
+# Map096 — Jesus
+@b4b3ac61
+절개 없고 죄 많은 이 세대에서 누구든지 나와 내 말을 부끄럽게 여기면,
+
+# Map096 — Jesus
+@2387c42e
+사람의 아들도 아버지의 영광에 싸여 거룩한 천사들과 함께 올 때에 그를 부끄럽게 여길 것이다.
+
+# Map097 (Mount Tabor (Monte Tabor)) — Philip
+@30661742
+예수님, 저희는 여기서 기다리겠습니다.
+
+# Map097 (Mount Tabor (Monte Tabor)) — Nathanael
+@70728332
+필요한 것이 있으시면 저희가 어디 있는지 아시지요.
+
+# Map097 (Mount Tabor (Monte Tabor)) — Nathanael
+@26129d5a
+어째서 저희는 그 영을 쫓아낼 수 없었습니까?
+
+# Map097 (Mount Tabor (Monte Tabor)) — Jesus
+@84dd3934
+그런 것은 기도가 아니면 어떤 것으로도 나가게 할 수 없다.
+
+# Map097 (Mount Tabor (Monte Tabor)) — Andrew
+@effdb78d
+제 형 베드로를 데려가시는군요. 원하시면 저도 함께 갈 수 있습니다.
+
+# Map118 (Inn (Posada))
+@00cf48dc
+갈릴래아 최고의 여관이에요. 틀림없어요.
+
+# Map120 — James the Less
+@a2a68667
+예수님, 여기가 제 집입니다. 이제부터는 당신의 집이기도 합니다. 어디로 가시든 저는 당신을 따르겠습니다.
+
+# Map120 — James the Less
+@77ff5969
+안녕하세요, 저는 알패오의 아들 야고보입니다. 언젠가 메시아, 구원자를 만나기를 온 마음으로 바라고 있습니다.
+
+# Map130
+@ffdd29f4
+토라에는 “이웃의 아내를 탐내지 마라.”라고 적혀 있어요. 그런데 왜 나를 쳐다보는 거예요?
+
+# Map130
+@6f2d65e8
+나 수영 못 해! 아, 잠깐, 물이 머리까지 안 오네. 괜찮아...
+
+# Map130
+@d69ab421
+부끄러워요... 목욕을 할지 말지 모르겠어요. 제 몸이 마음에 안 들어요... 당신은 어떻게 하실 거예요?
+
+# Map131 (Inn (Posada))
+@5623f931
+언젠가 메시아를 만날 수 있으면 좋겠어요. 상상이 되세요?
+
+# Map131 (Inn (Posada)) — Jesus
+@09c737bb
+내가 바로 그다. 만나서 반갑구나. 나를 따르면 너는 길과 진리와 생명을 알게 될 것이다.
+
+# Map131 (Inn (Posada)) — Roman Centurion
+@d2fb7a0c
+왜 나에게 말을 거는 거냐? 너를 십자가에 못 박을 수도 있다!
+
+# Map132
+@d30a5c84
+음식이 정말 많다!
+
+# Map132
+@a1115e4b
+여기에 아주 흥미로운 책들이 있어.
+
+# Map132
+@af15309c
+서랍이 잠겨 있어.
+
+# Map133 — Jesus
+@d034477c
+열혈당원 시몬이 쓴 글들이다. 그는 아주 훌륭한 제자가 될 것이다.
+
+# Map133 — Sister of Simon the Zealot
+@b275e78a
+시몬이 당신과 함께 가면, 다시는 돌아오지 않는다는 뜻인가요?
+
+# Map133 — Jesus
+@9aab6178
+시몬은 나와 함께 땅끝까지 갈 것이다. 그는 나를 위하여 목숨을 바치고 요르단에서 죽을 것이다. 미안하구나... 쉿! 그에게는 말하지 말아 다오.
+
+# Map133 — Jesus
+@2ac89c93
+흐음...
+
+# Map133
+@27d611e1
+잠겨 있어.
+
+# Map134 (Prison (Prisión))
+@c5ca3353
+로마 경비병이 금을 많이 가지고 있어!
+
+# Map135 — Jesus
+@a714bd83
+모래시계구나! 이걸 보면 우리가 죽을 날도 시간도 모른다는 생각이 들어. 우리는 준비되어 있어야 해. \C[11]\N[23]\C[0], 너는 준비되었니?
+
+# Map135 — Jesus
+@dce3ec9a
+바로 그 말을 듣고 싶었단다!
+
+# Map135 — Jesus
+@09ce501a
+걱정하지 마, 그건 자연스러운 거야. 육신의 죽음을 바라는 사람은 아무도 없지. 하지만 영원한 생명이 우리를 기다리고 있단다!
+
+# Map138
+@b42eb52e
+나는 목욕하는 게 정말 좋아!
+
+# Map140 (Synagogue (Sinagoga)) — Priest
+@15095d07
+방해하지 마시오. 이제는 기도조차 마음 놓고 할 수가 없군...
+
+# Map143
+@185e2ada
+올라가면 안 돼요. 개인 방이에요.
+
+# Map143
+@1ec3b53b
+마리아 막달레나를 찾아요? 여기 위층에서 일하는 것 같던데요.
+
+# Map143
+@4e52b59e
+너무 많이 마셨어...
+
+# Map143
+@b048da60
+다 정말 맛있어!
+
+# Map153 (Bethany (Betania))
+@0a563ab6
+보시오, 저분이 라자로를 얼마나 사랑하셨는지!
+
+# Map153 (Bethany (Betania))
+@256921f1
+눈먼 사람의 눈을 뜨게 해 준 저분이 라자로를 죽지 않게 할 수는 없었단 말인가?
+
+# Map153 (Bethany (Betania)) — Jesus
+@9d2ebce4
+돌을 치워라.
+
+# Map153 (Bethany (Betania)) — Martha
+@a5a20fb8
+주님, 벌써 냄새가 납니다. 죽은 지 나흘이나 되었습니다.
+
+# Map153 (Bethany (Betania)) — Jesus
+@3c69cfc1
+네가 믿으면 하느님의 영광을 보리라고 내가 말하지 않았느냐?
+
+# Map153 (Bethany (Betania)) — \C[6]Teacher
+@ebd8065e
+\C[6]촛대를 사는 게 좋겠어. 어두운 데를 다니는 건 위험하거든.
+
+# Map153 (Bethany (Betania))
+@720c0445
+바리사이 시몬은 베타니아 동쪽, 강가에 살아요.
+
+# Map153 (Bethany (Betania)) — Jesus
+@ed612eef
+너희 가운데 누가 탑을 세우려고 하면, 먼저 앉아서 그것을 완성할 만한 경비가 있는지 계산해 보지 않겠느냐?
+
+# Map153 (Bethany (Betania)) — Jesus
+@1e15a22d
+그렇게 하지 않으면 기초만 놓은 채 마치지 못하여, 보는 사람마다 그를 비웃으며 || ‘저 사람은 세우는 일을 시작만 해 놓고 마치지는 못하였군.’ 할 것이다.
+
+# Map153 (Bethany (Betania)) — Jesus
+@38d5a6f7
+또 어떤 임금이 다른 임금과 싸우러 나갈 때, 이만 명을 거느리고 오는 그를 만 명으로 맞설 수 있는지 먼저 앉아서 헤아려 보지 않겠느냐? || 맞설 수 없겠으면, 그 임금이 아직 멀리 있을 때에 사절단을 보내어 평화 조건을 물을 것이다.
+
+# Map153 (Bethany (Betania)) — Jesus
+@5e8b9294
+이와 같이 너희 가운데에서 누구든지 자기 소유를 다 버리지 않으면 내 제자가 될 수 없다.
+
+# Map154 — Martha
+@da8f03a6
+나는 요리하는 게 싫어...
+
+# Map154 — Mary of Bethany
+@b789cd4e
+나는 배우는 게 정말 좋아!
+
+# Map154 — Lazarus
+@a8016ea2
+배고파...
+
+# Map154 — Judas Iscariot
+@7be2ee2e
+아무것도 안 했어요, 그냥 보고 있었을 뿐이에요...
+
+# Map154 — Nicodemus
+@d77dd988
+어떻게 그런 일이 있을 수 있습니까?
+
+# Map154 — Jesus
+@3aa09ed4
+너는 이스라엘의 스승이면서 그런 것도 모르느냐? || 내가 진실로 진실로 너에게 말한다. 우리는 우리가 아는 것을 말하고 우리가 본 것을 증언한다. 그러나 너희는 우리의 증언을 받아들이지 않는다.
+
+# Map154 — Jesus
+@68a13913
+내가 세상일을 말하여도 너희가 믿지 않는데, 하늘 일을 말하면 어찌 믿겠느냐?
+
+# Map154 — Jesus
+@a8edbfb9
+하늘에서 내려온 이, 곧 사람의 아들 말고는 아무도 하늘로 올라간 적이 없다.
+
+# Map154 — Jesus
+@216f59cc
+모세가 광야에서 뱀을 들어 올린 것처럼, 사람의 아들도 들어 올려져야 한다. 그를 믿는 사람은 누구나 영원한 생명을 얻게 하려는 것이다.
+
+# Map154 — Jesus
+@8567c999
+하느님께서는 세상을 너무나 사랑하신 나머지 외아들을 내주시어, 그를 믿는 사람은 누구나 멸망하지 않고 영원한 생명을 얻게 하셨다.
+
+# Map154 — Jesus
+@4f388919
+하느님께서 아들을 세상에 보내신 것은 세상을 심판하시려는 것이 아니라, 아들을 통하여 세상을 구원하시려는 것이다.
+
+# Map154 — Jesus
+@36292586
+아들을 믿는 사람은 심판을 받지 않는다. 그러나 믿지 않는 자는 이미 심판을 받았다. 하느님의 외아들의 이름을 믿지 않았기 때문이다.
+
+# Map154 — Jesus
+@8b78696e
+그 심판은 이러하다. 빛이 세상에 왔지만, 사람들이 빛보다 어둠을 더 사랑하였다. 그들이 하는 일이 악하였기 때문이다.
+
+# Map154 — Jesus
+@922ce144
+악을 저지르는 자는 누구나 빛을 미워하고, 자기가 한 일이 드러날까 두려워 빛으로 나아가지 않는다.
+
+# Map154 — Jesus
+@1c7ed7a5
+그러나 진리를 실천하는 이는 빛으로 나아간다. 자기가 한 일이 하느님 안에서 이루어졌음을 환히 드러내려는 것이다.
+
+# Map158 — Jesus
+@5291ef54
+누구든지 아내를 버리고 다른 여자와 혼인하면, 그 아내를 두고 간음하는 것이다. 또 아내가 남편을 버리고 다른 남자와 혼인하여도 간음하는 것이다.
+
+# Map158 — Jesus
+@f0cfaa92
+너에게 복을 빈다.
+
+# Map158 — \C[6]Teacher
+@5d0a0fb5
+\C[6]사람들이 어린이들을 예수님께 데려와 그분께서 손을 얹어 주시기를 바랐어. 그러자 제자들이 그 사람들을 꾸짖었어.
+
+# Map158 — Jesus
+@a4556854
+어린이들이 나에게 오는 것을 막지 말고 그냥 놓아두어라. 사실 하느님의 나라는 이 어린이들과 같은 사람들의 것이다.
+
+# Map158 — \C[6]Teacher
+@ebe9f338
+\C[6]“내가 진실로 너희에게 말한다. 누구든지 어린이처럼 하느님의 나라를 받아들이지 않으면, 결코 그곳에 들어가지 못할 것이다.” || \C[6]그리고 예수님은 어린이들을 끌어안으시고 그들에게 손을 얹어 축복해 주셨어.
+
+# Map158
+@92cee34c
+선하신 스승님, 제가 영원한 생명을 받으려면 무엇을 해야 합니까?
+
+# Map158 — Jesus
+@6fcd0d48
+어찌하여 나를 선하다고 하느냐? 하느님 한 분 외에는 아무도 선하지 않다.
+
+# Map158 — Jesus
+@91ea80f4
+너는 계명들을 알고 있지 않느냐? ‘살인하지 마라, 간음하지 마라, 도둑질하지 마라, 거짓 증언하지 마라, 남을 속이지 마라, 네 아버지와 어머니를 공경하여라.’
+
+# Map158
+@966bf972
+스승님, 그런 것들은 제가 어려서부터 다 지켜 왔습니다.
+
+# Map158 — Jesus
+@3d64739c
+너에게 부족한 것이 하나 있다. 가서 가진 것을 다 팔아 가난한 이들에게 주어라. 그러면 네가 하늘에서 보물을 차지할 것이다. 그리고 와서 나를 따라라.
+
+# Map158 — \C[6]Teacher
+@eda33e52
+\C[6]그러나 그 사람은 이 말씀 때문에 얼굴이 어두워져 슬퍼하며 떠나갔어. 그가 많은 재산을 가지고 있었기 때문이야.
+
+# Map158 — Jesus
+@b410d4bf
+재물을 많이 가진 자들이 하느님의 나라에 들어가기는 참으로 어렵다!
+
+# Map158 — Jesus
+@15e87ba1
+얘들아, 하느님의 나라에 들어가기가 참으로 어렵구나! || 부자가 하느님의 나라에 들어가는 것보다 낙타가 바늘구멍으로 빠져나가는 것이 더 쉽다.
+
+# Map158
+@ab327e02
+그러면 누가 구원받을 수 있습니까?
+
+# Map158 — Jesus
+@b8414cd2
+사람에게는 불가능하지만 하느님께는 그렇지 않다. 하느님께는 모든 것이 가능하다.
+
+# Map168 (Ephraim (Efraín))
+@6b167a38
+주님, 어디로 가시든지 저는 주님을 따르겠습니다.
+
+# Map168 (Ephraim (Efraín)) — Jesus
+@45b033be
+죽은 이들의 장사는 죽은 이들이 지내도록 내버려 두어라. 너는 가서 하느님의 나라를 알려라.
+
+# Map168 (Ephraim (Efraín))
+@72a8dcbe
+주님, 저는 주님을 따르겠습니다. 그러나 먼저 가족들에게 작별 인사를 하게 허락해 주십시오.
+
+# Map168 (Ephraim (Efraín)) — Jesus
+@0d85b705
+쟁기에 손을 대고 뒤를 돌아보는 자는 하느님의 나라에 합당하지 않다.
+
+# Map168 (Ephraim (Efraín))
+@0f0b9243
+예수님! 여기 20데나리온을 드릴게요.
+
+# Map168 (Ephraim (Efraín))
+@da5770c2
+x20: \I[314] 데나리온
+
+# Map172 — Jesus
+@1fc8a256
+너희도 알다시피 다른 민족들의 통치자라는 자들은 백성 위에 군림하고, 고관들은 백성에게 세도를 부린다.
+
+# Map172 — Jesus
+@269ef5eb
+그러나 너희는 그래서는 안 된다.
+
+# Map172 — Jesus
+@30f22f28
+너희 가운데에서 높은 사람이 되려는 이는 너희를 섬기는 사람이 되어야 하고, 첫째가 되려는 이는 모든 이의 종이 되어야 한다.
+
+# Map172 — Jesus
+@36839cdd
+사람의 아들도 섬김을 받으러 온 것이 아니라 섬기러 왔고, 또 많은 이들의 몸값으로 자기 목숨을 바치러 왔다.
+
+# Map175 (Casa Simón el Fariseo) — Jesus
+@16a93679
+이 여자를 보아라. 내가 네 집에 들어왔을 때 너는 나에게 발 씻을 물도 주지 않았다. 그러나 이 여자는 눈물로 내 발을 적시고 자기 머리카락으로 닦아 주었다.
+
+# Map175 (Casa Simón el Fariseo) — Jesus
+@a8487e5e
+너는 나에게 입을 맞추지 않았지만, 이 여자는 내가 들어왔을 때부터 내 발에 줄곧 입을 맞추었다. || 너는 내 머리에 기름을 발라 주지 않았지만, 이 여자는 내 발에 향유를 발라 주었다. || 그러므로 내가 너에게 말한다. 이 여자는 그 많은 죄를 용서받았다. 그만큼 큰 사랑을 드러냈기 때문이다. 그러나 적게 용서받은 사람은 적게 사랑한다.
+
+# Map179 — Judas Thaddaeus
+@420dd4fe
+주님, 어찌하여 저희에게는 주님 자신을 드러내시고 세상에는 드러내지 않으시려는 것입니까?
+
+# Map179 — Jesus
+@90863a5c
+누구든지 나를 사랑하면 내 말을 지킬 것이다. 그러면 내 아버지께서 그를 사랑하실 것이고, 우리가 그에게 가서 그와 함께 살 것이다. || 나를 사랑하지 않는 자는 내 말을 지키지 않는다.
+
+# Map179 — Jesus
+@5e4bfef4
+너희가 듣는 말은 내 말이 아니라 나를 보내신 아버지의 말씀이다.
+
+# Map180 (Jerusalem (New City) / Jerusalén (Ciudad Nueva)) — Jesus
+@a3d526af
+예루살렘의 딸들아, 나 때문에 울지 말고 너희와 너희 자녀들 때문에 울어라.
+
+# Map180 (Jerusalem (New City) / Jerusalén (Ciudad Nueva)) — Jesus
+@db93bf57
+보라, “아이를 낳지 못하는 여자와 아이를 낳아 보지 못한 모태와 젖을 먹여 보지 못한 가슴은 행복하여라!” 하고 사람들이 말할 날이 올 것이다.
+
+# Map180 (Jerusalem (New City) / Jerusalén (Ciudad Nueva)) — Jesus
+@7370b911
+그때에 사람들은 산들에게 ‘우리 위로 무너져 내려라.’ 하고, 언덕들에게 ‘우리를 덮어 다오.’ 하고 말할 것이다. || 푸른 나무에 이렇게 한다면 마른 나무에는 어떻게 되겠느냐?
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Pontius Pilate
+@7bc5e7f6
+당신은 어디서 왔소?
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Pontius Pilate
+@86433961
+나에게 말을 하지 않을 셈이오? 나에게는 당신을 풀어 줄 권한도 있고 십자가에 못 박을 권한도 있다는 것을 모르오?
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Jesus
+@3a5fd4b4
+위에서 주지 않으셨다면 당신은 나에게 아무런 권한도 없었을 것이오. 그러므로 나를 당신에게 넘긴 자의 죄가 더 크오.
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Roman Soldier
+@809850a2
+유다인들의 임금 만세!
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Roman Centurion
+@b779dac5
+이 사람은 정녕 의로운 이였다!
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — \C[6]Teacher
+@4b90c345
+\C[6]여자들이 가는 동안에 경비병 몇 사람이 도성으로 가서, 일어난 일을 모두 수석 사제들에게 알렸어.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — \C[6]Teacher
+@2097b340
+\C[6]수석 사제들은 원로들과 함께 모여 의논한 끝에, 군사들에게 많은 돈을 주며 지시했어.
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Priest
+@90b070cd
+“그의 제자들이 밤중에 와서 우리가 잠든 사이에 시체를 훔쳐 갔다.” 하고 말하여라. || 이 소식이 총독의 귀에 들어가더라도, 우리가 그를 설득하여 너희가 걱정할 일이 없게 해 주겠다.
+
+# Map184 (Emmaus (Emmaús))
+@0e3f73b2
+우리는 그분이야말로 이스라엘을 해방하실 분이라고 기대하였습니다. 더구나 그런 일이 일어난 지도 벌써 사흘째가 됩니다. || 그런데 우리 가운데 몇몇 여자가 우리를 놀라게 하였습니다. 그들이 새벽에 무덤으로 갔다가 || 그분의 시신을 찾지 못하고 돌아와서는, 천사들의 발현을 보았는데 천사들이 그분께서 살아 계시다고 일러 주었다는 것입니다. || 그래서 우리 동료 몇 사람이 무덤에 가서 보니 그 여자들이 말한 그대로였고, 그분은 보지 못하였습니다.

@@ -1,0 +1,1691 @@
+# Speaker names, choices and database texts
+@speaker:Peter's mother-in-law
+伯多禄的岳母
+
+@speaker:Samaritan woman
+撒玛黎雅妇人
+
+@speaker:Freed man
+获得自由的人
+
+@speaker:Single woman
+单身女子
+
+@speaker:Waiter
+侍者
+
+@speaker:Anna
+亚纳
+
+@speaker:Temple guard
+圣殿警卫
+
+@speaker:Nicodemus (priest)
+尼苛德摩（司祭）
+
+@speaker:Jewish woman
+犹太妇女
+
+@speaker:Blind man's mother
+瞎子的母亲
+
+@speaker:Healed leper
+痊愈的麻风病人
+
+@speaker:Jairus's daughter
+雅依洛的女儿
+
+@speaker:James the Less
+小雅各伯
+
+@speaker:Sister of Simon the Zealot
+热诚者西满的妹妹
+
+@speaker:Mary of Bethany
+伯达尼的玛利亚
+
+@speaker:Lazarus
+拉匝禄
+
+@speaker:Judas Thaddaeus
+犹达斯达陡
+
+@choice:No, sorry.
+不了，抱歉。
+
+@choice:No, I don't know this town.
+不是，我不认识这个镇子。
+
+@choice:Sorry
+对不起
+
+@choice:I won't do it again
+我不会再这样了
+
+@choice:Take a bath
+洗澡
+
+@choice:Don't take a bath
+不洗澡
+
+@choice:I'll tell
+我要说出去
+
+@choice:I won't tell
+我不说出去
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@a8e9a2f8
+斧子已放在树根上了，凡不结好果子的树，都要被砍倒，投入火中。|| 我用水给你们施洗，为使你们悔改；但那在我以后来的，要以圣神及火给你们施洗。|| 他手里拿着簸箕，要扫净他的禾场，把麦子收进仓里，却用不灭的火烧掉糠秕。
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@19c29821
+那我们该做什么呢？
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@2457d76a
+有两件衣服的，要分给那没有的；有食物的，也要这样做。
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — Tax collector
+@1f0af6ec
+老师，我们该做什么呢？
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@249eb4d9
+除了规定的数目以外，不要多征收。
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@81c98c72
+去排队，我是第一个。
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@4a16adf9
+我受洗了！
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — Roman Soldier
+@021bc315
+那我们又该做什么呢？
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@68b7d2e4
+不要强取，也不要诬告人，要满足于你们的粮饷。
+
+# Map002 (Jericho Desert (Desierto de Jericó)) — Angel
+@17c85f91
+主，我是来服侍你的。我还给你一条生命。
+
+# Map002 (Jericho Desert (Desierto de Jericó)) — Angel
+@89798601
+主，我是来服侍你的。我还给你两条生命。
+
+# Map004 — Simon's mother-in-law
+@eded4a1c
+我的女婿西满有点固执，但我很爱他。
+
+# Map004
+@b8556bbf
+加里肋亚的鱼是全以色列最好的。
+
+# Map005 (Nain)
+@3b090d66
+没有什么比和天主在一起更好的了。
+
+# Map005 (Nain)
+@dd283a21
+这个镇上有这么多病人和死人……我想我该搬到别的地方去住。
+
+# Map006 (Synagogue (Sinagoga)) — Priest
+@6aeccd82
+主，没有什么比在你脚前更崇高、更伟大的了。
+
+# Map007 — Peter's mother-in-law
+@b7019b50
+谢谢你，耶稣。你治好了我。
+
+# Map007 — Simon
+@a996557e
+耶稣，没有人能和你相比。
+
+# Map007
+@f2d2780d
+我们从来没见过这样的事！
+
+# Map007
+@00d21183
+西满的岳母是加里肋亚最好的厨师。
+
+# Map009 (Synagogue (Sinagoga)) — Jesus
+@ccf65490
+我凭真理告诉你们：在厄里亚时代，以色列有许多寡妇，|| 那时天闭塞了三年零六个月，遍地发生了大饥荒。|| 然而厄里亚并没有被派到她们中任何一个那里去，只被派到漆冬的匝尔法特一个寡妇那里去。
+
+# Map009 (Synagogue (Sinagoga)) — Jesus
+@63a69cb4
+在厄里叟先知时代，以色列有许多麻风病人，但他们中没有一个得到洁净，只有叙利亚人纳阿曼。
+
+# Map009 (Synagogue (Sinagoga))
+@36f5fbcd
+这不是那个木匠，玛利亚的儿子，雅各伯、若瑟、犹达和西满的兄弟吗？他的姐妹们不也都在我们这里吗？
+
+# Map009 (Synagogue (Sinagoga))
+@81f76e6d
+这人从哪里得了这些想法？赐给他的是什么智慧？他怎么能行这样的奇迹？
+
+# Map012 (ISRAEL)
+@ed504168
+这里发生了什么事？过不去了……
+
+# Map012 (ISRAEL)
+@64828a94
+那是个危险的村子……最好别靠近。
+
+# Map012 (ISRAEL) — Samaritan woman
+@a8ddcd59
+别来烦我们。我们不要你们这些犹太人来这里。
+
+# Map012 (ISRAEL) — Mary
+@7f56f24c
+路上有块石头……我一个人搬不动。
+
+# Map012 (ISRAEL)
+@4296bc8d
+好可怕！最好走别的路。
+
+# Map012 (ISRAEL) — Leper
+@bb718e64
+我得了麻风病……小心点。
+
+# Map012 (ISRAEL) — Leper
+@cac029db
+如果你想去葛法翁，就得绕道经过加纳。
+
+# Map012 (ISRAEL) — Jesus
+@5a36aec4
+路上有一头牛……
+
+# Map012 (ISRAEL)
+@7e1b6121
+对不起，我在这里扎营，你过不去。革乃撒勒山很美，我想住在它附近。
+
+# Map012 (ISRAEL) — Pharisee
+@72b60554
+你离开这里，走吧！因为黑落德要杀你。
+
+# Map012 (ISRAEL) — Jesus
+@a71fda32
+你们去告诉那只狐狸：“看，今天和明天我驱魔治病，第三天我就要完成我的使命。”
+
+# Map012 (ISRAEL) — Jesus
+@daf03dac
+但是，今天、明天和后天，我必须继续前行，因为先知不能在耶路撒冷以外丧命。
+
+# Map012 (ISRAEL) — Jesus
+@2291f26b
+看，你们的房屋要给你们留下，成为荒凉。我告诉你们：你们再也看不见我了，直到你们说：“因上主之名而来的，是应当赞美的！”
+
+# Map012 (ISRAEL) — Jesus
+@4014a152
+耶路撒冷，耶路撒冷！你杀害先知，用石头砸死那些被派遣到你这里来的人！
+
+# Map012 (ISRAEL) — Jesus
+@f519ecac
+我多少次愿意聚集你的子女，就如母鸡把小鸡聚集在翅膀底下一样，你们却不愿意！
+
+# Map012 (ISRAEL) — Samaritan
+@852daa36
+撒玛黎雅不是你们来的地方。回你们自己的城去，别来烦我们。
+
+# Map012 (ISRAEL)
+@c2fef875
+你就是耶稣吗？
+
+# Map018 (Gerash (Gerasa)) — Freed man
+@010d5c50
+谢谢你，耶稣！你使我获得了自由。让我跟你一起走吧。
+
+# Map018 (Gerash (Gerasa)) — Jesus
+@d98486a6
+你回家去，到你的亲人那里，告诉他们上主为你做了多么大的事，怎样怜悯了你。
+
+# Map023 (Bethsaida) — Jesus
+@d6535f9c
+苛辣匝，你有祸了！贝特赛达，你有祸了！|| 因为在你们中所行的奇迹，若是行在提洛和漆冬，她们早已披上麻衣、坐在灰中悔改了。
+
+# Map023 (Bethsaida) — Jesus
+@eba3d9a2
+但是我告诉你们：在审判的日子，提洛和漆冬所受的，要比你们所受的还轻。
+
+# Map023 (Bethsaida) — Jesus
+@1a85ac53
+你们真善于废弃天主的诫命，为保持你们的传统。|| 因为梅瑟说过：“你要孝敬你的父亲和你的母亲。”又说：“咒骂父亲或母亲的，应处以死刑。”|| 你们却说：如果一个人对父亲或母亲说：“我本该供养你的，都已成了‘科尔班’”（就是献给天主的礼物），|| 那么，你们就不再让他为父亲或母亲做什么事了。
+
+# Map023 (Bethsaida) — Jesus
+@506d87a9
+这样，你们以你们所传授的传统，废弃了天主的话。你们还做了许多类似的事。
+
+# Map023 (Bethsaida) — Teacher of the Law
+@3b813d3d
+你的门徒为什么不遵行长老的传统，反而用不洁的手吃饭呢？
+
+# Map023 (Bethsaida) — Jesus
+@0be96b25
+依撒意亚指着你们这些假善人所预言的真对，如经上所写的：“这百姓用嘴唇尊敬我，他们的心却远离我。|| 他们恭敬我也是徒然，因为他们所教导的，是人的规矩。”你们离弃了天主的诫命，却拘守人的传统。
+
+# Map023 (Bethsaida)
+@d8bbe28b
+你看起来好面熟……
+
+# Map024 (Jericho (Jericó))
+@ae353cf7
+真是个破地方……
+
+# Map024 (Jericho (Jericó)) — Jesus
+@0434ed1b
+经上写着：“不可杀人。”你们却反其道而行。看来你们什么都不明白。
+
+# Map029 (Cana (Caná)) — Single woman
+@9f2e1ae2
+我也想有一天能结婚。不知道我能不能找到完美的人……你觉得呢？
+
+# Map029 (Cana (Caná)) — Jesus
+@a3a51b97
+完美的只有一位。但只要你用心，就能找到一个帮助你走向天堂的人。
+
+# Map029 (Cana (Caná))
+@80e676ba
+你想和我一起玩吗？
+
+# Map029 (Cana (Caná)) — Roman Soldier
+@2430e148
+不遵守法律的人就关在这里。你也想进监狱吗？
+
+# Map032 — Mary
+@bc6f2829
+这是若瑟写给我的信……他好浪漫啊！
+
+# Map033 — Joachim
+@cf201717
+你是个很好的女儿。
+
+# Map035
+@64a6cdf8
+依撒伯尔很美。
+
+# Map036 — Neighbor
+@cca92535
+这孩子将来会成为什么人呢？
+
+# Map038 (Bethlehem (Belén))
+@f3c56ef7
+你们是白冷人吗？
+
+# Map038 (Bethlehem (Belén))
+@6e91397c
+说实话，我从来没见过你们……
+
+# Map038 (Bethlehem (Belén))
+@d920d7d6
+那你们就从哪儿来回哪儿去吧。
+
+# Map038 (Bethlehem (Belén))
+@2cc1c844
+我的小弟弟不爱我……
+
+# Map038 (Bethlehem (Belén))
+@d9ba15a6
+在找地方睡觉吗？我可不会让你们住我家：你们得自己想办法。
+
+# Map038 (Bethlehem (Belén))
+@d456c52d
+你们想在我家过夜吗？
+
+# Map038 (Bethlehem (Belén))
+@05d177b4
+想都别想。
+
+# Map038 (Bethlehem (Belén))
+@6a6848eb
+多美的一棵树啊！
+
+# Map039
+@504c787d
+宴会上要是没有酒……就不算宴会。
+
+# Map039
+@d8d4716a
+我想酒好像没有了……
+
+# Map039
+@afdcddb2
+这食物真好吃。
+
+# Map039 — Waiter
+@ec00a3b6
+我是你们的侍者。需要什么尽管说。
+
+# Map039 — Waiter
+@16203adc
+我是你们的侍者。我们这里有全以色列最好的甜点。
+
+# Map039 — Waiter
+@709a4abc
+酒可不能喝完，这很重要。
+
+# Map039 — Waiter
+@7599e2e0
+酒喝完了！这下糟了。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@7c72ca02
+谢谢你，主。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Anna
+@b6225171
+我见到救主了！
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@a8df3f00
+他从哪里得来这样的悟性？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@0a5900ad
+难道真的是他吗？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@80ebe674
+你们为什么没有把他带来？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Eunuch
+@4f2c26d4
+从来没有一个人像这人这样讲话！
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@1c14ad60
+难道你们也受骗了吗？首长或法利塞人中，有谁信了他呢？可是这群不懂法律的人，是可咒骂的！
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Nicodemus (priest)
+@7b51c4cd
+不先听取他的申诉，查明他做了什么，难道我们的法律就定人的罪吗？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@7865f901
+难道你也是加里肋亚人吗？你去查考一下，就会看到加里肋亚不出先知。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@91ab8857
+我正在向我的主祈祷。你想和我一起祈祷吗？
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@36460ec9
+太好了！闭上眼睛，把让你担心的事都告诉他。天主会听你的；他从不让人失望。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@79a8c725
+那是你的损失……
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@8c6db425
+嘘！我们正在圣殿前祈祷。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@25aa78f2
+梅瑟不是给了你们法律吗？可是你们中没有一个人遵守法律。你们为什么想要杀我？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@eca62064
+你有魔鬼附身！谁想要杀你？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@e233875f
+我是世界的光；跟随我的，决不在黑暗中行走，必有生命的光。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@b465d1cc
+你为你自己作证，你的证言是无效的。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@8cf3a7fe
+我即便为我自己作证，我的证言仍是有效的，因为我知道我从哪里来，往哪里去；你们却不知道我从哪里来，往哪里去。|| 你们按肉眼判断，我不判断任何人；即使我判断，我的判断也是真实的，因为不是我独自一个，而是我和派遣我来的父在一起。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@5705f989
+在你们的法律上也记载着：两个人的证言是有效的。|| 我是为我自己作证的，派遣我来的父也为我作证。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@dc689806
+你的父在哪里？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@dba89fd6
+你们既不认识我，也不认识我的父；如果你们认识我，也就会认识我的父。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@592e9e94
+\C[6]这些话是耶稣在圣殿里施教时，在银库附近讲的；但没有人捉拿他，因为他的时辰还没有到。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@b6bc3126
+你们是属于下面的，我是属于上面的；你们是属于这世界的，我不是属于这世界的。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@f05e0181
+因此我对你们说过：你们要死在你们的罪中。的确，如果你们不信我就是那一位，你们必要死在你们的罪中。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@33fdd24d
+正是我从起初就对你们说过的。|| 关于你们，我有许多事要讲，要审判；但那派遣我来的是真实的，我从他那里听到的，我就讲给世界听。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@e58f9d6d
+\C[6]他们却不明白他是对他们讲论父。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@fc5af6dd
+当你们举起了人子以后，你们就会知道我就是那一位，也知道我不凭自己做什么，而是照父教导我的讲论这些事。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@f0f4cd3a
+派遣我来的与我同在，他没有留下我独自一个，因为我常做他所喜悦的事。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@29d3f595
+\C[6]耶稣讲论这些事的时候，有许多人信了他。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@d041fee7
+你们是出于你们的父魔鬼，你们愿意追随你们父亲的欲望。他从起初就是杀人的凶手。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@7a84797e
+他不站在真理上，因为在他内没有真理。他几时撒谎，正说出他本性的话，因为他是撒谎者，又是撒谎者的父亲。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@32595952
+你们不认识他，我却认识他。如果我说不认识他，我就成了和你们一样的撒谎者；但我认识他，也遵守他的话。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@7fb5c8a1
+我父把他们赐给了我，他比一切都大；谁也不能从我父手中把他们夺去。我与父原是一体。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@188273c1
+我的羊听我的声音，我认识它们，它们也跟随我。我赐给它们永生，它们永远不会丧亡；谁也不能从我手中把它们夺去。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@9ae063a8
+我从父那里显示给你们许多善事，为了其中的哪一件，你们要用石头砸我？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@4c241dad
+我们用石头砸你，并不是为了什么善事，而是为了你说亵渎的话，因为你是人，却把自己当作天主。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0066d838
+在你们的法律上不是记载着：“我说过你们是神”吗？如果那些承受天主话的人，他称他们为神（而经书是不能被废除的），
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@7a45eccb
+那么，父所祝圣并派遣到世界上来的那一位，你们怎么能因为我说“我是天主子”，就控告我说亵渎呢？|| 如果我不做我父的工作，你们就不要信我。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@50a062aa
+但如果我做了，即便你们不信我，也该信这些工作，好使你们知道，也明白父在我内，我在父内。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@f9e67924
+\C[6]在上来过节朝拜的人中，有几个希腊人。|| \C[6]他们来到加里肋亚贝特赛达人斐理伯那里，请求他说：
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@a22d86f9
+先生，我们想见耶稣。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@541f9e60
+\C[6]斐理伯去告诉了安德肋，他们两人又去告诉了耶稣。耶稣回答说：
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@a4a0b90c
+人子受光荣的时辰到了。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@c6f67a75
+我实实在在告诉你们：一粒麦子如果不落在地里死了，仍只是一粒；如果死了，才结出许多子粒来。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@cbe17e72
+爱惜自己性命的，必要丧失性命；在这世界上憎恨自己性命的，必要保存性命，进入永生。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@8134162b
+谁若服侍我，就该跟随我；我在哪里，我的仆人也要在哪里。谁若服侍我，我父必要尊重他。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2853c860
+现在我心神烦乱，我可说什么呢？说：“父啊，救我脱离这时辰吗？”不，正是为此，我才来到这时辰。|| 父啊，光荣你的名吧！
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@9ac4d66f
+\C[6]当时有声音从天上来说：“我已光荣了它，还要再光荣它。”
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@c51aa00f
+\C[6]站在那里的群众听见了，就说是打雷了；另有人说：
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@f70fd258
+有天使对他说话了。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@654b603c
+这声音不是为我，而是为你们。现在就是这世界受审判的时候。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@692a30ea
+现在这世界的元首就要被赶出去！至于我，当我从地上被举起来时，我要吸引众人来归向我。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@f44811a5
+我们从法律上听说：基督永远存在。你怎么说人子必须被举起来呢？这人子是谁？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@bf207dfe
+光在你们中间的时候不多了。|| 趁你们还有光的时候，应当行走，免得黑暗笼罩你们；那在黑暗中行走的，不知道往哪里去。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@b79b4713
+趁你们还有光的时候，应当信从光，好使你们成为光明之子。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@ddcf1b04
+有一个富翁，身穿紫红袍和细麻衣，天天奢华宴乐。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2a0970c6
+又有一个乞丐，名叫拉匝禄，躺在他的门前，满身疮痍。|| 他渴望用富翁桌上掉下来的碎屑充饥，甚至连狗也来舔他的疮痍。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@66fb45c8
+有一天，那乞丐死了，天使把他送到亚巴郎的怀里。那富翁也死了，被埋葬了。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@ba20f1d5
+他在阴府里，就是死者所在的地方，在痛苦中举目一望，远远看见了亚巴郎和他身旁的拉匝禄。|| 就喊叫说：“父亲亚巴郎，可怜我吧！
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@673b2dcc
+请打发拉匝禄用他的指尖蘸点水，来凉润我的舌头，因为我在这火焰中极其痛苦。”|| 亚巴郎却说：“孩子，你应记得你活着的时候，享尽了你的福，拉匝禄却受尽了苦。|| 现在，他在这里受安慰，你却在受苦。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@8fb07a75
+除此之外，在我们与你们之间，隔着一道巨大的深渊，以致人们即使愿意，也不能从这边过到你们那边，也没有人能从那边过到我们这边来。”
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@7be59472
+如果你的兄弟犯了罪，你要规劝他；他若悔改，你要宽恕他。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@b3dab25d
+即使他一天七次得罪你，又七次回到你这里说：“我悔改了。”你也要宽恕他。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@6af8d6be
+一切诫命中，哪一条是最重要的？
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@b90eb017
+第一条是：“以色列，你要听！上主我们的天主，是唯一的上主。|| 你应全心、全灵、全意、全力，爱上主你的天主。”
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2df4f299
+第二条是：“你应爱你的近人，如你自己。”再没有别的诫命比这两条更大的了。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@955790a4
+不错，老师，你说得真对：天主是唯一的，除他以外，再没有别的；|| 并且全心、全智、全力爱他，|| 又爱近人如自己，这比一切全燔祭和牺牲都更重要。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0ff1c94d
+你离天主的国不远了。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@8ca3b0d0
+\C[6]耶稣面对银库坐着，看群众怎样往银库里投钱。许多富人投了很多钱。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@3de9a0ad
+\C[6]后来来了一个穷寡妇，投了两个小铜钱，值不了多少。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2841a036
+我实在告诉你们：这个穷寡妇比所有往银库里投钱的人投得都多。|| 因为他们都是从自己的余裕中拿出来投的，她却从自己的贫乏中，把她所有的一切，就是她全部的生活费，都投上了。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@5708c959
+你们要谨慎，免得你们的心被放荡、醉酒和今生的忧虑所压倒，
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@da1532f2
+那日子会像罗网一样突然临到你们，因为它要临到全地面上所有的居民。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@8085c2ac
+所以你们要时时醒寤祈祷，好使你们有力量逃避这一切将要发生的事，并能站立在人子面前。
+
+# Map043 (Capernaum (Cafarnaún))
+@7da97151
+耶稣是最伟大的！
+
+# Map043 (Capernaum (Cafarnaún))
+@dc94cd09
+耶稣！你什么都不是。
+
+# Map043 (Capernaum (Cafarnaún)) — Evil
+@eafa2dbb
+你没有能力！
+
+# Map043 (Capernaum (Cafarnaún)) — Evil
+@a3485c29
+你以为你比我们强吗？
+
+# Map043 (Capernaum (Cafarnaún)) — Levi
+@ec6c4ee9
+我免了你的债……
+
+# Map043 (Capernaum (Cafarnaún)) — Disciple
+@23180f1b
+我们该做什么，才算做天主的工作呢？
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@30be518a
+天主的工作就是：你们要信从他所派遣来的那一位。
+
+# Map043 (Capernaum (Cafarnaún)) — Priest
+@72502667
+没有比耶路撒冷更好的祈祷之地了。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@dabc166d
+无论进了哪一家，先要说：“愿这一家平安！”|| 如果那里有和平之子，你们的平安就会停留在他身上；不然，就仍归于你们。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@6a390265
+你们要住在那一家，他们给你们什么，你们就吃喝什么，因为工人有权得他的工资。不要从这一家搬到那一家。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@96d96fee
+如果你的兄弟得罪了你，你要去私下劝戒他；如果他听从了你，你便赢得了你的兄弟。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@82b4ab95
+他若不听，你要带上一两个人同去，好叫“一切事情凭两个或三个证人的口供而成立”。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@5f656e4e
+若是他不听从他们，你要告诉教会；|| 如果他连教会也不听从，你就把他看作外邦人或税吏。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@80afdc8e
+还有你，葛法翁！难道你要被举到天上吗？不，你要被打下阴府！|| 因为在你那里所行的奇迹，若是行在索多玛，它必存留到今天。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@2a9d60ad
+但是我告诉你们：在审判的日子，索多玛所受的，要比你所受的还轻。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@fa71cd3b
+这不是那个常坐着讨饭的人吗？
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@923d0636
+是，就是我。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@d4f97807
+那么，你的眼睛是怎样开的？
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@1fabec8e
+那个名叫耶稣的人和了些泥，抹在我的眼睛上，叫我到史罗亚去洗。我就去洗了，便看见了。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@e3eaeeab
+他在哪里？
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@50703f54
+我不知道。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@37e14fd4
+\C[6]他们把那个从前是瞎子的人，带到法利塞人那里。耶稣和泥开他眼睛的那一天，正是安息日。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@6ee572b7
+\C[6]法利塞人也问他是怎样看见的。那人回答说：
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@380de87a
+他把泥抹在我的眼睛上，我洗了，现在就看见了。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@eee1748e
+这个人不是从天主来的，因为他不遵守安息日。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@368d4310
+一个罪人怎能行这样的神迹呢？
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@7dc54ac3
+他既然开了你的眼睛，你对他怎么说呢？
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@a0e8505e
+他是一位先知。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@225d9585
+\C[6]犹太人不信他从前是瞎子，后来又看见了，直到他们叫了他的父母来，问他们说：
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@dfd3570c
+这是你们的儿子吗？你们说他生来就是瞎子，那么现在他怎么看见了呢？
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Blind man's mother
+@568aec3b
+我们知道他是我们的儿子，也知道他生来就是瞎子。至于他现在怎么看见了，或是谁开了他的眼睛，我们就不知道了。|| 他已经成年了，你们问他吧。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@91154754
+\C[6]他的父母说这些话，是因为怕犹太人。|| \C[6]因为犹太人早已议定：谁若承认耶稣是基督，就要被逐出会堂。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@442a7ece
+你要将光荣归于天主！我们知道这人是个罪人。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@a114c672
+他是不是罪人，我不知道；我只知道一件事：我从前是瞎子，现在却看见了！
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@bb5c0d26
+他给你做了什么？他是怎样开了你的眼睛？
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@f6dfb5de
+我已经告诉了你们，你们却不听；为什么还要再听呢？莫非你们也要做他的门徒吗？
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@ad1d064d
+你才是他的门徒；我们是梅瑟的门徒。我们知道天主曾对梅瑟说过话，至于这个人，我们不知道他是从哪里来的。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@b69b46b0
+这真是怪事！你们不知道他是从哪里来的，他却开了我的眼睛。|| 我们知道天主不俯听罪人，但谁若恭敬天主，承行他的旨意，天主就俯听他。|| 自古以来，从未听说有人开了生来瞎眼的人的眼睛。这人若不是从天主来的，就不能做这样的事。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@be2ccd6e
+你全身生在罪恶中，你还要教训我们吗？
+
+# Map045
+@46e16599
+锁上了……
+
+# Map045
+@f7f8de3e
+这里没有我感兴趣的东西。
+
+# Map047 (Inn (Posada))
+@70670869
+这食物对我来说太辣了……
+
+# Map049 (Inn (Posada))
+@cac8d1c7
+这里有一张以色列地图。你想看看吗？
+
+# Map049 (Inn (Posada))
+@a610f82b
+这钱不是你的。
+
+# Map050 (Jordan river (Río Jordan))
+@859bfd32
+若翰被捕以后，耶稣来到加里肋亚，宣讲天主的福音，说：“时期已满，天主的国临近了。|| 你们悔改，信从福音吧！”|| 他必须经过撒玛黎雅。于是他来到撒玛黎雅的一座城，名叫息哈尔，靠近雅各伯给他儿子若瑟的那块田地。
+
+# Map052 (Sychar (Samaria)) — Samaritan woman
+@99111a2d
+耶稣是活水！
+
+# Map052 (Sychar (Samaria)) — Jesus
+@732b7706
+我的食物就是承行派遣我来者的旨意，完成他的工作。|| 你们不是说：“还有四个月才到收获的时候”吗？我告诉你们：举起你们的眼睛，看看田地吧，庄稼已经成熟，可以收割了。|| 收割的人已经得到工资，为永生收集果实，好使撒种的和收割的一同欢乐。|| 在这件事上，“一人撒种，一人收割”这句话是真的。我派你们去收割那不是你们辛苦得来的；|| 别人辛苦了，你们却接续了他们的劳苦。
+
+# Map052 (Sychar (Samaria))
+@c25bda6c
+你真是世界的救主。
+
+# Map052 (Sychar (Samaria))
+@3a8aae01
+我们信，已不是为了你的话，而是我们亲自听见了，也知道这人确实是世界的救主。
+
+# Map052 (Sychar (Samaria)) — Samaritan woman
+@6bfaa8b7
+从我们家里出去！
+
+# Map052 (Sychar (Samaria)) — Samaritan
+@39792910
+我们不要你们来这里！
+
+# Map052 (Sychar (Samaria)) — Jesus
+@0d6cef6a
+天主的国来临，不是可以观察出来的。人们也不会说：“看，在这里”或“在那里”，因为天主的国就在你们中间。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@d28a43ca
+就如闪电一闪，从天这边直照到天那边，人子在他的日子也要这样。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@6f37d01a
+但他必须先受许多苦，并被这一代人所弃绝。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@5660ab1a
+在诺厄的日子怎样，在人子的日子也要怎样。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@4070c6db
+人们吃喝嫁娶，直到诺厄进入方舟的那一天；洪水一来，就把他们全都毁灭了。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@3ded0aae
+在罗特的日子也是一样：人们吃喝买卖，种植建造。|| 但罗特离开索多玛的那一天，天上降下火和硫磺，把他们全都毁灭了。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@de5cc286
+在人子显现的那一天，谁若在屋顶上，而他的家具在屋里，不要下来拿；|| 同样，在田里的，也不要转回去。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@13b8b861
+你们要记住罗特的妻子！谁若想保全自己的性命，必要丧失性命；谁若丧失性命，必要保存性命。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@d6c26057
+我告诉你们：那一夜，两个人在一张床上，一个被带去，一个被留下；|| 两个女人一起推磨，一个被带去，一个被留下。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@0fdacdee
+两个人在田里，一个被带去，一个被留下。
+
+# Map052 (Sychar (Samaria)) — Pharisee
+@f74068d7
+主，在哪里呢？
+
+# Map052 (Sychar (Samaria)) — Jesus
+@b1043968
+尸体在哪里，秃鹰也就聚集在哪里。
+
+# Map053 (Gennesaret (Genesaret))
+@540e295f
+洁净用的水已经没有了……
+
+# Map057 (Synagogue (Sinagoga)) — Freed man
+@eb9e31f0
+我觉得头昏昏的……
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@475a6dd0
+\C[6]我很高兴你对会堂的各个部分感兴趣，\C[11]\N[23]\C[6]。这个台子叫作“比马”，拉比就在这里诵读托拉（梅瑟的法律书）。
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@94422f8a
+\C[6]这个叫作“默诺拉”：就是七枝灯台。
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@757c08ea
+\C[6]托拉的神圣经卷就保存在这里。这个地方叫作“圣柜”。
+
+# Map057 (Synagogue (Sinagoga)) — Priest
+@55eb196e
+这人不是若瑟的儿子耶稣吗？他的父母我们都认识，他现在怎么说：“我是从天上降下来的”呢？
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@83cd9378
+你们不要彼此窃窃私议了。除非派遣我来的父吸引他，谁也不能到我这里来；我在末日要使他复活。|| 在先知书上记载说：“众人都要成为天主所教导的。”
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@c9e1b89c
+凡从父听教而学习的，就到我这里来。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@8f68aed5
+这不是说有人看见过父，只有那从天主来的，才看见过父。我实实在在告诉你们：信的人便有永生。|| 我是生命的食粮。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@6aa5fdf8
+你们的祖先在旷野里吃过玛纳，却死了。但这是从天上降下来的食粮，谁吃了，就不会死。
+
+# Map057 (Synagogue (Sinagoga)) — Priest
+@5ef2aaa0
+这人怎能把他的肉给我们吃呢？
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@04e9dfab
+我实实在在告诉你们：你们若不吃人子的肉，不喝他的血，在你们内便没有生命。|| 谁吃我的肉，喝我的血，便有永生，我在末日要使他复活。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@089c592b
+因为我的肉是真实的食物，我的血是真实的饮料。谁吃我的肉，喝我的血，便住在我内，我也住在他内。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@65bd3657
+正如那生活的父派遣了我，我因父而生活；同样，那吃我的，也要因我而生活。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@cf7eb245
+这是从天上降下来的食粮，不像你们的祖先吃了玛纳还是死了。|| 吃这食粮的，必要生活直到永远。
+
+# Map057 (Synagogue (Sinagoga))
+@dc204e74
+这话生硬，谁能听得下去呢？
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@05611db8
+这话使你们反感吗？那么，如果你们看见人子升到他先前所在的地方去，又将怎样呢？|| 是神使人生活，肉一无所用。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@2d14c1db
+我对你们所讲的话，就是神，就是生命。可是你们中有些人不信。|| 为此我对你们说过：除非是蒙父恩赐的，谁也不能到我这里来。
+
+# Map057 (Synagogue (Sinagoga))
+@3c207b9f
+这里有个洞。
+
+# Map058 — Leper
+@1f239052
+我要死了……
+
+# Map058 — Leper
+@72d2a7e9
+日子真苦啊！
+
+# Map058 — Leper
+@f05e3587
+我们都会死的。
+
+# Map058 — Leper
+@3982a991
+我们会怎么样呢？他们把我们关在远离众人的山洞里……
+
+# Map058 — Jesus
+@e0648a90
+麻风病是会传染的……别靠近。
+
+# Map058 — Healed leper
+@aa070e43
+耶稣治好了我！可是别告诉任何人：他不想让人知道。哦……可是我已经告诉你了……哎呀！
+
+# Map059 — Jesus
+@8eb818a0
+没有人用未缩过水的布做补丁，补在旧衣服上；不然，新补丁就会扯破旧衣服，破洞就更大了。
+
+# Map059 — Jesus
+@a443d159
+也没有人把新酒装进旧皮囊里；不然，酒就会胀破皮囊，酒和皮囊都毁了。|| 新酒要装进新皮囊里。
+
+# Map059 — \C[6]Teacher
+@ee8180fc
+\C[6]若翰的门徒和法利塞人常常禁食。有些人就来问耶稣说：
+
+# Map059
+@e37a319a
+为什么若翰的门徒和法利塞人的门徒禁食，你的门徒却不禁食呢？
+
+# Map059 — Jesus
+@0bcfda8e
+新郎还和伴郎在一起的时候，伴郎怎能禁食呢？新郎和他们在一起的时候，他们不能禁食。
+
+# Map059 — Jesus
+@b3726eed
+但日子将要来到，新郎要从他们中被带走，那时他们就要禁食了。
+
+# Map059 — Mary
+@684d271d
+耶稣，你去和法利塞人和经师们一起吃饭吧。不过要小心……
+
+# Map059
+@eb999c04
+多美的一幅画！
+
+# Map059
+@cd0c3530
+这个家从来不缺吃的。
+
+# Map059 — Jesus
+@15d5f8c4
+肋未（玛窦）会是一位非常重要的宗徒。他很有学问；我想他能写一本书，记下我来向人们显示的一切。
+
+# Map060 — Disciple
+@1054dac8
+老师，你能再给我讲一遍撒种的比喻吗？
+
+# Map060 — Jesus
+@ef63407d
+撒种的人撒的是圣言。|| 有些人好比撒在路旁的种子，圣言撒在那里；他们一听到，撒殚立刻就来，把撒在他们心里的圣言夺去了。|| 另有些人好比撒在石头地上的种子：他们听了圣言，立刻欢喜接受，|| 但他们心里没有根，只能维持一时；及至为了圣言发生了患难或迫害，他们就立刻跌倒了。|| 另有些人好比撒在荆棘中的种子：他们听了圣言，|| 但今世的忧虑、财富的迷惑，以及其他的欲望进来，把圣言窒息了，就结不出果实。|| 还有些人好比撒在好地里的种子：他们听了圣言，接受了，并结出果实：有三十倍的，有六十倍的，有一百倍的。
+
+# Map060 — Jesus
+@e26cbcf4
+难道把灯拿来，是为放在斗底下或床底下吗？不是为放在灯台上吗？
+
+# Map060 — Jesus
+@09ee5228
+因为没有什么隐藏的事，不被显露出来；也没有什么秘密的事，不被揭露出来。有耳听的，听吧！
+
+# Map060 — Jesus
+@ac0e379c
+你们要留心所听的：你们用什么尺度量给人，也要用什么尺度量给你们，并且还要多加给你们。
+
+# Map060 — Jesus
+@c9658c96
+因为有的，还要给他；那没有的，连他所有的，也要从他那里夺去。
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@17ad35dc
+所以，你们不要忧虑说：“我们吃什么？”或“我们喝什么？”或“我们穿什么？”
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@19b69c10
+因为这一切都是外邦人所追求的；你们的天父原晓得你们需要这一切。
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@c1a383c7
+你们先该寻求天主的国和他的义德，这一切自会加给你们。|| 所以你们不要为明天忧虑，因为明天自有明天的忧虑。一天的苦足够一天受的了。
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@007b5b84
+至于衣服，你们又忧虑什么？你们观察一下田野的百合花怎样生长：它们既不劳作，也不纺织。|| 但是我告诉你们：就连撒罗满在他极盛的荣华时代所披戴的，也不如这些花中的一朵。|| 田野的草，今天还在，明天就被投入炉中，天主还这样装饰它，何况你们呢？小信德的人啊！
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@6eee1f32
+你们不比它们更贵重吗？你们中谁能用忧虑使自己的寿数增加一个时辰呢？
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Young Jesus
+@e7761231
+妈妈，你是最好的！
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@98132a6a
+你们中间有哪个人，儿子向他要饼，反给他石头呢？或者要鱼，反给他蛇呢？|| 你们虽然不好，尚且知道把好东西给你们的儿女，何况你们在天之父，岂不更要把好东西赏给向他求的人吗？
+
+# Map075 — Levi
+@c5068330
+老师，出去走走会好些。这房子挤满了人。你需要休息。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@a22107fe
+你们为什么不自己判断什么是正当的呢？|| 当你同你的对头去见长官的时候，在路上要尽力与他和解，免得他把你拉到法官那里，
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@492427a0
+法官把你交给差役，差役把你投入监狱。我告诉你：非等你还清最后一文钱，你决不能从那里出来。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Disciple
+@0bdb53f3
+我们怎样才能在法利塞人和经师面前为自己辩护呢？
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@ba0d109f
+几时人把你们带到会堂、长官和掌权者面前，你们不要忧虑怎样辩护，或说什么；
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@317871c1
+因为在那时刻，圣神要教导你们应当说的话。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@be5d14d0
+你们要束上腰，准备服侍，也要点着灯。|| 你们要像等候主人从婚宴回来的仆人一样，好在主人回来敲门时，立刻给他开门。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@cd5a0d66
+主人回来时，遇见醒寤着的那些仆人，是有福的。|| 我实在告诉你们：他要束上腰，请他们坐席，亲自过来服侍他们。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@2c05ce5d
+即使主人半夜或天亮前来到，遇见他们这样醒寤着，那些仆人是有福的！
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@a6a6c45e
+但你们要明白：如果家主知道盗贼几时要来，就不会让他挖穿他的房屋。|| 你们也要准备，因为在你们想不到的时辰，人子就来了。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Disciple
+@3866ce66
+主，这个比喻是对我们说的，还是也对众人说的？
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@ee0981e8
+那么，谁是那忠信而精明的管家，主人派他管理自己的仆人，按时分给他们应得的食粮？
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@1ee72fdf
+主人回来时，见他这样做，那仆人是有福的。我实在告诉你们：主人要派他管理自己的一切财产。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@39fdb0af
+但如果那仆人心里说：“我的主人必要迟延回来。”就开始打仆人和使女，并且吃喝醉酒。|| 那仆人的主人，要在他不期待的日子、不知道的时辰回来，严厉地惩罚他。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@92132f70
+主人要把他和不信的人放在一起。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Disciple
+@db7e7112
+耶稣，我很敬佩你。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@3dfba4a9
+我来是为把火投在地上，我多么希望它已经燃烧起来！|| 但我有一种洗礼要受，在它完成以前，我是多么焦急！
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@b807a2e6
+你们以为我来是给地上带来和平吗？不，我告诉你们：而是分裂。|| 从今以后，一家五口将要分裂，三个反对两个，两个反对三个。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@0c323f11
+他们将要分裂：父亲反对儿子，儿子反对父亲；母亲反对女儿，女儿反对母亲；婆婆反对儿媳，儿媳反对婆婆。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@dd5f99b9
+你们一看见云从西方升起，就说：“要下雨了。”果然就是这样。|| 刮起南风时，你们就说：“要炎热了。”果然就是这样。假善人啊！
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@a5918d53
+你们知道辨别天地的气色，为什么不知道辨别这个时期呢？
+
+# Map079 (Tiberias (Tiberíades))
+@9396d19e
+做家务真累人……
+
+# Map079 (Tiberias (Tiberíades))
+@3b85850f
+我想买点东西，可是钱不够……
+
+# Map080 — Jairus's daughter
+@5eead8e8
+是耶稣！
+
+# Map080
+@0779d3ff
+她活过来了！
+
+# Map088
+@4f53351f
+耶稣万岁！
+
+# Map089 — Jesus
+@93f2f82e
+从人里面出来的，那才使人污秽。|| 因为从里面，从人心里，出来种种恶念：淫乱、偷盗、凶杀、奸淫、|| 贪婪、毒恶、欺诈、放荡、嫉妒、毁谤、骄傲、愚妄。|| 这一切恶事，都是从内里出来的，都使人污秽。
+
+# Map089
+@1b6fec0d
+在达陡的家里，可以看出他多么爱读书。
+
+# Map090 (Tyre (Tiro))
+@1be7479d
+客栈好像满了……我们得另找地方。
+
+# Map090 (Tyre (Tiro))
+@95ce0ec4
+我迷路了，想不起我家在哪里……你能帮帮我吗？
+
+# Map091 — Jesus
+@a3e2eee9
+我照镜子的时候，看见的是天主自己。
+
+# Map091 — Jesus
+@ccbb7d13
+犹达斯，你在找什么？
+
+# Map091 — Judas Iscariot
+@c09b6042
+嗯……没什么。
+
+# Map094 (Magdala (Magadán)) — Jesus
+@af53b00d
+在审判时，尼尼微人要和这一代人一同起来，定这一代人的罪；
+
+# Map094 (Magdala (Magadán)) — Jesus
+@1f575bb2
+因为他们听了约纳的宣讲就悔改了；看，这里有一位比约纳更大的！
+
+# Map094 (Magdala (Magadán)) — Jesus
+@9e0e7af9
+在审判时，南方的女王要和这一代人一同起来，定这一代人的罪；
+
+# Map094 (Magdala (Magadán)) — Jesus
+@336bb4cb
+因为她从地极而来，为听撒罗满的智慧；看，这里有一位比撒罗满更大的！
+
+# Map094 (Magdala (Magadán)) — Jesus
+@ee5d79f3
+邪魔从人身上出去以后，就在干旱的地方往来，寻找安歇之处，却找不到。于是它说：“我要回到我出来的那个家里去。”
+
+# Map094 (Magdala (Magadán)) — Jesus
+@10dd9673
+它回来时，见那房屋空着，打扫干净了，也装饰好了。
+
+# Map094 (Magdala (Magadán)) — Jesus
+@da43ddd5
+于是它就去，另带了七个比它更恶的魔鬼来，进去住在那里；那人后来的景况，就比先前的更坏了。|| 这邪恶的世代也要这样。
+
+# Map095 (Caesarea Philippi (Cesarea de Filip)) — Roman Soldier
+@d987e2b9
+我们不要你们这种人来这里。我真盼着你们的宗教消失的那一天。
+
+# Map096 — Jesus
+@587d01ab
+人赚得了全世界，却丧失了自己的灵魂，为他有什么益处？或者，人还能拿什么来换回自己的灵魂呢？
+
+# Map096 — Jesus
+@b4b3ac61
+在这淫乱和罪恶的世代中，谁若以我和我的话为耻，
+
+# Map096 — Jesus
+@2387c42e
+当人子在他父的光荣中，同众圣天使降来时，也要以他为耻。
+
+# Map097 (Mount Tabor (Monte Tabor)) — Philip
+@30661742
+耶稣，我们在这里等你。
+
+# Map097 (Mount Tabor (Monte Tabor)) — Nathanael
+@70728332
+如果你需要什么，你知道我们在哪儿。
+
+# Map097 (Mount Tabor (Monte Tabor)) — Nathanael
+@26129d5a
+为什么我们不能把它赶出去呢？
+
+# Map097 (Mount Tabor (Monte Tabor)) — Jesus
+@84dd3934
+这一类，若不用祈祷，是不能赶出去的。
+
+# Map097 (Mount Tabor (Monte Tabor)) — Andrew
+@effdb78d
+我看到你要带我的兄弟伯多禄一起去。如果你愿意，我也可以一起去。
+
+# Map118 (Inn (Posada))
+@00cf48dc
+毫无疑问，这是加里肋亚最好的客栈。
+
+# Map120 — James the Less
+@a2a68667
+耶稣，这是我的家，从今以后也是你的家。你到哪里去，我都要跟随你。
+
+# Map120 — James the Less
+@77ff5969
+你好，我是阿耳斐的儿子雅各伯。我全心渴望有一天能见到默西亚，那位救主。
+
+# Map130
+@ffdd29f4
+法律上说：“不可贪恋你邻人的妻子。”那你为什么一直看着我？
+
+# Map130
+@6f2d65e8
+我不会游泳！哦，等等，水还没过我的头。那没事了……
+
+# Map130
+@d69ab421
+我好难为情……不知道该不该洗澡。我不喜欢自己的身体……你打算怎么做？
+
+# Map131 (Inn (Posada))
+@5623f931
+我希望有一天能遇见默西亚。你能想象吗？
+
+# Map131 (Inn (Posada)) — Jesus
+@09c737bb
+就是我。很高兴认识你。跟随我，你就会认识道路、真理和生命。
+
+# Map131 (Inn (Posada)) — Roman Centurion
+@d2fb7a0c
+你为什么跟我说话？我可以把你钉上十字架！
+
+# Map132
+@d30a5c84
+好多吃的！
+
+# Map132
+@a1115e4b
+这里有一些很有意思的书。
+
+# Map132
+@af15309c
+抽屉锁上了。
+
+# Map133 — Jesus
+@d034477c
+这是热诚者西满写的东西。他会是一个很好的门徒。
+
+# Map133 — Sister of Simon the Zealot
+@b275e78a
+如果西满跟你走了，是不是就再也不回来了？
+
+# Map133 — Jesus
+@9aab6178
+西满会跟我一起走到地极。他会为我献出生命而死，在约旦。对不起……嘘！请别告诉他。
+
+# Map133 — Jesus
+@2ac89c93
+嗯……
+
+# Map133
+@27d611e1
+锁上了。
+
+# Map134 (Prison (Prisión))
+@c5ca3353
+那个罗马卫兵有好多金子！
+
+# Map135 — Jesus
+@a714bd83
+一个沙漏！它让我想到，我们既不知道自己死亡的日子，也不知道时辰。我们必须时刻准备好。你呢，\C[11]\N[23]\C[0]，你准备好了吗？
+
+# Map135 — Jesus
+@dce3ec9a
+这正是我想听的！
+
+# Map135 — Jesus
+@09ce501a
+别担心，这很正常。没有人想要肉身的死亡。但永生在等着我们！
+
+# Map138
+@b42eb52e
+我好喜欢洗澡！
+
+# Map140 (Synagogue (Sinagoga)) — Priest
+@15095d07
+别打扰我。连祈祷都不得安宁……
+
+# Map143
+@185e2ada
+你不能上去。那是私人房间。
+
+# Map143
+@1ec3b53b
+你在找玛利亚玛达肋纳吗？我想她在这里工作，在楼上。
+
+# Map143
+@4e52b59e
+我喝得太多了……
+
+# Map143
+@b048da60
+一切都那么好！
+
+# Map153 (Bethany (Betania))
+@0a563ab6
+看，他多么爱他！
+
+# Map153 (Bethany (Betania))
+@256921f1
+他既然开了瞎子的眼睛，难道不能使拉匝禄不死吗？
+
+# Map153 (Bethany (Betania)) — Jesus
+@9d2ebce4
+你们把石头挪开。
+
+# Map153 (Bethany (Betania)) — Martha
+@a5a20fb8
+主，他已经臭了，因为已经四天了。
+
+# Map153 (Bethany (Betania)) — Jesus
+@3c69cfc1
+我不是对你说过：你若信，就会看见天主的光荣吗？
+
+# Map153 (Bethany (Betania)) — \C[6]Teacher
+@ebd8065e
+\C[6]我建议你买个烛台。在黑暗中走来走去很危险。
+
+# Map153 (Bethany (Betania))
+@720c0445
+法利塞人西满住在伯达尼东边，就在河边。
+
+# Map153 (Bethany (Betania)) — Jesus
+@ed612eef
+你们中间谁愿意建造一座塔，不先坐下计算费用，看自己是否有力完成呢？
+
+# Map153 (Bethany (Betania)) — Jesus
+@1e15a22d
+免得他奠定了地基，却不能完工，所有看见的人都讥笑他，|| 说：“这个人开始建造，却不能完工。”
+
+# Map153 (Bethany (Betania)) — Jesus
+@38d5a6f7
+或者，哪有一个君王去同别的君王交战，而不先坐下来考虑一下，自己能否以一万人，去抵抗那领两万人来攻打自己的呢？|| 若是不能，就趁对方还远的时候，派遣使者去求和。
+
+# Map153 (Bethany (Betania)) — Jesus
+@5e8b9294
+同样，你们中无论谁，若不舍弃他所有的一切，就不能做我的门徒。
+
+# Map154 — Martha
+@da8f03a6
+我不喜欢做饭……
+
+# Map154 — Mary of Bethany
+@b789cd4e
+我好喜欢学习！
+
+# Map154 — Lazarus
+@a8016ea2
+我饿了……
+
+# Map154 — Judas Iscariot
+@7be2ee2e
+我什么也没做，我只是在看看……
+
+# Map154 — Nicodemus
+@d77dd988
+这怎么能成就呢？
+
+# Map154 — Jesus
+@3aa09ed4
+你是以色列的老师，还不明白这些事吗？|| 我实实在在告诉你：我们所讲论的，是我们知道的；我们所作证的，是我们看见过的；你们却不接受我们的见证。
+
+# Map154 — Jesus
+@68a13913
+如果我对你们讲论地上的事，你们尚且不信；若对你们讲论天上的事，你们怎能信呢？
+
+# Map154 — Jesus
+@a8edbfb9
+除了从天降下的人子以外，没有人上过天。
+
+# Map154 — Jesus
+@216f59cc
+正如梅瑟曾在旷野里高举了蛇，人子也必须同样被举起来，使凡信的人，在他内得永生。
+
+# Map154 — Jesus
+@8567c999
+天主竟这样爱了世界，甚至赐下了自己的独生子，使凡信他的人不至丧亡，反而获得永生。
+
+# Map154 — Jesus
+@4f388919
+因为天主没有派遣子到世界上来审判世界，而是为使世界借着他而获救。
+
+# Map154 — Jesus
+@36292586
+信他的，不受审判；不信的，已受了审判，因为他没有信天主独生子的名。
+
+# Map154 — Jesus
+@8b78696e
+这就是审判：光来到了世界上，世人却爱黑暗而不爱光，因为他们的行为是邪恶的。
+
+# Map154 — Jesus
+@922ce144
+凡作恶的，都憎恨光，也不来就光，怕他的行为被揭露出来。
+
+# Map154 — Jesus
+@1c7ed7a5
+但履行真理的，就来就光，好使他的行为显明出来，因为是在天主内完成的。
+
+# Map158 — Jesus
+@5291ef54
+谁若休了自己的妻子，另娶一个，就是对她犯奸淫；如果妻子离弃自己的丈夫，另嫁别人，也是犯奸淫。
+
+# Map158 — Jesus
+@f0cfaa92
+我祝福你。
+
+# Map158 — \C[6]Teacher
+@5d0a0fb5
+\C[6]有人给耶稣带来一些小孩子，要他按手在他们身上，门徒却责斥那些带孩子来的人。
+
+# Map158 — Jesus
+@a4556854
+让小孩子到我这里来，不要阻止他们，因为天主的国正是属于这样的人。
+
+# Map158 — \C[6]Teacher
+@ebe9f338
+\C[6]“我实在告诉你们：谁若不像小孩子一样接受天主的国，决不能进去。”|| \C[6]耶稣就抱起那些小孩子，给他们覆手，祝福了他们。
+
+# Map158
+@92cee34c
+善师，为承受永生，我该做什么？
+
+# Map158 — Jesus
+@6fcd0d48
+你为什么称我善？除了天主一个外，没有谁是善的。
+
+# Map158 — Jesus
+@91ea80f4
+诫命你都知道：“不可杀人，不可奸淫，不可偷盗，不可作假见证，不可欺诈，应孝敬你的父亲和母亲。”
+
+# Map158
+@966bf972
+老师，这一切我从小就都遵守了。
+
+# Map158 — Jesus
+@3d64739c
+你还缺少一样：去，变卖你所有的一切，施舍给穷人，你必有宝藏在天上；然后来跟随我。
+
+# Map158 — \C[6]Teacher
+@eda33e52
+\C[6]那人一听这话，就面带愁容，忧郁地走了，因为他有许多产业。
+
+# Map158 — Jesus
+@b410d4bf
+有钱的人进天主的国，是多么难啊！
+
+# Map158 — Jesus
+@15e87ba1
+孩子们，进天主的国是多么难啊！|| 骆驼穿过针孔，比富人进天主的国还容易。
+
+# Map158
+@ab327e02
+那么，谁能得救呢？
+
+# Map158 — Jesus
+@b8414cd2
+在人这是不可能的，在天主却不然，因为在天主一切都是可能的。
+
+# Map168 (Ephraim (Efraín))
+@6b167a38
+主，你无论往哪里去，我都要跟随你。
+
+# Map168 (Ephraim (Efraín)) — Jesus
+@45b033be
+让死人去埋葬他们的死人吧！至于你，你去宣传天主的国。
+
+# Map168 (Ephraim (Efraín))
+@72a8dcbe
+主，我要跟随你，但先准许我去辞别我的家人。
+
+# Map168 (Ephraim (Efraín)) — Jesus
+@0d85b705
+手扶着犁而往后看的，不适合于天主的国。
+
+# Map168 (Ephraim (Efraín))
+@0f0b9243
+耶稣！给，我给你20个德纳。
+
+# Map168 (Ephraim (Efraín))
+@da5770c2
+x20: \I[314] 德纳
+
+# Map172 — Jesus
+@1fc8a256
+你们知道：在外邦人中，那些被视为首领的，主宰他们；他们的大臣，管辖他们。
+
+# Map172 — Jesus
+@269ef5eb
+但你们中间，却不可这样。
+
+# Map172 — Jesus
+@30f22f28
+谁若愿意在你们中成为大的，就该做你们的仆役；谁若愿意在你们中成为第一个，就该做众人的奴仆。
+
+# Map172 — Jesus
+@36839cdd
+因为人子不是来受服侍，而是来服侍人，并交出自己的生命，为大众作赎价。
+
+# Map175 (Casa Simón el Fariseo) — Jesus
+@16a93679
+你看见这个女人吗？我进了你的家，你没有给我水洗脚，她却用眼泪滴湿了我的脚，并用她的头发擦干。
+
+# Map175 (Casa Simón el Fariseo) — Jesus
+@a8487e5e
+你没有给我行亲吻礼，她却从我进来，就不停地亲吻我的脚。|| 你没有用油抹我的头，她却用香液抹了我的脚。|| 因此我告诉你：她的许多罪都被赦免了，因为她爱得多；但那少得赦免的，就爱得少。
+
+# Map179 — Judas Thaddaeus
+@420dd4fe
+主，为什么你要将自己显示给我们，而不显示给世界呢？
+
+# Map179 — Jesus
+@90863a5c
+谁爱我，就必遵守我的话，我父也必爱他，我们要到他那里去，并要在他那里作我们的住所。不爱我的，就不遵守我的话。
+
+# Map179 — Jesus
+@5e4bfef4
+你们所听到的话，并不是我的，而是派遣我来的父的。
+
+# Map180 (Jerusalem (New City) / Jerusalén (Ciudad Nueva)) — Jesus
+@a3d526af
+耶路撒冷的女子们，不要为我哭泣，但该为你们自己和你们的子女哭泣。
+
+# Map180 (Jerusalem (New City) / Jerusalén (Ciudad Nueva)) — Jesus
+@db93bf57
+看，日子将到，那时人们要说：“不生育的、未曾生产的胎、未曾哺乳的乳房，是有福的！”
+
+# Map180 (Jerusalem (New City) / Jerusalén (Ciudad Nueva)) — Jesus
+@7370b911
+那时，人们要对山说：“倒在我们身上吧！”对丘陵说：“掩盖我们吧！”因为如果人们对青绿的树木尚且这样，对枯干的又将怎样呢？
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Pontius Pilate
+@7bc5e7f6
+你是从哪里来的？
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Pontius Pilate
+@86433961
+你不对我说话吗？你不知道我有权释放你，也有权把你钉在十字架上吗？
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Jesus
+@3a5fd4b4
+若不是从上面赐给你的，你对我什么权柄也没有。所以，那把我交给你的，罪更大。
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Roman Soldier
+@809850a2
+犹太人的君王，万岁！
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Roman Centurion
+@b779dac5
+这人真是个义人！
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — \C[6]Teacher
+@4b90c345
+\C[6]妇女们还在路上的时候，有几个卫兵进了城，把发生的一切都报告给司祭长。
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — \C[6]Teacher
+@2097b340
+\C[6]司祭长和长老们聚会商议后，就给了士兵们很多钱，吩咐他们说：
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Priest
+@90b070cd
+你们要说：“他的门徒夜间来了，趁我们睡觉的时候，把他偷走了。”如果这事传到总督那里，我们会说服他，保你们无事。
+
+# Map184 (Emmaus (Emmaús))
+@0e3f73b2
+我们原来希望他就是那要拯救以色列的。可是，除此之外，这些事发生到今天，已经是第三天了。|| 而且，我们中有几个妇女也使我们惊讶。她们清早到了坟墓那里，|| 却没有找到他的遗体。她们回来说看见了天使显现，天使说他还活着。|| 我们中也有几个人到坟墓那里去，所见的正如妇女们所说的，但是他们没有看见他。

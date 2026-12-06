@@ -114,7 +114,7 @@
 花嫁
 
 @speaker:Priest
-神父
+祭司
 
 @speaker:Government official
 役人

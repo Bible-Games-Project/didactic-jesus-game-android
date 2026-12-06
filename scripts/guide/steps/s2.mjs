@@ -28,6 +28,7 @@ export default [
   { id: "s2-mary", on: [71], off: [74], map: 39, ev: 10 }, // the wedding house: talk to Mary
   { id: "s2-waiter", on: [74], off: [73], map: 39, ev: 17 }, // the servant with the water jars
   { id: "s2-inn", on: [173], off: [82], map: 49, ev: 1 }, // sleep at the Capernaum inn (35 denarii)
+  { id: "s2-baptize-jordan", on: [82], off: [174], onlyHere: true, map: 50, ev: 1, text: "s2-baptize" }, // already at the Jordan: the man who wants baptism there (-> Map51)
   { id: "s2-baptize", on: [82], off: [174], map: 12, ev: 54 }, // man who wants baptism (-> Jordan, Aenon)
   // --- 20. Sychar, then school ----------------------------------------------------------------
   { id: "s2-sychar", on: [174], off: [504], map: 52, ev: 4 }, // Sychar: Jacob's well (the Samaritan woman)

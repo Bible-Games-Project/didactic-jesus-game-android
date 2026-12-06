@@ -102,7 +102,7 @@ const inject = ([session, speed, saved, noChase, choiceTries]) => {
     // (not while holding out with no objective: the demons at the well, where the clock ending is the goal)
     if (window.__noChase && $gameTimer.isWorking() && $gameTimer._frames < 60 * 300 && BGP_Guide.currentStep()) { $gameTimer._frames = 60 * 600; r.timer = "10 min"; }
     if (name === "Scene_Name") { sc.onInputOk(); return { ...r, did: "name" }; }
-    if (name === "Scene_Shop") {
+    if (name === "Scene_Shop" || name === "Scene_BgpShop") {
       const bought = [];
       for (const g of sc._goods || []) {
         const item = g[0] === 0 ? $dataItems[g[1]] : g[0] === 1 ? $dataWeapons[g[1]] : $dataArmors[g[1]];

@@ -1,0 +1,1691 @@
+# Speaker names, choices and database texts
+@speaker:Peter's mother-in-law
+ペトロのしゅうとめ
+
+@speaker:Samaritan woman
+サマリアの女
+
+@speaker:Freed man
+自由になった男
+
+@speaker:Single woman
+独身の女性
+
+@speaker:Waiter
+給仕
+
+@speaker:Anna
+アンナ
+
+@speaker:Temple guard
+神殿の守衛
+
+@speaker:Nicodemus (priest)
+ニコデモ（祭司）
+
+@speaker:Jewish woman
+ユダヤ人の女性
+
+@speaker:Blind man's mother
+目の見えなかった人の母
+
+@speaker:Healed leper
+癒やされた人
+
+@speaker:Jairus's daughter
+ヤイロの娘
+
+@speaker:James the Less
+小ヤコブ
+
+@speaker:Sister of Simon the Zealot
+熱心党のシモンの妹
+
+@speaker:Mary of Bethany
+ベタニアのマリア
+
+@speaker:Lazarus
+ラザロ
+
+@speaker:Judas Thaddaeus
+ユダ・タダイ
+
+@choice:No, sorry.
+いいえ、ごめんなさい。
+
+@choice:No, I don't know this town.
+いいえ、この町は知りません。
+
+@choice:Sorry
+ごめんなさい
+
+@choice:I won't do it again
+もうしません
+
+@choice:Take a bath
+水浴びする
+
+@choice:Don't take a bath
+水浴びしない
+
+@choice:I'll tell
+言う
+
+@choice:I won't tell
+言わない
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@a8e9a2f8
+斧はすでに木の根元に置かれている。良い実を結ばない木はみな、切り倒されて火に投げ込まれる。 || わたしは、悔い改めに導くために、あなたがたに水で洗礼を授けている。しかし、わたしの後から来る方は、聖霊と火であなたがたに洗礼をお授けになる。 || その方は手に箕を持って、脱穀場を隅々まできれいにし、麦を集めて倉に納め、もみ殻を消えることのない火で焼き尽くされる。
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@19c29821
+わたしたちは、どうすればよいのですか。
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@2457d76a
+下着を二枚持っている者は、一枚も持たない者に分けてやりなさい。食べ物を持っている者も、同じようにしなさい。
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — Tax collector
+@1f0af6ec
+先生、わたしたちは、どうすればよいのですか。
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@249eb4d9
+決められた以上のものを取り立ててはならない。
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@81c98c72
+ちゃんと並んでくれ。わたしが先だ。
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania))
+@4a16adf9
+洗礼を受けたよ！
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — Roman Soldier
+@021bc315
+では、わたしたちはどうすればよいのですか。
+
+# Map001 (Bethany of Transjordan (Betania de Transjordania)) — John the Baptist
+@68b7d2e4
+だれからも、力ずくで金を奪ったり、うそを言ってだまし取ったりしてはならない。自分の給料で満足しなさい。
+
+# Map002 (Jericho Desert (Desierto de Jericó)) — Angel
+@17c85f91
+主よ、お仕えするために参りました。命を一つお返しします。
+
+# Map002 (Jericho Desert (Desierto de Jericó)) — Angel
+@89798601
+主よ、お仕えするために参りました。命を二つお返しします。
+
+# Map004 — Simon's mother-in-law
+@eded4a1c
+娘婿のシモンはちょっと頑固だけど、わたしはあの子が大好きなのよ。
+
+# Map004
+@b8556bbf
+ガリラヤの魚は、イスラエルで一番おいしいよ。
+
+# Map005 (Nain)
+@3b090d66
+神さまと一緒にいることほど、すばらしいことはない。
+
+# Map005 (Nain)
+@dd283a21
+この町には、病気の人や亡くなる人がとても多い……どこか別の所に引っ越したほうがいいかな。
+
+# Map006 (Synagogue (Sinagoga)) — Priest
+@6aeccd82
+主よ、あなたの足もとにいることほど、高く、偉大なことはありません。
+
+# Map007 — Peter's mother-in-law
+@b7019b50
+ありがとう、イエスさま。あなたが癒やしてくださいました。
+
+# Map007 — Simon
+@a996557e
+イエスさま、あなたに比べられる人はだれもいません。
+
+# Map007
+@f2d2780d
+こんなこと、今まで見たことがない！
+
+# Map007
+@00d21183
+シモンのしゅうとめは、ガリラヤ一の料理上手だ。
+
+# Map009 (Synagogue (Sinagoga)) — Jesus
+@ccf65490
+確かに言っておく。エリヤの時代に、イスラエルには多くのやもめがいた。 || 三年六か月の間、天が閉じられ、国中にひどい飢饉が起こった時のことである。 || しかしエリヤは、そのやもめたちのだれのもとにも遣わされず、シドンのサレプタのやもめのもとにだけ遣わされた。
+
+# Map009 (Synagogue (Sinagoga)) — Jesus
+@63a69cb4
+また、預言者エリシャの時代に、イスラエルには重い皮膚病の人が多くいた。しかし、シリア人ナアマンのほかは、だれも清くされなかった。
+
+# Map009 (Synagogue (Sinagoga))
+@36f5fbcd
+この人は大工ではないか。マリアの息子で、ヤコブ、ヨセ、ユダ、シモンの兄弟ではないか。姉妹たちも、ここでわたしたちと一緒に住んでいるではないか。
+
+# Map009 (Synagogue (Sinagoga))
+@81f76e6d
+この人は、こういうことをどこから得たのだろう。この人に与えられた知恵は何なのか。どうしてこのような奇跡ができるのだろう。
+
+# Map012 (ISRAEL)
+@ed504168
+ここで何があったんだろう？通れない……
+
+# Map012 (ISRAEL)
+@64828a94
+危ない村だ……近づかないほうがいい。
+
+# Map012 (ISRAEL) — Samaritan woman
+@a8ddcd59
+じゃましないで。ユダヤ人にはここにいてほしくないの。
+
+# Map012 (ISRAEL) — Mary
+@7f56f24c
+道に石がある……わたし一人では動かせないわ。
+
+# Map012 (ISRAEL)
+@4296bc8d
+なんて怖いんだろう！別の道を行ったほうがいい。
+
+# Map012 (ISRAEL) — Leper
+@bb718e64
+わたしは重い皮膚病なんだ……気をつけて。
+
+# Map012 (ISRAEL) — Leper
+@cac029db
+カファルナウムへ行きたいなら、カナを回って行かなきゃならないよ。
+
+# Map012 (ISRAEL) — Jesus
+@5a36aec4
+道に牛がいる……
+
+# Map012 (ISRAEL)
+@7e1b6121
+すまないが、ここでキャンプをしているから通れないよ。ゲネサレトの山は美しいから、その近くに住みたいんだ。
+
+# Map012 (ISRAEL) — Pharisee
+@72b60554
+ここを立ち去りなさい。ヘロデがあなたを殺そうとしています。
+
+# Map012 (ISRAEL) — Jesus
+@a71fda32
+行って、あの狐に言いなさい。「見よ、わたしは今日も明日も、悪霊を追い出し、病気を癒やし、三日目にわたしの目標を果たす」と。
+
+# Map012 (ISRAEL) — Jesus
+@daf03dac
+だが、わたしは今日も明日も、その次の日も進んで行かなければならない。預言者がエルサレム以外の所で死ぬことは、ありえないからだ。
+
+# Map012 (ISRAEL) — Jesus
+@2291f26b
+見よ、お前たちの家は見捨てられる。言っておくが、お前たちが「主の名によって来られる方に、祝福があるように」と言う時が来るまで、決してわたしを見ることはない。
+
+# Map012 (ISRAEL) — Jesus
+@4014a152
+エルサレム、エルサレム、預言者たちを殺し、自分に遣わされた人々を石で打ち殺す者よ。
+
+# Map012 (ISRAEL) — Jesus
+@f519ecac
+めんどりがひなを翼の下に集めるように、わたしはお前の子らを何度集めようとしたことか。だが、お前たちは応じようとしなかった。
+
+# Map012 (ISRAEL) — Samaritan
+@852daa36
+サマリアはお前たちの来る所じゃない。自分の町へ帰って、じゃまをしないでくれ。
+
+# Map012 (ISRAEL)
+@c2fef875
+あなたがイエスですか。
+
+# Map018 (Gerash (Gerasa)) — Freed man
+@010d5c50
+ありがとうございます、イエスさま！わたしを自由にしてくださいました。一緒に行かせてください。
+
+# Map018 (Gerash (Gerasa)) — Jesus
+@d98486a6
+自分の家に帰り、家族のもとへ行きなさい。そして、主があなたにどれほど大きなことをしてくださったか、どれほどあわれんでくださったかを知らせなさい。
+
+# Map023 (Bethsaida) — Jesus
+@d6535f9c
+コラジン、お前は不幸だ。ベトサイダ、お前は不幸だ。 || お前たちの所で行われた奇跡がティルスやシドンで行われていれば、これらの町はとっくの昔に粗布をまとい、灰をかぶって悔い改めたであろう。
+
+# Map023 (Bethsaida) — Jesus
+@eba3d9a2
+しかし、言っておくが、裁きの日には、ティルスやシドンのほうが、お前たちよりまだ耐えやすいのだ。
+
+# Map023 (Bethsaida) — Jesus
+@1a85ac53
+あなたがたは、自分たちの言い伝えを守るために、よくも神のおきてをないがしろにしたものだ。 || モーセは「父と母を敬え」と言い、また「父や母をののしる者は、死刑に処せられるべきである」とも言っている。 || それなのに、あなたがたは、だれかが父や母に向かって「あなたに差し上げるはずのものは、コルバン、つまり神へのささげ物です」と言えば、 || その人はもはや、父や母のために何もしなくてよい、としている。
+
+# Map023 (Bethsaida) — Jesus
+@506d87a9
+こうして、あなたがたは受け継いだ言い伝えによって、神の言葉を無にしている。また、これと同じようなことを、たくさん行っている。
+
+# Map023 (Bethsaida) — Teacher of the Law
+@3b813d3d
+なぜ、あなたの弟子たちは昔の人の言い伝えに従って歩まず、汚れた手で食事をするのですか。
+
+# Map023 (Bethsaida) — Jesus
+@0be96b25
+イザヤは、あなたがた偽善者のことを見事に預言した。こう書いてある。「この民は口先ではわたしを敬うが、その心はわたしから遠く離れている。 || 人間の戒めを教えとして教え、むなしくわたしを拝んでいる。」あなたがたは神のおきてを捨てて、人間の言い伝えを固く守っている。
+
+# Map023 (Bethsaida)
+@d8bbe28b
+あなたの顔、どこかで見たことがあるような……
+
+# Map024 (Jericho (Jericó))
+@ae353cf7
+なんてひどい所だ……
+
+# Map024 (Jericho (Jericó)) — Jesus
+@0434ed1b
+聖書には「殺してはならない」と書いてある。それなのに、あなたがたはその反対のことをしている。何もわかっていないようだ。
+
+# Map029 (Cana (Caná)) — Single woman
+@9f2e1ae2
+わたしもいつか結婚したいの。完璧な人が見つかるかしら……どう思いますか。
+
+# Map029 (Cana (Caná)) — Jesus
+@a3a51b97
+完全な方は、ただおひとりしかいない。でも、よく気をつけていれば、あなたが天国へ行けるよう助けてくれる人に出会えるだろう。
+
+# Map029 (Cana (Caná))
+@80e676ba
+一緒に遊ばない？
+
+# Map029 (Cana (Caná)) — Roman Soldier
+@2430e148
+ここは、律法を守らない者を閉じ込める所だ。お前も牢屋に入りたいのか。
+
+# Map032 — Mary
+@bc6f2829
+これはヨセフがくれた手紙……なんてロマンチックな人なの！
+
+# Map033 — Joachim
+@cf201717
+お前は本当によい娘だ。
+
+# Map035
+@64a6cdf8
+エリサベトはとてもきれいだね。
+
+# Map036 — Neighbor
+@cca92535
+いったい、この子はどんな人になるのだろう。
+
+# Map038 (Bethlehem (Belén))
+@f3c56ef7
+あなたはベツレヘムの人ですか。
+
+# Map038 (Bethlehem (Belén))
+@6e91397c
+正直に言うと、あなたを見たことは一度もないね……
+
+# Map038 (Bethlehem (Belén))
+@d920d7d6
+それなら、来た道を帰ればいい。
+
+# Map038 (Bethlehem (Belén))
+@2cc1c844
+弟は、わたしのことが好きじゃないんだ……
+
+# Map038 (Bethlehem (Belén))
+@d9ba15a6
+寝る所を探しているのかい？悪いが、うちは貸せないよ。自分で何とかするんだね。
+
+# Map038 (Bethlehem (Belén))
+@d456c52d
+うちに泊まっていきますか。
+
+# Map038 (Bethlehem (Belén))
+@05d177b4
+とんでもない。
+
+# Map038 (Bethlehem (Belén))
+@6a6848eb
+なんてきれいな木！
+
+# Map039
+@504c787d
+祝宴にぶどう酒がなかったら……それは祝宴じゃない。
+
+# Map039
+@d8d4716a
+ぶどう酒がもうなくなったみたいだ……
+
+# Map039
+@afdcddb2
+この料理はおいしい。
+
+# Map039 — Waiter
+@ec00a3b6
+わたしが給仕です。何か必要なものがあれば、お申しつけください。
+
+# Map039 — Waiter
+@16203adc
+わたしが給仕です。ここには、イスラエルで一番のデザートがありますよ。
+
+# Map039 — Waiter
+@709a4abc
+ぶどう酒を切らさないようにすることが大切です。
+
+# Map039 — Waiter
+@7599e2e0
+ぶどう酒がなくなってしまった！大変なことだ。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@7c72ca02
+ありがとうございます、主よ。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Anna
+@b6225171
+救い主に会えました！
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@a8df3f00
+あの子は、どこからあのような知恵を得たのだろう。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@0a5900ad
+本当に、あの方なのだろうか。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@80ebe674
+なぜ、あの男を連れて来なかったのか。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Eunuch
+@4f2c26d4
+今まで、あの人のように話した人はいません！
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@1c14ad60
+お前たちまで惑わされたのか。議員やファリサイ派の人々の中に、あの男を信じた者がいるだろうか。だが、律法を知らないこの群衆は、呪われている。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Nicodemus (priest)
+@7b51c4cd
+わたしたちの律法では、まず本人から話を聞き、何をしたのか確かめたうえでなければ、人を裁くことはできないではないか。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@7865f901
+あなたもガリラヤ出身なのか。よく調べてみなさい。ガリラヤからは預言者は出ないことがわかるだろう。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@91ab8857
+主に祈っているところです。一緒に祈りませんか。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@36460ec9
+よかった！目を閉じて、心配なことを全部話してみてください。神さまは聞いてくださいます。決して見捨てない方です。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@79a8c725
+残念ですね……
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@8c6db425
+しーっ！神殿の前でお祈りしているんですよ。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@25aa78f2
+モーセはあなたがたに律法を与えたではないか。ところが、あなたがたはだれもその律法を守らない。なぜ、わたしを殺そうとするのか。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@eca62064
+あなたは悪霊に取りつかれている。だれがあなたを殺そうとしているというのか。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@e233875f
+わたしは世の光である。わたしに従う者は決して闇の中を歩かず、命の光を持つ。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@b465d1cc
+あなたは自分について証しをしている。その証しは有効ではない。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@8cf3a7fe
+たとえわたしが自分について証しをするとしても、その証しは有効である。わたしは、自分がどこから来て、どこへ行くのかを知っているからだ。 || しかし、あなたがたは、わたしがどこから来て、どこへ行くのかを知らない。あなたがたは肉によって裁くが、わたしはだれも裁かない。 || しかし、もしわたしが裁くとしても、わたしの裁きは真実である。わたしはひとりではなく、わたしをお遣わしになった父と共にいるからである。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@5705f989
+あなたがたの律法にも、二人の証言は有効であると書いてある。 || わたし自身がわたしについて証しをしており、わたしをお遣わしになった父も、わたしについて証しをしてくださる。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@dc689806
+あなたの父はどこにいるのか。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@dba89fd6
+あなたがたは、わたしもわたしの父も知らない。もしわたしを知っていたら、わたしの父をも知っていたであろう。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@592e9e94
+\C[6]イエスは神殿の境内で、献金箱の近くで教えておられた時、これらのことを話されました。しかし、だれもイエスを捕らえませんでした。イエスの時がまだ来ていなかったからです。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@b6bc3126
+あなたがたは下から出た者だが、わたしは上から来た者である。あなたがたはこの世の者だが、わたしはこの世の者ではない。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@f05e0181
+だから、あなたがたは自分の罪のうちに死ぬことになると、わたしは言ったのである。「わたしはある」ということを信じないなら、あなたがたは自分の罪のうちに死ぬことになる。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@33fdd24d
+それは、初めから話しているとおりのことだ。 || あなたがたについて、わたしには言うべきこと、裁くべきことがたくさんある。 || しかし、わたしをお遣わしになった方は真実であり、わたしはその方から聞いたことを、世に語っているのだ。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@e58f9d6d
+\C[6]しかし、人々は、イエスが父なる神について話しておられることを悟りませんでした。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@fc5af6dd
+あなたがたは、人の子を上げた時に初めて、「わたしはある」ということ、また、わたしが自分からは何もせず、ただ父に教えられたとおりに話していることがわかるだろう。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@f0f4cd3a
+わたしをお遣わしになった方は、わたしと共にいてくださる。わたしをひとりにしてはおかれない。わたしは、いつもその方の喜ばれることを行うからである。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@29d3f595
+\C[6]イエスがこれらのことを話されると、多くの人がイエスを信じました。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@d041fee7
+あなたがたは、悪魔である父から出た者であって、その父の望みを行おうとしている。悪魔は最初から人殺しであった。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@7a84797e
+悪魔は真理に立っていない。悪魔の内には真理がないからだ。悪魔が偽りを言う時は、自分の本性から言っている。自分が偽り者であり、偽りの父だからである。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@32595952
+あなたがたはその方を知らないが、わたしは知っている。わたしがその方を知らないと言えば、あなたがたと同じように偽り者になる。 || しかし、わたしはその方を知っており、その言葉を守っている。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@7fb5c8a1
+羊たちをわたしに与えてくださった父は、すべてのものより偉大であり、だれも父の手から羊たちを奪うことはできない。わたしと父とは一つである。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@188273c1
+わたしの羊はわたしの声を聞き分ける。わたしは羊を知っており、羊はわたしに従う。 || わたしは羊に永遠の命を与える。羊は決して滅びず、だれも羊をわたしの手から奪うことはできない。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@9ae063a8
+わたしは、父から出た多くの良いわざを、あなたがたに示した。そのうちのどのわざのために、わたしを石で打ち殺そうとするのか。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Pharisee
+@4c241dad
+良いわざのことで石で打ち殺すのではない。神を冒瀆したからだ。あなたは人間なのに、自分を神としているからだ。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0066d838
+あなたがたの律法に、「わたしは言う。あなたがたは神々である」と書いてあるではないか。 || 神の言葉を受けた人たちが神々と呼ばれているのなら（そして、聖書が廃れることはありえない）、
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@7a45eccb
+父が聖なる者とし、世に遣わした者が「わたしは神の子である」と言ったからといって、どうして「神を冒瀆している」と責めることができるのか。 || もしわたしが父のわざを行っていないのなら、わたしを信じなくてもよい。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@50a062aa
+しかし、行っているのなら、わたしを信じなくても、そのわざを信じなさい。 || そうすれば、父がわたしの内におられ、わたしが父の内にいることを、あなたがたは知り、悟るだろう。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@f9e67924
+\C[6]さて、祭りの時に礼拝するために上って来た人々の中に、何人かのギリシア人がいました。 || \C[6]彼らは、ガリラヤのベトサイダ出身のフィリポのもとに来て、頼みました。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@a22d86f9
+すみません、イエスさまにお目にかかりたいのです。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@541f9e60
+\C[6]フィリポは行ってアンデレに話し、アンデレとフィリポは行って、イエスに話しました。イエスは答えられました。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@a4a0b90c
+人の子が栄光を受ける時が来た。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@c6f67a75
+まことに、まことに、あなたがたに言う。一粒の麦は、地に落ちて死ななければ、一粒のままである。だが、死ねば、多くの実を結ぶ。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@cbe17e72
+自分の命を愛する者は、それを失う。この世で自分の命を憎む者は、それを保って永遠の命に至る。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@8134162b
+わたしに仕えようとする者は、わたしに従いなさい。そうすれば、わたしのいる所に、わたしに仕える者もいることになる。 || わたしに仕える者がいれば、父はその人を大切にしてくださる。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2853c860
+今、わたしは心騒ぐ。何と言おうか。「父よ、わたしをこの時から救ってください」と言おうか。いや、まさにこのために、わたしはこの時に来たのだ。 || 父よ、御名の栄光を現してください。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@9ac4d66f
+\C[6]すると、天から声が聞こえました。「わたしはすでに栄光を現した。再び栄光を現そう。」
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@c51aa00f
+\C[6]そばにいた群衆はこれを聞いて、雷が鳴ったと言いました。ほかの人たちは言いました。
+
+# Map041 (Outside of the Temple (Exterior del Templo))
+@f70fd258
+天使がこの人に話しかけたのだ。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@654b603c
+この声が聞こえたのは、わたしのためではなく、あなたがたのためだ。今こそ、この世が裁かれる時である。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@692a30ea
+今、この世の支配者が追い出される。そして、わたしは地上から上げられる時、すべての人を自分のもとへ引き寄せよう。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Priest
+@f44811a5
+わたしたちは律法によって、メシアはいつまでもとどまると聞いている。それなのに、どうして人の子は上げられなければならないと言うのか。その人の子とはだれなのか。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@bf207dfe
+光は、いましばらく、あなたがたの間にある。 || 闇に追いつかれないように、光のあるうちに歩きなさい。闇の中を歩く者は、自分がどこへ行くのかわからない。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@b79b4713
+光の子となるために、光のあるうちに、光を信じなさい。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@ddcf1b04
+ある金持ちがいた。いつも紫の衣や柔らかい麻布を着て、毎日ぜいたくに楽しく暮らしていた。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2a0970c6
+この金持ちの門前に、ラザロという貧しい人が、できものだらけで横たわっていた。 || この人は、金持ちの食卓から落ちる物で腹を満たしたいと思っていた。犬もやって来ては、そのできものをなめた。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@66fb45c8
+ある日、この貧しい人は死に、天使たちによってアブラハムのそばに連れて行かれた。金持ちも死んで葬られた。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@ba20f1d5
+金持ちは、死者の国であるよみで苦しみながら目を上げると、はるかかなたにアブラハムと、そのそばにいるラザロが見えた。 || そこで、叫んで言った。「父アブラハムよ、わたしをあわれんでください。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@673b2dcc
+ラザロをよこして、指先を水に浸し、わたしの舌を冷やさせてください。わたしはこの炎の中でもだえ苦しんでいます。」 || しかし、アブラハムは言った。「子よ、思い出してみなさい。お前は生きている間に良いものを受け、ラザロは悪いものを受けた。 || だが今は、ここで彼は慰められ、お前はもだえ苦しんでいるのだ。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@8fb07a75
+そればかりか、わたしたちとお前たちの間には大きな淵があって、ここからお前たちの方へ渡ろうとしてもできないし、そこからわたしたちの方へ越えて来ることもできない。」
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@7be59472
+もし兄弟が罪を犯したら、戒めなさい。そして、悔い改めたら、赦してやりなさい。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@b3dab25d
+一日に七回あなたに対して罪を犯しても、七回「悔い改めます」と言ってあなたのところに戻って来るなら、赦してやりなさい。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@6af8d6be
+あらゆる戒めの中で、どれが第一でしょうか。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@b90eb017
+第一の戒めは、これである。「イスラエルよ、聞け。わたしたちの神である主は、唯一の主である。 || 心を尽くし、精神を尽くし、思いを尽くし、力を尽くして、あなたの神である主を愛しなさい。」
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2df4f299
+第二の戒めは、これである。「隣人を自分のように愛しなさい。」この二つにまさる戒めは、ほかにない。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Teacher of the Law
+@955790a4
+先生、おっしゃるとおりです。「神は唯一であって、ほかに神はない」とおっしゃったのは、本当です。 || そして、「心を尽くし、知恵を尽くし、力を尽くして神を愛し、 || 隣人を自分のように愛する」ということは、どんな焼き尽くすささげ物やいけにえよりも大切です。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@0ff1c94d
+あなたは、神の国から遠くない。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@8ca3b0d0
+\C[6]イエスは献金箱の向かいに座って、群衆がそこにお金を入れる様子を見ておられました。大勢の金持ちが、たくさんのお金を入れていました。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — \C[6]Teacher
+@3de9a0ad
+\C[6]そこへ一人の貧しいやもめが来て、小さな銅貨を二枚入れました。ほんのわずかなお金でした。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@2841a036
+まことに、あなたがたに言う。この貧しいやもめは、献金箱にお金を入れた人の中で、だれよりもたくさん入れた。 || みんなは有り余る中から入れたが、この人は貧しい中から、生活費を全部入れたからである。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@5708c959
+放蕩や深酒や生活の思い煩いで、心が鈍くならないように、自分に気をつけなさい。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@da1532f2
+さもないと、その日が罠のように、突然あなたがたを襲うことになる。その日は、地の全面に住むすべての人に臨むからである。
+
+# Map041 (Outside of the Temple (Exterior del Templo)) — Jesus
+@8085c2ac
+だから、いつも目を覚まして祈りなさい。起ころうとしているこれらすべてのことから逃れ、人の子の前に立つ力が与えられるように。
+
+# Map043 (Capernaum (Cafarnaún))
+@7da97151
+イエスさまは最高だ！
+
+# Map043 (Capernaum (Cafarnaún))
+@dc94cd09
+イエス！お前なんか、何者でもない。
+
+# Map043 (Capernaum (Cafarnaún)) — Evil
+@eafa2dbb
+お前には何の力もない！
+
+# Map043 (Capernaum (Cafarnaún)) — Evil
+@a3485c29
+自分がおれたちより上だと思っているのか。
+
+# Map043 (Capernaum (Cafarnaún)) — Levi
+@ec6c4ee9
+あなたの借金は帳消しにします……
+
+# Map043 (Capernaum (Cafarnaún)) — Disciple
+@23180f1b
+神のわざを行うためには、何をしたらよいのでしょうか。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@30be518a
+神がお遣わしになった者を信じること、それが神のわざである。
+
+# Map043 (Capernaum (Cafarnaún)) — Priest
+@72502667
+エルサレムほど、祈るのにふさわしい場所はない。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@dabc166d
+どの家に入っても、まず「この家に平和があるように」と言いなさい。 || 平和の子がそこにいるなら、あなたがたの平和はその人の上にとどまる。そうでなければ、その平和はあなたがたに戻ってくる。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@6a390265
+その家にとどまって、出される物を食べたり飲んだりしなさい。働く者が報酬を受けるのは当然だからである。家から家へと渡り歩いてはならない。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@96d96fee
+兄弟があなたに対して罪を犯したなら、行って、二人だけのところで忠告しなさい。言うことを聞き入れたら、兄弟を得たことになる。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@82b4ab95
+聞き入れなければ、ほかに一人か二人を一緒に連れて行きなさい。「すべてのことが、二人または三人の証人の口によって確定されるため」である。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@5f656e4e
+それでも聞き入れなければ、教会に申し出なさい。 || 教会の言うことも聞き入れないなら、その人を異邦人か徴税人と同じように見なしなさい。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@80afdc8e
+また、カファルナウム、お前は天にまで上げられるとでも思っているのか。いや、よみにまで落とされる。 || お前の所で行われた奇跡がソドムで行われていれば、あの町は今日まで残っていたであろう。
+
+# Map043 (Capernaum (Cafarnaún)) — Jesus
+@2a9d60ad
+しかし、言っておくが、裁きの日には、ソドムのほうが、お前よりまだ耐えやすいのだ。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@fa71cd3b
+これは、座って物乞いをしていた人ではないか。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@923d0636
+そうです、わたしです。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@d4f97807
+では、どうして目が開いたのか。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@1fabec8e
+イエスという方が、泥を作ってわたしの目に塗り、「シロアムに行って洗いなさい」と言われました。そこで、行って洗ったら、見えるようになったのです。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja))
+@e3eaeeab
+その人はどこにいるのか。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@50703f54
+知りません。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@37e14fd4
+\C[6]人々は、前に目の見えなかった人を、ファリサイ派の人々のところへ連れて行きました。イエスが泥を作ってその目を開けられたのは、安息日のことでした。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@6ee572b7
+\C[6]そこで、ファリサイ派の人々も、どうして見えるようになったのかと、その人に尋ねました。その人は答えました。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@380de87a
+あの方がわたしの目に泥を塗り、わたしが洗うと、見えるようになったのです。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@eee1748e
+その男は、神のもとから来た者ではない。安息日を守らないからだ。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@368d4310
+罪人が、どうしてこのようなしるしを行うことができるだろうか。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@7dc54ac3
+お前の目を開けたというその男について、お前はどう思うのか。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@a0e8505e
+あの方は預言者です。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@225d9585
+\C[6]ユダヤ人たちは、その人が目が見えなかったのに見えるようになったことを、なかなか信じませんでした。そこで、その両親を呼び出して尋ねました。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@dfd3570c
+この者は、お前たちの息子で、生まれつき目が見えなかったと言うのか。それなら、どうして今は見えるのか。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Blind man's mother
+@568aec3b
+これがわたしたちの息子で、生まれつき目が見えなかったことは知っています。しかし、どうして今見えるのか、だれが目を開けてくれたのかは、わかりません。 || もう大人ですから、本人に聞いてください。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — \C[6]Teacher
+@91154754
+\C[6]両親がこう言ったのは、ユダヤ人たちを恐れていたからです。 || \C[6]ユダヤ人たちは、イエスをメシアだと告白する者がいれば、会堂から追放すると、すでに決めていたのです。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@442a7ece
+神に栄光を帰せよ。わたしたちは、あの男が罪人だと知っているのだ。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@a114c672
+あの方が罪人かどうか、わたしにはわかりません。ただ一つ知っているのは、目が見えなかったわたしが、今は見えるということです！
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@bb5c0d26
+あの男はお前に何をしたのか。どうやってお前の目を開けたのか。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@f6dfb5de
+もうお話ししたのに、聞いてくださいませんでした。なぜまた聞きたいのですか。あなたがたも、あの方の弟子になりたいのですか。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@ad1d064d
+お前はあの男の弟子だが、我々はモーセの弟子だ。我々は、神がモーセに語られたことを知っている。だが、あの男がどこから来たのかは知らない。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Healed blind man
+@b69b46b0
+あの方がどこから来られたのか、あなたがたがご存じないとは、実に不思議です。あの方は、わたしの目を開けてくださったのに。 || 神は罪人の言うことはお聞きにならず、神をあがめ、そのみ心を行う人の言うことはお聞きになると、わたしたちは知っています。 || 生まれつき目が見えなかった者の目を開けた人がいるなどとは、昔から聞いたことがありません。あの方が神のもとから来られたのでなければ、何もできなかったはずです。
+
+# Map044 (Jerusalem (Lower City) / Jerusalén (Ciudad Baja)) — Priest
+@be2ccd6e
+お前は全く罪の中に生まれたくせに、我々に教えようというのか。
+
+# Map045
+@46e16599
+かぎがかかっている……
+
+# Map045
+@f7f8de3e
+ここには、気になるものは何もない。
+
+# Map047 (Inn (Posada))
+@70670869
+この料理は、わたしには辛すぎる……
+
+# Map049 (Inn (Posada))
+@cac8d1c7
+ここにイスラエルの地図があります。見ますか。
+
+# Map049 (Inn (Posada))
+@a610f82b
+このお金は、あなたのものではない。
+
+# Map050 (Jordan river (Río Jordan))
+@859bfd32
+ヨハネが捕らえられた後、イエスはガリラヤへ行き、神の福音を宣べ伝えて言われました。「時は満ち、神の国は近づいた。 || 悔い改めて福音を信じなさい。」 || イエスはサマリアを通らなければなりませんでした。そして、ヤコブがその子ヨセフに与えた土地の近くにある、シカルというサマリアの町に来られました。
+
+# Map052 (Sychar (Samaria)) — Samaritan woman
+@99111a2d
+イエスさまは生きた水です！
+
+# Map052 (Sychar (Samaria)) — Jesus
+@732b7706
+わたしの食べ物とは、わたしをお遣わしになった方のみ心を行い、そのわざを成し遂げることである。 || あなたがたは「刈り入れまで、まだ四か月ある」と言っているではないか。わたしは言っておく。目を上げて畑を見なさい。もう色づいて、刈り入れを待っている。 || すでに刈り入れる人は報酬を受け、永遠の命に至る実を集めている。こうして、種をまく人も刈り入れる人も、共に喜ぶのである。 || 「一人が種をまき、別の人が刈り入れる」ということわざは、ここで本当になる。わたしは、あなたがたが苦労しなかったものを刈り入れるために、あなたがたを遣わした。 || ほかの人々が苦労し、あなたがたはその苦労の実りにあずかっている。
+
+# Map052 (Sychar (Samaria))
+@c25bda6c
+本当に、あなたは世の救い主です。
+
+# Map052 (Sychar (Samaria))
+@3a8aae01
+わたしたちが信じるのは、もうあなたの話を聞いたからではありません。自分で聞いて、この方が本当に世の救い主だと知ったのです。
+
+# Map052 (Sychar (Samaria)) — Samaritan woman
+@6bfaa8b7
+わたしたちの家から出て行って！
+
+# Map052 (Sychar (Samaria)) — Samaritan
+@39792910
+お前たちなんか、ここにいてほしくない！
+
+# Map052 (Sychar (Samaria)) — Jesus
+@0d6cef6a
+神の国は、目に見える形では来ない。「見よ、ここにある」とか「あそこにある」とか言えるものでもない。神の国は、あなたがたのただ中にあるのだ。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@d28a43ca
+稲妻がひらめいて、大空の端から端まで照らすように、人の子もその日に現れる。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@6f37d01a
+しかしまず、人の子は多くの苦しみを受け、今の時代の人々から捨てられなければならない。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@5660ab1a
+ノアの時代にあったように、人の子の時代にも同じことが起こる。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@4070c6db
+ノアが箱舟に入るその日まで、人々は食べたり飲んだり、めとったり嫁いだりしていた。そこへ洪水が来て、すべての人を滅ぼしてしまった。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@3ded0aae
+ロトの時代にも同じようであった。人々は食べたり飲んだり、買ったり売ったり、植えたり建てたりしていた。 || しかし、ロトがソドムから出て行ったその日に、天から火と硫黄が降り注ぎ、すべての人を滅ぼしてしまった。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@de5cc286
+人の子が現れるその日には、屋上にいる者は、家の中に家財があっても、それを取りに下りてはならない。 || 同じように、畑にいる者も引き返してはならない。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@13b8b861
+ロトの妻のことを思い出しなさい。自分の命を救おうとする者はそれを失い、それを失う者は、かえって命を保つ。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@d6c26057
+言っておくが、その夜、一つの寝床に二人の人が寝ていれば、一人は連れて行かれ、もう一人は残される。 || 二人の女が一緒に臼をひいていれば、一人は連れて行かれ、もう一人は残される。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@0fdacdee
+畑に二人の人がいれば、一人は連れて行かれ、もう一人は残される。
+
+# Map052 (Sychar (Samaria)) — Pharisee
+@f74068d7
+主よ、それはどこで起こるのですか。
+
+# Map052 (Sychar (Samaria)) — Jesus
+@b1043968
+死体のある所には、はげたかも集まるものだ。
+
+# Map053 (Gennesaret (Genesaret))
+@540e295f
+清めのための水が、もう残っていない……
+
+# Map057 (Synagogue (Sinagoga)) — Freed man
+@eb9e31f0
+頭がぼうっとする……
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@475a6dd0
+\C[6]会堂のつくりに興味を持ってくれてうれしいわ、\C[11]\N[23]\C[6]。この壇はビマーといって、ラビがトーラーを読む場所なの。
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@94422f8a
+\C[6]これはメノラーといって、七つに枝分かれした燭台よ。
+
+# Map057 (Synagogue (Sinagoga)) — \C[6]Teacher
+@757c08ea
+\C[6]ここに、トーラーの聖なる巻物がしまってあるの。この場所は「アーク（聖櫃）」と呼ばれているのよ。
+
+# Map057 (Synagogue (Sinagoga)) — Priest
+@55eb196e
+これはヨセフの息子のイエスではないか。我々はその父も母も知っている。どうして今、「わたしは天から降って来た」などと言うのか。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@83cd9378
+つぶやき合うのはやめなさい。わたしをお遣わしになった父が引き寄せてくださらなければ、だれもわたしのもとに来ることはできない。わたしはその人を終わりの日によみがえらせる。 || 預言者たちの書に、「彼らはみな、神に教えられる」と書いてある。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@c9e1b89c
+父から聞いて学んだ者はみな、わたしのもとに来る。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@8f68aed5
+父を見た者はだれもいない。ただ神のもとから来た者だけが、父を見たのである。まことに、まことに、あなたがたに言う。信じる者は永遠の命を持っている。 || わたしは命のパンである。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@6aa5fdf8
+あなたがたの先祖は荒れ野でマンナを食べたが、死んでしまった。しかし、これは天から降って来るパンであり、これを食べる者は死なない。
+
+# Map057 (Synagogue (Sinagoga)) — Priest
+@5ef2aaa0
+どうしてこの人は、自分の肉を我々に食べさせることができるのか。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@04e9dfab
+まことに、まことに、あなたがたに言う。人の子の肉を食べ、その血を飲まなければ、あなたがたの内に命はない。 || わたしの肉を食べ、わたしの血を飲む者は、永遠の命を持ち、わたしはその人を終わりの日によみがえらせる。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@089c592b
+わたしの肉はまことの食べ物、わたしの血はまことの飲み物だからである。わたしの肉を食べ、わたしの血を飲む者は、わたしの内にとどまり、わたしもその人の内にとどまる。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@65bd3657
+生きておられる父がわたしをお遣わしになり、わたしが父によって生きるように、わたしを食べる者もわたしによって生きる。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@cf7eb245
+これは天から降って来たパンである。先祖が食べたのに死んでしまったマンナのようなものではない。 || このパンを食べる者は永遠に生きる。
+
+# Map057 (Synagogue (Sinagoga))
+@dc204e74
+これは難しい教えだ。だれが、こんな話を受け入れられるだろうか。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@05611db8
+あなたがたはこのことにつまずくのか。それでは、人の子がもといた所に上るのを見たら、どうなのか。 || 命を与えるのは霊である。肉は何の役にも立たない。
+
+# Map057 (Synagogue (Sinagoga)) — Jesus
+@2d14c1db
+わたしがあなたがたに話した言葉は霊であり、命である。しかし、あなたがたの中には信じない者たちもいる。 || だから、父から与えられた者でなければ、だれもわたしのもとに来ることはできないと言ったのだ。
+
+# Map057 (Synagogue (Sinagoga))
+@3c207b9f
+穴がある。
+
+# Map058 — Leper
+@1f239052
+わたしは死んでしまうんだ……
+
+# Map058 — Leper
+@72d2a7e9
+なんてつらい人生だ！
+
+# Map058 — Leper
+@f05e3587
+わたしたちはみんな、死んでしまうんだ。
+
+# Map058 — Leper
+@3982a991
+わたしたちはどうなるんだろう。みんなから遠く離れた洞穴に入れられて……
+
+# Map058 — Jesus
+@e0648a90
+重い皮膚病はうつる病気だ……近づいてはいけない。
+
+# Map058 — Healed leper
+@aa070e43
+イエスさまが治してくださったんだ！でも、だれにも言わないで。あの方は知られたくないそうなんだ。あ……でも、君だったのか……しまった！
+
+# Map059 — Jesus
+@8eb818a0
+だれも、縮んでいない新しい布切れで古い服に継ぎを当てたりはしない。そんなことをすれば、新しい布切れが古い服を引き裂き、破れはもっとひどくなる。
+
+# Map059 — Jesus
+@a443d159
+また、だれも新しいぶどう酒を古い革袋に入れたりはしない。そんなことをすれば、ぶどう酒は革袋を破り、ぶどう酒も革袋もだめになる。 || 新しいぶどう酒は、新しい革袋に入れるものだ。
+
+# Map059 — \C[6]Teacher
+@ee8180fc
+\C[6]ヨハネの弟子たちとファリサイ派の人々は、よく断食をしていました。そこで、ある人々がイエスのところに来て尋ねました。
+
+# Map059
+@e37a319a
+ヨハネの弟子たちやファリサイ派の弟子たちは断食しているのに、なぜ、あなたの弟子たちは断食しないのですか。
+
+# Map059 — Jesus
+@0bcfda8e
+花婿が一緒にいるのに、婚礼の客が断食できるだろうか。花婿が一緒にいる間は、断食することはできない。
+
+# Map059 — Jesus
+@b3726eed
+しかし、花婿が奪い取られる時が来る。その時には、彼らは断食することになる。
+
+# Map059 — Mary
+@684d271d
+イエス、ファリサイ派の人たちや律法学者たちと一緒に、夕食の席に着きなさい。でも、気をつけるのよ……
+
+# Map059
+@eb999c04
+なんてきれいな絵だろう！
+
+# Map059
+@cd0c3530
+この家では、食べ物に困ることがない。
+
+# Map059 — Jesus
+@15d5f8c4
+レビ（マタイ）は、とても大切な使徒になる。とても学のある人だ。わたしが人々に示しに来たことをすべて書き記した本を、彼なら書けるだろう。
+
+# Map060 — Disciple
+@1054dac8
+先生、種をまく人のたとえを、もう一度説明していただけませんか。
+
+# Map060 — Jesus
+@ef63407d
+種をまく人は、み言葉をまくのである。 || 道ばたの種のような人たちがいる。そこにみ言葉がまかれる。み言葉を聞くと、すぐにサタンが来て、その人たちにまかれたみ言葉を奪い去る。 || また、石だらけの地にまかれた種のような人たちがいる。み言葉を聞くと、すぐに喜んで受け入れるが、 || 自分の中に根がないので、しばらくしか続かない。み言葉のために苦難や迫害が起こると、すぐにつまずいてしまう。 || また、茨の中にまかれた種のような人たちがいる。み言葉を聞くが、 || この世の思い煩いや富の誘惑、そのほかいろいろな欲望が入り込んで、み言葉をふさいでしまい、実を結ばない。 || また、良い土地にまかれた種のような人たちがいる。み言葉を聞いて受け入れ、三十倍、六十倍、百倍の実を結ぶ。
+
+# Map060 — Jesus
+@e26cbcf4
+ともし火を持って来るのは、升の下や寝台の下に置くためだろうか。燭台の上に置くためではないか。
+
+# Map060 — Jesus
+@09ee5228
+隠されているもので、明らかにされないものはなく、秘められたもので、明るみに出ないものはない。聞く耳のある者は聞きなさい。
+
+# Map060 — Jesus
+@ac0e379c
+何を聞いているかに注意しなさい。あなたがたが量るそのはかりで、あなたがたにも量り与えられ、さらにその上に加えられる。
+
+# Map060 — Jesus
+@c9658c96
+持っている人は、さらに与えられる。持っていない人は、持っているものまでも取り上げられる。
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@17ad35dc
+だから、「何を食べようか」「何を飲もうか」「何を着ようか」と言って、思い悩んではならない。
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@19b69c10
+それはみな、異邦人が切に求めているものだ。あなたがたの天の父は、これらのものがみなあなたがたに必要なことをご存じである。
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@c1a383c7
+まず神の国と神の義を求めなさい。そうすれば、これらのものはみな加えて与えられる。 || だから、明日のことまで思い悩んではならない。明日のことは明日自らが思い悩む。その日の苦労は、その日だけで十分である。
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@007b5b84
+なぜ、着る物のことで思い悩むのか。野のゆりがどのように育つのか、よく考えなさい。働きもせず、紡ぎもしない。 || しかし、言っておく。栄華を極めたソロモンでさえ、この花の一つほどにも着飾ってはいなかった。 || 今日は生えていて、明日は炉に投げ込まれる野の草でさえ、神はこのように装ってくださる。まして、あなたがたには、なおさらのことではないか。信仰の薄い者たちよ。
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@6eee1f32
+あなたがたは、それらよりもはるかに価値があるではないか。あなたがたのうちだれが、思い悩んだからといって、寿命をわずかでも延ばすことができようか。
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Young Jesus
+@e7761231
+お母さん、最高だよ！
+
+# Map070 (Beatitudes (Bienaventuranzas)) — Jesus
+@98132a6a
+あなたがたのうちだれが、自分の子がパンを求めるのに石を与えるだろうか。魚を求めるのに蛇を与えるだろうか。 || このように、あなたがたは悪い者でありながらも、自分の子どもには良い物を与えることを知っている。 || まして、天におられるあなたがたの父は、求める者に良い物をくださるにちがいない。
+
+# Map075 — Levi
+@c5068330
+先生、外に出たほうがいいでしょう。この家は人でいっぱいです。お休みにならなければ。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@a22107fe
+あなたがたは、何が正しいかを、どうして自分で判断しないのか。 || あなたを訴える人と一緒に役人のところへ行く時には、途中でその人と仲直りするように努めなさい。さもないと、その人はあなたを裁判官のところへ引っ張って行き、
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@492427a0
+裁判官はあなたを看守に引き渡し、看守はあなたを牢に投げ込む。言っておくが、最後の小銭一枚を返すまで、決してそこから出ることはできない。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Disciple
+@0bdb53f3
+ファリサイ派の人々や律法学者たちから、わたしたちはどうやって身を守ればいいのでしょうか。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@ba0d109f
+会堂や役人、権力者のところに連れて行かれた時、どのように弁明しようか、何を言おうかと心配してはならない。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@317871c1
+言うべきことは、その時に聖霊が教えてくださるからである。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@be5d14d0
+腰に帯を締め、ともし火をともしていなさい。 || 主人が婚宴から帰って来て戸をたたく時、すぐに開けようと待っているしもべのようでいなさい。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@cd5a0d66
+主人が帰って来た時、目を覚ましているのを見られるしもべたちは幸いだ。 || まことに、あなたがたに言う。主人は自ら帯を締めてしもべたちを食卓に着かせ、そばに来て給仕してくれる。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@2c05ce5d
+主人が真夜中に帰っても、夜明け前に帰っても、目を覚ましているのを見られるなら、そのしもべたちは幸いだ！
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@a6a6c45e
+このことをわきまえていなさい。家の主人は、どろぼうがいつやって来るかを知っていたら、自分の家に押し入らせはしないだろう。 || あなたがたも用意していなさい。人の子は、思いがけない時に来るからである。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Disciple
+@3866ce66
+主よ、このたとえは、わたしたちのために話しておられるのですか。それとも、みんなのためですか。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@ee0981e8
+主人が召し使いたちの上に立てて、時間どおりに食べ物を分け与えさせる、忠実で賢い管理人とは、いったいだれであろうか。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@1ee72fdf
+主人が帰って来た時、言われたとおりにしているのを見られるしもべは幸いだ。まことに、あなたがたに言う。主人は彼に全財産を管理させるにちがいない。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@39fdb0af
+しかし、もしそのしもべが、「主人の帰りは遅くなる」と心の中で思い、下男や女中を殴り始め、食べたり飲んだりして酔っぱらうようになるなら、そのしもべの主人は、思いがけない日、知らない時に帰って来て、彼を厳しく罰する。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@92132f70
+そして、彼を不信仰な者たちと同じ目にあわせる。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Disciple
+@db7e7112
+イエスさま、あなたを尊敬しています。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@3dfba4a9
+わたしが来たのは、地上に火を投じるためである。その火がすでに燃えていたら、どんなによいことか。 || しかし、わたしには受けなければならない洗礼がある。それが終わるまで、わたしはどんなに苦しむことだろう。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@b807a2e6
+あなたがたは、わたしが地上に平和をもたらすために来たと思うのか。そうではない。言っておくが、むしろ分裂だ。 || 今から後、一つの家の五人は、三人が二人に、二人が三人に対立して分かれるからである。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@0c323f11
+父は息子と、息子は父と対立し、母は娘と、娘は母と対立し、しゅうとめは嫁と、嫁はしゅうとめと対立して、分かれるだろう。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@dd5f99b9
+あなたがたは、西に雲が出るのを見ると、すぐに「にわか雨になる」と言う。そして、そのとおりになる。 || また、南風が吹いていると、「暑くなる」と言う。そして、そのとおりになる。偽善者たちよ。
+
+# Map077 (Mount Ginosar (Monte Ginosar)) — Jesus
+@a5918d53
+あなたがたは地や空の様子を見分けることを知っているのに、どうして今の時を見分けることを知らないのか。
+
+# Map079 (Tiberias (Tiberíades))
+@9396d19e
+家事をするのは疲れる……
+
+# Map079 (Tiberias (Tiberíades))
+@3b85850f
+何か買いたいけど、お金が足りない……
+
+# Map080 — Jairus's daughter
+@5eead8e8
+イエスさまだったのね！
+
+# Map080
+@0779d3ff
+あの子が生きている！
+
+# Map088
+@4f53351f
+イエスさま、万歳！
+
+# Map089 — Jesus
+@93f2f82e
+人の中から出て来るもの、それが人を汚すのである。 || 中から、つまり人の心から、悪い思いが出て来る。みだらな行い、盗み、殺人、姦淫、 || 貪欲、悪意、ずる賢さ、ふしだら、ねたみ、悪口、高慢、愚かさである。 || これらの悪はみな中から出て来て、人を汚すのである。
+
+# Map089
+@1b6fec0d
+タダイの家を見ると、彼がどんなに勉強熱心かがわかる。
+
+# Map090 (Tyre (Tiro))
+@1be7479d
+宿屋は満室みたいだ……ほかの所を探さなきゃ。
+
+# Map090 (Tyre (Tiro))
+@95ce0ec4
+迷子になっちゃった。自分の家がどこか思い出せない……助けてくれる？
+
+# Map091 — Jesus
+@a3e2eee9
+鏡を見る時、わたしは神ご自身を見ているのだ。
+
+# Map091 — Jesus
+@ccbb7d13
+ユダ、何を探しているのか。
+
+# Map091 — Judas Iscariot
+@c09b6042
+うーん……何も。
+
+# Map094 (Magdala (Magadán)) — Jesus
+@af53b00d
+裁きの時には、ニネベの人々がこの時代の人々と共に立ち上がり、彼らを罪に定めるであろう。
+
+# Map094 (Magdala (Magadán)) — Jesus
+@1f575bb2
+ニネベの人々は、ヨナの説教を聞いて悔い改めたからである。ここに、ヨナにまさるものがある。
+
+# Map094 (Magdala (Magadán)) — Jesus
+@9e0e7af9
+南の国の女王は、裁きの時、この時代の人々と共に立ち上がり、彼らを罪に定めるであろう。
+
+# Map094 (Magdala (Magadán)) — Jesus
+@336bb4cb
+この女王は、ソロモンの知恵を聞くために、地の果てから来たからである。ここに、ソロモンにまさるものがある。
+
+# Map094 (Magdala (Magadán)) — Jesus
+@ee5d79f3
+汚れた霊は、人から出て行くと、休む所を求めて水のない所をうろつくが、見つからない。そこで、「出て来たわが家に戻ろう」と言う。
+
+# Map094 (Magdala (Magadán)) — Jesus
+@10dd9673
+戻ってみると、家は空いていて、掃除がされ、整えられていた。
+
+# Map094 (Magdala (Magadán)) — Jesus
+@da43ddd5
+そこで、出かけて行き、自分よりも悪いほかの七つの霊を連れて来て、中に入り込んで住みつく。そうなると、その人の後の状態は前よりも悪くなる。 || この悪い時代の者たちも、そのようになるだろう。
+
+# Map095 (Caesarea Philippi (Cesarea de Filip)) — Roman Soldier
+@d987e2b9
+お前たちにはここにいてほしくない。お前たちの宗教が消えてなくなる日が待ち遠しいよ。
+
+# Map096 — Jesus
+@587d01ab
+人は、たとえ全世界を手に入れても、自分の魂を失ったら、何の得があろうか。自分の魂を買い戻すのに、人はどんな代価を支払えようか。
+
+# Map096 — Jesus
+@b4b3ac61
+神に背いた罪深いこの時代に、わたしとわたしの言葉を恥じる者は、
+
+# Map096 — Jesus
+@2387c42e
+人の子もまた、父の栄光に輝いて聖なる天使たちと共に来る時に、その者を恥じる。
+
+# Map097 (Mount Tabor (Monte Tabor)) — Philip
+@30661742
+イエスさま、ここでお待ちしています。
+
+# Map097 (Mount Tabor (Monte Tabor)) — Nathanael
+@70728332
+何か必要な時は、わたしたちがどこにいるか、ご存じですよね。
+
+# Map097 (Mount Tabor (Monte Tabor)) — Nathanael
+@26129d5a
+なぜ、わたしたちはあの霊を追い出せなかったのでしょうか。
+
+# Map097 (Mount Tabor (Monte Tabor)) — Jesus
+@84dd3934
+この種のものは、祈りによらなければ、決して追い出すことはできない。
+
+# Map097 (Mount Tabor (Monte Tabor)) — Andrew
+@effdb78d
+兄弟のペトロを連れて行かれるのですね。よろしければ、わたしも一緒に行きます。
+
+# Map118 (Inn (Posada))
+@00cf48dc
+間違いなく、ガリラヤで一番の宿屋だ。
+
+# Map120 — James the Less
+@a2a68667
+イエスさま、ここがわたしの家です。今日からは、あなたの家でもあります。どこへ行かれても、あなたについて行きます。
+
+# Map120 — James the Less
+@77ff5969
+こんにちは、わたしはアルファイの子ヤコブ。いつかメシア、救い主にお会いしたいと、心から願っています。
+
+# Map130
+@ffdd29f4
+トーラーには「隣人の妻を欲してはならない」と書いてあるわ。それなのに、どうしてわたしを見ているの？
+
+# Map130
+@6f2d65e8
+泳げない！あ、待って、足が届く。なんだ……
+
+# Map130
+@d69ab421
+恥ずかしい……水浴びしようかどうか迷っているの。自分の体が好きじゃなくて……あなたはどうする？
+
+# Map131 (Inn (Posada))
+@5623f931
+いつかメシアにお会いできたらいいなあ。想像できる？
+
+# Map131 (Inn (Posada)) — Jesus
+@09c737bb
+それは、わたしだ。はじめまして。わたしについて来なさい。そうすれば、道と真理と命がわかるだろう。
+
+# Map131 (Inn (Posada)) — Roman Centurion
+@d2fb7a0c
+なぜわたしに話しかける？お前を十字架につけることもできるのだぞ！
+
+# Map132
+@d30a5c84
+食べ物がこんなにたくさん！
+
+# Map132
+@a1115e4b
+ここには、とても興味深い本がある。
+
+# Map132
+@af15309c
+引き出しにかぎがかかっている。
+
+# Map133 — Jesus
+@d034477c
+これは熱心党のシモンが書いたものだ。彼はとても良い弟子になるだろう。
+
+# Map133 — Sister of Simon the Zealot
+@b275e78a
+シモンがあなたと一緒に行ったら、もう二度と戻って来ないということですか。
+
+# Map133 — Jesus
+@9aab6178
+シモンは地の果てまでわたしと一緒に来る。わたしのために命をささげ、ヨルダンで死ぬことになる。ごめん……しーっ！どうか彼には言わないでくれ。
+
+# Map133 — Jesus
+@2ac89c93
+うーん……
+
+# Map133
+@27d611e1
+かぎがかかっている。
+
+# Map134 (Prison (Prisión))
+@c5ca3353
+ローマの番兵は、金貨をたくさん持っているぞ！
+
+# Map135 — Jesus
+@a714bd83
+砂時計だ！これを見ると、わたしたちは自分が死ぬ日も時も知らないのだと思わされる。用意していなければならない。\C[11]\N[23]\C[0]、あなたは用意ができているかな？
+
+# Map135 — Jesus
+@dce3ec9a
+その言葉が聞きたかった！
+
+# Map135 — Jesus
+@09ce501a
+心配しなくていい、それは普通のことだ。体の死を望む人はだれもいない。でも、永遠の命がわたしたちを待っているのだよ！
+
+# Map138
+@b42eb52e
+水浴び、大好き！
+
+# Map140 (Synagogue (Sinagoga)) — Priest
+@15095d07
+じゃまをしないでくれ。これでは、祈ることもできない……
+
+# Map143
+@185e2ada
+上には行けませんよ。個室ですから。
+
+# Map143
+@1ec3b53b
+マグダラのマリアを探しているの？ここの二階で働いていると思うよ。
+
+# Map143
+@4e52b59e
+飲みすぎた……
+
+# Map143
+@b048da60
+どれもとてもおいしい！
+
+# Map153 (Bethany (Betania))
+@0a563ab6
+ごらん、どんなにラザロを愛しておられたことか！
+
+# Map153 (Bethany (Betania))
+@256921f1
+目の見えない人の目を開けたこの人でも、ラザロが死なないようにはできなかったのか。
+
+# Map153 (Bethany (Betania)) — Jesus
+@9d2ebce4
+その石を取りのけなさい。
+
+# Map153 (Bethany (Betania)) — Martha
+@a5a20fb8
+主よ、もうにおいます。四日もたっていますから。
+
+# Map153 (Bethany (Betania)) — Jesus
+@3c69cfc1
+もし信じるなら、神の栄光を見ると言ったではないか。
+
+# Map153 (Bethany (Betania)) — \C[6]Teacher
+@ebd8065e
+\C[6]燭台を買うといいわよ。暗い中を歩き回るのは危ないから。
+
+# Map153 (Bethany (Betania))
+@720c0445
+ファリサイ派のシモンは、ベタニアの東、川のそばに住んでいるよ。
+
+# Map153 (Bethany (Betania)) — Jesus
+@ed612eef
+あなたがたのうちだれかが塔を建てようとする時、まず腰を据えて費用を計算し、完成させるだけの資金があるかどうかを確かめないだろうか。
+
+# Map153 (Bethany (Betania)) — Jesus
+@1e15a22d
+そうしないと、土台を築いただけで完成できず、それを見た人々はみな、 || 「あの人は建て始めたが、完成させることができなかった」と言ってあざけるだろう。
+
+# Map153 (Bethany (Betania)) — Jesus
+@38d5a6f7
+また、どんな王でも、ほかの王と戦いに行こうとする時は、まず腰を据えて、一万人の兵で、二万人の兵を率いて向かって来る相手に立ち向かえるかどうか、よく考えないだろうか。 || もしできないとわかれば、相手がまだ遠くにいるうちに使者を送って、和平を求めるだろう。
+
+# Map153 (Bethany (Betania)) — Jesus
+@5e8b9294
+それと同じように、自分の持ち物を一切捨てない者は、だれであれ、わたしの弟子ではありえない。
+
+# Map154 — Martha
+@da8f03a6
+料理は好きじゃないのよ……
+
+# Map154 — Mary of Bethany
+@b789cd4e
+学ぶことが大好き！
+
+# Map154 — Lazarus
+@a8016ea2
+おなかがすいた……
+
+# Map154 — Judas Iscariot
+@7be2ee2e
+何もしていないよ、見ているだけさ……
+
+# Map154 — Nicodemus
+@d77dd988
+どうして、そんなことがありえましょうか。
+
+# Map154 — Jesus
+@3aa09ed4
+あなたはイスラエルの教師なのに、こういうことがわからないのか。 || まことに、まことに、あなたに言う。わたしたちは知っていることを語り、見たことを証ししている。それなのに、あなたがたはわたしたちの証しを受け入れない。
+
+# Map154 — Jesus
+@68a13913
+わたしが地上のことを話しても信じないとすれば、天上のことを話したところで、どうして信じるだろうか。
+
+# Map154 — Jesus
+@a8edbfb9
+天から降って来た者、すなわち人の子のほかには、だれも天に上った者はいない。
+
+# Map154 — Jesus
+@216f59cc
+モーセが荒れ野で蛇を上げたように、人の子も上げられなければならない。それは、信じる者がみな、人の子によって永遠の命を得るためである。
+
+# Map154 — Jesus
+@8567c999
+神は、そのひとり子をお与えになったほどに、世を愛された。ひとり子を信じる者が一人も滅びないで、永遠の命を得るためである。
+
+# Map154 — Jesus
+@4f388919
+神が御子を世に遣わされたのは、世を裁くためではなく、御子によって世が救われるためである。
+
+# Map154 — Jesus
+@36292586
+御子を信じる者は裁かれない。信じない者は、すでに裁かれている。神のひとり子の名を信じていないからである。
+
+# Map154 — Jesus
+@8b78696e
+裁きとはこのことである。光が世に来たのに、人々は自分の行いが悪いので、光よりも闇の方を愛した。
+
+# Map154 — Jesus
+@922ce144
+悪を行う者はみな光を憎み、自分の行いが明るみに出されるのを恐れて、光の方に来ない。
+
+# Map154 — Jesus
+@1c7ed7a5
+しかし、真理を行う者は光の方に来る。その人の行いが神にあってなされたことが、はっきりと示されるためである。
+
+# Map158 — Jesus
+@5291ef54
+妻を離縁してほかの女を妻にする者は、妻に対して姦淫の罪を犯すことになる。夫を離縁してほかの男と結婚する女も、姦淫の罪を犯すことになる。
+
+# Map158 — Jesus
+@f0cfaa92
+あなたを祝福しよう。
+
+# Map158 — \C[6]Teacher
+@5d0a0fb5
+\C[6]イエスに手を置いていただくために、人々が子どもたちを連れて来ました。弟子たちは、連れて来た人々を叱りました。
+
+# Map158 — Jesus
+@a4556854
+子どもたちを、わたしのところに来させなさい。妨げてはならない。神の国は、このような者たちのものである。
+
+# Map158 — \C[6]Teacher
+@ebe9f338
+\C[6]「まことに、あなたがたに言う。子どものように神の国を受け入れる人でなければ、決してそこに入ることはできない。」 || \C[6]そして、子どもたちを抱き上げ、手を置いて祝福されました。
+
+# Map158
+@92cee34c
+善い先生、永遠の命を受け継ぐには、何をすればよいでしょうか。
+
+# Map158 — Jesus
+@6fcd0d48
+なぜ、わたしを「善い」と言うのか。神おひとりのほかに、善い者はだれもいない。
+
+# Map158 — Jesus
+@91ea80f4
+「殺すな、姦淫するな、盗むな、偽証するな、奪い取るな、父と母を敬え」という戒めを、あなたは知っているはずだ。
+
+# Map158
+@966bf972
+先生、そういうことはみな、子どもの時から守ってきました。
+
+# Map158 — Jesus
+@3d64739c
+あなたに欠けているものが一つある。行って、持っている物をすべて売り払い、貧しい人々に施しなさい。そうすれば、天に宝を積むことになる。それから、わたしに従いなさい。
+
+# Map158 — \C[6]Teacher
+@eda33e52
+\C[6]その人はこの言葉を聞いて顔を曇らせ、悲しみながら立ち去りました。たくさんの財産を持っていたからです。
+
+# Map158 — Jesus
+@b410d4bf
+財産のある者が神の国に入るのは、なんと難しいことか。
+
+# Map158 — Jesus
+@15e87ba1
+子たちよ、神の国に入るのは、なんと難しいことか。 || 金持ちが神の国に入るよりも、らくだが針の穴を通るほうがまだやさしい。
+
+# Map158
+@ab327e02
+それでは、だれが救われることができるのだろうか。
+
+# Map158 — Jesus
+@b8414cd2
+人にはできないが、神にはできる。神は何でもできるからだ。
+
+# Map168 (Ephraim (Efraín))
+@6b167a38
+主よ、あなたがおいでになる所なら、どこへでもついて参ります。
+
+# Map168 (Ephraim (Efraín)) — Jesus
+@45b033be
+死んでいる者たちに、自分たちの死者を葬らせなさい。あなたは行って、神の国を言い広めなさい。
+
+# Map168 (Ephraim (Efraín))
+@72a8dcbe
+主よ、あなたに従います。しかし、まず家族にいとまごいに行かせてください。
+
+# Map168 (Ephraim (Efraín)) — Jesus
+@0d85b705
+手を鋤にかけてから後ろを振り返る者は、神の国にふさわしくない。
+
+# Map168 (Ephraim (Efraín))
+@0f0b9243
+イエスさま！どうぞ、20デナリオンを差し上げます。
+
+# Map168 (Ephraim (Efraín))
+@da5770c2
+x20: \I[314] デナリオン
+
+# Map172 — Jesus
+@1fc8a256
+あなたがたも知っているように、異邦人の支配者と見なされている人々は民を支配し、偉い人たちは権力をふるっている。
+
+# Map172 — Jesus
+@269ef5eb
+しかし、あなたがたの間では、そうであってはならない。
+
+# Map172 — Jesus
+@30f22f28
+あなたがたの中で偉くなりたい者は、皆に仕える者になりなさい。いちばん上になりたい者は、すべての人のしもべになりなさい。
+
+# Map172 — Jesus
+@36839cdd
+人の子は仕えられるためではなく仕えるために、また、多くの人の身代金として自分の命を与えるために来たのである。
+
+# Map175 (Casa Simón el Fariseo) — Jesus
+@16a93679
+この女の人を見ないか。わたしがあなたの家に入った時、あなたは足を洗う水もくれなかったが、この人は涙でわたしの足をぬらし、髪の毛でぬぐってくれた。
+
+# Map175 (Casa Simón el Fariseo) — Jesus
+@a8487e5e
+あなたはわたしに口づけの挨拶もしなかったが、この人はわたしが入って来た時から、わたしの足に口づけしてやまなかった。 || あなたは頭にオリーブ油を塗ってくれなかったが、この人は足に香油を塗ってくれた。 || だから、言っておく。この人の多くの罪は赦されている。この人が多く愛したからである。赦されることの少ない者は、愛することも少ない。
+
+# Map179 — Judas Thaddaeus
+@420dd4fe
+主よ、わたしたちにはご自分を現そうとなさるのに、世には現そうとなさらないのは、なぜでしょうか。
+
+# Map179 — Jesus
+@90863a5c
+わたしを愛する人は、わたしの言葉を守る。わたしの父はその人を愛され、父とわたしはその人のところに行き、一緒に住む。わたしを愛さない者は、わたしの言葉を守らない。
+
+# Map179 — Jesus
+@5e4bfef4
+あなたがたが聞いている言葉は、わたしのものではなく、わたしをお遣わしになった父のものである。
+
+# Map180 (Jerusalem (New City) / Jerusalén (Ciudad Nueva)) — Jesus
+@a3d526af
+エルサレムの娘たち、わたしのために泣くな。むしろ、自分と自分の子どもたちのために泣け。
+
+# Map180 (Jerusalem (New City) / Jerusalén (Ciudad Nueva)) — Jesus
+@db93bf57
+見よ、人々が「子を産めない女、産んだことのない胎、乳を飲ませたことのない乳房は幸いだ」と言う日が来る。
+
+# Map180 (Jerusalem (New City) / Jerusalén (Ciudad Nueva)) — Jesus
+@7370b911
+その時、人々は山に向かって「我々の上に崩れ落ちよ」と言い、丘に向かって「我々を覆え」と言い始める。生の木さえこうされるのなら、枯れた木はいったいどうなるのだろうか。
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Pontius Pilate
+@7bc5e7f6
+お前はどこから来たのか。
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Pontius Pilate
+@86433961
+わたしに答えないのか。お前を釈放する権限も、十字架につける権限も、このわたしにあることを知らないのか。
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Jesus
+@3a5fd4b4
+上から与えられていなければ、あなたにはわたしに対して何の権限もないはずだ。だから、わたしをあなたに引き渡した者の罪は、もっと重い。
+
+# Map181 (Antonia Fortress (Fortaleza Antonia)) — Roman Soldier
+@809850a2
+ユダヤ人の王、万歳！
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Roman Centurion
+@b779dac5
+本当に、この人は正しい人だった！
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — \C[6]Teacher
+@4b90c345
+\C[6]女たちが行こうとしていると、番兵のうちの何人かが都に帰って、起こった事をすべて祭司長たちに報告しました。
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — \C[6]Teacher
+@2097b340
+\C[6]そこで、祭司長たちは長老たちと集まって相談し、兵士たちに多額のお金を与えて、こう言いました。
+
+# Map182 (Skull Mount (Golgotha) / Monte de la Calavera (Gólgota)) — Priest
+@90b070cd
+「弟子たちが夜中にやって来て、我々が寝ている間に死体を盗んで行った」と言いなさい。 || もしこのことが総督の耳に入っても、うまく総督を説得して、お前たちに迷惑がかからないようにしてやろう。
+
+# Map184 (Emmaus (Emmaús))
+@0e3f73b2
+わたしたちは、あの方こそイスラエルを解放してくださる方だと望みをかけていました。しかも、そのことがあってから、もう今日で三日目になります。 || ところが、仲間の女性たちが、わたしたちを驚かせました。女性たちは朝早く墓へ行きましたが、 || 遺体を見つけずに戻って来ました。そして、天使たちが現れて「イエスは生きておられる」と告げたと言うのです。 || それで、仲間の何人かが墓へ行ってみたところ、女性たちが言ったとおりで、あの方は見当たりませんでした。
