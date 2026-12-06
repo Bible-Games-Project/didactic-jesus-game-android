@@ -36,10 +36,13 @@ if (env.BGP_DEMO === "1") {
 }
 
 // Joan Sabé's "Rate the game" (js/plugins/BGP_Creator.js): BGP_PLATFORM=steam for the
-// desktop build; BGP_RATE_ANDROID for an app with another Google Play page (the demo).
+// desktop build; BGP_RATE_ANDROID for an app with another Google Play page. The demo is
+// rated on the demo app's own page (com.biblegamesproject.didacticjesusgame).
+const DEMO_ANDROID = "https://play.google.com/store/apps/details?id=com.biblegamesproject.didacticjesusgame";
+const rateAndroid = env.BGP_RATE_ANDROID || (env.BGP_DEMO === "1" ? DEMO_ANDROID : "");
 const creator = {
   ...(env.BGP_PLATFORM && { platform: env.BGP_PLATFORM }),
-  ...(env.BGP_RATE_ANDROID && { rateAndroid: env.BGP_RATE_ANDROID }),
+  ...(rateAndroid && { rateAndroid }),
 };
 if (Object.keys(creator).length) {
   setPluginParameters("BGP_Creator", creator);

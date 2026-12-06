@@ -52,5 +52,6 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   "Joan Sabé" with one short talk (14 languages): rate the game (store of the platform:
   Capacitor android/ios, NW.js or `BGP_PLATFORM=steam` = Steam, browser = Google Play), donate
   (PayPal button of the website), Discord. Links are plugin settings; `BGP_RATE_ANDROID` at
-  build time for an app with another Google Play page (the demo). The old talk's text in
+  build time for an app with another Google Play page (demo builds default to
+  com.biblegamesproject.didacticjesusgame, the demo app). The old talk's text in
   `i18n/` is no longer shown.
