@@ -55,3 +55,7 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   build time for an app with another Google Play page (demo builds default to
   com.biblegamesproject.didacticjesusgame, the demo app). The old talk's text in
   `i18n/` is no longer shown.
+- Shop (Dec 2026): `js/plugins/BGP_Shop.js` (after BGP_Menu, uses its look) is pushed instead of
+  `Scene_Shop` (Scene_Shop itself stays, so VisuMZ's checks for it see no shop): the list
+  works at once, Buy/Sell tabs, name + how many + price only, a small how-many box.
+  Tools, clothes and key items are bought once; key items are not sold. Texts in 14 languages.

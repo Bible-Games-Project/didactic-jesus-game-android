@@ -524,5 +524,6 @@
 
   window.Scene_Item = Scene_BgpItems;
 
-  window.BGP_Menu = { Scene_BgpMenu, Scene_BgpItems };
+  // (the shop uses the same look: BGP_Shop)
+  window.BGP_Menu = { Scene_BgpMenu, Scene_BgpItems, Window_BgpItemHelp, wrap, roundRect, heading };
 })();
