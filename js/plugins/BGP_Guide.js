@@ -604,7 +604,33 @@
       console.warn("BGP_Guide", e);
       this._way = null;
     }
+    if (this._way) this._way.aim = aimIndex(this._way.tiles);
   };
+
+  // The tile of the way the edge arrow points to: the farthest one the way reaches going roughly
+  // straight (every tile up to it near the straight line: a couple of tiles, or a fifth of the
+  // distance), so bends and zigzags through streets do not turn the arrow, and a way that goes
+  // roughly straight points at the objective itself. A real detour (a bridge, a gate) is followed.
+  const BEND = 2.5, BEND_PART = 0.2;
+  function aimIndex(tiles) {
+    if (tiles.length < 2) return tiles.length - 1;
+    const x0 = tiles[0].x, y0 = tiles[0].y;
+    const rel = tiles.map(t => ({ x: $gameMap.deltaX(t.x, x0), y: $gameMap.deltaY(t.y, y0) }));
+    const off = (p, b) => { // distance from p to the segment from the player to b
+      const l2 = b.x * b.x + b.y * b.y;
+      const u = l2 ? Math.max(0, Math.min(1, (p.x * b.x + p.y * b.y) / l2)) : 0;
+      return Math.hypot(p.x - b.x * u, p.y - b.y * u);
+    };
+    let k = 1;
+    for (let j = 2; j < rel.length; j++) {
+      let ok = true;
+      const tol = Math.max(BEND, BEND_PART * Math.hypot(rel[j].x, rel[j].y));
+      for (let i = 1; i < j && ok; i++) ok = off(rel[i], rel[j]) <= tol;
+      if (!ok) break;
+      k = j;
+    }
+    return k;
+  }
 
   const tileScreen = (x, y) => {
     const tw = $gameMap.tileWidth(), th = $gameMap.tileHeight();
@@ -627,7 +653,8 @@
     return true;
   };
 
-  const LOOK_AHEAD = 8; // tiles of the way the edge arrow points to
+  const TURN = Math.PI / 12; // the edge arrow keeps its direction until the way turns more than this
+  const angleDiff = (a, b) => { let d = a - b; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; return d; };
 
   Sprite_BgpGuide.prototype.place = function() {
     const way = this._way;
@@ -641,24 +668,25 @@
     let goal = tileScreen(way.goal.x, way.goal.y);
     const ev = way.event && $gameMap.event(way.event);
     if (ev) goal = { x: ev.screenX(), y: ev.screenY() - th / 2 };
-    if (inside(goal)) return this.moveTo(goal.x, Math.max(30, goal.y - th / 2 - 30 - bob), Math.PI / 2, 1);
+    if (inside(goal)) { this._angle = null; return this.moveTo(goal.x, Math.max(30, goal.y - th / 2 - 30 - bob), Math.PI / 2, 1); }
     // far: on the edge of the screen, pointing along the way (around walls, not through them)
     const from = { x: $gamePlayer.screenX(), y: $gamePlayer.screenY() - th / 2 };
-    let aim = goal;
-    for (let i = 0; i < way.tiles.length; i++) {
-      const t = way.tiles[i];
-      const p = tileScreen(t.x, t.y);
-      if (i >= LOOK_AHEAD || !inside(p)) { aim = p; break; }
-    }
-    const dx = aim.x - from.x, dy = aim.y - from.y;
-    if (!dx && !dy) return false;
+    const t0 = way.tiles[way.aim != null ? way.aim : way.tiles.length - 1];
+    const aim = t0 ? tileScreen(t0.x, t0.y) : goal;
+    if (aim.x === from.x && aim.y === from.y) return false;
+    // calm: small changes keep the direction; a real turn is followed slowly
+    const want = Math.atan2(aim.y - from.y, aim.x - from.x);
+    if (this._angle == null || this.opacity === 0) this._angle = this._want = want;
+    if (Math.abs(angleDiff(want, this._want)) > TURN) this._want = want;
+    this._angle += angleDiff(this._want, this._angle) * 0.1;
+    const dx = Math.cos(this._angle), dy = Math.sin(this._angle);
     // where the line from the player toward "aim" meets the border
     const tx = dx > 0 ? (W - m - from.x) / dx : dx < 0 ? (m - from.x) / dx : Infinity;
     const ty = dy > 0 ? (H - m - from.y) / dy : dy < 0 ? (top - from.y) / dy : Infinity;
     const t = Math.max(0, Math.min(tx, ty));
     const x = Math.max(m, Math.min(W - m, from.x + dx * t));
     const y = Math.max(top, Math.min(H - m, from.y + dy * t));
-    return this.moveTo(x, y, Math.atan2(dy, dx), 1 + Math.sin(this._tick / 8) * 0.08);
+    return this.moveTo(x, y, this._angle, 1 + Math.sin(this._tick / 8) * 0.08);
   };
 
   //---------------------------------------------------------------------------
