@@ -447,6 +447,7 @@
     return TEXT_SPEEDS.reduce((a, b) => (Math.abs(b[0] - v) < Math.abs(a[0] - v) ? b : a))[0];
   };
 
+  const settingsExtras = [];
   function settingsItems() {
     const items = [
       { key: "language", type: "link" },
@@ -468,6 +469,8 @@
       items.push({ key: "mission", type: "toggle", get: () => ConfigManager.bgpMission !== false,
         set: v => { ConfigManager.bgpMission = v; } });
     }
+    // Rows other plugins add (BGP_Touch): { key, label(), type, get, set, visible() }
+    for (const extra of settingsExtras) if (!extra.visible || extra.visible()) items.push(extra);
     items.push(
       { key: "volume", type: "slider", get: masterVolume.get, set: masterVolume.set },
       { key: "music", type: "slider", get: () => ConfigManager.bgmVolume,
@@ -515,7 +518,7 @@
     const b = this.contents;
     this.resetTextColor();
     b.fontSize = 28;
-    this.drawText(L(item.key), a.labelX, a.y, a.labelW, isRtl() ? "right" : "left");
+    this.drawText(item.label ? item.label() : L(item.key), a.labelX, a.y, a.labelW, isRtl() ? "right" : "left");
     b.fontSize = 26;
     if (item.type === "link") {
       const name = (allLanguages().find(l => l.code === current()) || BASE_LANGUAGES[0]).name;
@@ -869,7 +872,7 @@
   };
 
   window.BGP_Frontend = {
-    deviceLanguage, fitSize, L, isNative, titleBackground, textSprite,
+    deviceLanguage, fitSize, L, isNative, titleBackground, textSprite, settingsExtras,
     Scene_BgpLanguage, Scene_BgpSettings, Scene_BgpCredits,
   };
 })();

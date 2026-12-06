@@ -45,3 +45,12 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   (or `bun run build:demo`; `?demo=1` in the address to try it). Session 1 only; after the
   Annunciation at the well (Map031 EV83 turns S160 on) an end screen links to the full game
   (`BGP_STORE_URL` at build time, default the Play Store page of com.biblegamesproject.pro).
+- Touch controls (Dec 2026): `js/plugins/BGP_Touch.js`, joystick + action button on the map on
+  phones and touch screens (hidden during events/messages; Settings row "Touch controls" via
+  `BGP_Frontend.settingsExtras`).
+- Joan Sabé (Dec 2026): `js/plugins/BGP_Creator.js` replaces page 1 of every event named
+  "Joan Sabé" with one short talk (14 languages): rate the game (store of the platform:
+  Capacitor android/ios, NW.js or `BGP_PLATFORM=steam` = Steam, browser = Google Play), donate
+  (PayPal button of the website), Discord. Links are plugin settings; `BGP_RATE_ANDROID` at
+  build time for an app with another Google Play page (the demo). The old talk's text in
+  `i18n/` is no longer shown.

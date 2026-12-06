@@ -222,10 +222,14 @@
     this.startFadeIn(this.fadeSpeed(), false);
   };
   Scene_BgpDemoEnd.prototype.openStore = function() {
-    const native = window.BGP_Frontend && BGP_Frontend.isNative && BGP_Frontend.isNative();
-    // In the app the system opens the store; in a browser, a new tab.
-    if (native) window.location.href = STORE_URL;
-    else window.open(STORE_URL, "_blank", "noopener");
+    if (window.BGP_Creator) {
+      BGP_Creator.openURL(STORE_URL);
+    } else {
+      // In the app the system opens the store; in a browser, a new tab.
+      const native = window.BGP_Frontend && BGP_Frontend.isNative && BGP_Frontend.isNative();
+      if (native) window.location.href = STORE_URL;
+      else window.open(STORE_URL, "_blank", "noopener");
+    }
     this._commandWindow.activate();
   };
   Scene_BgpDemoEnd.prototype.toTitle = function() {

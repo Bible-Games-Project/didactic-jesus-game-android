@@ -29,5 +29,7 @@ var $plugins =
 {"name":"BGP_Frontend","status":true,"description":"First language screen, title menu, settings, credits, full screen.","parameters":{}},
 {"name":"BGP_Guide","status":true,"description":"Guide arrow: shows where to go next (doors, stairs, the next person).","parameters":{}},
 {"name":"BGP_Menu","status":true,"description":"Simple game menu: Items, Settings, Save, Quit; the party by name; one list of items.","parameters":{}},
-{"name":"BGP_Demo","status":true,"description":"Demo version: the game ends after the Annunciation at the well.","parameters":{"demo":"false","storeUrl":"https://play.google.com/store/apps/details?id=com.biblegamesproject.pro"}}
+{"name":"BGP_Demo","status":true,"description":"Demo version: the game ends after the Annunciation at the well.","parameters":{"demo":"false","storeUrl":"https://play.google.com/store/apps/details?id=com.biblegamesproject.pro"}},
+{"name":"BGP_Touch","status":true,"description":"Touch controls on phones and touch screens: a joystick and an action button.","parameters":{}},
+{"name":"BGP_Creator","status":true,"description":"Joan Sabé: one short talk that asks to rate the game, donate or join Discord.","parameters":{"platform":"","rateAndroid":"https://play.google.com/store/apps/details?id=com.biblegamesproject.pro","rateIos":"https://apps.apple.com/app/id6740145520?action=write-review","rateSteam":"https://store.steampowered.com/recommended/recommendgame/2138140","donate":"https://www.paypal.com/donate?campaign_id=5MYZAE9BRQXQ2","discord":"https://discord.gg/fY465r2kDx"}}
 ];

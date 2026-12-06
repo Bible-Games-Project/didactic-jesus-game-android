@@ -14,19 +14,34 @@ for (const entry of GAME_ENTRIES) {
 }
 console.log("Copied the game into dist/");
 
-// Demo builds (BGP_DEMO=1 bun run build): the game ends after the Annunciation at the
-// well (js/plugins/BGP_Demo.js). BGP_STORE_URL changes where "Get the full game" leads.
-if (process.env.BGP_DEMO === "1") {
+// Plugin settings that change per build (written into dist/js/plugins.js only).
+function setPluginParameters(name, values) {
   const file = "dist/js/plugins.js";
-  const text = readFileSync(file, "utf8");
-  const line = text.split("\n").findIndex((l) => l.startsWith('{"name":"BGP_Demo"'));
-  if (line < 0) throw new Error("BGP_Demo is missing from js/plugins.js");
-  const lines = text.split("\n");
+  const lines = readFileSync(file, "utf8").split("\n");
+  const line = lines.findIndex((l) => l.startsWith(`{"name":"${name}"`));
+  if (line < 0) throw new Error(`${name} is missing from js/plugins.js`);
   const comma = lines[line].endsWith(",") ? "," : "";
   const entry = JSON.parse(lines[line].replace(/,$/, ""));
-  entry.parameters.demo = "true";
-  if (process.env.BGP_STORE_URL != null) entry.parameters.storeUrl = process.env.BGP_STORE_URL;
+  Object.assign(entry.parameters, values);
   lines[line] = JSON.stringify(entry) + comma;
   writeFileSync(file, lines.join("\n"));
+}
+const env = process.env;
+
+// Demo builds (BGP_DEMO=1 bun run build): the game ends after the Annunciation at the
+// well (js/plugins/BGP_Demo.js). BGP_STORE_URL changes where "Get the full game" leads.
+if (env.BGP_DEMO === "1") {
+  setPluginParameters("BGP_Demo", { demo: "true", ...(env.BGP_STORE_URL != null && { storeUrl: env.BGP_STORE_URL }) });
   console.log("Demo version: ends after the Annunciation at the well");
+}
+
+// Joan Sabé's "Rate the game" (js/plugins/BGP_Creator.js): BGP_PLATFORM=steam for the
+// desktop build; BGP_RATE_ANDROID for an app with another Google Play page (the demo).
+const creator = {
+  ...(env.BGP_PLATFORM && { platform: env.BGP_PLATFORM }),
+  ...(env.BGP_RATE_ANDROID && { rateAndroid: env.BGP_RATE_ANDROID }),
+};
+if (Object.keys(creator).length) {
+  setPluginParameters("BGP_Creator", creator);
+  console.log("Joan Sabé's links:", creator);
 }
