@@ -37,3 +37,7 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   A mission line at the top shows the objective in words: `i18n/missions/<code>.txt` (one line
   per objective id; add one in every language when adding an objective).
   `scripts/guide/tools/autoplay.mjs` plays a session by itself to test the guide (max 2 browsers).
+- Game menu (Dec 2026): `js/plugins/BGP_Menu.js` replaces `Scene_Menu` and `Scene_Item` (the
+  VisuMZ menu/item settings are no longer used for them): Items / Settings / Save / Quit, the
+  party by face and name only, place, mission, money; items in one list, only items with a
+  common event can be used there. Its texts are in the plugin (14 languages).

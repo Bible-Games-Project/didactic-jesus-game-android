@@ -27,5 +27,6 @@ var $plugins =
 {"name":"--------------------------","status":false,"description":"---------------------------------------------------------------------","parameters":{}},
 {"name":"BGP_Translate","status":true,"description":"More languages: swaps the English text at display time.","parameters":{}},
 {"name":"BGP_Frontend","status":true,"description":"First language screen, title menu, settings, credits, full screen.","parameters":{}},
-{"name":"BGP_Guide","status":true,"description":"Guide arrow: shows where to go next (doors, stairs, the next person).","parameters":{}}
+{"name":"BGP_Guide","status":true,"description":"Guide arrow: shows where to go next (doors, stairs, the next person).","parameters":{}},
+{"name":"BGP_Menu","status":true,"description":"Simple game menu: Items, Settings, Save, Quit; the party by name; one list of items.","parameters":{}}
 ];

@@ -772,7 +772,7 @@
     b.outlineColor = "rgba(0, 0, 0, 0.6)";
     b.outlineWidth = 3;
     const x = pad + mark + 2;
-    if (rtl) b.drawText(this._text, pad - 4, 0, w - x - pad + 4, MISSION_H, "right");
+    if (rtl) b.drawText("\u202B" + this._text, pad - 4, 0, w - x - pad + 4, MISSION_H, "right"); // (full stop on the left)
     else b.drawText(this._text, x, 0, w - x - pad + 4, MISSION_H, "left");
   };
 
@@ -791,5 +791,5 @@
     this.addChild(this._bgpGuide);
   };
 
-  window.BGP_Guide = { currentStep, findWay, usableExits, walkOther, walkFrom };
+  window.BGP_Guide = { currentStep, missionText, findWay, usableExits, walkOther, walkFrom };
 })();
