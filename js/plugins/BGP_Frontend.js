@@ -868,5 +868,8 @@
     return _Bitmap_drawText.call(this, text, ...rest);
   };
 
-  window.BGP_Frontend = { deviceLanguage, fitSize, L, Scene_BgpLanguage, Scene_BgpSettings, Scene_BgpCredits };
+  window.BGP_Frontend = {
+    deviceLanguage, fitSize, L, isNative, titleBackground, textSprite,
+    Scene_BgpLanguage, Scene_BgpSettings, Scene_BgpCredits,
+  };
 })();

@@ -41,3 +41,7 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   VisuMZ menu/item settings are no longer used for them): Items / Settings / Save / Quit, the
   party by face and name only, place, mission, money; items in one list, only items with a
   common event can be used there. Its texts are in the plugin (14 languages).
+- Demo version (Dec 2026): `js/plugins/BGP_Demo.js`, off unless built with `BGP_DEMO=1 bun run build`
+  (or `bun run build:demo`; `?demo=1` in the address to try it). Session 1 only; after the
+  Annunciation at the well (Map031 EV83 turns S160 on) an end screen links to the full game
+  (`BGP_STORE_URL` at build time, default the Play Store page of com.biblegamesproject.pro).
