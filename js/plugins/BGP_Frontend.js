@@ -460,10 +460,160 @@
     this._step = -1;
     this._wait = Math.random() < 0.15 ? 10 + Math.floor(Math.random() * 8) : 150 + Math.floor(Math.random() * 240);
   };
+  // The clouds of the title picture drift slowly to and fro, and the sea sparkles now
+  // and then. Each sky box has an image of three layers stacked (sky without clouds,
+  // sky with clouds, what stays in front) made by scripts/title-life/make.mjs.
+  const TITLE_LIFE = {
+    // move = how far they go each way (less than pad, the extra width of the clouds
+    // row), period = seconds for one to-and-fro
+    skies: [
+      { image: "TitleSky_Left", box: [0, 0, 368, 250], pad: 24, move: 14, period: 100 },
+      { image: "TitleSky_Right", box: [866, 0, 414, 262], pad: 24, move: 18, period: 130 },
+    ],
+    // where the sea is (x, y, w, h); sparkles go on its lighter blue pixels
+    sea: [[440, 288, 420, 75], [1080, 306, 170, 42]],
+    sparkles: 6,
+  };
+  function bgpPictureOffset(sprite) {
+    const back = sprite.parent && sprite.parent.bitmap;
+    if (!back || !back.isReady()) return null;
+    return [back.width * sprite.parent.anchor.x, back.height * sprite.parent.anchor.y];
+  }
+  function Sprite_BgpSky() { this.initialize(...arguments); }
+  Sprite_BgpSky.prototype = Object.create(Sprite.prototype);
+  Sprite_BgpSky.prototype.constructor = Sprite_BgpSky;
+  Sprite_BgpSky.prototype.initialize = function(sky) {
+    Sprite.prototype.initialize.call(this);
+    this._sky = sky;
+    this._time = Math.random() * sky.period * 60;
+    const bitmap = ImageManager.loadSystem(sky.image);
+    const [, , w, h] = sky.box;
+    this._layers = [0, 1, 2].map(i => {
+      const layer = new Sprite(bitmap);
+      layer.setFrame(0, i * h, i === 1 ? w + 2 * sky.pad : w, h);
+      this.addChild(layer);
+      return layer;
+    });
+    this._clip = new PIXI.Graphics();
+    this._clip.beginFill(0xffffff).drawRect(0, 0, w, h).endFill();
+    this.addChild(this._clip);
+    this._layers[1].mask = this._clip;
+    this.visible = false;
+  };
+  Sprite_BgpSky.prototype.update = function() {
+    Sprite.prototype.update.call(this);
+    const offset = bgpPictureOffset(this);
+    if (!offset || !this._layers[0].bitmap.isReady()) return;
+    this.visible = true;
+    const [x, y] = this._sky.box;
+    this.x = x - offset[0];
+    this.y = y - offset[1];
+    this._time++;
+    this._layers[1].x = -this._sky.pad + this._sky.move * Math.sin((2 * Math.PI * this._time) / (this._sky.period * 60));
+  };
+  function Sprite_BgpSparkles() { this.initialize(...arguments); }
+  Sprite_BgpSparkles.prototype = Object.create(Sprite.prototype);
+  Sprite_BgpSparkles.prototype.constructor = Sprite_BgpSparkles;
+  Sprite_BgpSparkles.prototype.initialize = function() {
+    Sprite.prototype.initialize.call(this);
+    this._points = null;
+    this._star = Sprite_BgpSparkles.star();
+    this._stars = [];
+    for (let i = 0; i < TITLE_LIFE.sparkles; i++) {
+      const s = new Sprite(this._star);
+      s.anchor.set(0.5, 0.5);
+      s.blendMode = PIXI.BLEND_MODES.ADD;
+      s.opacity = 0;
+      s._life = 0;
+      s._wait = Math.floor(Math.random() * 120);
+      this._stars.push(s);
+      this.addChild(s);
+    }
+  };
+  // a small four-pointed glint with a soft glow, drawn once
+  Sprite_BgpSparkles.star = function() {
+    const size = 24, c = size / 2;
+    const bitmap = new Bitmap(size, size);
+    const ctx = bitmap.context;
+    const glow = ctx.createRadialGradient(c, c, 0, c, c, 6);
+    glow.addColorStop(0, "rgba(255,255,255,0.9)");
+    glow.addColorStop(1, "rgba(255,255,255,0)");
+    ctx.fillStyle = glow;
+    ctx.fillRect(0, 0, size, size);
+    ctx.fillStyle = "rgba(255,255,255,0.85)";
+    for (const [dx, dy, len] of [[1, 0, 11], [0, 1, 9]]) {
+      ctx.beginPath();
+      ctx.moveTo(c - dx * len, c - dy * len);
+      ctx.lineTo(c + dy * 1.2, c + dx * 1.2);
+      ctx.lineTo(c + dx * len, c + dy * len);
+      ctx.lineTo(c - dy * 1.2, c - dx * 1.2);
+      ctx.closePath();
+      ctx.fill();
+    }
+    bitmap.baseTexture.update();
+    return bitmap;
+  };
+  // the lighter blue pixels of the sea, read once from the picture
+  Sprite_BgpSparkles.prototype.findPoints = function(back) {
+    const points = [];
+    const canvas = document.createElement("canvas");
+    const ctx = canvas.getContext("2d", { willReadFrequently: true });
+    for (const [x, y, w, h] of TITLE_LIFE.sea) {
+      canvas.width = w;
+      canvas.height = h;
+      ctx.drawImage(back._image, x, y, w, h, 0, 0, w, h);
+      const data = ctx.getImageData(0, 0, w, h).data;
+      for (let j = 0; j < h; j += 2) {
+        for (let i = 0; i < w; i += 2) {
+          const k = (j * w + i) * 4, r = data[k], g = data[k + 1], b = data[k + 2];
+          if (b > 170 && b - r > 90 && g > 150 && g < b) points.push([x + i, y + j]);
+        }
+      }
+    }
+    return points;
+  };
+  Sprite_BgpSparkles.prototype.update = function() {
+    Sprite.prototype.update.call(this);
+    const offset = bgpPictureOffset(this);
+    if (!offset) return;
+    if (!this._points) {
+      try {
+        this._points = this.findPoints(this.parent.bitmap);
+      } catch (e) {
+        this._points = [];
+      }
+    }
+    if (!this._points.length) return;
+    this.x = -offset[0];
+    this.y = -offset[1];
+    for (const s of this._stars) {
+      if (s._life <= 0) {
+        if (--s._wait > 0) continue;
+        const [px, py] = this._points[Math.floor(Math.random() * this._points.length)];
+        s.x = px;
+        s.y = py;
+        s._full = 40 + Math.floor(Math.random() * 30);
+        s._life = s._full;
+        s._peak = 0.55 + Math.random() * 0.45;
+        s.rotation = (Math.random() - 0.5) * 0.3;
+      }
+      // up in a quarter of its life, then slowly out
+      const t = 1 - s._life / s._full;
+      const a = t < 0.25 ? t / 0.25 : (1 - t) / 0.75;
+      s.opacity = 255 * a * s._peak;
+      s.scale.set(0.5 + 0.5 * a);
+      if (--s._life <= 0) {
+        s.opacity = 0;
+        s._wait = 20 + Math.floor(Math.random() * 100);
+      }
+    }
+  };
   const _Scene_Title_createBackground = Scene_Title.prototype.createBackground;
   Scene_Title.prototype.createBackground = function() {
     _Scene_Title_createBackground.call(this);
     if ($dataSystem.title1Name !== TITLE_BLINK.picture) return;
+    for (const sky of TITLE_LIFE.skies) this._backSprite1.addChild(new Sprite_BgpSky(sky));
+    this._backSprite1.addChild(new Sprite_BgpSparkles());
     for (const person of TITLE_BLINK.people) this._backSprite1.addChild(new Sprite_BgpBlink(person));
   };
 

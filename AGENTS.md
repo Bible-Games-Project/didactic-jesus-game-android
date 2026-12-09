@@ -61,4 +61,6 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   Tools, clothes and key items are bought once; key items are not sold. Texts in 14 languages.
 - Title blink (Dec 2026): Jesus and the woman on the title picture blink now and then
   (`TITLE_BLINK` in BGP_Frontend.js, frames `img/system/TitleBlink_*.png` drawn from the
-  picture by `scripts/title-blink/make.mjs`). A new title picture needs new frames and boxes.
+  picture by `scripts/title-blink/make.mjs`). Its clouds drift to and fro and the sea
+  sparkles (`TITLE_LIFE`, sky layers `img/system/TitleSky_*.png` from `scripts/title-life/make.mjs`).
+  A new title picture needs new frames, layers and boxes.
