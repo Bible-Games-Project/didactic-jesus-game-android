@@ -21,6 +21,12 @@ function fit(xs, ys, deg) { // least squares polynomial, robust (drop outliers t
   }
   return (x) => coef.reduce((s, c, k) => s + c * x ** k, 0);
 }
+function clipAt(c, x) {
+  const k = c.findIndex((p) => p[0] >= x);
+  if (k < 0) return c[c.length - 1][1];
+  if (k === 0) return c[0][1];
+  return c[k - 1][1] + (c[k][1] - c[k - 1][1]) * (x - c[k - 1][0]) / (c[k][0] - c[k - 1][0]);
+}
 const EYES = __EYES__;
 const FRAMES = __FRAMES__;
 const result = {};
@@ -38,7 +44,7 @@ for (const e of EYES) {
   // the eye spans from the first to the last fitted column; ends taper to a point
   const T0 = fit(xs, ts, 2), B0 = fit(xs, bs, 2);
   const xa = e.fit[0], xb = e.fit[1];
-  e.T = (x) => T0(x - x0); e.B = (x) => B0(x - x0);
+  e.T = (x) => e.clipTop ? Math.max(T0(x - x0), clipAt(e.clipTop, x) + 1) : T0(x - x0); e.B = (x) => B0(x - x0);
   // mask of the whole eye (to be covered by skin when closed)
   e.mask = {};
   const mg = e.margin || 2;
@@ -48,6 +54,8 @@ for (const e of EYES) {
     if (r && Math.abs(r[0] - e.T(x)) < 4) t = Math.min(t, r[0] - 1 - (e.topPad || 0));
     if (r && Math.abs(r[1] - e.B(x)) < 4) b = Math.max(b, r[1]);
     if (x < xa || x > xb) { const k = Math.min(1, (x < xa ? xa - x : x - xb) / (mg + 1)); const m = (t + b) / 2; t = Math.round(t + (m - 1 - t) * k); b = Math.round(b + (m + 1 - b) * k); }
+    // clipTop: a line the lid never goes above (hair crossing the eye's corner stays)
+    if (e.clipTop) t = Math.max(t, clipAt(e.clipTop, x));
     e.mask[x] = [Math.floor(t), Math.ceil(b)];
   }
   e.xa = xa; e.xb = xb;
@@ -59,7 +67,7 @@ for (const e of EYES) {
   const pts = []; for (const x in e.mask) for (let y = e.mask[x][0]; y <= e.mask[x][1]; y++) pts.push([+x, y]);
   const val = new Map(); const key = (x, y) => y * W + x;
   const ref = px(e.skin[0], e.skin[1]);
-  const okOut = (x, y) => { const c = px(x, y); return dist(c, ref) < (e.tol || 40) && luma(c) > luma(ref) - (e.tol || 40) * 0.6; };
+  const okOut = (x, y) => { const c = px(x, y); if (e.okLuma) return luma(c) > e.okLuma; return dist(c, ref) < (e.tol || 40) && luma(c) > luma(ref) - (e.tol || 40) * 0.6; };
   const get = (x, y) => inM(x, y) ? val.get(key(x, y)) : okOut(x, y) ? px(x, y) : null;
   const avg = ref;
   for (const [x, y] of pts) val.set(key(x, y), avg.slice());
@@ -94,7 +102,10 @@ for (const [who, eyes] of Object.entries(people)) {
       for (let y = t; y <= b; y++) {
         if (y > lid + 0.5) break;
         let c = e.fill(x, y);
-        if (y === t) c = c.map((v, j) => (v + px(x, y)[j]) / 2);
+        if (y === t && luma(px(x, y)) > 110) c = c.map((v, j) => (v + px(x, y)[j]) / 2);
+        // soft ends: the outermost columns blend into the picture
+        const edge = Math.min(x - e.xa + (e.margin || 2), e.xb + (e.margin || 2) - x);
+        if (edge < 2) { const k = (edge + 1) / 3; c = c.map((v, j) => v * k + px(x, y)[j] * (1 - k)); }
         const near = lid - y; // darker lid skin right above the lash line
         if (near < 3) c = c.map((v) => v * (0.9 + near * 0.033));
         const i = ((y - by0) * bw + (x - bx0)) * 4;
