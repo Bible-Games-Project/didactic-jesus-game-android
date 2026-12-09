@@ -455,10 +455,10 @@
       this.setFrame(0, (frame - 1) * h, w, h);
       return;
     }
-    // open again; sometimes a second blink right after, else wait 2.5 to 6.5 s
+    // open again; sometimes a second blink right after, else wait 5 to 13 s
     this.setFrame(0, 0, 0, 0);
     this._step = -1;
-    this._wait = Math.random() < 0.15 ? 10 + Math.floor(Math.random() * 8) : 150 + Math.floor(Math.random() * 240);
+    this._wait = Math.random() < 0.15 ? 10 + Math.floor(Math.random() * 8) : 300 + Math.floor(Math.random() * 480);
   };
   // The clouds of the title picture drift slowly to and fro, and the sea sparkles now
   // and then. Each sky box has an image of three layers stacked (sky without clouds,
