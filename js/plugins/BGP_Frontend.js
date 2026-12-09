@@ -417,6 +417,56 @@
     const wy = Graphics.boxHeight - wh - 48 + $dataSystem.titleCommandWindow.offsetY;
     return new Rectangle(wx, wy, ww, wh);
   };
+  // The two people on the title picture blink now and then, each on their own. The
+  // frames (eyes 45% closed, 80% closed, closed) come from scripts/title-blink/make.mjs;
+  // box = where one frame goes on the picture. Only on that picture.
+  const TITLE_BLINK = {
+    picture: "Portada Final (Mida portada Joc)",
+    people: [
+      { image: "TitleBlink_Jesus", box: [224, 247, 126, 49] },
+      { image: "TitleBlink_Woman", box: [882, 326, 136, 47] },
+    ],
+    // one blink, in frames of 1/60 s: closes fast, opens a little slower
+    steps: [1, 2, 3, 3, 2, 2, 1, 1],
+  };
+  function Sprite_BgpBlink() { this.initialize(...arguments); }
+  Sprite_BgpBlink.prototype = Object.create(Sprite.prototype);
+  Sprite_BgpBlink.prototype.constructor = Sprite_BgpBlink;
+  Sprite_BgpBlink.prototype.initialize = function(person) {
+    Sprite.prototype.initialize.call(this, ImageManager.loadSystem(person.image));
+    this._box = person.box;
+    this._step = -1;
+    this._wait = 40 + Math.floor(Math.random() * 180);
+    this.setFrame(0, 0, 0, 0);
+  };
+  Sprite_BgpBlink.prototype.update = function() {
+    Sprite.prototype.update.call(this);
+    const back = this.parent && this.parent.bitmap;
+    if (!back || !back.isReady() || !this.bitmap.isReady()) return;
+    const [x, y, w, h] = this._box;
+    this.x = x - back.width * this.parent.anchor.x;
+    this.y = y - back.height * this.parent.anchor.y;
+    if (this._step < 0) {
+      if (--this._wait > 0) return;
+      this._step = 0;
+    }
+    const frame = TITLE_BLINK.steps[this._step++];
+    if (frame) {
+      this.setFrame(0, (frame - 1) * h, w, h);
+      return;
+    }
+    // open again; sometimes a second blink right after, else wait 2.5 to 6.5 s
+    this.setFrame(0, 0, 0, 0);
+    this._step = -1;
+    this._wait = Math.random() < 0.15 ? 10 + Math.floor(Math.random() * 8) : 150 + Math.floor(Math.random() * 240);
+  };
+  const _Scene_Title_createBackground = Scene_Title.prototype.createBackground;
+  Scene_Title.prototype.createBackground = function() {
+    _Scene_Title_createBackground.call(this);
+    if ($dataSystem.title1Name !== TITLE_BLINK.picture) return;
+    for (const person of TITLE_BLINK.people) this._backSprite1.addChild(new Sprite_BgpBlink(person));
+  };
+
   const _Scene_Title_createCommandWindow = Scene_Title.prototype.createCommandWindow;
   Scene_Title.prototype.createCommandWindow = function() {
     _Scene_Title_createCommandWindow.call(this);

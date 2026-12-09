@@ -59,3 +59,6 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   `Scene_Shop` (Scene_Shop itself stays, so VisuMZ's checks for it see no shop): the list
   works at once, Buy/Sell tabs, name + how many + price only, a small how-many box.
   Tools, clothes and key items are bought once; key items are not sold. Texts in 14 languages.
+- Title blink (Dec 2026): Jesus and the woman on the title picture blink now and then
+  (`TITLE_BLINK` in BGP_Frontend.js, frames `img/system/TitleBlink_*.png` drawn from the
+  picture by `scripts/title-blink/make.mjs`). A new title picture needs new frames and boxes.

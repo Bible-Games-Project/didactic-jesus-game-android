@@ -1,0 +1,144 @@
+[
+ {
+  "who": "jesus",
+  "name": "j1",
+  "box": [
+   227,
+   250,
+   272,
+   273
+  ],
+  "fit": [
+   230,
+   269
+  ],
+  "skin": [
+   250,
+   276
+  ],
+  "dark": 90,
+  "diff": 55,
+  "outer": "left",
+  "lashOpen": 3.2,
+  "lashClosed": 2.6,
+  "color": "rgb(38,18,12)",
+  "flick": [
+   [
+    3,
+    -1.5,
+    1.2
+   ]
+  ],
+  "topPad": 1
+ },
+ {
+  "who": "jesus",
+  "name": "j2",
+  "box": [
+   305,
+   267,
+   346,
+   292
+  ],
+  "fit": [
+   310,
+   342
+  ],
+  "skin": [
+   325,
+   294
+  ],
+  "dark": 90,
+  "diff": 55,
+  "outer": "right",
+  "lashOpen": 3.2,
+  "lashClosed": 2.6,
+  "color": "rgb(38,18,12)",
+  "flick": [
+   [
+    3,
+    -1.5,
+    1.2
+   ]
+  ],
+  "topPad": 1
+ },
+ {
+  "who": "woman",
+  "name": "w1",
+  "box": [
+   885,
+   337,
+   927,
+   369
+  ],
+  "fit": [
+   888,
+   924
+  ],
+  "skin": [
+   905,
+   371
+  ],
+  "dark": 90,
+  "diff": 55,
+  "outer": "left",
+  "lashOpen": 3.6,
+  "lashClosed": 3.1,
+  "color": "rgb(34,14,12)",
+  "flick": [
+   [
+    4,
+    -2.5,
+    1.3
+   ],
+   [
+    4.5,
+    0.5,
+    1.1
+   ]
+  ],
+  "margin": 3,
+  "lidBlend": 0.5,
+  "topPad": 2
+ },
+ {
+  "who": "woman",
+  "name": "w2",
+  "box": [
+   962,
+   329,
+   1014,
+   363
+  ],
+  "fit": [
+   965,
+   1013
+  ],
+  "skin": [
+   988,
+   364
+  ],
+  "dark": 90,
+  "diff": 55,
+  "outer": "right",
+  "lashOpen": 3.6,
+  "lashClosed": 3.1,
+  "color": "rgb(34,14,12)",
+  "flick": [
+   [
+    4,
+    -2.5,
+    1.3
+   ],
+   [
+    4.5,
+    0.5,
+    1.1
+   ]
+  ],
+  "margin": 3,
+  "lidBlend": 0.5,
+  "topPad": 2
+ }
+]
