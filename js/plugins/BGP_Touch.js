@@ -11,7 +11,9 @@
  *
  * On phones and tablets (and on any screen as soon as it is touched) the map shows a
  * joystick at the bottom left to walk and an action button at the bottom right to
- * talk, open and look (the same as Enter / Space). Both hide while a scene or a
+ * talk, open and look (the same as Enter / Space). A thumb put down beside the joystick
+ * brings it there. Walking into a wall at a slant slides along it (the game walks in
+ * eight directions and a slanting step stops at any corner). Both hide while a scene or a
  * message is under way, when the player cannot walk anyway; messages and choices are
  * still answered by tapping them. Tapping elsewhere on the map still walks there.
  * Settings → "Touch controls" turns them off (the row only shows on touch screens).
@@ -68,7 +70,9 @@
   // Layout (game pixels)
   //---------------------------------------------------------------------------
   const PAD_R = 96, KNOB_R = 42, BUTTON_R = 70, MARGIN = 44;
-  const padCenter = () => ({ x: MARGIN + PAD_R, y: Graphics.height - MARGIN - PAD_R });
+  const padHome = () => ({ x: MARGIN + PAD_R, y: Graphics.height - MARGIN - PAD_R });
+  let padAt = null; // where the joystick is while a thumb holds it away from home
+  const padCenter = () => padAt || padHome();
   const buttonCenter = () => ({ x: Graphics.width - MARGIN - BUTTON_R - 10, y: Graphics.height - MARGIN - BUTTON_R - 10 });
   // Where a touch takes the joystick / the button (more than what is drawn: thumbs miss)
   const inPadZone = (x, y) => x < Graphics.width * 0.4 && y > Graphics.height * 0.4;
@@ -82,7 +86,7 @@
   //---------------------------------------------------------------------------
   const state = {
     shown: false, // the controls are on screen and take touches
-    padId: null, padX: 0, padY: 0, // the joystick: finger and offset from the centre
+    padId: null, padX: 0, padY: 0, // the joystick: finger and offset from the centre (game px)
     buttonId: null,
   };
   const stick = { x: 0, y: 0 }; // -1, 0, 1
@@ -105,10 +109,32 @@
   const _Input_signY = Input._signY;
   Input._signY = function() { return _Input_signY.call(this) || (state.shown ? stick.y : 0); };
 
+  // Walking with the joystick: the direction the thumb points to, or, when that way is
+  // shut, the nearest one that is open (so a wall is slid along instead of stopping).
+  // When nothing is open the player still turns that way (to talk to someone there).
+  const _Game_Player_getInputDirection = Game_Player.prototype.getInputDirection;
+  Game_Player.prototype.getInputDirection = function() {
+    const keys = _Game_Player_getInputDirection.call(this);
+    if (!state.shown || state.padId == null || (stick.x === 0 && stick.y === 0)) return keys;
+    if (Input._signX() !== stick.x || Input._signY() !== stick.y) return keys; // a key is held too
+    const dx = state.padX, dy = state.padY, ax = Math.abs(dx), ay = Math.abs(dy);
+    const h = dx > 0 ? 6 : 4, v = dy > 0 ? 2 : 8;
+    const main = ax >= ay ? h : v, side = ax >= ay ? v : h;
+    const slant = Math.min(ax, ay) / Math.max(ax, ay); // 0 straight, 1 at 45 degrees
+    const diagonal = { "4,8": 7, "6,8": 9, "4,2": 1, "6,2": 3 }[h + "," + v];
+    const tries = slant > 0.41 ? [diagonal, main, side] : slant > 0.15 ? [main, side] : [main];
+    const x = this.x, y = this.y;
+    for (const d of tries) {
+      if (d % 2 === 0 ? this.canPass(x, y, d) : this.canPassDiagonally(x, y, h, v)) return d;
+    }
+    return main;
+  };
+
   function setButton(down) {
     Input._currentState.ok = down;
   }
   function releaseAll() {
+    padAt = null;
     state.padId = null;
     state.padX = state.padY = 0;
     updateStick();
@@ -129,6 +155,14 @@
         setButton(true);
       } else if (state.padId == null && inPadZone(p.x, p.y)) {
         state.padId = t.identifier;
+        // outside the drawn joystick: it comes to the thumb (kept on the screen)
+        const home = padHome();
+        if (Math.hypot(p.x - home.x, p.y - home.y) > PAD_R) {
+          padAt = {
+            x: Math.max(PAD_R + 8, Math.min(Graphics.width - PAD_R - 8, p.x)),
+            y: Math.max(PAD_R + 8, Math.min(Graphics.height - PAD_R - 8, p.y)),
+          };
+        }
         movePad(p);
       } else {
         all = false;
@@ -166,6 +200,7 @@
     let all = true, mine = false;
     for (const t of event.changedTouches) {
       if (t.identifier === state.padId) {
+        padAt = null;
         state.padId = null;
         state.padX = state.padY = 0;
         updateStick();
@@ -262,7 +297,7 @@
     });
   }
 
-  // A speech bubble with three dots: talk, look, open
+  // An open hand: talk, look, open, take
   function buttonBitmap() {
     return circleBitmap(BUTTON_R, (c, m, r) => {
       c.beginPath();
@@ -272,25 +307,32 @@
       c.lineWidth = 5;
       c.strokeStyle = GOLD;
       c.stroke();
-      const bw = r * 1.0, bh = r * 0.7, bx = m - bw / 2, by = m - bh / 2 - 6, rr = bh * 0.35;
-      c.beginPath();
-      c.moveTo(bx + rr, by);
-      c.arcTo(bx + bw, by, bx + bw, by + bh, rr);
-      c.arcTo(bx + bw, by + bh, bx, by + bh, rr);
-      c.lineTo(m - 2, by + bh);
-      c.lineTo(m - 16, by + bh + 16);
-      c.lineTo(m - 14, by + bh);
-      c.arcTo(bx, by + bh, bx, by, rr);
-      c.arcTo(bx, by, bx + bw, by, rr);
-      c.closePath();
-      c.fillStyle = CREAM;
-      c.fill();
-      c.fillStyle = "#141820";
-      for (let k = -1; k <= 1; k++) {
+      const u = r / 70; // drawn for a 70 px button
+      const round = (x, y, w, h, rr) => {
         c.beginPath();
-        c.arc(m + k * bw * 0.26, by + bh / 2, 5, 0, Math.PI * 2);
+        c.moveTo(x + rr, y);
+        c.arcTo(x + w, y, x + w, y + h, rr);
+        c.arcTo(x + w, y + h, x, y + h, rr);
+        c.arcTo(x, y + h, x, y, rr);
+        c.arcTo(x, y, x + w, y, rr);
+        c.closePath();
         c.fill();
-      }
+      };
+      c.fillStyle = CREAM;
+      c.save();
+      c.translate(m + 6 * u, m + 2 * u);
+      // four fingers, the middle ones longer
+      const fw = 9.5 * u, gap = 1.6 * u;
+      [[-2, 30], [-1, 36], [0, 34], [1, 27]].forEach(([k, len]) => {
+        round(k * (fw + gap) - 2 * u, -4 * u - len * u, fw, len * u + 10 * u, fw / 2);
+      });
+      // palm
+      round(-2 * (fw + gap) - 2 * u, -6 * u, 4 * (fw + gap) - gap, 28 * u, 10 * u);
+      // thumb, from the lower left of the palm slanting up and out
+      c.translate(-19 * u, 16 * u);
+      c.rotate(-0.6);
+      round(-5 * u, -27 * u, 10 * u, 29 * u, 5 * u);
+      c.restore();
     });
   }
 

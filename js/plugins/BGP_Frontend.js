@@ -166,6 +166,10 @@
   let base = null; // the size the game was made for (1280x720)
   const isPhone = () => Utils.isMobileDevice();
   const isNative = () => !!(window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform());
+  // iPhone / iPad (app or browser; an iPad says it is a Mac with a touch screen)
+  const isIOS = () =>
+    (window.Capacitor && Capacitor.getPlatform && Capacitor.getPlatform() === "ios") ||
+    /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 
   function fitSize() {
     let w = window.innerWidth || base.w, h = window.innerHeight || base.h;
@@ -260,7 +264,8 @@
 
   // On a phone (browser or app), the first touch puts the game in full screen, sideways.
   // Inside another page (e.g. a preview) it is left alone. The app's native files are
-  // managed by the console, so this is done from here.
+  // managed by the console, so this is done from here. Not on iPhone / iPad: the app is
+  // already full screen there, and asking makes iOS show its own full-screen warnings.
   const lockLandscape = () => {
     try {
       const p = screen.orientation && screen.orientation.lock && screen.orientation.lock("landscape");
@@ -268,7 +273,7 @@
     } catch (e) {}
   };
   function goFullScreenOnPhone() {
-    if (!isPhone() || window.self !== window.top) return;
+    if (!isPhone() || isIOS() || window.self !== window.top) return;
     const el = document.documentElement;
     if (document.fullscreenElement || !el.requestFullscreen) return lockLandscape();
     try {
@@ -644,7 +649,7 @@
       if (window.Video && Video.setVolume) Video.setVolume(v / 100);
     },
   };
-  const canFullScreen = () => !isNative() && !isPhone() && !!document.fullscreenEnabled && window.self === window.top;
+  const canFullScreen = () => !isNative() && !isPhone() && !isIOS() && !!document.fullscreenEnabled && window.self === window.top;
 
   // Text speed (the message plugin: 1-10 = frames per letter 11 - n, above 10 instant).
   // Normal is the speed the game always had.
