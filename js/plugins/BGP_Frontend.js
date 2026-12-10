@@ -220,6 +220,50 @@
     }, 300);
   });
 
+  // Bigger conversations on small screens (phones): when the game is shown so small that
+  // the text would be under ~19 screen pixels, the message box, its name and its choices
+  // grow (text, lines and width together, so every line still fits as written).
+  let textScale = 1;
+  function updateTextScale() {
+    if (!base || !Graphics.width) return;
+    const shown = Math.min(window.innerWidth / Graphics.width, window.innerHeight / Graphics.height) || 1;
+    const room = Graphics.boxWidth - 24 - 816;
+    textScale = Math.max(1, Math.min(19 / (26 * shown), 1.5, 1 + Math.max(0, room) / 792));
+  }
+  const _bgpCreate = Scene_Base.prototype.create;
+  Scene_Base.prototype.create = function() {
+    _bgpCreate.call(this);
+    updateTextScale();
+  };
+  for (const Win of [Window_Message, Window_NameBox, Window_ChoiceList]) {
+    const _lineHeight = Win.prototype.lineHeight;
+    Win.prototype.lineHeight = function() {
+      return Math.round(_lineHeight.call(this) * textScale);
+    };
+    const _resetFontSettings = Win.prototype.resetFontSettings;
+    Win.prototype.resetFontSettings = function() {
+      _resetFontSettings.call(this);
+      this.contents.fontSize = Math.round(this.contents.fontSize * textScale);
+    };
+  }
+  // (the message plugin sizes the box with the screen's line height: use the box's own)
+  const _Window_Message_updateDimensions = Window_Message.prototype.updateDimensions;
+  if (_Window_Message_updateDimensions) {
+    Window_Message.prototype.updateDimensions = function() {
+      _Window_Message_updateDimensions.call(this);
+      if (textScale > 1 && $gameSystem.getMessageWindowRows) {
+        this.height = Math.min(Graphics.height, this.fittingHeight($gameSystem.getMessageWindowRows()));
+      }
+    };
+  }
+  const _Game_System_getMessageWindowWidth = Game_System.prototype.getMessageWindowWidth;
+  if (_Game_System_getMessageWindowWidth) {
+    Game_System.prototype.getMessageWindowWidth = function() {
+      const w = _Game_System_getMessageWindowWidth.call(this);
+      return Math.min(Graphics.boxWidth, Math.round(w + (w - 24) * (textScale - 1)));
+    };
+  }
+
   // Pictures are placed for 1280x720: keep that area in the middle.
   const _Spriteset_Base_createPictures = Spriteset_Base.prototype.createPictures;
   Spriteset_Base.prototype.createPictures = function() {
