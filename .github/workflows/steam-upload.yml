@@ -128,7 +128,7 @@ jobs:
             timeout 300 steamcmd +@ShutdownOnFailedCommand 1 +@NoPromptForPassword 1 +login "$@" +quit </dev/null >"$log" 2>&1
             tail -n 15 "$log"
             printf '\033[0m\n'
-            grep -q "Waiting for user info...OK" "$log"
+            grep -aqE "Waiting for user info\.\.\..*OK" "$log"
           }
           ok=
           if [ -n "${STEAM_SESSION:-}" ] && [ -n "${STEAM_SESSION_KEY:-}" ]; then
