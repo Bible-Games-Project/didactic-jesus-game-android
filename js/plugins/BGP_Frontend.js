@@ -930,11 +930,11 @@
       [L("thanks"), 36, gold, 52],
       [L("god"), 28, light, 42],
       [L("family"), 28, light, 42],
-      [L("donors"), 28, light, 70],
-      [L("madeWith", "RPG Maker MZ"), 22, soft, 32],
-      [L("plugins", "VisuStella MZ · Casper Gaming (CGMZ)"), 22, soft, 32],
-      [L("bible", "Berean Standard Bible · Santa Biblia libre para el mundo"), 22, soft, 32],
-      [L("fonts", "M+ FONTS · Kurale · Noto Serif · Amiri"), 22, soft, 32],
+      [L("donors"), 28, light, 40],
+      ["Josep Serrano · Diamond Kalley", 26, gold, 80],
+      // Kept on purpose: the VisuStella and CGMZ terms and the Spanish Bible's licence ask for credit
+      [L("plugins", "VisuStella MZ · Casper Gaming (CGMZ)"), 20, soft, 30],
+      [L("bible", "Berean Standard Bible · Santa Biblia libre para el mundo"), 20, soft, 30],
     ];
     const total = lines.reduce((s, l) => s + l[3], 0);
     let y = (Graphics.height - total) / 2;
