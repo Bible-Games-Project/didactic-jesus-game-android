@@ -84,16 +84,47 @@ body {
     width: 120px;
     height: 120px;
     z-index: 10;
+    animation: fadein 2s ease;
+}
+/* Loading: three small dots that glow one after the other */
+#loadingSpinnerImage,
+#loadingSpinnerImage::before,
+#loadingSpinnerImage::after {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #f3e6c8;
+    animation: bgpDot 1.2s ease-in-out infinite;
 }
 #loadingSpinnerImage {
-    margin: 0px;
+    position: relative;
+    margin: 54px auto 0;
     padding: 0px;
-    border-radius: 50%;
-    width: 96px;
-    height: 96px;
-    border: 12px solid rgba(255, 255, 255, 0.25);
-    border-top: 12px solid rgba(255, 255, 255, 1);
-    animation: fadein 2s ease, spin 1.5s linear infinite;
+    animation-delay: 0.2s;
+}
+#loadingSpinnerImage::before,
+#loadingSpinnerImage::after {
+    content: "";
+    position: absolute;
+    top: 0;
+}
+#loadingSpinnerImage::before {
+    left: -26px;
+    animation-delay: 0s;
+}
+#loadingSpinnerImage::after {
+    left: 26px;
+    animation-delay: 0.4s;
+}
+@keyframes bgpDot {
+    0%, 70%, 100% {
+        opacity: 0.2;
+        transform: scale(0.8);
+    }
+    35% {
+        opacity: 1;
+        transform: scale(1);
+    }
 }
 @keyframes fadein {
     0% {
@@ -104,13 +135,5 @@ body {
     }
     100% {
         opacity: 1;
-    }
-}
-@keyframes spin {
-    0% {
-        transform: rotate(0deg);
-    }
-    100% {
-        transform: rotate(360deg);
     }
 }
