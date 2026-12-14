@@ -70,10 +70,39 @@
   // Layout (game pixels)
   //---------------------------------------------------------------------------
   const PAD_R = 96, KNOB_R = 42, BUTTON_R = 70, MARGIN = 44;
-  const padHome = () => ({ x: MARGIN + PAD_R, y: Graphics.height - MARGIN - PAD_R });
+  // Phones with a notch or a home bar: the screen's unsafe edges (game px), read from CSS.
+  let safeProbe = null;
+  function safeEdges() {
+    if (!safeProbe) {
+      safeProbe = document.createElement("div");
+      safeProbe.style.cssText =
+        "position:fixed;left:0;top:0;width:0;height:0;visibility:hidden;pointer-events:none;" +
+        "padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px);" +
+        "padding-bottom:env(safe-area-inset-bottom,0px)";
+      document.body.appendChild(safeProbe);
+    }
+    const cs = getComputedStyle(safeProbe), k = 1 / (Graphics._realScale || 1);
+    return {
+      left: (parseFloat(cs.paddingLeft) || 0) * k,
+      right: (parseFloat(cs.paddingRight) || 0) * k,
+      bottom: (parseFloat(cs.paddingBottom) || 0) * k,
+    };
+  }
+  let safe = { left: 0, right: 0, bottom: 0 }, safeAt = -1;
+  const edges = () => {
+    if (Graphics.frameCount - safeAt > 60 || safeAt < 0) { safe = safeEdges(); safeAt = Graphics.frameCount; }
+    return safe;
+  };
+  const padHome = () => ({
+    x: Math.max(MARGIN, edges().left + 16) + PAD_R,
+    y: Graphics.height - Math.max(MARGIN, edges().bottom + 16) - PAD_R,
+  });
   let padAt = null; // where the joystick is while a thumb holds it away from home
   const padCenter = () => padAt || padHome();
-  const buttonCenter = () => ({ x: Graphics.width - MARGIN - BUTTON_R - 10, y: Graphics.height - MARGIN - BUTTON_R - 10 });
+  const buttonCenter = () => ({
+    x: Graphics.width - Math.max(MARGIN, edges().right + 16) - BUTTON_R - 10,
+    y: Graphics.height - Math.max(MARGIN, edges().bottom + 16) - BUTTON_R - 10,
+  });
   // Where a touch takes the joystick / the button (more than what is drawn: thumbs miss)
   const inPadZone = (x, y) => x < Graphics.width * 0.4 && y > Graphics.height * 0.4;
   const inButtonZone = (x, y) => {
@@ -124,10 +153,61 @@
     const diagonal = { "4,8": 7, "6,8": 9, "4,2": 1, "6,2": 3 }[h + "," + v];
     const tries = slant > 0.41 ? [diagonal, main, side] : slant > 0.15 ? [main, side] : [main];
     const x = this.x, y = this.y;
+    // (asked more than once per tile: what counts is the tile before this one)
+    const now = { [h]: !this.canPass(x, y, h), [v]: !this.canPass(x, y, v), x, y };
+    if (!lastBlocked || lastBlocked.now.x !== x || lastBlocked.now.y !== y) {
+      lastBlocked = { was: lastBlocked && lastBlocked.now, now };
+    }
+    const was = lastBlocked.was;
+    if (slant > 0.15) {
+      if (slant > 0.41 && this.canPassDiagonally(x, y, h, v)) return diagonal;
+      // Going slantwise along a wall: a door in it is walked into, not slid past
+      for (const d of [side, main]) {
+        if (touchDoorAt(this, x, y, d)) return d;
+      }
+      // ... and an opening in the wall we were sliding along is taken
+      if (was) {
+        for (const d of [side, main]) {
+          if (was[d] && !now[d]) return d;
+        }
+      }
+    }
     for (const d of tries) {
       if (d % 2 === 0 ? this.canPass(x, y, d) : this.canPassDiagonally(x, y, h, v)) return d;
     }
     return main;
+  };
+
+  let lastBlocked = null;
+  // An event in front that starts when walked into (a door that can't be stepped on)
+  function touchDoorAt(player, x, y, d) {
+    if (player.canPass(x, y, d)) return false;
+    const x2 = $gameMap.roundXWithDirection(x, d), y2 = $gameMap.roundYWithDirection(y, d);
+    return $gameMap.eventsXy(x2, y2).some(e =>
+      e.page() && !e._erased && (e._trigger === 1 || e._trigger === 2) && e.isNormalPriority());
+  }
+
+  // The action button forgives: nothing in front, but something beside the player? Turn to it.
+  const _Game_Player_triggerButtonAction = Game_Player.prototype.triggerButtonAction;
+  Game_Player.prototype.triggerButtonAction = function() {
+    if (_Game_Player_triggerButtonAction.call(this)) return true;
+    if (state.buttonId == null || !Input.isTriggered("ok") || $gameMap.isEventRunning()) return false;
+    const front = this.direction();
+    const order = [];
+    if (stick.x) order.push(stick.x > 0 ? 6 : 4);
+    if (stick.y) order.push(stick.y > 0 ? 2 : 8);
+    order.push(...[2, 4, 6, 8].filter(d => d !== 10 - front), 10 - front);
+    for (const d of order) {
+      if (d === front || this.isInVehicle()) continue;
+      const x2 = $gameMap.roundXWithDirection(this.x, d), y2 = $gameMap.roundYWithDirection(this.y, d);
+      if (!$gameMap.eventsXy(x2, y2).some(e => e.page() && !e._erased && e.isTriggerIn([0, 1, 2]) &&
+          e.isNormalPriority() && e.list().length > 1)) continue;
+      this.setDirection(d);
+      this.checkEventTriggerThere([0, 1, 2]);
+      if ($gameMap.setupStartingEvent()) return true;
+      this.setDirection(front);
+    }
+    return false;
   };
 
   function setButton(down) {
@@ -135,6 +215,7 @@
   }
   function releaseAll() {
     padAt = null;
+    lastBlocked = null;
     state.padId = null;
     state.padX = state.padY = 0;
     updateStick();
