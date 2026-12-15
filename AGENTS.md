@@ -68,8 +68,9 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
 - Videos (Dec 2026): short English reels for the channel, made and published from here
   (`video/README.md`: how to make, review and publish one). Filming mode `js/plugins/BGP_Film.js`
   (`?film=1` only), recorder `node video/render.mjs <id>`, voice `bun video/voice.mjs <id>` (ElevenLabs, voice
-  Jessica; key `ELEVENLABS_API_KEY` = the jsmsabe account, set in video/config.json; the other
-  key `ELEVENLABS_API_KEY_2` was pasted "Sk_…": lowercase its first letter). Owner wants
+  Lily Wolff, stability 0.35, chosen by the owner; key `ELEVENLABS_API_KEY` = the jsmsabe account, set in video/config.json; the other
+  key `ELEVENLABS_API_KEY_2` was pasted "Sk_…": lowercase its first letter). The teacher: the owner's drawn poses
+  (`video/narrator/poses/`, closed + open mouth, `--pose v1|v2|v3`). Owner wants
   pictures, not reading: no message boxes or long quotes, only small references. Owner reviews at
   `/review/` of the preview site (`video/review/`, copied into dist on Preview builds or
   `BGP_REVIEW=1`). Facts only from the Bible, checked; if unsure, leave it out. **Never

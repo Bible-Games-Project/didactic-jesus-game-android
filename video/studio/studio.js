@@ -67,6 +67,28 @@
       load("/img/titles1/" + encodeURIComponent("Portada Final (Mida portada Joc).png")),
     ]);
     S.narratorInfo = await (await fetch("/__video/narrator/teacher.json")).json();
+    // a pose drawn by the owner (narrator/poses/): closed mouth + the open mouth laid on it
+    if (p.pose) {
+      const box = (await (await fetch("/__video/narrator/poses/poses.json")).json())[p.pose].box;
+      const [closed, open] = await Promise.all(["closed", "open"].map(m => load(`/__video/narrator/poses/${p.pose}-${m}.png`)));
+      const [x, y, w, h] = box, patch = document.createElement("canvas");
+      patch.width = w;
+      patch.height = h;
+      const g = patch.getContext("2d");
+      g.drawImage(open, x, y, w, h, 0, 0, w, h);
+      // soft edges: only the middle of the box shows
+      g.globalCompositeOperation = "destination-in";
+      g.translate(w / 2, h / 2);
+      g.scale(1, h / w);
+      const grad = g.createRadialGradient(0, 0, w * 0.4, 0, 0, w / 2);
+      grad.addColorStop(0, "#000");
+      grad.addColorStop(1, "rgba(0,0,0,0)");
+      g.fillStyle = grad;
+      g.fillRect(-w / 2, -w / 2, w, w);
+      S.pose = { closed, patch, box };
+      el.narrator.width = closed.width;
+      el.narrator.height = closed.height;
+    }
     await document.fonts.load('80px "BGPRound"');
     if (p.hook) {
       el.hook.innerHTML = p.hook.text.split(/\s+/).map(w => `<span class="word">${marked(w)}</span>`).join(" ");
@@ -348,22 +370,31 @@
       return;
     }
     const a = life(t, n.from, n.to, 0.3);
-    const size = n.mode === "big" ? 1000 : 800;
+    const size = n.mode === "big" ? 1000 : 800, tall = (size * cv.height) / cv.width;
     cv.style.display = "block";
-    cv.style.width = cv.style.height = size + "px";
-    cv.style.left = (W - size) / 2 + (n.mode === "big" ? 40 : 60) + "px";
-    cv.style.top = H - size + (1 - ease(a)) * 160 + "px";
+    cv.style.width = size + "px";
+    cv.style.height = tall + "px";
+    cv.style.left = (W - size) / 2 + (S.pose ? 0 : n.mode === "big" ? 40 : 60) + "px";
+    cv.style.top = H - tall + (S.pose ? 40 : 0) + (1 - ease(a)) * 160 + "px";
     cv.style.opacity = a;
     const ctx = cv.getContext("2d");
     const info = S.narratorInfo;
-    ctx.clearRect(0, 0, 560, 560);
+    const CW = cv.width, CH = cv.height;
+    ctx.clearRect(0, 0, CW, CH);
     // a little life: breathing, and a nod while she talks
     const talking = mouthOpen(t) > 0 || within(plan.speech, t);
     const bob = Math.sin(t * 2.1) * 2 + (talking ? Math.sin(t * 5.3) * 1.6 : 0);
     ctx.save();
-    ctx.translate(280, 560);
+    ctx.translate(CW / 2, CH);
     ctx.rotate((talking ? Math.sin(t * 3.1) * 0.006 : 0) + Math.sin(t * 0.9) * 0.003);
-    ctx.translate(-280, -560 + bob);
+    ctx.translate(-CW / 2, -CH + bob * (CW / 560));
+    if (S.pose) {
+      // the owner's drawing: the mouth opens when her voice is loud enough
+      ctx.drawImage(S.pose.closed, 0, 0);
+      if (mouthOpen(t) > 0.28) ctx.drawImage(S.pose.patch, S.pose.box[0], S.pose.box[1]);
+      ctx.restore();
+      return;
+    }
     ctx.drawImage(img.teacher, 0, 0);
     // eyes
     const f = blinkFrame(t);

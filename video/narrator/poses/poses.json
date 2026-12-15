@@ -1,0 +1,6 @@
+{
+  "about": "The teacher drawn by the owner (Dec 2026): each pose with the mouth closed and open (1000 px wide). While she talks, the open mouth (only the box, soft edges) is laid on the closed picture, so nothing else moves. box = x, y, w, h of the mouth on the 1000 px picture.",
+  "v1": { "box": [392, 398, 112, 80] },
+  "v2": { "box": [424, 394, 118, 82] },
+  "v3": { "box": [446, 368, 128, 84] }
+}

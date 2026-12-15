@@ -1,13 +1,13 @@
 {
   "voice": {
-    "name": "Jessica",
-    "id": "cgSgspJ2msm6clMCkdW9",
+    "name": "Lily Wolff",
+    "id": "qBDvhofpxp92JgXJxDjB",
     "keyEnv": "ELEVENLABS_API_KEY",
     "model": "eleven_multilingual_v2",
     "settings": {
-      "stability": 0.5,
+      "stability": 0.35,
       "similarity_boost": 0.75,
-      "style": 0.15,
+      "style": 0.3,
       "use_speaker_boost": true
     }
   },

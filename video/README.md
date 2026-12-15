@@ -30,7 +30,7 @@ publishes only these (until the 19th, another project's Exodus Survivors videos:
    `cta`, `music` (a soft track of the game, `audio/bgm`).
 2. `bun run build`, then try pictures: `node video/render.mjs <id> --stills 1,5,9`
    (in `video/out/<id>/`; `PROBE="js"` prints something from the game at each).
-3. The voice: `bun video/voice.mjs <id>` (ElevenLabs, voice Jessica and the key's variable
+3. The voice: `bun video/voice.mjs <id>` (ElevenLabs, voice Lily Wolff and the key's variable
    in `config.json`; only changed
    lines cost characters; `--credits` shows what is left). Kept in `video/voices/<id>/`.
 4. `node video/render.mjs <id> --review` -> `video/out/<id>/<id>.mp4` (the real one) and a
@@ -47,9 +47,10 @@ Only with `?film=1` in the address. Virtual clock (`BGP_Film.freeze()`, `step(n)
 on any map (`newGame(map, x, y, {size, dir, switches})`: switches only in that recording,
 never in the game data), camera (`cam(x, y, zoom, frames)`), hide the interface
 (`setClean(true | "messages")`), size (`resize(w, h, scale)`: 540x960 portrait, 1280x720
-landscape), messages (`say(face, index, name, text)`), people (`who`/`set`/`spawn`/`remove`/`walk`/`hideEvents`, `anim`, `balloon`, `hold`/`press` to play with keys). The studio on top (`video/studio/`) draws the texts, the teacher (her
-picture `narrator/teacher.png`, blink from `img/system/TitleBlink_Woman.png`, mouth from the
-loudness of her voice) and the cards.
+landscape), messages (`say(face, index, name, text)`), people (`who`/`set`/`spawn`/`remove`/`walk`/`hideEvents`, `anim`, `balloon`, `hold`/`press` to play with keys). The studio on top (`video/studio/`) draws the texts, the teacher (the
+owner's drawn poses in `narrator/poses/`: `<pose>-closed.png` + `<pose>-open.png`, the open mouth
+laid on when her voice is loud, its box in `poses.json`; `story.pose` or `--pose v2`, which names the
+video `<id>-v2`. Without a pose: the old cut-out `narrator/teacher.png` with a drawn mouth) and the cards.
 
 ## Publishing (`bun video/schedule.mjs`)
 

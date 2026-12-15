@@ -30,6 +30,11 @@ const voiceDir = join(VIDEO, "voices", id);
 const voiceFile = join(voiceDir, "voice.json");
 const voice = existsSync(voiceFile) ? JSON.parse(readFileSync(voiceFile, "utf8")) : null;
 const plan = makePlan(story, voice);
+// the teacher: one of the owner's poses (narrator/poses/, --pose v2 to try another; its
+// video is then <id>-<pose>.mp4) or the old cut-out with a drawn mouth
+const poseArg = opt("--pose");
+plan.pose = poseArg || story.pose || null;
+const name = id + (poseArg ? "-" + poseArg : "");
 // her mouth follows how loud her voice is (60 values a second)
 if (plan.voice.length) plan.mouth = { rate: 60, values: await loudness(plan) };
 writeFileSync(join(out, "plan.json"), JSON.stringify(plan, null, 1));
@@ -46,7 +51,7 @@ const run = (cmd, argv, input) => new Promise((ok, fail) => {
 
 // ---------------------------------------------------------------- pictures
 // (--mix: only the sound again, on the pictures of the last render)
-const framesFile = join(out, "frames.mp4");
+const framesFile = join(out, poseArg ? `frames-${poseArg}.mp4` : "frames.mp4");
 const mixOnly = args.includes("--mix") && existsSync(framesFile);
 let encoder = null, frames = null;
 if (!mixOnly) {
@@ -118,7 +123,7 @@ await encoder;
 }
 
 // ---------------------------------------------------------------- sound
-const final = join(out, id + ".mp4");
+const final = join(out, name + ".mp4");
 const music = join(ROOT, "audio/bgm", (story.music?.track || "Scene5") + ".ogg");
 const clips = plan.voice.filter(v => existsSync(join(voiceDir, v.file)));
 const D = plan.duration.toFixed(2);
@@ -150,14 +155,14 @@ console.log(final);
 // a small copy for the preview page (reviewing before anything is published)
 if (args.includes("--review")) {
   mkdirSync(join(VIDEO, "review"), { recursive: true });
-  const small = join(VIDEO, "review", id + ".mp4");
+  const small = join(VIDEO, "review", name + ".mp4");
   await run(FFMPEG, ["-y", "-loglevel", "error", "-i", final, "-vf", "scale=540:960", "-c:v", "libx264", "-preset", "veryfast",
     "-crf", "26", "-pix_fmt", "yuv420p", "-threads", "2", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", small]);
   console.log(small);
   const listFile = join(VIDEO, "review", "list.json");
-  const list = existsSync(listFile) ? JSON.parse(readFileSync(listFile, "utf8")).filter(v => v.id !== id) : [];
-  list.unshift({ id, title: story.title, seconds: Math.round(plan.duration), made: Date.now(),
-    note: plan.voice.length ? "con voz" : "sin voz todavía" });
+  const list = existsSync(listFile) ? JSON.parse(readFileSync(listFile, "utf8")).filter(v => v.id !== name) : [];
+  list.unshift({ id: name, title: story.title, seconds: Math.round(plan.duration), made: Date.now(),
+    note: (plan.voice.length ? "con voz" : "sin voz todavía") + (poseArg ? `, pose ${poseArg}` : "") });
   writeFileSync(listFile, JSON.stringify(list, null, 1) + "\n");
 }
 
