@@ -30,7 +30,7 @@ publishes only these (until the 19th, another project's Exodus Survivors videos:
    `cta`, `music` (a soft track of the game, `audio/bgm`).
 2. `bun run build`, then try pictures: `node video/render.mjs <id> --stills 1,5,9`
    (in `video/out/<id>/`; `PROBE="js"` prints something from the game at each).
-3. The voice: `bun video/voice.mjs <id>` (ElevenLabs, voice Lily Wolff and the key's variable
+3. The voice: `bun video/voice.mjs <id>` (ElevenLabs, voice Laura and the key's variable
    in `config.json`; only changed
    lines cost characters; `--credits` shows what is left). Kept in `video/voices/<id>/`.
 4. `node video/render.mjs <id> --review` -> `video/out/<id>/<id>.mp4` (the real one) and a

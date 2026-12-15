@@ -68,7 +68,7 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
 - Videos (Dec 2026): short English reels for the channel, made and published from here
   (`video/README.md`: how to make, review and publish one). Filming mode `js/plugins/BGP_Film.js`
   (`?film=1` only), recorder `node video/render.mjs <id>`, voice `bun video/voice.mjs <id>` (ElevenLabs, voice
-  Lily Wolff, stability 0.35, chosen by the owner; key `ELEVENLABS_API_KEY` = the jsmsabe account, set in video/config.json; the other
+  Laura (GZ4Pp…, stability 0.5, style 0.2), chosen by the owner on 15 Dec after rejecting Jessica and Lily Wolff, still unsure about a female voice; key `ELEVENLABS_API_KEY` = the jsmsabe account, set in video/config.json; the other
   key `ELEVENLABS_API_KEY_2` was pasted "Sk_…": lowercase its first letter). The teacher: the owner's drawn poses
   (`video/narrator/poses/`, closed + open mouth, `--pose v1|v2|v3`). Owner wants
   pictures, not reading: no message boxes or long quotes, only small references. Owner reviews at
