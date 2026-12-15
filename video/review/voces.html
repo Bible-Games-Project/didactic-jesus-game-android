@@ -20,28 +20,32 @@
 <body>
 <main>
   <h1>¿Qué voz le ponemos a la profesora?</h1>
-  <p>Todas dicen la misma frase del vídeo: <i>“What did Jesus write on the ground? The Bible never tells us.”</i>
-  Son voces de la biblioteca de ElevenLabs grabadas a partir de personas reales y elegidas por sonar naturales,
-  con un ajuste menos “perfecto” que el de antes. Dime el número (o dos o tres que te gusten, y las pruebo en el vídeo entero).</p>
+  <p>Voces nuevas (ninguna de las que ya escuchaste). Todas dicen la misma frase:
+  <i>“What did Jesus write on the ground? The Bible never tells us. He bent down and wrote on the ground with His finger.”</i>
+  Tres están también con el motor nuevo (v3), que suena más humano. Dime el número que te guste (o dos o tres, y las pruebo en el vídeo entero).</p>
   <div id="list"></div>
 </main>
 <script>
   const voices = [
-    ["Siren", "Americana, joven, muy natural, de redes", "eXpIbVcVbLo8ZJQDlDnl"],
-    ["Jessa", "Americana, relajada, sin esfuerzo", "yj30vwTGJxSHezdAGsv9"],
-    ["Lily Wolff", "Americana, expresiva y amable", "qBDvhofpxp92JgXJxDjB"],
-    ["Elise", "Americana, cálida, de explicar cosas", "EST9Ui6982FZPSi7gCHi"],
-    ["Eryn", "Americana, de conversación real entre amigas", "kdnRe2koJdOK4Ovxn2DI"],
-    ["Sally Ford", "Británica, madura, suave y elegante", "kBag1HOZlaVBH7ICPE8x"],
-    ["Danielle", "Canadiense, narradora tranquila", "FVQMzxJGPUBtfz1Azdoy"],
-    ["Lauren", "Americana, madura, suave y reconfortante", "DODLEQrClDo8wCz460ld"],
-    ["Brielle", "Americana, joven, muy natural (estilo podcast)", "6u6JbqKdaQy89ENzLSju"],
-    ["Hope", "Americana, clara y serena", "OYTbf65OHHFELVut7v2H"],
-    ["Jessica (nuevo motor v3)", "La misma de antes, con el motor nuevo, más humano", "cgSgspJ2msm6clMCkdW9-v3"],
+    ["Sarah", "Americana, cercana, de vídeos que explican cosas", "Nhs7eitvQWFTQBsf0yiT"],
+    ["Sarah (motor nuevo v3)", "La misma, con el motor más humano", "Nhs7eitvQWFTQBsf0yiT-v3"],
+    ["Victoria", "Americana, cálida y de confianza, de redes", "qSeXEcewz7tA0Q0qk9fH"],
+    ["Victoria (motor nuevo v3)", "La misma, con el motor más humano", "qSeXEcewz7tA0Q0qk9fH-v3"],
+    ["Jane Doe", "Americana, joven, suave y amable", "SaqYcK3ZpDKBAImA8AdW"],
+    ["Jane Doe (motor nuevo v3)", "La misma, con el motor más humano", "SaqYcK3ZpDKBAImA8AdW-v3"],
+    ["Abigail", "Americana, joven, de enseñar, simpática", "7jQ3jNk3Fcw65sWUmzun"],
+    ["Amanda", "Americana, madura, cálida, de profesora", "F7hCTbeEDbm7osolS21j"],
+    ["Ms. Walker", "Del sur de EE. UU., madura, acogedora", "DLsHlh26Ugcm6ELvS0qi"],
+    ["Laura", "Americana, madura, narradora con chispa", "GZ4PpFJV8ikEGUtBrjK7"],
+    ["Adeline", "Americana, madura, de conversación", "5l5f8iK3YPeGga21rQIX"],
+    ["Sheridan", "Americana, madura, muy tranquila y tierna", "ObPxmNkhdSgkzaDdcPqU"],
+    ["Autumn Veil", "Americana, cálida y pausada", "KoVIHoyLDrQyd4pGalbs"],
+    ["Emma Taylor", "Británica (Londres), joven y suave", "S9EGwlCtMF7VXtENq79v"],
+    ["Allison", "Británica, joven, elegante", "Se2Vw1WbHmGbBbyWTuu4"],
   ];
   document.getElementById("list").innerHTML = voices.map(([name, what, file], i) =>
     `<div class="voice"><div class="n">${i + 1}</div><div><b>${name}</b><span>${what}</span></div>
-     <audio controls preload="none" src="voices/${file}.mp3"></audio></div>`).join("");
+     <audio controls preload="none" src="voices2/${file}.mp3"></audio></div>`).join("");
 </script>
 </body>
 </html>

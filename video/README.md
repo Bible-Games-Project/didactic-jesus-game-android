@@ -39,7 +39,7 @@ publishes only these (until the 19th, another project's Exodus Survivors videos:
 5. Show it to the owner and wait for their yes before scheduling.
 
 Captions: three words at most, on a dark box (the owner found white text on the floor hard to
-read). Voice samples for choosing a narrator: `review/voces.html` (`review/voices/`).
+read). Voice samples for choosing a narrator: `review/voces.html` (`review/voices2/`, second round: the owner did not like the first eleven nor Lily Wolff).
 
 ### Filming mode (`js/plugins/BGP_Film.js`)
 
@@ -49,7 +49,8 @@ never in the game data), camera (`cam(x, y, zoom, frames)`), hide the interface
 (`setClean(true | "messages")`), size (`resize(w, h, scale)`: 540x960 portrait, 1280x720
 landscape), messages (`say(face, index, name, text)`), people (`who`/`set`/`spawn`/`remove`/`walk`/`hideEvents`, `anim`, `balloon`, `hold`/`press` to play with keys). The studio on top (`video/studio/`) draws the texts, the teacher (the
 owner's drawn poses in `narrator/poses/`: `<pose>-closed.png` + `<pose>-open.png`, the open mouth
-laid on when her voice is loud, its box in `poses.json`; `story.pose` or `--pose v2`, which names the
+fades in and grows from the upper lip as her voice gets louder (smoothed, no snapping), its box,
+shift and lip line in `poses.json`; `story.pose` or `--pose v2`, which names the
 video `<id>-v2`. Without a pose: the old cut-out `narrator/teacher.png` with a drawn mouth) and the cards.
 
 ## Publishing (`bun video/schedule.mjs`)

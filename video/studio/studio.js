@@ -69,13 +69,15 @@
     S.narratorInfo = await (await fetch("/__video/narrator/teacher.json")).json();
     // a pose drawn by the owner (narrator/poses/): closed mouth + the open mouth laid on it
     if (p.pose) {
-      const box = (await (await fetch("/__video/narrator/poses/poses.json")).json())[p.pose].box;
+      const info = (await (await fetch("/__video/narrator/poses/poses.json")).json())[p.pose];
+      const box = info.box, [dx, dy] = info.shift || [0, 0];
       const [closed, open] = await Promise.all(["closed", "open"].map(m => load(`/__video/narrator/poses/${p.pose}-${m}.png`)));
       const [x, y, w, h] = box, patch = document.createElement("canvas");
       patch.width = w;
       patch.height = h;
       const g = patch.getContext("2d");
-      g.drawImage(open, x, y, w, h, 0, 0, w, h);
+      // shift: where the open mouth must move to sit on the closed one
+      g.drawImage(open, x - dx, y - dy, w, h, 0, 0, w, h);
       // soft edges: only the middle of the box shows
       g.globalCompositeOperation = "destination-in";
       g.translate(w / 2, h / 2);
@@ -85,7 +87,7 @@
       grad.addColorStop(1, "rgba(0,0,0,0)");
       g.fillStyle = grad;
       g.fillRect(-w / 2, -w / 2, w, w);
-      S.pose = { closed, patch, box };
+      S.pose = { closed, patch, box, top: info.top ?? box[1] + box[3] / 4 };
       el.narrator.width = closed.width;
       el.narrator.height = closed.height;
     }
@@ -362,6 +364,16 @@
     }
     return clamp(open);
   }
+  function poseMouth(t) {
+    // average of the loudness just before and after t: the mouth eases open and shut
+    let sum = 0, wsum = 0;
+    for (let i = -4; i <= 2; i++) {
+      const wgt = 1 - Math.abs(i) / 5;
+      sum += mouthOpen(t + i * 0.017) * wgt;
+      wsum += wgt;
+    }
+    return clamp((sum / wsum - 0.06) / 0.55);
+  }
   function drawNarrator(t) {
     const n = within(plan.narrator, t);
     const cv = el.narrator;
@@ -389,9 +401,16 @@
     ctx.rotate((talking ? Math.sin(t * 3.1) * 0.006 : 0) + Math.sin(t * 0.9) * 0.003);
     ctx.translate(-CW / 2, -CH + bob * (CW / 560));
     if (S.pose) {
-      // the owner's drawing: the mouth opens when her voice is loud enough
+      // the owner's drawing: the open mouth fades in and grows down from the upper lip,
+      // following her voice smoothed over a few frames (no snapping open/closed)
       ctx.drawImage(S.pose.closed, 0, 0);
-      if (mouthOpen(t) > 0.28) ctx.drawImage(S.pose.patch, S.pose.box[0], S.pose.box[1]);
+      const o = poseMouth(t);
+      if (o > 0.03) {
+        const [x, y, w, h] = S.pose.box, top = S.pose.top, k = 0.3 + 0.7 * o;
+        ctx.globalAlpha = clamp(o / 0.3);
+        ctx.drawImage(S.pose.patch, x, top + (y - top) * k, w, h * k);
+        ctx.globalAlpha = 1;
+      }
       ctx.restore();
       return;
     }

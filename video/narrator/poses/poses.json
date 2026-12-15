@@ -1,6 +1,6 @@
 {
-  "about": "The teacher drawn by the owner (Dec 2026): each pose with the mouth closed and open (1000 px wide). While she talks, the open mouth (only the box, soft edges) is laid on the closed picture, so nothing else moves. box = x, y, w, h of the mouth on the 1000 px picture.",
-  "v1": { "box": [392, 398, 112, 80] },
-  "v2": { "box": [424, 394, 118, 82] },
-  "v3": { "box": [446, 368, 128, 84] }
+  "about": "The teacher drawn by the owner (Dec 2026): each pose with the mouth closed and open (1000 px wide). While she talks, the open mouth (only the box, soft edges) is laid on the closed picture, so nothing else moves; it fades in and grows down from the upper lip as her voice gets louder. box = x, y, w, h of the mouth on the 1000 px picture (where it is drawn); shift = how far the open mouth must move to sit on the closed one (taken from box - shift in the open picture); top = y of the upper lip, where the growing starts.",
+  "v1": { "box": [392, 398, 112, 80], "top": 412 },
+  "v2": { "box": [430, 396, 96, 72], "shift": [-17, -9], "top": 414 },
+  "v3": { "box": [446, 368, 128, 84], "top": 382 }
 }
