@@ -1,7 +1,8 @@
 {
   "voice": {
-    "name": null,
-    "id": null,
+    "name": "Jessica",
+    "id": "cgSgspJ2msm6clMCkdW9",
+    "keyEnv": "ELEVENLABS_API_KEY",
     "model": "eleven_multilingual_v2",
     "settings": {
       "stability": 0.5,

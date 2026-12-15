@@ -30,6 +30,8 @@ const voiceDir = join(VIDEO, "voices", id);
 const voiceFile = join(voiceDir, "voice.json");
 const voice = existsSync(voiceFile) ? JSON.parse(readFileSync(voiceFile, "utf8")) : null;
 const plan = makePlan(story, voice);
+// her mouth follows how loud her voice is (60 values a second)
+if (plan.voice.length) plan.mouth = { rate: 60, values: await loudness(plan) };
 writeFileSync(join(out, "plan.json"), JSON.stringify(plan, null, 1));
 const stills = opt("--stills") ? String(opt("--stills")).split(",").map(Number) : null;
 console.log(`${id}: ${plan.duration.toFixed(1)} s, ${voice ? "with" : "without"} voice`);
@@ -51,6 +53,7 @@ if (!mixOnly) {
 const { page, close } = await openStage({ log: m => console.log("  " + m) });
 try {
   await page.addScriptTag({ url: "/__video/studio/studio.js" });
+  await page.addScriptTag({ url: "/__video/studio/props.js" });
   await page.evaluate(p => Studio.setup(p), plan);
   await page.evaluate(() => BGP_Film.freeze());
   const inPage = (fn, arg) => page.evaluate(`(${fn})(BGP_Film, ${JSON.stringify(arg ?? null)})`);
@@ -126,9 +129,17 @@ clips.forEach((c, i) => {
   // (padded to the whole length: amix then keeps the same loudness all along)
   filter += `;[${i + 2}:a]adelay=${ms}|${ms},apad,atrim=0:${D}[v${i}]`;
 });
-filter += clips.length
-  ? `;[m]${clips.map((_, i) => `[v${i}]`).join("")}amix=inputs=${clips.length + 1}:duration=first,volume=${clips.length + 1}[a]`
-  : ";[m]anull[a]";
+// the game's sound effects
+const sfx = (plan.sfx || []).filter(s => existsSync(join(ROOT, "audio/se", s.name + ".ogg")));
+sfx.forEach((s, i) => {
+  const n = clips.length + 2 + i;
+  inputs.push("-i", join(ROOT, "audio/se", s.name + ".ogg"));
+  const ms = Math.max(0, Math.round(s.at * 1000));
+  const rate = s.pitch !== 100 ? `asetrate=44100*${s.pitch / 100},aresample=44100,` : "";
+  filter += `;[${n}:a]${rate}volume=${(s.volume / 100) * 0.55},adelay=${ms}|${ms},apad,atrim=0:${D}[s${i}]`;
+});
+const parts = ["[m]", ...clips.map((_, i) => `[v${i}]`), ...sfx.map((_, i) => `[s${i}]`)];
+filter += parts.length > 1 ? `;${parts.join("")}amix=inputs=${parts.length}:duration=first,volume=${parts.length}[a]` : ";[m]anull[a]";
 await run(FFMPEG, ["-y", "-loglevel", "error", ...inputs, "-filter_complex", filter, "-map", "0:v", "-map", "[a]",
   "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-t", D, "-movflags", "+faststart", final]);
 console.log(final);
@@ -145,6 +156,32 @@ if (args.includes("--review")) {
   list.unshift({ id, title: story.title, seconds: Math.round(plan.duration), made: Date.now(),
     note: plan.voice.length ? "con voz" : "sin voz todavía" });
   writeFileSync(listFile, JSON.stringify(list, null, 1) + "\n");
+}
+
+// how loud the voice is along the video, 0..1 (each line against its own loud parts)
+async function loudness(plan) {
+  const rate = 60, values = new Array(Math.ceil(plan.duration * rate)).fill(0);
+  for (const c of plan.voice) {
+    const pcm = await new Promise((ok, fail) => {
+      const p = spawn(FFMPEG, ["-loglevel", "error", "-i", join(voiceDir, c.file), "-ac", "1", "-ar", "12000", "-f", "s16le", "-"]);
+      const bufs = [];
+      p.stdout.on("data", d => bufs.push(d));
+      p.on("close", code => (code === 0 ? ok(Buffer.concat(bufs)) : fail(new Error("ffmpeg could not read " + c.file))));
+    });
+    const n = pcm.length / 2, win = 12000 / rate, rms = [];
+    for (let i = 0; i * win < n; i++) {
+      let s = 0;
+      const a = Math.floor(i * win), b = Math.min(n, Math.floor((i + 1) * win));
+      for (let j = a; j < b; j++) { const v = pcm.readInt16LE(j * 2) / 32768; s += v * v; }
+      rms.push(Math.sqrt(s / Math.max(1, b - a)));
+    }
+    const top = rms.slice().sort((x, y) => x - y)[Math.floor(rms.length * 0.95)] || 1;
+    rms.forEach((v, i) => {
+      const j = Math.round(c.at * rate) + i;
+      if (j < values.length) values[j] = Math.max(values[j], Math.min(1, v / top));
+    });
+  }
+  return values.map(v => Math.round(v * 100) / 100);
 }
 
 function speedAt(plan, t) {

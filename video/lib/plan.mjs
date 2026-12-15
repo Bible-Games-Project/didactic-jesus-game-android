@@ -29,7 +29,7 @@ export function estimateLine(text) {
 export function makePlan(story, voice) {
   const lines = story.lines;
   const timing = lines.map((l, i) => (voice && voice.lines[i] && voice.lines[i].text === l.say ? voice.lines[i] : estimateLine(l.say)));
-  const plan = { duration: 0, layout: [], captions: [], verses: [], narrator: [], visemes: [], speech: [], dips: [], slow: [],
+  const plan = { duration: 0, layout: [], captions: [], refs: [], sfx: [], narrator: [], visemes: [], speech: [], dips: [], slow: [],
     cues: [], voice: [], voiced: !!voice };
   let t = LEAD;
   const segs = [];
@@ -78,7 +78,10 @@ export function makePlan(story, voice) {
         if (b.from - a.to < 0.25) a.to = b.from;
       }
     }
-    if (l.verse) plan.verses.push({ quote: l.verse[0], ref: l.verse[1], pos: l.versePos || "top", from: s.start + 0.1, to: s.end - 0.05 });
+    // where it is in the Bible: only the reference, small (people watch, they don't read)
+    if (l.ref) plan.refs.push({ ref: l.ref, from: s.start + 0.15, to: s.end - 0.05 });
+    // the game's sound effects (audio/se): [seconds after the line starts, name, volume 0-100, pitch]
+    for (const [after, name, volume, pitch] of l.sfx || []) plan.sfx.push({ at: s.start + after, name, volume: volume ?? 70, pitch: pitch ?? 100 });
     if (l.layout) plan.layout.push({ kind: l.layout, tag: l.tag || "", from: s.start, to: s.end });
     if (l.slow) plan.slow.push({ from: s.start, to: s.end, speed: l.slow });
     if (l.shot) {

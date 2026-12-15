@@ -1,5 +1,6 @@
 // What did Jesus write on the ground? (John 8:6-9) — the Temple courtyard of the game
-// (Map041, the scene of the woman brought to Jesus). Checked with scripts/i18n/bible.mjs (BSB).
+// (Map041, the scene of the woman brought to Jesus): He writes in a patch of earth
+// (video/studio/props.js), the accusers go away. Checked with scripts/i18n/bible.mjs (BSB).
 export default {
   id: "john8-writing",
   title: "What did Jesus write on the ground? ✍️",
@@ -12,16 +13,17 @@ export default {
   },
   lines: [
     { role: "hook", say: "What did Jesus write on the ground?", hook: "What did Jesus *write* on the ground?", hold: 0.2 },
-    { say: "The Bible never tells us." },
-    { say: "He just bent down and wrote with His finger.", shot: "close", cut: true, slow: 0.6,
-      verse: ["“…Jesus bent down and began to write on the ground with His finger.”", "John 8:6"] },
-    { say: "Then He said: “Let him who is without sin among you be the first to cast a stone at her.”",
-      shot: "game", cut: true, layout: "landscape", tag: "John 8:7 · in the game", caption: true },
-    { say: "He wrote again, and one by one, they walked away.", shot: "leave", cut: true,
-      verse: ["“And again He bent down and wrote on the ground. … they began to go away one by one, beginning with the older ones.”", "John 8:8–9"], versePos: "top" },
-    { role: "ask", say: "What do you think He wrote? Tell us below!", ask: "What do you think He *wrote*?", sub: "Tell us below!", shot: "end" },
+    { say: "The Bible never tells us.", shot: "puzzled", cut: true },
+    { say: "He bent down and wrote on the ground with His finger.", shot: "write", cut: true, slow: 0.75, ref: "John 8:6",
+      sfx: [[0.5, "Sand", 55], [1.6, "Sand", 45], [2.6, "Sand", 40]] },
+    { say: "Then He stood up and said: let the one without sin throw the first stone.", shot: "stand", cut: true, ref: "John 8:7",
+      sfx: [[0.3, "Saint4", 45]], also: [{ after: 2.3, shot: "silence" }] },
+    { say: "He wrote again, and one by one, they went away.", shot: "leave", cut: true, ref: "John 8:8-9",
+      sfx: [[0.4, "Sand", 45], [1.5, "Sand", 35]] },
+    { role: "ask", say: "What do you think He wrote? Tell us below!", ask: "What do you think He *wrote*?", sub: "Tell us below!", shot: "end",
+      sfx: [[0.1, "Saint2", 30]] },
   ],
-  // Run in the game page (window.BGP_Film = F); no outside variables in them
+  // Run in the game page (window.BGP_Film = F, window.Props): no outside variables in them
   prepare: F => {
     F.newGame(41, 70, 77, { size: [540, 960], dir: 2, switches: { 562: true, 738: true, 739: true } });
   },
@@ -38,34 +40,61 @@ export default {
       F.set(241, { dir: 6 });
       F.set(237, { dir: 6 });
       F.set(236, { dir: 4 });
+      // the earth at His feet, and a soft light that comes later
+      Props.dirt("ground", 70, 77.85, { w: 84, h: 40 });
+      Props.light("glow", 70, 77.9, { r: 80 });
       F.cam(70, 78.6, 1.5);
-      F.cam(70, 78.3, 1.75, 270);
+      F.cam(70, 78.3, 1.8, 200);
     },
-    close: F => {
+    puzzled: F => {
+      // the accusers wait for an answer
+      F.cam(70, 79.3, 2.6);
+      F.cam(70, 79.2, 2.8, 120);
+      // they look at each other
+      for (const [id, dir] of [[238, 6], [235, 4], [234, 4], [236, 4], [237, 6]]) F.set(id, { dir });
+      for (const id of [235, 234, 237]) $gameTemp.requestBalloon($gameMap.event(id), 2);
+    },
+    write: F => {
       F.set("player", { dir: 2 });
-      F.cam(70, 77.4, 3.0);
-      F.cam(70, 77.6, 3.4, 220);
+      F.cam(70, 77.75, 3.4);
+      F.cam(70, 77.85, 4.0, 200);
+      Props.bend("player", true, 12);
+      Props.write("ground", 0.5, 170);
     },
-    game: F => {
-      F.resize(1280, 720, 1.26); // drawn bigger than the screen's width: the message box fills it
-      F.setClean("messages");
-      F.cam(70, 78.6, 1.1);
-      F.say("1. Jesús", 4, "Jesus", "Let him who is without sin among you be the\nfirst to cast a stone at her.");
+    stand: F => {
+      for (const id of [238, 235, 234, 236, 237]) F.set(id, { dir: 8 });
+      Props.bend("player", false, 16);
+      F.cam(70, 78.0, 2.0);
+      F.cam(70, 78.1, 2.4, 160);
+      Props.lightTo("glow", 0.9, 25);
+      $gameScreen.startFlash([255, 240, 200, 110], 24);
+    },
+    silence: F => {
+      // they have nothing to say
+      F.cam(70, 79.4, 2.5);
+      F.cam(70, 79.5, 2.7, 90);
+      for (const id of [235, 238, 234]) $gameTemp.requestBalloon($gameMap.event(id), 8);
+      $gameTemp.requestBalloon($gameMap.event(236), 6);
     },
     leave: F => {
-      $gameMessage.clear();
-      F.resize(540, 960);
-      F.setClean(true);
-      F.cam(70, 78.5, 1.5);
+      Props.lightTo("glow", 0, 20);
+      Props.bend("player", true, 12);
+      Props.write("ground", 1, 220);
+      F.cam(70, 79.0, 1.9);
+      F.cam(70, 78.85, 2.1, 220);
       // the older ones first, the soldiers last
-      const go = [[238, 4, 0], [240, 6, 20], [235, 4, 35], [241, 4, 50], [234, 6, 62], [237, 4, 74], [236, 6, 86], [242, 4, 100], [243, 6, 104]];
+      const go = [[238, 4, 0], [240, 6, 16], [235, 4, 28], [241, 4, 40], [234, 6, 50], [237, 4, 60], [236, 6, 70], [242, 4, 84], [243, 6, 88]];
       for (const [id, d, wait] of go) {
-        F.set(id, { through: true, speed: 3 });
+        F.set(id, { through: true, speed: 4 });
         F.walk(id, [{ wait: wait + 1 }, { turn: d }, d, d, d, d, d, d, d, d, d]);
       }
     },
     end: F => {
-      F.cam(70, 78.2, 2.1, 150);
+      // what He wrote, in the earth: nobody knows
+      Props.bend("player", false, 20);
+      Props.lightTo("glow", 0.7, 40);
+      F.cam(70, 77.75, 2.6);
+      F.cam(70, 77.65, 3.4, 220);
     },
   },
 };

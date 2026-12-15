@@ -1,5 +1,5 @@
 // The layer on top of the game in the videos: the question at the start, what the teacher
-// says, the Bible card, the teacher herself (blinking, talking), the question at the end and
+// says, where it is in the Bible, the teacher herself (blinking, talking), the question at the end and
 // the last card. The recorder (video/render.mjs) loads it into the filming page and calls
 // Studio.render(t) for every frame with the video's time t in seconds: nothing here depends
 // on the real clock, so every frame is the same however slow the computer is.
@@ -7,7 +7,7 @@
   "use strict";
   const W = 1080, H = 1920;
   const S = (window.Studio = {});
-  let plan = null, root = null, el = {}, img = {}, lastCaption = null, lastVerse = null;
+  let plan = null, root = null, el = {}, img = {}, lastCaption = null, lastRef = null;
 
   const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
   const ease = k => (k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2);
@@ -50,7 +50,7 @@
     el.frame = make("div", "gameframe");
     el.tag = make("div", "tag");
     el.hook = make("div", "hook");
-    el.verse = make("div", "verse");
+    el.ref = make("div", "ref");
     el.caption = make("div", "caption");
     el.narrator = make("canvas", "narrator");
     el.narrator.width = 560;
@@ -65,7 +65,6 @@
     ]);
     S.narratorInfo = await (await fetch("/__video/narrator/teacher.json")).json();
     await document.fonts.load('80px "BGPRound"');
-    await document.fonts.load('italic 50px "Liberation Serif"').catch(() => {});
     if (p.hook) {
       el.hook.innerHTML = p.hook.text.split(/\s+/).map(w => `<span class="word">${marked(w)}</span>`).join(" ");
     }
@@ -130,19 +129,19 @@
       });
     }
 
-    // the Bible card
-    const v = within(plan.verses, t);
-    if (v !== lastVerse) {
-      lastVerse = v;
-      if (v) el.verse.innerHTML = `<div class="quote">${marked(v.quote)}</div><div class="ref">${esc(v.ref)}</div>`;
+    // where it is in the Bible (only the reference)
+    const v = within(plan.refs, t);
+    if (v !== lastRef) {
+      lastRef = v;
+      if (v) el.ref.innerHTML = `<span class="book"></span>${esc(v.ref)}`;
     }
     if (v) {
-      const a = life(t, v.from, v.to, 0.25);
-      el.verse.style.display = "block";
-      el.verse.style.opacity = a;
-      el.verse.style.top = (v.pos === "bottom" ? 1290 : landscape ? 120 : 200) + "px";
-      el.verse.style.transform = `translateY(${(1 - ease(a)) * -30}px)`;
-    } else el.verse.style.display = "none";
+      const a = life(t, v.from, v.to, 0.2);
+      el.ref.style.display = "block";
+      el.ref.style.opacity = a;
+      el.ref.style.top = (landscape ? band.top - 36 : 150) + "px";
+      el.ref.style.transform = `translateX(-50%) scale(${0.85 + 0.15 * ease(a)})`;
+    } else el.ref.style.display = "none";
 
     // what she says, the word being said in gold
     const c = within(plan.captions, t);
@@ -157,8 +156,7 @@
       el.caption.style.display = "block";
       el.caption.style.opacity = life(t, c.from, c.to, 0.08);
       el.caption.style.transform = `scale(${0.88 + 0.12 * ease(k)})`;
-      const below = v && v.pos === "bottom";
-      el.caption.style.top = (landscape ? band.top + band.height + 70 : below ? 1080 : v ? 1330 : 1300) + "px";
+      el.caption.style.top = (landscape ? band.top + band.height + 70 : 1300) + "px";
     } else el.caption.style.display = "none";
 
     // the question at the end
@@ -201,11 +199,17 @@
     return 0;
   }
   function mouthOpen(t) {
+    // with her voice: how loud it is now (plan.mouth, 60 values a second, from render.mjs)
+    if (plan.mouth) {
+      const i = t * plan.mouth.rate, i0 = Math.floor(i), k = i - i0;
+      const v = plan.mouth.values, at = j => v[Math.max(0, Math.min(v.length - 1, j))] || 0;
+      return clamp(((at(i0) * (1 - k) + at(i0 + 1) * k) - 0.1) / 0.55);
+    }
     let open = 0;
     for (const s of plan.visemes || []) {
       const d = t - s;
-      if (d < -0.06 || d > 0.14) continue;
-      open = Math.max(open, d < 0 ? 1 + d / 0.06 : 1 - d / 0.14);
+      if (d < -0.07 || d > 0.2) continue;
+      open = Math.max(open, d < 0 ? 1 + d / 0.07 : 1 - d / 0.2);
     }
     return clamp(open);
   }
@@ -246,23 +250,32 @@
     ctx.restore();
   }
   function drawMouth(ctx, m, o) {
-    // a small open mouth under the smile's line (anime mouths open narrower than they smile)
+    // an open mouth hanging from the smile's line: wider and deeper the louder she speaks
     const [lx, ly] = m.left, [rx, ry] = m.right;
     const k = x => ly + (ry - ly) * ((x - lx) / (rx - lx)); // the line's height at x
-    const x1 = lx + 9, x2 = rx - 7, xm = (x1 + x2) / 2 + 1;
-    const depth = 2 + o * 7;
+    const x1 = lx + 6 - o * 1.5, x2 = rx - 5 + o * 1.5, xm = (x1 + x2) / 2 + 1;
+    const depth = 2.5 + o * 15;
     ctx.save();
     ctx.beginPath();
-    ctx.moveTo(x1, k(x1) + 0.5);
-    ctx.quadraticCurveTo(xm, k(xm) + 1.8, x2, k(x2) + 0.3);
-    ctx.bezierCurveTo(x2 - 2, k(x2) + depth, x1 + 3, k(x1) + depth * 1.15, x1, k(x1) + 0.5);
+    ctx.moveTo(x1, k(x1));
+    ctx.quadraticCurveTo(xm, k(xm) + 1.2, x2, k(x2));
+    ctx.bezierCurveTo(x2 - 1, k(x2) + depth * 0.75, xm + 7, k(xm) + depth, xm, k(xm) + depth);
+    ctx.bezierCurveTo(xm - 7, k(xm) + depth, x1 + 1, k(x1) + depth * 0.8, x1, k(x1));
     ctx.closePath();
-    ctx.fillStyle = "#6a2629";
+    ctx.fillStyle = "#4e1a1f";
     ctx.fill();
+    ctx.lineWidth = 1.3;
+    ctx.strokeStyle = "rgba(110,40,40,.9)";
+    ctx.stroke();
     ctx.clip();
+    // teeth at the top, tongue at the bottom
+    if (o > 0.3) {
+      ctx.fillStyle = "#fbf1ea";
+      ctx.fillRect(x1 + 4, Math.min(k(x1), k(x2)) - 1, x2 - x1 - 8, 2.2 + o * 1.6);
+    }
     ctx.beginPath();
-    ctx.ellipse(xm + 1, k(xm) + depth + 1.5, 7, 2.5 + o * 1.5, 0, 0, Math.PI * 2);
-    ctx.fillStyle = "#c1666a";
+    ctx.ellipse(xm + 1, k(xm) + depth + 1, 8 + o * 2, 2.5 + o * 4, 0, 0, Math.PI * 2);
+    ctx.fillStyle = "#c45f68";
     ctx.fill();
     ctx.restore();
   }

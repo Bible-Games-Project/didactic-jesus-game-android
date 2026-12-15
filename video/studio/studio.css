@@ -24,13 +24,13 @@
   text-shadow: 0 5px 14px rgba(0,0,0,.6); }
 #studio .caption .now { color: #ffd45e; }
 
-/* the Bible's words, exactly, with where they are */
-#studio .verse { position: absolute; left: 70px; width: 940px; padding: 44px 52px 36px;
-  background: rgba(253,246,228,.96); color: #3a2a17; border-radius: 34px;
-  box-shadow: 0 18px 50px rgba(0,0,0,.45); border: 4px solid #d8b465; }
-#studio .verse .quote { font-family: "Liberation Serif", "DejaVu Serif", serif; font-style: italic;
-  font-size: 54px; line-height: 1.22; }
-#studio .verse .ref { margin-top: 22px; font-size: 44px; color: #9a6a12; text-align: right; }
+/* where it is in the Bible: a small gold label with a book */
+#studio .ref { position: absolute; left: 50%; padding: 16px 40px 16px 30px; border-radius: 60px;
+  background: rgba(255,212,94,.96); color: #2a1d06; font-size: 50px; white-space: nowrap;
+  box-shadow: 0 8px 30px rgba(0,0,0,.45); }
+#studio .ref .book { display: inline-block; width: 44px; height: 34px; margin-right: 16px; vertical-align: -3px;
+  border-radius: 4px 4px 6px 6px; background: linear-gradient(90deg, #7a3b12 0 46%, #5a2a0c 46% 54%, #7a3b12 54%);
+  box-shadow: inset 0 -5px 0 #f3e3c0; }
 
 /* the teacher */
 #studio canvas.narrator { position: absolute; }

@@ -67,8 +67,10 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   A new title picture needs new frames, layers and boxes.
 - Videos (Dec 2026): short English reels for the channel, made and published from here
   (`video/README.md`: how to make, review and publish one). Filming mode `js/plugins/BGP_Film.js`
-  (`?film=1` only), recorder `node video/render.mjs <id>`, voice `bun video/voice.mjs <id>`
-  (ElevenLabs key `ELEVENLABS_API_KEY_2`: make its first letter lowercase), owner reviews at
+  (`?film=1` only), recorder `node video/render.mjs <id>`, voice `bun video/voice.mjs <id>` (ElevenLabs, voice
+  Jessica; key `ELEVENLABS_API_KEY` = the jsmsabe account, set in video/config.json; the other
+  key `ELEVENLABS_API_KEY_2` was pasted "Sk_…": lowercase its first letter). Owner wants
+  pictures, not reading: no message boxes or long quotes, only small references. Owner reviews at
   `/review/` of the preview site (`video/review/`, copied into dist on Preview builds or
   `BGP_REVIEW=1`). Facts only from the Bible, checked; if unsure, leave it out. **Never
   schedule before the owner approved the video in the chat.** `bun video/schedule.mjs`: only

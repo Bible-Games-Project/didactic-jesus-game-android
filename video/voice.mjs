@@ -2,16 +2,18 @@
 // captions and her mouth): ElevenLabs, the voice in video/config.json.
 //   bun video/voice.mjs <story id>        -> video/voices/<id>/ (kept in the repository)
 //   bun video/voice.mjs --credits         -> how many characters are left this month
-// Run it with bun (it goes through the container's proxy). The key is ELEVENLABS_API_KEY_2;
-// it was pasted with a capital first letter, so its first letter is made lowercase here.
+// Run it with bun (it goes through the container's proxy). The key: video/config.json
+// voice.keyEnv (ELEVENLABS_API_KEY = the jsmsabe account, which may not read its credits;
+// ELEVENLABS_API_KEY_2 was pasted as "Sk_…": a capital first letter is made lowercase here).
 // Never print it or write it anywhere.
 import { mkdirSync, writeFileSync, readFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 
 const VIDEO = new URL("./", import.meta.url).pathname;
-const raw = process.env.ELEVENLABS_API_KEY_2 || "";
-if (!raw) throw new Error("ELEVENLABS_API_KEY_2 is missing (Settings → Claude → Internet and keys)");
-const KEY = raw.charAt(0).toLowerCase() + raw.slice(1);
+const KEY_ENV = JSON.parse(readFileSync(join(VIDEO, "config.json"), "utf8")).voice.keyEnv || "ELEVENLABS_API_KEY";
+const raw = (process.env[KEY_ENV] || "").trim();
+if (!raw) throw new Error(KEY_ENV + " is missing (Settings → Claude → Internet and keys)");
+const KEY = raw.startsWith("Sk_") ? "s" + raw.slice(1) : raw;
 const API = "https://api.elevenlabs.io/v1";
 const headers = { "xi-api-key": KEY, "Content-Type": "application/json" };
 
@@ -39,8 +41,9 @@ const old = existsSync(join(dir, "voice.json")) ? JSON.parse(readFileSync(join(d
 const lines = story.lines.map(l => l.say);
 const reuse = i => old && old.voiceId === config.id && old.lines[i] && old.lines[i].text === lines[i] && existsSync(join(dir, old.lines[i].file));
 const need = lines.reduce((n, t, i) => n + (reuse(i) ? 0 : t.length), 0);
-const c = await credits();
-if (need > c.left) throw new Error(`This needs ${need} characters and only ${c.left} are left (they come back on ${c.resets})`);
+// (a key without the "user_read" permission cannot tell: then it just tries)
+const c = await credits().catch(e => (console.log("(credits unknown: " + e.message + ")"), null));
+if (c && need > c.left) throw new Error(`This needs ${need} characters and only ${c.left} are left (they come back on ${c.resets})`);
 
 const out = [];
 for (let i = 0; i < lines.length; i++) {

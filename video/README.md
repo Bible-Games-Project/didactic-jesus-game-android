@@ -8,7 +8,9 @@ publishes only these (until the 19th, another project's Exodus Survivors videos:
 
 1. **Hook**: a curious, little-known question about Jesus, big on screen and spoken first,
    with the teacher (the woman of the title picture) talking.
-2. **Answer**: short, with the Bible's words and where they are on a card. Only facts checked
+2. **Answer**: short, shown with the game's people and things, not with text: no message
+   boxes, no long quotes on screen (the owner: "less reading, more seeing"); only the
+   reference in a small label (`ref: "John 8:6"`). Only facts checked
    in the Bible (`node scripts/i18n/bible.mjs`, BSB): never invent a fact or a verse number;
    if unsure, leave it out.
 3. **Question** inviting comments (the teacher again).
@@ -17,13 +19,16 @@ publishes only these (until the 19th, another project's Exodus Survivors videos:
 ## Making one
 
 1. Write `video/stories/<id>.mjs` (copy `john8-writing.mjs`): `lines` (what she says, with
-   `role: "hook"` first and `role: "ask"` last; `shot`, `cut`, `slow`, `verse`, `layout:
-   "landscape"` for real gameplay with the message box, `tag`), `prepare` and `shots`
-   (functions run in the game page with `BGP_Film`), `post` (summary, citation, hashtags),
+   `role: "hook"` first and `role: "ask"` last; `shot`, `cut`, `slow`, `ref`, `sfx`
+   (the game's sounds, `[after, "Sand", volume]`), `also` (more shots within a line)),
+   `prepare` and `shots` (functions run in the game page with `BGP_Film` and `Props`:
+   effects on the map from `video/studio/props.js`: earth to write in, bending down, soft
+   light; plus the game's balloons, animations and screen flashes), `post` (summary, citation, hashtags),
    `cta`, `music` (a soft track of the game, `audio/bgm`).
 2. `bun run build`, then try pictures: `node video/render.mjs <id> --stills 1,5,9`
    (in `video/out/<id>/`; `PROBE="js"` prints something from the game at each).
-3. The voice: `bun video/voice.mjs <id>` (ElevenLabs, voice in `config.json`; only changed
+3. The voice: `bun video/voice.mjs <id>` (ElevenLabs, voice Jessica and the key's variable
+   in `config.json`; only changed
    lines cost characters; `--credits` shows what is left). Kept in `video/voices/<id>/`.
 4. `node video/render.mjs <id> --review` -> `video/out/<id>/<id>.mp4` (the real one) and a
    small copy in `video/review/` for the owner (`/review/` on the preview site; `--mix` redoes
@@ -38,7 +43,7 @@ never in the game data), camera (`cam(x, y, zoom, frames)`), hide the interface
 (`setClean(true | "messages")`), size (`resize(w, h, scale)`: 540x960 portrait, 1280x720
 landscape), messages (`say(face, index, name, text)`), people (`who`/`set`/`spawn`/`remove`/`walk`/`hideEvents`, `anim`, `balloon`, `hold`/`press` to play with keys). The studio on top (`video/studio/`) draws the texts, the teacher (her
 picture `narrator/teacher.png`, blink from `img/system/TitleBlink_Woman.png`, mouth from the
-voice's timing) and the cards.
+loudness of her voice) and the cards.
 
 ## Publishing (`bun video/schedule.mjs`)
 
