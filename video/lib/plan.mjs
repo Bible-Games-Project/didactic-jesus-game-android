@@ -3,7 +3,10 @@
 // from the length of each line, so a story can be tried before the voice is made.
 const GAP = 0.3; // silence between two lines
 const LEAD = 0.25; // before the first word
-const CTA_SECONDS = 3.4;
+const CTA_SECONDS = 4.2;
+// the last card's moments (seconds after it starts; drawn by studio.js) and their sounds
+const CTA_BEATS = { card: 0, title: 0.45, pills: [0.95, 1.15, 1.35], link: 1.7, shine: [0.55, 2.7], blink: [1.9, 2.05],
+  jesus: { from: 0.25, stop: 1.85, heart: 2.05 } };
 
 // timing of one line without a recording: words spread over an estimated length
 export function estimateLine(text) {
@@ -69,7 +72,7 @@ export function makePlan(story, voice) {
       };
       for (const w of tm.words) {
         chunk.push(w);
-        if (chunk.length >= 4 || /[.,;:!?…"”]$/.test(w.w)) flush();
+        if (chunk.length >= 3 || /[.,;:!?…"”]$/.test(w.w)) flush();
       }
       flush();
       // no gaps between a line's chunks
@@ -91,7 +94,12 @@ export function makePlan(story, voice) {
     for (const a of l.also || []) plan.cues.push({ at: s.start + a.after, shot: a.shot, arg: a.arg ?? null });
   });
   plan.cues.sort((a, b) => a.at - b.at);
-  plan.cta = { kind: story.cta || "play", from: ctaFrom, to: plan.duration };
+  plan.cta = { kind: story.cta || "play", from: ctaFrom, to: plan.duration, beats: CTA_BEATS };
+  const B = CTA_BEATS, at = s => ctaFrom + s;
+  plan.sfx.push({ at: at(B.card + 0.1), name: "Starlight", volume: 45, pitch: 100 });
+  const pills = plan.cta.kind === "play" ? B.pills : B.pills.slice(0, 1);
+  pills.forEach((s, i) => plan.sfx.push({ at: at(s), name: "Decision1", volume: 55, pitch: 100 + i * 12 }));
+  plan.sfx.push({ at: at(B.jesus.heart), name: "Item3", volume: 40, pitch: 110 });
   plan.dips.push({ at: ctaFrom, dur: 0.3 });
   return plan;
 }

@@ -18,10 +18,11 @@
 #studio .hook b { color: #ffd45e; font-weight: inherit; }
 #studio .hook .word { display: inline-block; }
 
-/* what she says, a few words at a time */
-#studio .caption { position: absolute; left: 70px; width: 940px; text-align: center; font-size: 68px;
-  line-height: 1.18; -webkit-text-stroke: 3px rgba(0,0,0,.85); paint-order: stroke fill;
-  text-shadow: 0 5px 14px rgba(0,0,0,.6); }
+/* what she says, a few words at a time, on a dark box so it reads on any floor */
+#studio .caption { position: absolute; left: 50px; width: 980px; text-align: center; font-size: 80px; line-height: 1.32; }
+#studio .caption .box { background: rgba(6,10,24,.78); padding: 6px 30px 12px; border-radius: 26px;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+  -webkit-text-stroke: 5px #000; paint-order: stroke fill; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
 #studio .caption .now { color: #ffd45e; }
 
 /* where it is in the Bible: a small gold label with a book */
@@ -40,20 +41,25 @@
   line-height: 1.14; text-shadow: 0 6px 0 rgba(0,0,0,.35), 0 0 40px rgba(0,0,0,.55); }
 #studio .ask .small { display: block; margin-top: 34px; font-size: 64px; color: #ffd45e; }
 
-/* the last card */
-#studio .cta { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px;
-  background: radial-gradient(circle at 50% 38%, #1d3a6b 0%, #0b1730 62%, #060c1a 100%);
-  display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
-#studio .cta img.cover { width: 960px; border-radius: 30px; box-shadow: 0 20px 60px rgba(0,0,0,.6);
-  border: 4px solid rgba(255,212,94,.7); }
-#studio .cta .big { margin-top: 70px; font-size: 84px; line-height: 1.12; padding: 0 60px; }
+/* the last card (moves: studio.js, renderCta) */
+#studio .cta { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; text-align: center;
+  background: radial-gradient(circle at 50% 36%, #24467f 0%, #0b1730 60%, #050a17 100%); }
+#studio .cta canvas.ctafx { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+#studio .cta .big { position: absolute; left: 30px; width: 1020px; top: 885px; font-size: 92px; line-height: 1.12;
+  text-shadow: 0 6px 0 rgba(0,0,0,.35); }
 #studio .cta .big b { color: #ffd45e; font-weight: inherit; }
-#studio .cta .line { margin-top: 40px; font-size: 56px; color: #e9eefb; padding: 0 60px; line-height: 1.25; }
-#studio .cta .pill { display: inline-block; margin-top: 54px; padding: 26px 56px; border-radius: 80px;
-  background: #ffd45e; color: #1a1406; font-size: 58px; }
-#studio .cta .pills { margin-top: 40px; display: flex; gap: 22px; justify-content: center; }
-#studio .cta .pills span { padding: 18px 34px; border-radius: 60px; background: rgba(255,255,255,.12);
-  border: 3px solid rgba(255,255,255,.35); font-size: 46px; }
+#studio .cta .big .w { display: inline-block; }
+#studio .cta .pills { position: absolute; left: 0; width: 1080px; top: 1120px; display: flex; gap: 24px; justify-content: center; }
+#studio .cta .pills .p { padding: 20px 38px; border-radius: 60px; font-size: 50px; color: #fff;
+  box-shadow: 0 8px 0 rgba(0,0,0,.3), 0 14px 30px rgba(0,0,0,.35); }
+#studio .cta .p.steam { background: linear-gradient(#2a6fb0, #17375f); }
+#studio .cta .p.android { background: linear-gradient(#3ddc84, #1f9b57); }
+#studio .cta .p.iphone { background: linear-gradient(#ffffff, #d9dde6); color: #111; }
+#studio .cta .p.discord { background: linear-gradient(#7b86ff, #5865f2); }
+#studio .cta .p.donate { background: linear-gradient(#ffe07a, #f0b52e); color: #2a1d06; }
+#studio .cta .line { position: absolute; left: 0; width: 1080px; top: 1255px; font-size: 52px; color: #e9eefb; }
+#studio .cta .line .arrow { display: inline-block; width: 26px; height: 26px; margin-right: 22px; vertical-align: 8px;
+  border-right: 8px solid #ffd45e; border-bottom: 8px solid #ffd45e; }
 
 /* cuts: a short dip to black */
 #studio .dip { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; background: #000; }

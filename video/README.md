@@ -14,7 +14,10 @@ publishes only these (until the 19th, another project's Exodus Survivors videos:
    in the Bible (`node scripts/i18n/bible.mjs`, BSB): never invent a fact or a verse number;
    if unsure, leave it out.
 3. **Question** inviting comments (the teacher again).
-4. **Call to action** card, in turn: `play` (Steam, Android, iPhone), `discord`, `donate`.
+4. **Call to action** card, in turn: `play` (Steam, Android, iPhone), `discord`, `donate`. It moves
+   (owner: the still one was boring): the title picture drops in and its people blink, the words and
+   the stores pop in with small game sounds, Jesus walks in and a heart comes up. Little text.
+   Moments in `CTA_BEATS` (`lib/plan.mjs`), drawing in `renderCta` (`studio/studio.js`).
 
 ## Making one
 
@@ -34,6 +37,9 @@ publishes only these (until the 19th, another project's Exodus Survivors videos:
    small copy in `video/review/` for the owner (`/review/` on the preview site; `--mix` redoes
    only the sound). Heavy steps one at a time (little memory). About 4 s per video second.
 5. Show it to the owner and wait for their yes before scheduling.
+
+Captions: three words at most, on a dark box (the owner found white text on the floor hard to
+read). Voice samples for choosing a narrator: `review/voces.html` (`review/voices/`).
 
 ### Filming mode (`js/plugins/BGP_Film.js`)
 

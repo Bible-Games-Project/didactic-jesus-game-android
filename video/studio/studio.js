@@ -58,9 +58,12 @@
     el.ask = make("div", "ask");
     el.cta = make("div", "cta");
     el.dip = make("div", "dip");
-    [img.teacher, img.blink, img.cover] = await Promise.all([
+    [img.teacher, img.blink, img.blinkJ, img.jesus, img.balloon, img.cover] = await Promise.all([
       load("/__video/narrator/teacher.png?" + Date.now()),
       load("/img/system/TitleBlink_Woman.png"),
+      load("/img/system/TitleBlink_Jesus.png"),
+      load("/img/characters/" + encodeURIComponent("1. Jesús.png")),
+      load("/img/system/Balloon.png"),
       load("/img/titles1/" + encodeURIComponent("Portada Final (Mida portada Joc).png")),
     ]);
     S.narratorInfo = await (await fetch("/__video/narrator/teacher.json")).json();
@@ -73,21 +76,148 @@
     return true;
   };
 
+  // The last card, alive: the game's picture drops in (the two people on it blink, a shine
+  // goes over it), the words and the stores pop in one by one, Jesus walks in at the bottom
+  // and a heart comes up over Him, gold sparkles rise all the time. Little text.
+  // Its moments (seconds after the card starts) are in plan.cta.beats (lib/plan.mjs), where
+  // their sounds are too.
   function ctaHtml(c) {
-    const cover = `<img class="cover" src="${img.cover.src}">`;
+    const words = t => t.split(" ").map(w => `<span class="w">${w}</span>`).join(" ");
     if (c.kind === "discord") {
-      return `${cover}<div class="big">Join our <b>Discord</b></div>
-        <div class="line">Talk about the Bible and the game with other players</div>
-        <div class="pill">discord.gg/fY465r2kDx</div>`;
+      return `<canvas class="ctafx" width="1080" height="1920"></canvas>
+        <div class="big">${words("Join us on <b>Discord</b>")}</div>
+        <div class="pills"><span class="p discord">discord.gg/fY465r2kDx</span></div>
+        <div class="line"><i class="arrow"></i>Link in the description</div>`;
     }
     if (c.kind === "donate") {
-      return `${cover}<div class="big">Help us make <b>more Bible games</b></div>
-        <div class="line">Bible Games Project is made by a small team</div>
-        <div class="pill">biblegamesproject.com/donate</div>`;
+      return `<canvas class="ctafx" width="1080" height="1920"></canvas>
+        <div class="big">${words("Help us make <b>more Bible games</b>")}</div>
+        <div class="pills"><span class="p donate">biblegamesproject.com/donate</span></div>
+        <div class="line"><i class="arrow"></i>Link in the description</div>`;
     }
-    return `${cover}<div class="big">Live the Gospel in<br><b>Didactic Jesus Game</b></div>
-      <div class="pills"><span>Steam</span><span>Android</span><span>iPhone</span></div>
-      <div class="line">Link in the description</div>`;
+    return `<canvas class="ctafx" width="1080" height="1920"></canvas>
+      <div class="big">${words("Play")}<br>${words("<b>Didactic</b> <b>Jesus</b> <b>Game</b>")}</div>
+      <div class="pills"><span class="p steam">Steam</span><span class="p android">Android</span><span class="p iphone">iPhone</span></div>
+      <div class="line"><i class="arrow"></i>Link in the description</div>`;
+  }
+  const backOut = k => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(k - 1, 3) + c1 * Math.pow(k - 1, 2); };
+  const pop = (k, d = 0.32) => { const x = clamp(k / d); return x <= 0 ? 0 : backOut(x); };
+  const CARD = { x: 60, y: 300, w: 960, h: 540 };
+  const SPARKS = (() => {
+    let s = 3;
+    const r = () => ((s = (s * 16807) % 2147483647) - 1) / 2147483646;
+    return Array.from({ length: 46 }, () => ({ x: r() * 1080, y: r() * 1920, v: 40 + r() * 90, size: 3 + r() * 6, ph: r() * 6.28, sw: r() * 30 }));
+  })();
+  function renderCta(t) {
+    const c = plan.cta, b = c.beats, k = t - c.from;
+    const cv = el.cta.querySelector("canvas.ctafx");
+    const g = cv.getContext("2d");
+    g.clearRect(0, 0, 1080, 1920);
+    // sparkles rising
+    for (const p of SPARKS) {
+      const y = ((p.y - (k + 2) * p.v) % 1920 + 1920) % 1920;
+      const x = p.x + Math.sin(k * 1.3 + p.ph) * p.sw;
+      const tw = 0.35 + 0.65 * Math.abs(Math.sin(k * 2.4 + p.ph));
+      g.globalAlpha = tw * clamp(k / 0.4);
+      g.fillStyle = "#ffe08a";
+      g.save();
+      g.translate(x, y);
+      g.rotate(Math.PI / 4);
+      g.fillRect(-p.size / 2, -p.size / 2, p.size, p.size);
+      g.restore();
+    }
+    g.globalAlpha = 1;
+    // the picture: drops in, then slowly comes closer
+    const d = pop(k - b.card, 0.55);
+    const drop = 1 - clamp((k - b.card) / 0.55);
+    g.save();
+    g.translate(CARD.x + CARD.w / 2, CARD.y + CARD.h / 2 - 300 * Math.pow(drop, 2));
+    g.rotate(-0.06 * drop);
+    g.scale(0.8 + 0.2 * d, 0.8 + 0.2 * d);
+    g.globalAlpha = clamp((k - b.card) / 0.2);
+    g.shadowColor = "rgba(0,0,0,.6)";
+    g.shadowBlur = 50;
+    g.shadowOffsetY = 18;
+    const R = 30, X = -CARD.w / 2, Y = -CARD.h / 2;
+    const rr = () => { g.beginPath(); g.roundRect(X, Y, CARD.w, CARD.h, R); };
+    rr(); g.fillStyle = "#0b1730"; g.fill();
+    g.shadowColor = "transparent";
+    g.save();
+    rr(); g.clip();
+    const z = 1 + 0.07 * ease(clamp((k - b.card) / (c.to - c.from)));
+    g.translate(0, 0);
+    g.scale(z, z);
+    g.drawImage(img.cover, X, Y, CARD.w, CARD.h);
+    // the two people blink (frames of the title screen)
+    const sx = CARD.w / 1280, sy = CARD.h / 720;
+    for (const [im, box, at] of [[img.blinkJ, [224, 247, 126, 49], b.blink[0]], [img.blink, [882, 326, 136, 47], b.blink[1]]]) {
+      const f = BLINK_STEPS[Math.floor((k - at) * 60)];
+      if (k >= at && f) g.drawImage(im, 0, (f - 1) * box[3], box[2], box[3], X + box[0] * sx, Y + box[1] * sy, box[2] * sx, box[3] * sy);
+    }
+    g.restore();
+    // a shine going over it
+    for (const s of b.shine) {
+      const q = (k - s) / 0.55;
+      if (q < 0 || q > 1) continue;
+      g.save();
+      rr(); g.clip();
+      const sxp = X - 300 + q * (CARD.w + 600);
+      const grad = g.createLinearGradient(sxp - 120, 0, sxp + 120, 0);
+      grad.addColorStop(0, "rgba(255,255,255,0)");
+      grad.addColorStop(0.5, "rgba(255,250,225,.45)");
+      grad.addColorStop(1, "rgba(255,255,255,0)");
+      g.transform(1, 0, -0.35, 1, 0, 0);
+      g.fillStyle = grad;
+      g.fillRect(sxp - 140, Y - 20, 280, CARD.h + 40);
+      g.restore();
+    }
+    rr();
+    g.lineWidth = 6;
+    g.strokeStyle = "rgba(255,212,94,.9)";
+    g.stroke();
+    g.restore();
+    // Jesus walks in and looks at us; a heart comes up
+    const J = b.jesus, S = 6, fw = 48;
+    const walkK = clamp((k - J.from) / (J.stop - J.from));
+    const jx = -120 + (540 + 120) * (1 - Math.pow(1 - walkK, 1.6));
+    const jy = 1720;
+    const walking = k >= J.from && k < J.stop;
+    const row = k < J.stop + 0.12 ? 2 : 0; // facing right while walking, then down to us
+    const pat = walking ? [0, 1, 2, 1][Math.floor((k - J.from) / 0.14) % 4] : 1;
+    if (k >= J.from) {
+      g.save();
+      g.globalAlpha = 0.35;
+      g.fillStyle = "#000";
+      g.beginPath();
+      g.ellipse(jx, jy + 10, 84, 20, 0, 0, Math.PI * 2);
+      g.fill();
+      g.restore();
+      g.imageSmoothingEnabled = false;
+      g.drawImage(img.jesus, pat * fw, row * fw, fw, fw, jx - (fw * S) / 2, jy - fw * S + 24 - (walking && pat !== 1 ? 0 : 0), fw * S, fw * S);
+      const bk = k - J.heart;
+      if (bk >= 0 && bk < 1.4) {
+        const bf = Math.min(7, Math.floor(bk / 0.09));
+        const showFrame = bk < 0.72 ? bf : 5 + (Math.floor(bk / 0.12) % 3);
+        g.drawImage(img.balloon, showFrame * 48, 3 * 48, 48, 48, jx - 24 * 4 + 40, jy - fw * S - 100, 48 * 4, 48 * 4);
+      }
+      g.imageSmoothingEnabled = true;
+    }
+    // the words, one after the other
+    el.cta.querySelectorAll(".big .w").forEach((w, i) => {
+      const q = pop(k - b.title - i * 0.11, 0.3);
+      w.style.opacity = clamp((k - b.title - i * 0.11) / 0.12);
+      w.style.transform = `translateY(${(1 - q) * 50}px) scale(${0.6 + 0.4 * q})`;
+    });
+    el.cta.querySelectorAll(".pills .p").forEach((p, i) => {
+      const q = pop(k - b.pills[i], 0.35);
+      p.style.opacity = clamp((k - b.pills[i]) / 0.08);
+      p.style.transform = `scale(${q})`;
+    });
+    const line = el.cta.querySelector(".line");
+    const lq = clamp((k - b.link) / 0.3);
+    line.style.opacity = lq;
+    line.style.transform = `scale(${0.9 + 0.1 * ease(lq) + (k > b.link + 0.3 ? 0.04 * Math.sin((k - b.link) * 6) : 0)})`;
+    line.querySelector(".arrow").style.transform = `translateY(${Math.abs(Math.sin((k - b.link) * 5)) * 12}px) rotate(45deg)`;
   }
 
   // The layout of the moment: "portrait" (staged scene, whole screen) or "landscape"
@@ -150,7 +280,7 @@
       const key = c.from + ":" + now;
       if (key !== lastCaption) {
         lastCaption = key;
-        el.caption.innerHTML = c.words.map((w, i) => (i === now ? `<span class="now">${esc(w.w)}</span>` : esc(w.w))).join(" ");
+        el.caption.innerHTML = `<span class="box">${c.words.map((w, i) => (i === now ? `<span class="now">${esc(w.w)}</span>` : esc(w.w))).join(" ")}</span>`;
       }
       const k = clamp((t - c.from) / 0.12);
       el.caption.style.display = "block";
@@ -171,10 +301,7 @@
     // the last card
     el.cta.style.display = ctaOn > 0 ? "flex" : "none";
     el.cta.style.opacity = ctaOn;
-    if (plan.cta) {
-      const k = clamp((t - plan.cta.from) / 0.5);
-      el.cta.style.transform = `scale(${1.04 - 0.04 * ease(k)})`;
-    }
+    if (plan.cta && ctaOn > 0) renderCta(t);
 
     // dips to black at the cuts
     let dip = 0;

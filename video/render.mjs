@@ -68,8 +68,11 @@ try {
   await inPage(story.prepare);
   await settle();
   if (story.shots.start) await inPage(story.shots.start);
-  // a few frames so people stand where they belong before the first picture
+  // a few frames so people stand where they belong before the first picture, and their
+  // pictures loaded (else the first frames show a shadow without anyone on it)
   await page.evaluate(() => BGP_Film.step(4));
+  await settle();
+  await page.evaluate(() => BGP_Film.step(2));
 
   const total = Math.round(plan.duration * FPS);
   if (!stills) {
