@@ -14,10 +14,15 @@ publishes only these (until the 19th, another project's Exodus Survivors videos:
    in the Bible (`node scripts/i18n/bible.mjs`, BSB): never invent a fact or a verse number;
    if unsure, leave it out.
 3. **Question** inviting comments (the teacher again).
-4. **Call to action** card, in turn: `play` (Steam, Android, iPhone), `discord`, `donate`. It moves
-   (owner: the still one was boring): the title picture drops in and its people blink, the words and
-   the stores pop in with small game sounds, Jesus walks in and a heart comes up. Little text.
-   Moments in `CTA_BEATS` (`lib/plan.mjs`), drawing in `renderCta` (`studio/studio.js`).
+4. **Call to action** card, five that the videos take turns with (`story.cta`): `play` (the game:
+   title picture, Steam/Android/iPhone, Jesus walks in with a heart), `community` (Discord: a chat
+   bubble, the game's people gather around Jesus), `donate` (help the Bible reach more people: a
+   heart, people pop up around it), `games` (our other games: covers of The Lost Sheep, Bible
+   Unlocked, Bible Trivia Run, Bibledoo from the website, in `studio/cta/`), `follow` (the
+   teacher and a Follow button that gets tapped; no link). They move, with game sounds, little text.
+   Moments and sounds in `CTA_KINDS` (`lib/plan.mjs`), drawing in `CTA_DRAW` (`studio/studio.js`);
+   the post's description gets the matching link (`ctaText` in `schedule.mjs`). One alone:
+   `node video/render.mjs --cta games --review`.
 
 ## Making one
 
@@ -27,7 +32,9 @@ publishes only these (until the 19th, another project's Exodus Survivors videos:
    `prepare` and `shots` (functions run in the game page with `BGP_Film` and `Props`:
    effects on the map from `video/studio/props.js`: earth to write in, bending down, soft
    light; plus the game's balloons, animations and screen flashes), `post` (summary, citation, hashtags),
-   `cta`, `music` (a soft track of the game, `audio/bgm`).
+   `cta`, `music`: `{ file: "Secrets1.mp3", from: 20 }` = one of the owner's songs in `video/music/`
+   (the same as the Eden to Heaven videos: Secrets 1/2, Ancient Mystery 1/2, The Discovery 1/2),
+   or `{ track }` = a track of the game (`audio/bgm`).
 2. `bun run build`, then try pictures: `node video/render.mjs <id> --stills 1,5,9`
    (in `video/out/<id>/`; `PROBE="js"` prints something from the game at each).
 3. The voice: `bun video/voice.mjs <id>` (ElevenLabs, voice Laura and the key's variable

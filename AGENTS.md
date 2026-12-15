@@ -70,7 +70,7 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   (`?film=1` only), recorder `node video/render.mjs <id>`, voice `bun video/voice.mjs <id>` (ElevenLabs, voice
   Laura (GZ4Pp…, stability 0.5, style 0.2), chosen by the owner on 15 Dec after rejecting Jessica and Lily Wolff, still unsure about a female voice; key `ELEVENLABS_API_KEY` = the jsmsabe account, set in video/config.json; the other
   key `ELEVENLABS_API_KEY_2` was pasted "Sk_…": lowercase its first letter). The teacher: the owner's drawn poses
-  (`video/narrator/poses/`, closed + open mouth, `--pose v1|v2|v3`). Owner wants
+  (`video/narrator/poses/`, closed + open mouth, `--pose v1|v2|v3`). Music: the owner's songs in `video/music/`. Last cards: play / community / donate / games / follow, in turn. Owner wants
   pictures, not reading: no message boxes or long quotes, only small references. Owner reviews at
   `/review/` of the preview site (`video/review/`, copied into dist on Preview builds or
   `BGP_REVIEW=1`). Facts only from the Bible, checked; if unsure, leave it out. **Never

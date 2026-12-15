@@ -74,3 +74,6 @@
 .studio-back { position: fixed; left: -60px; top: -60px; width: 1200px; height: 2040px; z-index: 0;
   background: #0b1730 url("/img/titles1/Portada%20Final%20(Mida%20portada%20Joc).png") center / cover;
   filter: blur(22px) brightness(.42); }
+#studio .cta .p.site { background: linear-gradient(#ffffff, #dfe6f5); color: #17305e; }
+/* the Follow card: the words higher, the button and the teacher below them */
+#studio .cta.follow .big { top: 300px; }

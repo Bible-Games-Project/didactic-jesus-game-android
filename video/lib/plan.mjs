@@ -4,9 +4,36 @@
 const GAP = 0.3; // silence between two lines
 const LEAD = 0.25; // before the first word
 const CTA_SECONDS = 4.2;
-// the last card's moments (seconds after it starts; drawn by studio.js) and their sounds
-const CTA_BEATS = { card: 0, title: 0.45, pills: [0.95, 1.15, 1.35], link: 1.7, shine: [0.55, 2.7], blink: [1.9, 2.05],
-  jesus: { from: 0.25, stop: 1.85, heart: 2.05 } };
+// The last card (story.cta), one of five that the videos take turns with (drawn by studio.js):
+//   play      Didactic Jesus Game: its picture, the stores, Jesus walks in with a heart
+//   community the Discord: a chat bubble, people of the game gather around Jesus
+//   donate    help the Bible reach more people: a heart, people pop up around it
+//   games     our other Bible games: their covers dealt like cards
+//   follow    follow the channel: the teacher, a Follow button that gets tapped
+// Its moments (seconds after it starts) and their sounds:
+const JESUS = { from: 0.25, stop: 1.85, heart: 2.05 };
+export const CTA_KINDS = {
+  play: { title: 0.45, pills: [0.95, 1.15, 1.35], link: 1.7, card: 0, shine: [0.55, 2.7], blink: [1.9, 2.05], jesus: JESUS,
+    sfx: [[0.1, "Starlight", 45], [0.95, "Decision1", 55], [1.15, "Decision1", 55, 112], [1.35, "Decision1", 55, 124], [2.05, "Item3", 40, 110]] },
+  community: { title: 0.5, pills: [1.05], link: 1.45, bubble: 0.05, people: [0.15, 0.3, 0.45, 0.6, 0.75, 0.9], walk: 1.0,
+    balloons: [1.45, 1.7, 1.95, 2.2, 2.45, 2.7],
+    sfx: [[0.1, "Starlight", 40], [1.05, "Decision1", 55], ...[1.45, 1.7, 1.95, 2.2, 2.45, 2.7].map((t, i) => [t, "Cursor2", 40, 100 + i * 8])] },
+  donate: { title: 0.55, pills: [1.25], link: 1.65, heart: 0.05, rings: [0.35, 0.75, 1.15], jesus: JESUS,
+    sfx: [[0.1, "Saint5", 40], [0.35, "Cursor3", 45], [0.75, "Cursor3", 45, 115], [1.15, "Cursor3", 45, 130], [1.25, "Decision1", 55], [2.05, "Item3", 40, 110]] },
+  games: { title: 0.95, pills: [1.4], link: 1.75, cards: [0.05, 0.25, 0.45, 0.65], shine: [1.6], jesus: JESUS,
+    sfx: [...[0.05, 0.25, 0.45, 0.65].map((t, i) => [t + 0.05, "Book1", 50, 100 + i * 8]), [1.4, "Decision1", 55], [2.05, "Item3", 40, 110]] },
+  follow: { title: 0.5, pills: [], teacher: 0.0, button: 0.35, tap: 1.55,
+    sfx: [[0.1, "Starlight", 40], [0.35, "Decision1", 55], [1.55, "Decision2", 60], [1.6, "Item3", 45, 110]] },
+};
+
+// the last card from `from` to the end: what shows and its sounds
+export function addCta(plan, kind, from) {
+  const beats = CTA_KINDS[kind];
+  if (!beats) throw new Error(`unknown last card "${kind}": ${Object.keys(CTA_KINDS).join(", ")}`);
+  plan.cta = { kind, from, to: plan.duration, beats };
+  for (const [at, name, volume, pitch] of beats.sfx) plan.sfx.push({ at: from + at, name, volume, pitch: pitch ?? 100 });
+  plan.dips.push({ at: from, dur: 0.3 });
+}
 
 // timing of one line without a recording: words spread over an estimated length
 export function estimateLine(text) {
@@ -94,12 +121,15 @@ export function makePlan(story, voice) {
     for (const a of l.also || []) plan.cues.push({ at: s.start + a.after, shot: a.shot, arg: a.arg ?? null });
   });
   plan.cues.sort((a, b) => a.at - b.at);
-  plan.cta = { kind: story.cta || "play", from: ctaFrom, to: plan.duration, beats: CTA_BEATS };
-  const B = CTA_BEATS, at = s => ctaFrom + s;
-  plan.sfx.push({ at: at(B.card + 0.1), name: "Starlight", volume: 45, pitch: 100 });
-  const pills = plan.cta.kind === "play" ? B.pills : B.pills.slice(0, 1);
-  pills.forEach((s, i) => plan.sfx.push({ at: at(s), name: "Decision1", volume: 55, pitch: 100 + i * 12 }));
-  plan.sfx.push({ at: at(B.jesus.heart), name: "Item3", volume: 40, pitch: 110 });
-  plan.dips.push({ at: ctaFrom, dur: 0.3 });
+  addCta(plan, story.cta || "play", ctaFrom);
+  return plan;
+}
+
+// only the last card (to look at it alone: render.mjs --cta <kind>)
+export function makeCtaPlan(kind) {
+  const plan = { duration: CTA_SECONDS + 0.4, layout: [], captions: [], refs: [], sfx: [], narrator: [], visemes: [], speech: [], dips: [],
+    slow: [], cues: [], voice: [], voiced: false };
+  addCta(plan, kind, 0.2);
+  plan.dips = [];
   return plan;
 }

@@ -6,30 +6,35 @@
 //   node video/render.mjs <id> --stills 1.5,6,12             -> only these pictures (jpg)
 //   node video/render.mjs <id> --review                      -> also a small copy for the
 //                                                              preview: video/review/<id>.mp4
+//   node video/render.mjs --cta games --review               -> only a last card (cta-games.mp4)
 // Heavy steps run one after the other (the server has little memory).
 import { spawn } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, writeFileSync, rmSync } from "node:fs";
 import { join } from "node:path";
 import { createRequire } from "node:module";
 import { openStage, ROOT, VIDEO } from "./lib/stage.mjs";
-import { makePlan } from "./lib/plan.mjs";
+import { makePlan, makeCtaPlan } from "./lib/plan.mjs";
 
 const require = createRequire(import.meta.url);
 const FFMPEG = require("@ffmpeg-installer/ffmpeg").path;
 const FPS = 30;
 
 const args = process.argv.slice(2);
-const id = args.find(a => !a.startsWith("--"));
-if (!id) throw new Error("usage: node video/render.mjs <story id> [--stills t1,t2] [--review]");
 const opt = name => { const i = args.indexOf(name); return i < 0 ? null : args[i + 1] ?? true; };
-const story = (await import(join(VIDEO, "stories", id + ".mjs"))).default;
+const ctaKind = opt("--cta");
+const id = ctaKind ? "cta-" + ctaKind : args.find(a => !a.startsWith("--"));
+if (!id) throw new Error("usage: node video/render.mjs <story id> [--stills t1,t2] [--review]");
+const story = ctaKind
+  ? { id, title: "Last card: " + ctaKind, lines: [], shots: {}, music: { file: "The-Discovery.mp3", from: 30, volume: 0.45 },
+      prepare: F => F.newGame(41, 70, 77, { size: [540, 960], dir: 2 }) } // (any map: the card covers it)
+  : (await import(join(VIDEO, "stories", id + ".mjs"))).default;
 const out = join(VIDEO, "out", id);
 mkdirSync(out, { recursive: true });
 // the voice (video/voice.mjs) is kept in the repository: it costs credits to make again
 const voiceDir = join(VIDEO, "voices", id);
 const voiceFile = join(voiceDir, "voice.json");
 const voice = existsSync(voiceFile) ? JSON.parse(readFileSync(voiceFile, "utf8")) : null;
-const plan = makePlan(story, voice);
+const plan = ctaKind ? makeCtaPlan(ctaKind) : makePlan(story, voice);
 // the teacher: one of the owner's poses (narrator/poses/, --pose v2 to try another; its
 // video is then <id>-<pose>.mp4) or the old cut-out with a drawn mouth
 const poseArg = opt("--pose");
@@ -70,7 +75,7 @@ try {
     }
     throw new Error("the scene never got ready");
   };
-  await inPage(story.prepare);
+  if (story.prepare) await inPage(story.prepare);
   await settle();
   if (story.shots.start) await inPage(story.shots.start);
   // a few frames so people stand where they belong before the first picture, and their
@@ -124,7 +129,8 @@ await encoder;
 
 // ---------------------------------------------------------------- sound
 const final = join(out, name + ".mp4");
-const music = join(ROOT, "audio/bgm", (story.music?.track || "Scene5") + ".ogg");
+// the music: one of the owner's songs (video/music/, story.music.file) or one of the game's
+const music = story.music?.file ? join(VIDEO, "music", story.music.file) : join(ROOT, "audio/bgm", (story.music?.track || "Scene5") + ".ogg");
 const clips = plan.voice.filter(v => existsSync(join(voiceDir, v.file)));
 const D = plan.duration.toFixed(2);
 const mv = story.music?.volume ?? (clips.length ? 0.2 : 0.5);
@@ -162,7 +168,7 @@ if (args.includes("--review")) {
   const listFile = join(VIDEO, "review", "list.json");
   const list = existsSync(listFile) ? JSON.parse(readFileSync(listFile, "utf8")).filter(v => v.id !== name) : [];
   list.unshift({ id: name, title: story.title, seconds: Math.round(plan.duration), made: Date.now(),
-    note: (plan.voice.length ? "con voz" : "sin voz todavía") + (poseArg ? `, pose ${poseArg}` : "") });
+    note: ctaKind ? "final del vídeo (CTA)" : (plan.voice.length ? "con voz" : "sin voz todavía") + (poseArg ? `, pose ${poseArg}` : "") });
   writeFileSync(listFile, JSON.stringify(list, null, 1) + "\n");
 }
 

@@ -96,33 +96,52 @@
       el.hook.innerHTML = p.hook.text.split(/\s+/).map(w => `<span class="word">${marked(w)}</span>`).join(" ");
     }
     if (p.ask) el.ask.innerHTML = `${marked(p.ask.text)}${p.ask.sub ? `<span class="small">${marked(p.ask.sub)}</span>` : ""}`;
-    if (p.cta) el.cta.innerHTML = ctaHtml(p.cta);
+    if (p.cta) {
+      await loadCta(p.cta.kind);
+      el.cta.innerHTML = ctaHtml(p.cta);
+      el.cta.classList.add(p.cta.kind);
+    }
     return true;
   };
 
-  // The last card, alive: the game's picture drops in (the two people on it blink, a shine
-  // goes over it), the words and the stores pop in one by one, Jesus walks in at the bottom
-  // and a heart comes up over Him, gold sparkles rise all the time. Little text.
-  // Its moments (seconds after the card starts) are in plan.cta.beats (lib/plan.mjs), where
-  // their sounds are too.
+  // The last card, one of five (story.cta; their moments and sounds: CTA_KINDS in
+  // lib/plan.mjs). Always alive and with little text: gold sparkles rise, the words and
+  // the buttons pop in one by one, something of the game moves.
+  //   play      the game's picture drops in (its two people blink, a shine goes over it),
+  //             the stores; Jesus walks in at the bottom and a heart comes up over Him
+  //   community a chat bubble that types, people of the game gather around Jesus with balloons
+  //   donate    a heart beats, people pop up around it in wider and wider rings; Jesus
+  //   games     the covers of our other games dealt like cards; Jesus
+  //   follow    the teacher with her Bible shows a Follow button, which gets tapped
+  const CTA_TEXT = {
+    play: { big: "Play<br><b>Didactic</b> <b>Jesus</b> <b>Game</b>", pills: [["steam", "Steam"], ["android", "Android"], ["iphone", "iPhone"]] },
+    community: { big: "Join our <b>community</b>", pills: [["discord", "Discord"]] },
+    donate: { big: "Help the Bible reach <b>more</b> <b>people</b>", pills: [["donate", "Donate"]] },
+    games: { big: "More <b>Bible</b> <b>games</b> to play", pills: [["site", "biblegamesproject.com"]] },
+    follow: { big: "Follow for more <b>Bible</b> <b>stories</b>", pills: [], noLink: true },
+  };
   function ctaHtml(c) {
-    const words = t => t.split(" ").map(w => `<span class="w">${w}</span>`).join(" ");
-    if (c.kind === "discord") {
-      return `<canvas class="ctafx" width="1080" height="1920"></canvas>
-        <div class="big">${words("Join us on <b>Discord</b>")}</div>
-        <div class="pills"><span class="p discord">discord.gg/fY465r2kDx</span></div>
-        <div class="line"><i class="arrow"></i>Link in the description</div>`;
-    }
-    if (c.kind === "donate") {
-      return `<canvas class="ctafx" width="1080" height="1920"></canvas>
-        <div class="big">${words("Help us make <b>more Bible games</b>")}</div>
-        <div class="pills"><span class="p donate">biblegamesproject.com/donate</span></div>
-        <div class="line"><i class="arrow"></i>Link in the description</div>`;
-    }
+    const T = CTA_TEXT[c.kind];
+    const words = t => t.split(/(<br>| )/).filter(w => w && w !== " ").map(w => (w === "<br>" ? w : `<span class="w">${w}</span>`)).join(" ");
     return `<canvas class="ctafx" width="1080" height="1920"></canvas>
-      <div class="big">${words("Play")}<br>${words("<b>Didactic</b> <b>Jesus</b> <b>Game</b>")}</div>
-      <div class="pills"><span class="p steam">Steam</span><span class="p android">Android</span><span class="p iphone">iPhone</span></div>
-      <div class="line"><i class="arrow"></i>Link in the description</div>`;
+      <div class="big">${words(T.big)}</div>
+      <div class="pills">${T.pills.map(([cls, txt]) => `<span class="p ${cls}">${txt}</span>`).join("")}</div>
+      ${T.noLink ? "" : `<div class="line"><i class="arrow"></i>Link in the description</div>`}`;
+  }
+  // the pictures each card needs (loaded in setup)
+  const CTA_PICTURES = {
+    community: { people: ["2. Simón Pedro", "13. Maria Joven", "5. Juan", "1.1 Niños Random B1", "3. Andrés", "1.1 Mujeres Random A1"] },
+    donate: { people: ["1.1 Mujeres Random A1", "1.1. Hombre Random A2", "1.1 Niños Random B1", "1.1 Hombres Random B1", "1.1 Mujeres Random E1",
+      "1.1 Niños Random C2", "1.1 Hombres Random C1", "1.1 Mujer Random A2", "1.1 Hombres (Jerusalen) Random D1", "1.1 Niños Random C1",
+      "1.1 Mujeres Random B2", "1.1 Hombres Random E2", "1.1 Mujeres Random E3", "1.1. Hombre Random A5", "1.1 Niños Random C3", "1.1 Mujer Random A6"] },
+    games: { covers: ["the-lost-sheep", "bible-unlocked", "bible-trivia-run", "bibledoo"] },
+    follow: { teacher: "v3" },
+  };
+  async function loadCta(kind) {
+    const P = CTA_PICTURES[kind] || {};
+    img.people = await Promise.all((P.people || []).map(n => load("/img/characters/" + encodeURIComponent(n + ".png"))));
+    img.covers = await Promise.all((P.covers || []).map(n => load(`/__video/studio/cta/${n}.webp`)));
+    if (P.teacher) img.ctaTeacher = await load(`/__video/narrator/poses/${P.teacher}-closed.png`);
   }
   const backOut = k => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(k - 1, 3) + c1 * Math.pow(k - 1, 2); };
   const pop = (k, d = 0.32) => { const x = clamp(k / d); return x <= 0 ? 0 : backOut(x); };
@@ -132,6 +151,276 @@
     const r = () => ((s = (s * 16807) % 2147483647) - 1) / 2147483646;
     return Array.from({ length: 46 }, () => ({ x: r() * 1080, y: r() * 1920, v: 40 + r() * 90, size: 3 + r() * 6, ph: r() * 6.28, sw: r() * 30 }));
   })();
+  // a character of an RPG Maker sheet (up to 8 people, 3x4 frames of 48 px; the game's
+  // townspeople sheets have only the first): n = which person,
+  // row 0 down / 1 left / 2 right / 3 up, pat 0-2; drawn with its feet at (x, y)
+  function sprite(g, sheet, n, row, pat, x, y, scale) {
+    const fw = 48, sx = (n % 4) * 144 + pat * fw, sy = Math.floor(n / 4) * 192 + row * fw;
+    g.save();
+    g.globalAlpha *= 0.32;
+    g.fillStyle = "#000";
+    g.beginPath();
+    g.ellipse(x, y - 2, fw * scale * 0.3, fw * scale * 0.08, 0, 0, Math.PI * 2);
+    g.fill();
+    g.restore();
+    g.imageSmoothingEnabled = false;
+    g.drawImage(sheet, sx, sy, fw, fw, x - (fw * scale) / 2, y - fw * scale + 4 * scale, fw * scale, fw * scale);
+    g.imageSmoothingEnabled = true;
+  }
+  // a balloon of the game (img/system/Balloon.png): row 0 !, 2 music, 3 heart, 7 ..., 8 idea
+  function balloon(g, row, bk, x, y, scale) {
+    if (bk < 0 || bk > 1.4) return;
+    const f = bk < 0.72 ? Math.min(7, Math.floor(bk / 0.09)) : 5 + (Math.floor(bk / 0.12) % 3);
+    g.imageSmoothingEnabled = false;
+    g.drawImage(img.balloon, f * 48, row * 48, 48, 48, x - 24 * scale, y - 48 * scale, 48 * scale, 48 * scale);
+    g.imageSmoothingEnabled = true;
+  }
+  // Jesus walks in from the left to the middle, looks at us, a heart comes up over Him
+  function walkingJesus(g, k, J) {
+    const walkK = clamp((k - J.from) / (J.stop - J.from));
+    const jx = -120 + (540 + 120) * (1 - Math.pow(1 - walkK, 1.6)), jy = 1720;
+    const walking = k >= J.from && k < J.stop;
+    const row = k < J.stop + 0.12 ? 2 : 0;
+    const pat = walking ? [0, 1, 2, 1][Math.floor((k - J.from) / 0.14) % 4] : 1;
+    if (k < J.from) return;
+    sprite(g, img.jesus, 0, row, pat, jx, jy + 10, 6);
+    balloon(g, 3, k - J.heart, jx + 40, jy - 196, 4);
+  }
+  // a rounded picture with a gold border and a shadow, centred on (0, 0)
+  function framed(g, picture, w, h, r, shineAt, k) {
+    const X = -w / 2, Y = -h / 2;
+    const rr = () => { g.beginPath(); g.roundRect(X, Y, w, h, r); };
+    g.save();
+    g.shadowColor = "rgba(0,0,0,.6)";
+    g.shadowBlur = 40;
+    g.shadowOffsetY = 14;
+    rr(); g.fillStyle = "#0b1730"; g.fill();
+    g.restore();
+    g.save();
+    rr(); g.clip();
+    g.drawImage(picture, X, Y, w, h);
+    for (const s of shineAt || []) {
+      const q = (k - s) / 0.55;
+      if (q < 0 || q > 1) continue;
+      const sxp = X - 300 + q * (w + 600);
+      const grad = g.createLinearGradient(sxp - 120, 0, sxp + 120, 0);
+      grad.addColorStop(0, "rgba(255,255,255,0)");
+      grad.addColorStop(0.5, "rgba(255,250,225,.45)");
+      grad.addColorStop(1, "rgba(255,255,255,0)");
+      g.save();
+      g.transform(1, 0, -0.35, 1, 0, 0);
+      g.fillStyle = grad;
+      g.fillRect(sxp - 140, Y - 20, 280, h + 40);
+      g.restore();
+    }
+    g.restore();
+    rr();
+    g.lineWidth = 6;
+    g.strokeStyle = "rgba(255,212,94,.9)";
+    g.stroke();
+  }
+  function heartPath(g, x, y, s) {
+    g.beginPath();
+    g.moveTo(x, y + s * 0.35);
+    g.bezierCurveTo(x - s * 1.1, y - s * 0.35, x - s * 0.55, y - s * 1.05, x, y - s * 0.5);
+    g.bezierCurveTo(x + s * 0.55, y - s * 1.05, x + s * 1.1, y - s * 0.35, x, y + s * 0.35);
+    g.closePath();
+  }
+
+  const CTA_DRAW = {
+    play(g, k, b, c) {
+      const d = pop(k - b.card, 0.55);
+      const drop = 1 - clamp((k - b.card) / 0.55);
+      g.save();
+      g.translate(CARD.x + CARD.w / 2, CARD.y + CARD.h / 2 - 300 * Math.pow(drop, 2));
+      g.rotate(-0.06 * drop);
+      g.scale(0.8 + 0.2 * d, 0.8 + 0.2 * d);
+      g.globalAlpha = clamp((k - b.card) / 0.2);
+      // the picture, slowly coming closer, its two people blinking (title screen frames)
+      const pic = document.createElement("canvas");
+      pic.width = CARD.w; pic.height = CARD.h;
+      const p = pic.getContext("2d");
+      const z = 1 + 0.07 * ease(clamp((k - b.card) / (c.to - c.from)));
+      p.translate(CARD.w / 2, CARD.h / 2); p.scale(z, z); p.translate(-CARD.w / 2, -CARD.h / 2);
+      p.drawImage(img.cover, 0, 0, CARD.w, CARD.h);
+      const sx = CARD.w / 1280, sy = CARD.h / 720;
+      for (const [im, box, at] of [[img.blinkJ, [224, 247, 126, 49], b.blink[0]], [img.blink, [882, 326, 136, 47], b.blink[1]]]) {
+        const f = BLINK_STEPS[Math.floor((k - at) * 60)];
+        if (k >= at && f) p.drawImage(im, 0, (f - 1) * box[3], box[2], box[3], box[0] * sx, box[1] * sy, box[2] * sx, box[3] * sy);
+      }
+      framed(g, pic, CARD.w, CARD.h, 30, b.shine, k);
+      g.restore();
+      walkingJesus(g, k, b.jesus);
+    },
+    community(g, k, b) {
+      // a chat bubble drops in and types, then a heart in it
+      const q = pop(k - b.bubble, 0.5);
+      if (q > 0) {
+        g.save();
+        g.translate(540, 560);
+        g.scale(q, q);
+        g.shadowColor = "rgba(0,0,0,.5)"; g.shadowBlur = 40; g.shadowOffsetY = 14;
+        const grad = g.createLinearGradient(0, -190, 0, 190);
+        grad.addColorStop(0, "#7b86ff"); grad.addColorStop(1, "#5865f2");
+        g.fillStyle = grad;
+        g.beginPath(); g.roundRect(-330, -190, 660, 340, 90); g.fill();
+        g.beginPath(); g.moveTo(-170, 140); g.lineTo(-250, 250); g.lineTo(-60, 148); g.fill();
+        g.shadowColor = "transparent";
+        g.fillStyle = "#fff";
+        const typing = k < b.balloons[0];
+        if (typing) {
+          for (let i = 0; i < 3; i++) {
+            const bounce = Math.max(0, Math.sin((k - b.bubble) * 9 - i * 0.9)) * 26;
+            g.beginPath(); g.arc(-130 + i * 130, -20 - bounce, 38, 0, Math.PI * 2); g.fill();
+          }
+        } else {
+          const hq = pop(k - b.balloons[0], 0.4);
+          g.fillStyle = "#ff5c7a";
+          heartPath(g, 0, -10, 120 * hq * (1 + 0.05 * Math.sin(k * 8)));
+          g.fill();
+        }
+        g.restore();
+      }
+      // people come from both sides and stand around Jesus; balloons over them in turn
+      const spots = [-330, 330, -175, 175, -470, 470];
+      const groundOf = x => 1770 - Math.abs(x) * 0.12;
+      const balloons = [3, 2, 8, 0, 3, 2];
+      const people = img.people.map((sheet, i) => {
+        const tx = spots[i], from = b.people[i], kk = clamp((k - from) / b.walk);
+        const sx = tx < 0 ? -700 : 700;
+        const x = 540 + sx + (tx - sx) * (1 - Math.pow(1 - kk, 2));
+        const walking = k >= from && kk < 1;
+        const row = !walking && kk >= 1 ? 0 : tx < 0 ? 2 : 1;
+        return { sheet, x, y: groundOf(tx), row, pat: walking ? [0, 1, 2, 1][Math.floor((k - from) / 0.13) % 4] : 1, scale: 4.2 - Math.abs(tx) * 0.0012, i };
+      });
+      const all = [...people, { sheet: img.jesus, x: 540, y: 1780, row: 0, pat: 1, scale: 4.6, i: -1 }].sort((a, c) => a.y - c.y);
+      for (const p of all) {
+        if (p.i >= 0 && k < b.people[p.i]) continue;
+        sprite(g, p.sheet, 0, p.row, p.pat, p.x, p.y, p.scale);
+        if (p.i >= 0) balloon(g, balloons[p.i], k - b.balloons[p.i], p.x + 20, p.y - 48 * p.scale, 3);
+      }
+    },
+    donate(g, k, b) {
+      // a beating heart, and people popping up around it, more and more
+      const cx = 540, cy = 560;
+      const hq = pop(k - b.heart, 0.5);
+      const beat = 1 + 0.08 * Math.max(0, Math.sin(k * 7)) ** 3;
+      g.save();
+      g.shadowColor = "rgba(255,190,80,.8)"; g.shadowBlur = 60;
+      const grad = g.createLinearGradient(0, cy - 120, 0, cy + 60);
+      grad.addColorStop(0, "#ffe07a"); grad.addColorStop(1, "#f0a52e");
+      g.fillStyle = grad;
+      heartPath(g, cx, cy + 30, 130 * hq * beat);
+      g.fill();
+      g.restore();
+      const rings = [[6, 170, 1.9], [10, 255, 1.6]];
+      let n = 0;
+      rings.forEach(([count, r, scale], ri) => {
+        for (let i = 0; i < count; i++, n++) {
+          const at = b.rings[ri] + i * 0.035;
+          const q = pop(k - at, 0.3);
+          if (q <= 0) continue;
+          const a = -Math.PI / 2 + (i + ri * 0.5) * ((Math.PI * 2) / count);
+          const x = cx + Math.cos(a) * r, y = cy + Math.sin(a) * r * 0.92 + 40;
+          // a thin gold line from the heart to them
+          g.save();
+          g.globalAlpha = 0.35 * clamp((k - at) / 0.3);
+          g.strokeStyle = "#ffd45e"; g.lineWidth = 3;
+          g.beginPath(); g.moveTo(cx, cy); g.lineTo(cx + (x - cx) * 0.8, cy + (y - 40 - cy) * 0.8); g.stroke();
+          g.restore();
+          g.save();
+          g.translate(x, y);
+          g.scale(q, q);
+          sprite(g, img.people[n % img.people.length], 0, 0, 1, 0, 0, scale);
+          g.restore();
+        }
+      });
+      // a third, wider ring that just glows: and more people
+      const wq = clamp((k - b.rings[2]) / 0.6);
+      if (wq > 0) {
+        g.save();
+        g.globalAlpha = 0.5 * (1 - wq * 0.4);
+        g.strokeStyle = "#ffd45e"; g.lineWidth = 5;
+        g.setLineDash([4, 22]);
+        g.beginPath(); g.ellipse(cx, cy + 40, 300 + 60 * ease(wq), 260 + 55 * ease(wq), 0, 0, Math.PI * 2); g.stroke();
+        g.restore();
+      }
+      walkingJesus(g, k, b.jesus);
+    },
+    games(g, k, b) {
+      // the covers dealt like cards, a little fanned
+      const size = 250;
+      img.covers.forEach((cover, i) => {
+        const at = b.cards[i], q = pop(k - at, 0.45), m = clamp((k - at) / 0.45);
+        if (k < at) return;
+        const x = 540 + (i - 1.5) * 238, y = 575 + Math.abs(i - 1.5) * 22;
+        const rot = (i - 1.5) * 0.07;
+        g.save();
+        g.translate(x, y + (1 - ease(m)) * 900);
+        g.rotate(rot + (1 - m) * (i % 2 ? 0.5 : -0.5));
+        g.scale(0.85 + 0.15 * q, 0.85 + 0.15 * q);
+        // a little float
+        g.translate(0, Math.sin(k * 2.2 + i) * 6);
+        framed(g, cover, size, size, 24, b.shine.map(s => s + i * 0.12), k);
+        g.restore();
+      });
+      walkingJesus(g, k, b.jesus);
+    },
+    follow(g, k, b) {
+      // the teacher comes up from below, a Follow button pops in beside her hand and gets tapped
+      const tq = ease(clamp((k - b.teacher) / 0.45));
+      const t = img.ctaTeacher;
+      if (t) {
+        const w = 1000, h = (w * t.height) / t.width;
+        g.drawImage(t, 40, 1920 - h + 60 + (1 - tq) * 500 + Math.sin(k * 2.1) * 4, w, h);
+      }
+      const bq = pop(k - b.button, 0.4);
+      if (bq <= 0) return;
+      const tapped = k >= b.tap, press = k >= b.tap - 0.12 && k < b.tap + 0.1 ? 0.92 : 1;
+      g.save();
+      g.translate(540, 640);
+      g.scale(bq * press, bq * press);
+      g.shadowColor = "rgba(0,0,0,.5)"; g.shadowBlur = 30; g.shadowOffsetY = 12;
+      g.fillStyle = tapped ? "#ffffff" : "#ff3d5a";
+      g.beginPath(); g.roundRect(-330, -95, 660, 190, 95); g.fill();
+      g.shadowColor = "transparent";
+      g.fillStyle = tapped ? "#1a1f33" : "#fff";
+      g.strokeStyle = g.fillStyle;
+      g.lineWidth = 16; g.lineCap = "round"; g.lineJoin = "round";
+      g.beginPath();
+      if (tapped) { g.moveTo(-250, 0); g.lineTo(-215, 34); g.lineTo(-155, -36); }
+      else { g.moveTo(-245, 0); g.lineTo(-165, 0); g.moveTo(-205, -40); g.lineTo(-205, 40); }
+      g.stroke();
+      g.font = '76px "BGPRound"';
+      g.textAlign = "left"; g.textBaseline = "middle";
+      g.fillText(tapped ? "Following" : "Follow", -120, 6);
+      g.restore();
+      // the tap: a ring, then hearts flying up
+      const rk = k - b.tap;
+      if (rk > -0.1 && rk < 0.5) {
+        g.save();
+        g.globalAlpha = clamp(1 - rk / 0.5);
+        g.strokeStyle = "#fff"; g.lineWidth = 8;
+        g.beginPath(); g.arc(700, 660, 40 + Math.max(0, rk) * 260, 0, Math.PI * 2); g.stroke();
+        g.restore();
+      }
+      if (rk > 0) {
+        for (let i = 0; i < 7; i++) {
+          const hk = rk - i * 0.05;
+          if (hk < 0 || hk > 1.6) continue;
+          const a = -Math.PI / 2 + (i - 3) * 0.32;
+          const dist = 160 + hk * 420;
+          g.save();
+          g.globalAlpha = clamp(1.6 - hk);
+          g.fillStyle = i % 2 ? "#ff5c7a" : "#ffd45e";
+          heartPath(g, 540 + Math.cos(a) * dist, 640 + Math.sin(a) * dist, 34 + (i % 3) * 8);
+          g.fill();
+          g.restore();
+        }
+      }
+    },
+  };
+
   function renderCta(t) {
     const c = plan.cta, b = c.beats, k = t - c.from;
     const cv = el.cta.querySelector("canvas.ctafx");
@@ -151,81 +440,7 @@
       g.restore();
     }
     g.globalAlpha = 1;
-    // the picture: drops in, then slowly comes closer
-    const d = pop(k - b.card, 0.55);
-    const drop = 1 - clamp((k - b.card) / 0.55);
-    g.save();
-    g.translate(CARD.x + CARD.w / 2, CARD.y + CARD.h / 2 - 300 * Math.pow(drop, 2));
-    g.rotate(-0.06 * drop);
-    g.scale(0.8 + 0.2 * d, 0.8 + 0.2 * d);
-    g.globalAlpha = clamp((k - b.card) / 0.2);
-    g.shadowColor = "rgba(0,0,0,.6)";
-    g.shadowBlur = 50;
-    g.shadowOffsetY = 18;
-    const R = 30, X = -CARD.w / 2, Y = -CARD.h / 2;
-    const rr = () => { g.beginPath(); g.roundRect(X, Y, CARD.w, CARD.h, R); };
-    rr(); g.fillStyle = "#0b1730"; g.fill();
-    g.shadowColor = "transparent";
-    g.save();
-    rr(); g.clip();
-    const z = 1 + 0.07 * ease(clamp((k - b.card) / (c.to - c.from)));
-    g.translate(0, 0);
-    g.scale(z, z);
-    g.drawImage(img.cover, X, Y, CARD.w, CARD.h);
-    // the two people blink (frames of the title screen)
-    const sx = CARD.w / 1280, sy = CARD.h / 720;
-    for (const [im, box, at] of [[img.blinkJ, [224, 247, 126, 49], b.blink[0]], [img.blink, [882, 326, 136, 47], b.blink[1]]]) {
-      const f = BLINK_STEPS[Math.floor((k - at) * 60)];
-      if (k >= at && f) g.drawImage(im, 0, (f - 1) * box[3], box[2], box[3], X + box[0] * sx, Y + box[1] * sy, box[2] * sx, box[3] * sy);
-    }
-    g.restore();
-    // a shine going over it
-    for (const s of b.shine) {
-      const q = (k - s) / 0.55;
-      if (q < 0 || q > 1) continue;
-      g.save();
-      rr(); g.clip();
-      const sxp = X - 300 + q * (CARD.w + 600);
-      const grad = g.createLinearGradient(sxp - 120, 0, sxp + 120, 0);
-      grad.addColorStop(0, "rgba(255,255,255,0)");
-      grad.addColorStop(0.5, "rgba(255,250,225,.45)");
-      grad.addColorStop(1, "rgba(255,255,255,0)");
-      g.transform(1, 0, -0.35, 1, 0, 0);
-      g.fillStyle = grad;
-      g.fillRect(sxp - 140, Y - 20, 280, CARD.h + 40);
-      g.restore();
-    }
-    rr();
-    g.lineWidth = 6;
-    g.strokeStyle = "rgba(255,212,94,.9)";
-    g.stroke();
-    g.restore();
-    // Jesus walks in and looks at us; a heart comes up
-    const J = b.jesus, S = 6, fw = 48;
-    const walkK = clamp((k - J.from) / (J.stop - J.from));
-    const jx = -120 + (540 + 120) * (1 - Math.pow(1 - walkK, 1.6));
-    const jy = 1720;
-    const walking = k >= J.from && k < J.stop;
-    const row = k < J.stop + 0.12 ? 2 : 0; // facing right while walking, then down to us
-    const pat = walking ? [0, 1, 2, 1][Math.floor((k - J.from) / 0.14) % 4] : 1;
-    if (k >= J.from) {
-      g.save();
-      g.globalAlpha = 0.35;
-      g.fillStyle = "#000";
-      g.beginPath();
-      g.ellipse(jx, jy + 10, 84, 20, 0, 0, Math.PI * 2);
-      g.fill();
-      g.restore();
-      g.imageSmoothingEnabled = false;
-      g.drawImage(img.jesus, pat * fw, row * fw, fw, fw, jx - (fw * S) / 2, jy - fw * S + 24 - (walking && pat !== 1 ? 0 : 0), fw * S, fw * S);
-      const bk = k - J.heart;
-      if (bk >= 0 && bk < 1.4) {
-        const bf = Math.min(7, Math.floor(bk / 0.09));
-        const showFrame = bk < 0.72 ? bf : 5 + (Math.floor(bk / 0.12) % 3);
-        g.drawImage(img.balloon, showFrame * 48, 3 * 48, 48, 48, jx - 24 * 4 + 40, jy - fw * S - 100, 48 * 4, 48 * 4);
-      }
-      g.imageSmoothingEnabled = true;
-    }
+    CTA_DRAW[c.kind](g, k, b, c);
     // the words, one after the other
     el.cta.querySelectorAll(".big .w").forEach((w, i) => {
       const q = pop(k - b.title - i * 0.11, 0.3);
@@ -238,6 +453,7 @@
       p.style.transform = `scale(${q})`;
     });
     const line = el.cta.querySelector(".line");
+    if (!line) return;
     const lq = clamp((k - b.link) / 0.3);
     line.style.opacity = lq;
     line.style.transform = `scale(${0.9 + 0.1 * ease(lq) + (k > b.link + 0.3 ? 0.04 * Math.sin((k - b.link) * 6) : 0)})`;

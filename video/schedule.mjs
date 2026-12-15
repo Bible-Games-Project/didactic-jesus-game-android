@@ -35,7 +35,18 @@ async function loadStory(id) {
   return (await import(join(VIDEO, "stories", id + ".mjs"))).default;
 }
 
-// the texts of the post (English): hook, summary, citation, the game, hashtags
+// the line of the post that goes with the video's last card (story.cta, lib/plan.mjs CTA_KINDS):
+// its link first; the game is always named
+function ctaText(kind, bio) {
+  const inBio = bio ? " (link in bio)" : "";
+  const game = `🎮 Live the Gospel in Didactic Jesus Game. Play it on Steam: ${LINKS.steam}${inBio}\nAlso on Android and iPhone.`;
+  if (kind === "community") return `💬 Join our community on Discord: ${LINKS.discord}${inBio}\n\n` + game;
+  if (kind === "donate") return `❤️ Help the Bible reach more people: ${LINKS.donate}${inBio}\n\n` + game;
+  if (kind === "games") return `🕹️ More Bible games to play: ${LINKS.games}${inBio}\n\n` + game;
+  return game; // play, follow
+}
+
+// the texts of the post (English): hook, summary, citation, the last card's link, hashtags
 export function texts(story) {
   const hook = story.lines.find(l => l.role === "hook").say;
   const emoji = (story.title.match(/\p{Extended_Pictographic}️?$/u) || [""])[0];
@@ -44,7 +55,7 @@ export function texts(story) {
     `${hook}${emoji ? " " + emoji : ""}`,
     p.summary,
     `📖 ${p.citation}`,
-    `🎮 Live the Gospel in Didactic Jesus Game. Play it on Steam: ${LINKS.steam}${bio ? " (link in bio)" : ""}\nAlso on Android and iPhone.`,
+    ctaText(story.cta || "play", bio),
     p.hashtags.join(" "),
   ].join("\n\n");
   let title = story.title;

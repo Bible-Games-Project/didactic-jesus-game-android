@@ -1,5 +1,40 @@
 [
  {
+  "id": "cta-play",
+  "title": "Final 1 · Jugar a Didactic Jesus Game",
+  "seconds": 5,
+  "made": 1797374543109,
+  "note": "final del vídeo (CTA)"
+ },
+ {
+  "id": "cta-community",
+  "title": "Final 2 · Únete a la comunidad (Discord)",
+  "seconds": 5,
+  "made": 1797374483762,
+  "note": "final del vídeo (CTA)"
+ },
+ {
+  "id": "cta-donate",
+  "title": "Final 3 · Dona para llegar a más gente",
+  "seconds": 5,
+  "made": 1797374456533,
+  "note": "final del vídeo (CTA)"
+ },
+ {
+  "id": "cta-games",
+  "title": "Final 4 · Nuestros otros juegos",
+  "seconds": 5,
+  "made": 1797374513142,
+  "note": "final del vídeo (CTA)"
+ },
+ {
+  "id": "cta-follow",
+  "title": "Final 5 · Síguenos",
+  "seconds": 5,
+  "made": 1797374431120,
+  "note": "final del vídeo (CTA)"
+ },
+ {
   "id": "john8-writing-v3",
   "title": "What did Jesus write on the ground? ✍️",
   "seconds": 22,
