@@ -1,0 +1,10 @@
+{
+  "name": "bgp-videos",
+  "private": true,
+  "type": "module",
+  "description": "Short videos (reels) of Didactic Jesus Game: recorder, voice, publishing and comments. See README.md.",
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "pngjs": "^7.0.0"
+  }
+}

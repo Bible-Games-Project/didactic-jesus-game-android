@@ -1,0 +1,6 @@
+{
+  "source": "img/titles1/Portada Final (Mida portada Joc).png",
+  "crop": [700, 160, 560, 560],
+  "blink": { "image": "img/system/TitleBlink_Woman.png", "box": [182, 166, 136, 47], "frames": 3 },
+  "mouth": { "left": [236, 244], "right": [272, 239] }
+}

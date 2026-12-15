@@ -172,6 +172,7 @@
     /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 
   function fitSize() {
+    if (window.BGP_FilmSize) return window.BGP_FilmSize(); // the video recorder's size (BGP_Film.js)
     let w = window.innerWidth || base.w, h = window.innerHeight || base.h;
     if (isPhone() && h > w) [w, h] = [h, w]; // it is played sideways
     const ratio = Math.min(Math.max(w / h, 4 / 3), 2.4);

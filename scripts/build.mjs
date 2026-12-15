@@ -48,3 +48,10 @@ if (Object.keys(creator).length) {
   setPluginParameters("BGP_Creator", creator);
   console.log("Joan Sabé's links:", creator);
 }
+
+// The preview site only (not the apps, not Steam): the short videos waiting for the owner's
+// OK and the narrator's voice choice, at /review/ (video/README.md).
+if ((env.GITHUB_WORKFLOW || "").startsWith("Preview") || env.BGP_REVIEW === "1") {
+  cpSync("video/review", "dist/review", { recursive: true });
+  console.log("Added the videos to review: dist/review/");
+}

@@ -1,0 +1,36 @@
+{
+  "voice": {
+    "name": null,
+    "id": null,
+    "model": "eleven_multilingual_v2",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.15,
+      "use_speaker_boost": true
+    }
+  },
+  "uploadPost": {
+    "profile": "Brand_2_BibleFun",
+    "platforms": [
+      "youtube",
+      "tiktok",
+      "instagram",
+      "facebook",
+      "pinterest"
+    ],
+    "timeUTC": "23:00",
+    "firstDay": "2026-12-20",
+    "facebookPageId": "1020908321106180",
+    "pinterestBoardId": "269090215174938478"
+  },
+  "links": {
+    "steam": "https://store.steampowered.com/app/2138140/Didactic_Jesus_Game/",
+    "discord": "https://discord.gg/fY465r2kDx",
+    "donate": "https://biblegamesproject.com/donate"
+  },
+  "comments": {
+    "days": 7,
+    "maxPerNight": 40
+  }
+}

@@ -1,0 +1,58 @@
+# Videos (reels) for the channel
+
+Short vertical videos (1080x1920, about 20 s) that make people want to play Didactic Jesus
+Game. Everything published is in English. From 20 Dec 2026 the Brand_2_BibleFun profile
+publishes only these (until the 19th, another project's Exodus Survivors videos: never touch them).
+
+## The shape of a video
+
+1. **Hook**: a curious, little-known question about Jesus, big on screen and spoken first,
+   with the teacher (the woman of the title picture) talking.
+2. **Answer**: short, with the Bible's words and where they are on a card. Only facts checked
+   in the Bible (`node scripts/i18n/bible.mjs`, BSB): never invent a fact or a verse number;
+   if unsure, leave it out.
+3. **Question** inviting comments (the teacher again).
+4. **Call to action** card, in turn: `play` (Steam, Android, iPhone), `discord`, `donate`.
+
+## Making one
+
+1. Write `video/stories/<id>.mjs` (copy `john8-writing.mjs`): `lines` (what she says, with
+   `role: "hook"` first and `role: "ask"` last; `shot`, `cut`, `slow`, `verse`, `layout:
+   "landscape"` for real gameplay with the message box, `tag`), `prepare` and `shots`
+   (functions run in the game page with `BGP_Film`), `post` (summary, citation, hashtags),
+   `cta`, `music` (a soft track of the game, `audio/bgm`).
+2. `bun run build`, then try pictures: `node video/render.mjs <id> --stills 1,5,9`
+   (in `video/out/<id>/`; `PROBE="js"` prints something from the game at each).
+3. The voice: `bun video/voice.mjs <id>` (ElevenLabs, voice in `config.json`; only changed
+   lines cost characters; `--credits` shows what is left). Kept in `video/voices/<id>/`.
+4. `node video/render.mjs <id> --review` -> `video/out/<id>/<id>.mp4` (the real one) and a
+   small copy in `video/review/` for the owner (`/review/` on the preview site; `--mix` redoes
+   only the sound). Heavy steps one at a time (little memory). About 4 s per video second.
+5. Show it to the owner and wait for their yes before scheduling.
+
+### Filming mode (`js/plugins/BGP_Film.js`)
+
+Only with `?film=1` in the address. Virtual clock (`BGP_Film.freeze()`, `step(n)`), new game
+on any map (`newGame(map, x, y, {size, dir, switches})`: switches only in that recording,
+never in the game data), camera (`cam(x, y, zoom, frames)`), hide the interface
+(`setClean(true | "messages")`), size (`resize(w, h, scale)`: 540x960 portrait, 1280x720
+landscape), messages (`say(face, index, name, text)`), people (`who`/`set`/`spawn`/`remove`/`walk`/`hideEvents`, `anim`, `balloon`, `hold`/`press` to play with keys). The studio on top (`video/studio/`) draws the texts, the teacher (her
+picture `narrator/teacher.png`, blink from `img/system/TitleBlink_Woman.png`, mouth from the
+voice's timing) and the cards.
+
+## Publishing (`bun video/schedule.mjs`)
+
+- `list`: everything scheduled on the account (look before scheduling) and our next free day.
+- `preview <id>`, then, **only after the owner's yes**, `add <id> --approved`: one video a day
+  at **23:00 UTC** on Brand_2_BibleFun (YouTube, TikTok, Instagram, Facebook, Pinterest).
+  Never at or near 17:00 UTC; never a day that already has a Brand_2 post; never touch other
+  profiles. Description: hook, summary, citation, the Steam link (TikTok and Instagram add
+  "link in bio"), hashtags.
+- Each scheduled video is written in `video/schedule.json` (commit it). `cancel <id>` takes
+  one of ours back.
+
+## Comments (`bun video/comments.mjs`)
+
+`list` (new comments of the last 7 days, not answered, discarded or already replied to; not
+before 20 Dec 2026; Pinterest cannot be read), `reply <key> <text>`, `discard <key> [why]`.
+State in `video/comments.json` (commit it). The rules for answering are in AGENTS.md.
