@@ -494,6 +494,19 @@
     });
   }
 
+  // A gold ring that spreads out from the button when something is in reach (seen around the thumb)
+  function rippleBitmap() {
+    return circleBitmap(BUTTON_R + 8, (c, m, r) => {
+      c.beginPath();
+      c.arc(m, m, r - 4, 0, Math.PI * 2);
+      c.lineWidth = 9;
+      c.strokeStyle = GOLD;
+      c.shadowColor = GOLD;
+      c.shadowBlur = 8;
+      c.stroke();
+    });
+  }
+
   function Sprite_BgpTouch() { this.initialize(...arguments); }
   Sprite_BgpTouch.prototype = Object.create(Sprite.prototype);
   Sprite_BgpTouch.prototype.constructor = Sprite_BgpTouch;
@@ -502,7 +515,9 @@
     this.opacity = 0;
     this._pad = this.makePart(padBitmap());
     this._knob = this.makePart(knobBitmap());
+    this._ripples = [this.makePart(rippleBitmap()), this.makePart(rippleBitmap())];
     this._button = this.makePart(buttonBitmap());
+    this._grow = 1;
     this.place();
   };
   Sprite_BgpTouch.prototype.makePart = function(bitmap) {
@@ -515,6 +530,7 @@
     const p = padCenter(), b = buttonCenter();
     this._pad.move(p.x, p.y);
     this._button.move(b.x, b.y);
+    for (const r of this._ripples) r.move(b.x, b.y);
   };
   Sprite_BgpTouch.prototype.update = function() {
     Sprite.prototype.update.call(this);
@@ -538,7 +554,14 @@
     const t = Graphics.frameCount - hintAt;
     const pulse = t >= 0 && t < 40 ? 1 + 0.12 * Math.sin((t / 40) * Math.PI * 2) * (1 - t / 40) : 1;
     if (t >= 0 && t < 40) this._button.opacity = 255;
-    this._button.scale.set(pressed ? 0.92 : pulse);
+    // in reach: the button grows a little and gold rings spread out from it
+    this._grow += ((this._useful ? 1.14 : 1) - this._grow) * 0.2;
+    this._button.scale.set(pressed ? 0.92 * this._grow : pulse * this._grow);
+    this._ripples.forEach((r, i) => {
+      const k = ((Graphics.frameCount + i * 45) % 90) / 90; // 0..1, two rings half a beat apart
+      r.scale.set(this._grow * (1 + 0.6 * k));
+      r.opacity = this._useful && !pressed ? 230 * (1 - k) : Math.max(0, r.opacity - 30);
+    });
     this._button.setColorTone(pressed ? [-50, -50, -50, 0] : [0, 0, 0, 0]);
   };
 
