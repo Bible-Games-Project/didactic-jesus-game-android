@@ -184,7 +184,73 @@
     if (player.canPass(x, y, d)) return false;
     const x2 = $gameMap.roundXWithDirection(x, d), y2 = $gameMap.roundYWithDirection(y, d);
     return $gameMap.eventsXy(x2, y2).some(e =>
-      e.page() && !e._erased && (e._trigger === 1 || e._trigger === 2) && e.isNormalPriority());
+      e.page() && !e._erased && (e._trigger === 1 || e._trigger === 2) && e.isNormalPriority() && !walkBlocked(e));
+  }
+
+  //---------------------------------------------------------------------------
+  // Talking: walking into someone starts the talk the first time only
+  //---------------------------------------------------------------------------
+  // Most of the game's people start talking when walked into. With the joystick that made
+  // the same talk start again and again (the thumb still pushing after it, or brushing past).
+  // Once someone has talked, walking into them does nothing until they have something new to
+  // say (another page of the event); the action button always talks, and pulses when a walk
+  // into someone was let pass. Doors and invisible triggers are not changed.
+  const talked = new Set();
+  const talkKey = e => $gameMap.mapId() + ":" + e.eventId() + ":" + e._pageIndex;
+  // (someone seen, standing where people stand, whose page shows text: not puzzles pushed by walking)
+  const talks = new WeakMap();
+  const isFigure = e => {
+    if (!(e.characterName() || e.tileId()) || !e.isNormalPriority() || !e.page()) return false;
+    const list = e.list();
+    if (!talks.has(list)) talks.set(list, list.some(c => c.code === 101));
+    return talks.get(list);
+  };
+  function walkBlocked(e) {
+    return enabled() && isFigure(e) && talked.has(talkKey(e));
+  }
+  let hintAt = -999; // the frame a walk into someone was let pass (the button pulses)
+  const _Game_Event_start = Game_Event.prototype.start;
+  Game_Event.prototype.start = function() {
+    _Game_Event_start.call(this);
+    if (this._starting && isFigure(this)) talked.add(talkKey(this));
+  };
+  const _Game_Player_startMapEvent = Game_Player.prototype.startMapEvent;
+  Game_Player.prototype.startMapEvent = function(x, y, triggers, normal) {
+    if (triggers.includes(0) || !enabled()) return _Game_Player_startMapEvent.call(this, x, y, triggers, normal);
+    if ($gameMap.isEventRunning()) return;
+    for (const event of $gameMap.eventsXy(x, y)) {
+      if (!event.isTriggerIn(triggers) || event.isNormalPriority() !== normal) continue;
+      if (walkBlocked(event)) {
+        if (Graphics.frameCount - hintAt > 60) hintAt = Graphics.frameCount;
+      } else event.start();
+    }
+  };
+
+  // Something the action button can start: an event with commands that do something
+  // (not only comments), started by the button or by touch, standing where people stand.
+  const doesSomething = new WeakMap();
+  function startable(e) {
+    if (!e.page() || e._erased || !e.isTriggerIn([0, 1, 2]) || !e.isNormalPriority()) return false;
+    const list = e.list();
+    if (!doesSomething.has(list)) doesSomething.set(list, list.some(c => c.code !== 0 && c.code !== 108 && c.code !== 408));
+    return doesSomething.get(list);
+  }
+  const startableAt = (x, y) => $gameMap.eventsXy(x, y).some(startable);
+  // Is there anything the button would start now? (in front, across a counter, beside, behind,
+  // on a corner, or under the player)
+  function somethingToDo(player) {
+    if (player.isInVehicle()) return true;
+    const x = player.x, y = player.y, d = player.direction();
+    const fx = $gameMap.roundXWithDirection(x, d), fy = $gameMap.roundYWithDirection(y, d);
+    if ($gameMap.isCounter(fx, fy) && startableAt($gameMap.roundXWithDirection(fx, d), $gameMap.roundYWithDirection(fy, d))) return true;
+    if ($gameMap.eventsXy(x, y).some(e => e.page() && !e._erased && e.isTriggerIn([0]) && !e.isNormalPriority() &&
+        e.list().length > 1)) return true;
+    for (let dy = -1; dy <= 1; dy++) {
+      for (let dx = -1; dx <= 1; dx++) {
+        if ((dx || dy) && startableAt($gameMap.roundX(x + dx), $gameMap.roundY(y + dy))) return true;
+      }
+    }
+    return false;
   }
 
   // The action button forgives: nothing in front, but something beside the player? Turn to it.
@@ -200,10 +266,21 @@
     for (const d of order) {
       if (d === front || this.isInVehicle()) continue;
       const x2 = $gameMap.roundXWithDirection(this.x, d), y2 = $gameMap.roundYWithDirection(this.y, d);
-      if (!$gameMap.eventsXy(x2, y2).some(e => e.page() && !e._erased && e.isTriggerIn([0, 1, 2]) &&
-          e.isNormalPriority() && e.list().length > 1)) continue;
+      if (!startableAt(x2, y2)) continue;
       this.setDirection(d);
       this.checkEventTriggerThere([0, 1, 2]);
+      if ($gameMap.setupStartingEvent()) return true;
+      this.setDirection(front);
+    }
+    // ... or on a corner: turn to its side and start it
+    const corners = [[1, 1], [-1, 1], [1, -1], [-1, -1]]
+      .sort((a, b) => (b[0] === stick.x) + (b[1] === stick.y) - (a[0] === stick.x) - (a[1] === stick.y));
+    for (const [dx, dy] of corners) {
+      if (this.isInVehicle()) break;
+      const e = $gameMap.eventsXy($gameMap.roundX(this.x + dx), $gameMap.roundY(this.y + dy)).find(startable);
+      if (!e) continue;
+      this.setDirection(dx > 0 ? 6 : 4);
+      e.start();
       if ($gameMap.setupStartingEvent()) return true;
       this.setDirection(front);
     }
@@ -453,7 +530,15 @@
     const p = padCenter();
     this._knob.move(p.x + state.padX, p.y + state.padY);
     const pressed = state.buttonId != null;
-    this._button.scale.set(pressed ? 0.92 : 1);
+    // faded when there is nothing to start near the player (it still works)
+    if (show && Graphics.frameCount % 6 === 0) this._useful = somethingToDo($gamePlayer);
+    const target = pressed || this._useful ? 255 : 130;
+    this._button.opacity += Math.sign(target - this._button.opacity) * Math.min(20, Math.abs(target - this._button.opacity));
+    // a walk into someone who already talked: the button pulses (press it to talk again)
+    const t = Graphics.frameCount - hintAt;
+    const pulse = t >= 0 && t < 40 ? 1 + 0.12 * Math.sin((t / 40) * Math.PI * 2) * (1 - t / 40) : 1;
+    if (t >= 0 && t < 40) this._button.opacity = 255;
+    this._button.scale.set(pressed ? 0.92 : pulse);
     this._button.setColorTone(pressed ? [-50, -50, -50, 0] : [0, 0, 0, 0]);
   };
 

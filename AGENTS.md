@@ -29,7 +29,7 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   credits, and screen filling: the game size follows the window's shape (4:3–2.4, height 720),
   the 1280x720 UI and pictures stay centred. Phones: first touch asks for full screen +
   landscape lock (not on iPhone/iPad: iOS shows warnings), and a "rotate" notice in portrait.
-  Small screens: message box, name box and choices grow (`textScale`, text ~19 screen px). Do not edit android/ or ios/ files: the
+  The engine's phone stretch (90% height off file://) is replaced by the full window. Small screens: message box, name box and choices grow (`textScale`, text ~19 screen px). Do not edit android/ or ios/ files: the
   console manages them and refuses commits that change them.
 - Guide arrow (Dec 2026, all sessions): `js/plugins/BGP_Guide.js` + `data/Guide.json` from
   `scripts/guide/build.mjs`; objectives by hand in `scripts/guide/steps.mjs` (see its README).
@@ -47,7 +47,7 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   Annunciation at the well (Map031 EV83 turns S160 on) an end screen links to the full game
   (`BGP_STORE_URL` at build time, default the Play Store page of com.biblegamesproject.pro).
 - Touch controls (Dec 2026): `js/plugins/BGP_Touch.js`, joystick + action button on the map on
-  phones and touch screens (slides along walls but turns into doors/openings; the button also reaches events beside the player; kept clear of notches via `env(safe-area-inset-*)`, index.html has `viewport-fit=cover`; hidden during events/messages; Settings row "Touch controls" via
+  phones and touch screens (slides along walls but turns into doors/openings; the button also reaches events beside the player; kept clear of notches via `env(safe-area-inset-*)`, index.html has `viewport-fit=cover`; hidden during events/messages; walking into someone talks only the first time per event page, then only the button (most people are Player Touch); the button fades when nothing is in reach and also reaches corners; Settings row "Touch controls" via
   `BGP_Frontend.settingsExtras`).
 - Joan Sabé (Dec 2026): `js/plugins/BGP_Creator.js` replaces page 1 of every event named
   "Joan Sabé" with one short talk (14 languages): rate the game (store of the platform:

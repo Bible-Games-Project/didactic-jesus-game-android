@@ -175,13 +175,18 @@
     if (window.BGP_FilmSize) return window.BGP_FilmSize(); // the video recorder's size (BGP_Film.js)
     let w = window.innerWidth || base.w, h = window.innerHeight || base.h;
     if (isPhone() && h > w) [w, h] = [h, w]; // it is played sideways
-    const ratio = Math.min(Math.max(w / h, 4 / 3), 2.4);
+    const ratio = Math.min(Math.max(w / h, 4 / 3), isPhone() ? 2.8 : 2.4);
     return ratio >= base.w / base.h
       ? [Math.round((base.h * ratio) / 2) * 2, base.h]
       : [base.w, Math.round(base.w / ratio / 2) * 2];
   }
 
   Graphics._defaultStretchMode = () => true;
+  // The whole window, on phones too: the engine leaves a tenth of the height unused on phones
+  // (unless the game runs from file://), which left black bars at the sides on iPhone and in
+  // the apps.
+  Graphics._stretchWidth = () => window.innerWidth || document.documentElement.clientWidth;
+  Graphics._stretchHeight = () => window.innerHeight || document.documentElement.clientHeight;
   Object.defineProperty(Graphics, "_stretchEnabled", { get: () => true, set: () => {}, configurable: true });
 
   const _Scene_Boot_resizeScreen = Scene_Boot.prototype.resizeScreen;
