@@ -49,7 +49,9 @@
     el.shadeBottom = make("div", "shade bottom");
     el.frame = make("div", "gameframe");
     el.tag = make("div", "tag");
+    el.kicker = make("div", "kicker");
     el.hook = make("div", "hook");
+    el.pop = make("div", "pop");
     el.ref = make("div", "ref");
     el.caption = make("div", "caption");
     el.narrator = make("canvas", "narrator");
@@ -94,6 +96,12 @@
     await document.fonts.load('80px "BGPRound"');
     if (p.hook) {
       el.hook.innerHTML = p.hook.text.split(/\s+/).map(w => `<span class="word">${marked(w)}</span>`).join(" ");
+      // a few words above it in the story's colour (story.kicker, story.accent): each video looks its own
+      if (p.hook.kicker) {
+        el.kicker.textContent = p.hook.kicker;
+        el.kicker.style.background = p.hook.accent || "#ffd45e";
+      } else el.kicker.style.display = "none";
+      if (p.hook.accent) root.style.setProperty("--accent", p.hook.accent);
     }
     if (p.ask) el.ask.innerHTML = `${marked(p.ask.text)}${p.ask.sub ? `<span class="small">${marked(p.ask.sub)}</span>` : ""}`;
     if (p.cta) {
@@ -487,17 +495,35 @@
       el.tag.style.top = band.top - 36 + "px";
     }
 
-    // the question at the start: words come in one after the other
+    // the question at the start: whole from the first frame (the platforms take the first
+    // frame as the video's cover), its gold words beating gently while she says it
     if (plan.hook) {
-      const a = life(t, plan.hook.from, plan.hook.to, 0.2);
+      const a = t < plan.hook.to - 0.2 ? 1 : life(t, plan.hook.from, plan.hook.to, 0.2);
       el.hook.style.opacity = a;
-      const words = el.hook.querySelectorAll(".word");
-      words.forEach((w, i) => {
-        const k = clamp((t - plan.hook.from - i * 0.12) / 0.18);
-        w.style.opacity = k;
-        w.style.transform = `translateY(${(1 - ease(k)) * 40}px) scale(${0.9 + 0.1 * ease(k)})`;
+      el.kicker.style.opacity = a;
+      el.kicker.style.transform = `translateX(-50%) rotate(-2deg) scale(${1 + 0.03 * Math.sin(t * 4)})`;
+      el.hook.querySelectorAll(".word").forEach((w, i) => {
+        const gold = w.querySelector("b");
+        w.style.transform = gold ? `scale(${1 + 0.05 * Math.max(0, Math.sin(t * 5 - i * 0.6))})` : "";
       });
     }
+
+    // a big number or word that pops up over the scene (a line's `pop`)
+    const pp = within(plan.pops, t);
+    if (pp) {
+      if (el.pop.dataset.text !== pp.text) {
+        el.pop.dataset.text = pp.text;
+        el.pop.innerHTML = marked(pp.text);
+        // (long ones smaller, so they fit the width)
+        const len = pp.text.split("*").join("").length;
+        el.pop.style.fontSize = (len > 5 ? Math.round(230 * 5.6 / len) : 230) + "px";
+      }
+      const k = clamp((t - pp.from) / 0.35);
+      const bounce = k < 1 ? 1 + Math.sin(k * Math.PI) * 0.25 * (1 - k) : 1;
+      el.pop.style.display = "block";
+      el.pop.style.opacity = life(t, pp.from, pp.to, 0.12);
+      el.pop.style.transform = `translateX(-50%) scale(${(0.3 + 0.7 * ease(k)) * bounce}) rotate(${(1 - k) * -8}deg)`;
+    } else el.pop.style.display = "none";
 
     // where it is in the Bible (only the reference)
     const v = within(plan.refs, t);
@@ -597,7 +623,8 @@
       cv.style.display = "none";
       return;
     }
-    const a = life(t, n.from, n.to, 0.3);
+    // (at the start she is there from the first frame: it is the video's cover)
+    const a = n.from === 0 ? Math.min(1, (n.to - t) / 0.3) : life(t, n.from, n.to, 0.3);
     const size = n.mode === "big" ? 1000 : 800, tall = (size * cv.height) / cv.width;
     cv.style.display = "block";
     cv.style.width = size + "px";

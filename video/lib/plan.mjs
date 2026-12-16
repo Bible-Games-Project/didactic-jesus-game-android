@@ -60,7 +60,7 @@ export function makePlan(story, voice) {
   const lines = story.lines;
   const timing = lines.map((l, i) => (voice && voice.lines[i] && voice.lines[i].text === l.say ? voice.lines[i] : estimateLine(l.say)));
   const plan = { duration: 0, layout: [], captions: [], refs: [], sfx: [], narrator: [], visemes: [], speech: [], dips: [], slow: [],
-    cues: [], voice: [], voiced: !!voice };
+    cues: [], voice: [], pops: [], voiced: !!voice };
   let t = LEAD;
   const segs = [];
   lines.forEach((l, i) => {
@@ -83,7 +83,7 @@ export function makePlan(story, voice) {
   lines.forEach((l, i) => {
     const s = segs[i], tm = timing[i];
     if (l.role === "hook") {
-      plan.hook = { text: l.hook || l.say, from: 0, to: s.end };
+      plan.hook = { text: l.hook || l.say, from: 0, to: s.end, kicker: story.kicker || "", accent: story.accent || "" };
       plan.narrator.push({ from: 0, to: s.end, mode: "big" });
     } else if (l.role === "ask") {
       plan.ask = { text: l.ask || l.say, sub: l.sub || "", from: s.start, to: ctaFrom };
@@ -109,6 +109,12 @@ export function makePlan(story, voice) {
       }
     }
     // where it is in the Bible: only the reference, small (people watch, they don't read)
+    // a big number or word over the scene: pop: "153" (or [text, seconds after the line starts])
+    // (several: pop: [["6", 0.4], ["20-30", 2.1]], each until the next)
+    if (l.pop) {
+      const list = Array.isArray(l.pop) && Array.isArray(l.pop[0]) ? l.pop : [Array.isArray(l.pop) ? l.pop : [l.pop, 0.3]];
+      list.forEach(([text, after], k) => plan.pops.push({ text, from: s.start + after, to: k + 1 < list.length ? s.start + list[k + 1][1] : s.end - 0.05 }));
+    }
     if (l.ref) plan.refs.push({ ref: l.ref, from: s.start + 0.15, to: s.end - 0.05 });
     // the game's sound effects (audio/se): [seconds after the line starts, name, volume 0-100, pitch]
     for (const [after, name, volume, pitch] of l.sfx || []) plan.sfx.push({ at: s.start + after, name, volume: volume ?? 70, pitch: pitch ?? 100 });

@@ -165,9 +165,12 @@ if (args.includes("--review")) {
   await run(FFMPEG, ["-y", "-loglevel", "error", "-i", final, "-vf", "scale=540:960", "-c:v", "libx264", "-preset", "veryfast",
     "-crf", "26", "-pix_fmt", "yuv420p", "-threads", "2", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", small]);
   console.log(small);
+  // the cover: the first frame (the platforms show it before the video plays)
+  if (!ctaKind) await run(FFMPEG, ["-y", "-loglevel", "error", "-i", final, "-frames:v", "1", "-vf", "scale=540:960", "-q:v", "3",
+    join(VIDEO, "review", name + ".jpg")]);
   const listFile = join(VIDEO, "review", "list.json");
   const list = existsSync(listFile) ? JSON.parse(readFileSync(listFile, "utf8")).filter(v => v.id !== name) : [];
-  list.unshift({ id: name, title: story.title, seconds: Math.round(plan.duration), made: Date.now(),
+  list.unshift({ id: name, title: story.title, cover: !ctaKind, ask: story.lines.find(l => l.role === "ask")?.say, seconds: Math.round(plan.duration), made: Date.now(),
     note: ctaKind ? "final del vídeo (CTA)" : (plan.voice.length ? "con voz" : "sin voz todavía") + (poseArg ? `, pose ${poseArg}` : "") });
   writeFileSync(listFile, JSON.stringify(list, null, 1) + "\n");
 }

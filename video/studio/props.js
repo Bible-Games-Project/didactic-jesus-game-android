@@ -4,7 +4,11 @@
 //   Props.write(name, amount, frames)       lines being written in it (0..1 of all its lines),
 //                                           with dust at the finger
 //   Props.bend(who, on, frames)             someone bends down (and back up)
-//   Props.light(name, x, y, {r, color})     a soft light on the ground; Props.lightTo(name, a, frames)
+//   Props.light(name, x, y, {r, color})     a soft light on the ground; Props.lightTo(name, a, frames, wait)
+//   Props.thing(name, kind, x, y, {scale})   a small pixel thing over the people: "coin", "star",
+//                                           "cushion", "net"; Props.show(name, on, frames) pops it in/out,
+//                                           Props.move(name, x, y, frames) moves it (tiles)
+//   Props.blur(amount, frames)              the whole scene goes blurred (amount in pixels) and back
 // Everything is drawn in the game's pixel style and moves with the game's frames.
 (() => {
   "use strict";
@@ -14,8 +18,15 @@
   // a value that goes to `to` over game frames (eased), read with .now
   class Tween {
     constructor(v) { this.from = this.to = v; this.t = this.n = 0; }
-    go(to, frames) { this.from = this.now; this.to = to; this.n = frames || 0; this.t = 0; }
-    step() { if (this.t < this.n) this.t++; }
+    // (after `wait` frames)
+    go(to, frames, wait = 0) {
+      if (wait > 0) { this.later = [to, frames, wait]; return; }
+      this.later = null; this.from = this.now; this.to = to; this.n = frames || 0; this.t = 0;
+    }
+    step() {
+      if (this.later && --this.later[2] <= 0) this.go(this.later[0], this.later[1]);
+      if (this.t < this.n) this.t++;
+    }
     get now() {
       if (!this.n || this.t >= this.n) return this.to;
       const k = this.t / this.n, e = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
@@ -220,5 +231,83 @@
     addToMap(s);
     return s;
   };
-  P.lightTo = (name, a, frames = 30) => P.items[name].fade.go(a, frames);
+  P.lightTo = (name, a, frames = 30, wait = 0) => P.items[name].fade.go(a, frames, wait);
+
+  //---------------------------------------------------------------------------
+  // Small things drawn in pixels: a coin, a star, a cushion
+  //---------------------------------------------------------------------------
+  const PIXELS = {
+    // . clear  o outline  y/Y gold  w shine  b/B blue-white  r/R red  s seam
+    coin: [
+      "...oooooo...", "..oyyyyyyo..", ".oyYYYYYYwyo", "oyYYyyyyYwYo", "oyYyYYYYyYYo", "oyYyYwYYyYYo",
+      "oyYyYYYYyYYo", "oyYyYYYYyYYo", "oyYYyyyyYYYo", ".oyYYYYYYYyo", "..oyyyyyyyo.", "...oooooo...",
+    ],
+    star: [
+      ".....w.....", ".....w.....", "....wbw....", "....wbw....", "wwwwbbbwwww", ".wbbbBbbbw.",
+      "..wbBBBbw..", "..wbbBbbw..", ".wbbw.wbbw.", ".wbw...wbw.", "wbw.....wbw",
+    ],
+    cushion: [
+      "..oooooooooooo..", ".oRRRRRRRRRRRRo.", "oRrrrrrrrrrrrrRo", "oRrrsrrrrrrsrrRo", "oRrrrrrrrrrrrrRo",
+      "oRrrrrrrrrrrrrRo", "oRrrsrrrrrrsrrRo", ".oRRRRRRRRRRRRo.", "..oooooooooooo..",
+    ],
+  };
+  // a fishing net: rope in diamonds, a thicker rope round its edge
+  PIXELS.net = Array.from({ length: 36 }, (_, j) => Array.from({ length: 48 }, (_, i) =>
+    j === 0 || j === 35 || i === 0 || i === 47 ? "N" : (i + j) % 8 === 0 || (i - j + 64) % 8 === 0 ? "n" : ".").join(""));
+  const COLORS = { o: "#3a2408", y: "#c98d1c", Y: "#f3c34a", w: "#fffbe0", b: "#dff1ff", B: "#ffffff",
+    r: "#b8423a", R: "#7d2722", s: "#e2c27a", n: "#e8dcb4", N: "#8a6a3a" };
+  P.thing = (name, kind, x, y, o = {}) => {
+    const rows = PIXELS[kind];
+    const s = new MapSprite(x, y, 5);
+    s.bitmap = new Bitmap(rows[0].length, rows.length);
+    s.bitmap.smooth = false;
+    const g = s.bitmap.context;
+    rows.forEach((row, j) => [...row].forEach((c, i) => {
+      if (c === ".") return;
+      g.fillStyle = COLORS[c];
+      g.fillRect(i, j, 1, 1);
+    }));
+    s.bitmap._baseTexture.update();
+    const size = o.scale || 1;
+    s.pop = new Tween(o.visible === false ? 0 : 1);
+    s.pos = { x: new Tween(x), y: new Tween(y) };
+    s.age = 0;
+    const up = s.update.bind(s);
+    s.update = () => {
+      s.pop.step(); s.pos.x.step(); s.pos.y.step(); s.age++;
+      s.mx = s.pos.x.now; s.my = s.pos.y.now;
+      up();
+      const k = s.pop.now;
+      // a little bounce as it comes, then it floats and (a star, a coin) twinkles
+      const still = kind === "cushion" || kind === "net";
+      const pulse = still ? 1 : 1 + 0.06 * Math.sin(s.age / 9);
+      s.scale.set(size * k * pulse, size * k * pulse);
+      s.y += Math.round(Math.sin(s.age / 14) * (still ? 0 : 2));
+      s.opacity = 255 * Math.min(1, k * 1.5);
+    };
+    P.items[name] = s;
+    // over the people (on the map's upper layer)
+    const set = SceneManager._scene && SceneManager._scene._spriteset;
+    if (!set) throw new Error("Props: no map on screen");
+    set._tilemap.addChild(s);
+    return s;
+  };
+  P.show = (name, on, frames = 18, wait = 0) => P.items[name].pop.go(on ? 1 : 0, frames, wait);
+  P.move = (name, x, y, frames = 40) => { const s = P.items[name]; s.pos.x.go(x, frames); s.pos.y.go(y, frames); };
+
+  //---------------------------------------------------------------------------
+  // The whole scene blurred (what the blind man saw first) and clear again
+  //---------------------------------------------------------------------------
+  let blur = null;
+  P.blur = (amount, frames = 40) => {
+    const set = SceneManager._scene && SceneManager._scene._spriteset;
+    if (!set) throw new Error("Props: no map on screen");
+    if (!blur || !set.filters || !set.filters.includes(blur.filter)) {
+      blur = { filter: new PIXI.filters.BlurFilter(0, 6), tw: new Tween(0) };
+      set.filters = (set.filters || []).concat([blur.filter]);
+      const up = set.update.bind(set);
+      set.update = () => { up(); blur.tw.step(); blur.filter.blur = blur.tw.now; };
+    }
+    blur.tw.go(amount, frames);
+  };
 })();

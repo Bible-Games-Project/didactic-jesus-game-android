@@ -24,6 +24,45 @@ publishes only these (until the 19th, another project's Exodus Survivors videos:
    the post's description gets the matching link (`ctaText` in `schedule.mjs`). One alone:
    `node video/render.mjs --cta games --review`.
 
+## Criteria agreed with the owner (also for automatic reels)
+
+Follow all of these for every reel, also when the console's automatic-reels switch asks for
+one without the owner in the chat (16 Dec 2026):
+
+- **Topic**: a curious, little-known fact of the Bible, above all of the New Testament and of
+  Jesus (the game is about Him): a detail most people missed, a number, something only one
+  Gospel tells. Every fact and verse number checked with `node scripts/i18n/bible.mjs` (BSB)
+  and written in the story's header comment; never invent; if unsure, leave it out. Don't
+  repeat a topic (made so far: john8-writing, magi-how-many, coin-in-fish, blind-two-steps,
+  cana-jars, storm-cushion, boy-jesus-lost, fish-153). Filmed on the game's own map of that
+  scene when there is one (scout with `--stills` and `PROBE`).
+- **Shape**: hook question (spoken) → the answer in 4–6 short lines, shown with the game's
+  people, balloons, light and props, a small `ref` label per fact, `pop` for the big number
+  or word → the **ask** (`role: "ask"`): a question in the teacher's voice that makes people
+  write in the comments, ending "Tell us below!" → the CTA card. About 25–35 s.
+- **Thumbnail = frame 0**: always the teacher (her pose), the hook as a **suspense question that
+  does not give the answer** (`hook` with `*stars*` for the coloured words), the `kicker`
+  ("Did you notice?", "Do the math", "Count them"…) and its `accent` colour (a different one
+  per video), and the topic visible in the scene behind (the place and its people/props, about
+  30–55% down the picture, not hidden by the text or the teacher; no balloons on frame 0).
+  Each cover must look different from the others. `--review` saves it as `review/<id>.jpg`.
+- **Post title**: the same suspense, never the answer, one emoji at the end.
+- **No reading**: no message boxes, no long quotes; captions three words at most.
+- **Voice** Laura (config.json). **Poses** v1, v2, v3 in turn. **Music**: the owner's six songs
+  in `music/`, in turn, each from a lively moment (`from`).
+- **CTA** in turn: play, follow, games, play, community, follow, donate (then again).
+- **Never schedule** before the owner said yes in the chat to that video; then the rules of
+  Publishing below.
+
+Tricks learnt: `pop: ["*153*", 0.9]` or a list `[["*6*", 0.4], ["*20-30*", 2.3]]` (big word
+after n s); `Props.thing(name, "coin"|"star"|"cushion"|"net", x, y, {scale})` with
+`Props.show/move`, `Props.light/lightTo`, `Props.blur`; walk steps `{balloon: id}` (1 !,
+2 ?, 3 ♪, 4 heart, 6 sweat, 8 …, 9 idea, 10 Zzz) and `{script: "js"}` to time things inside
+a line; a tile marked as ladder (beds) turns the player up: `$gamePlayer.isOnLadder = () =>
+false`. Keep the view inside the map: past its edge the picture is black (or put a background behind it, e.g. `$gameMap.changeParallax("Ocean", true, true, 0, 0)` by the sea) (visible height
+20/zoom tiles, width 11.25/zoom); below zoom ~0.5 the tilemap is not drawn. `--stills` whose
+first still is at 18 s or later times out: put an early one first.
+
 ## Making one
 
 1. Write `video/stories/<id>.mjs` (copy `john8-writing.mjs`): `lines` (what she says, with

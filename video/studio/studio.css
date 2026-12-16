@@ -77,3 +77,13 @@
 #studio .cta .p.site { background: linear-gradient(#ffffff, #dfe6f5); color: #17305e; }
 /* the Follow card: the words higher, the button and the teacher below them */
 #studio .cta.follow .big { top: 300px; }
+
+/* above the question at the start: a few words in the story's colour (story.kicker) */
+#studio .kicker { position: absolute; left: 50%; top: 92px; padding: 12px 38px 16px; border-radius: 18px;
+  color: #10131f; font-size: 50px; letter-spacing: 3px; white-space: nowrap; text-transform: uppercase;
+  box-shadow: 0 8px 0 rgba(0,0,0,.3), 0 14px 30px rgba(0,0,0,.4); }
+/* a big number or word over the scene (a line's pop) */
+#studio .pop { position: absolute; left: 50%; top: 360px; white-space: nowrap; font-size: 230px; line-height: 1;
+  color: #fff; -webkit-text-stroke: 14px #10131f; paint-order: stroke fill;
+  text-shadow: 0 12px 0 rgba(0,0,0,.35), 0 0 60px rgba(0,0,0,.5); transform-origin: 50% 60%; }
+#studio .pop b { color: #ffd45e; font-weight: inherit; }

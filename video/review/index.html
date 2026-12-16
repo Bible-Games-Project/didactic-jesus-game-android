@@ -26,7 +26,8 @@
 <script>
   fetch("list.json?" + Date.now()).then(r => r.json()).then(list => {
     document.getElementById("grid").innerHTML = list.map(v =>
-      `<div class="v"><video controls preload="metadata" src="${v.id}.mp4?${v.made}"></video>
+      `<div class="v"><video controls preload="metadata" src="${v.id}.mp4?${v.made}"${v.cover ? ` poster="${v.id}.jpg?${v.made}"` : ""}></video>
+       ${v.cover ? `<a href="${v.id}.jpg?${v.made}" target="_blank">Ver la miniatura</a>` : ""}
        <b>${v.title}</b><span>${v.seconds} s · ${v.note || ""}</span></div>`).join("") || "<p>Ninguno ahora.</p>";
   });
 </script>

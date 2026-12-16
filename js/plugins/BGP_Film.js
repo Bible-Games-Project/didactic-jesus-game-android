@@ -215,7 +215,8 @@
   };
 
   // Walking: a list of directions (2 down, 4 left, 6 right, 8 up, 1 3 7 9 diagonals),
-  // or { to: [x, y] } (straight lines), with "wait" (frames) and "turn" entries
+  // or { to: [x, y] } (straight lines), with "wait" (frames), "turn", "jump" ([dx, dy]),
+  // "balloon" (id, shown at that moment) and "script" (code run at that moment) entries
   F.walk = (who, steps, o = {}) => {
     const c = F.who(who);
     const list = [];
@@ -243,6 +244,8 @@
       else if (s.wait) add(Game_Character.ROUTE_WAIT, [s.wait]);
       else if (s.turn) add(turns[s.turn]);
       else if (s.jump) add(Game_Character.ROUTE_JUMP, s.jump);
+      else if (s.balloon) add(Game_Character.ROUTE_SCRIPT, ["$gameTemp.requestBalloon(this, " + Number(s.balloon) + ")"]);
+      else if (s.script) add(Game_Character.ROUTE_SCRIPT, [s.script]);
     }
     add(Game_Character.ROUTE_END);
     c.forceMoveRoute({ list, repeat: false, skippable: true, wait: false });
