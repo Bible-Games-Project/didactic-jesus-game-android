@@ -9,7 +9,7 @@
 //   bun video/schedule.mjs cancel <id>        -> takes back one of OUR scheduled videos
 //
 // Only with the owner's yes in the chat after seeing the video (--approved says so).
-// Never at or near 17:00 UTC (other profiles publish then) and never on a day this profile
+// Never at or near 16:52 or 20:00 UTC (Brand_1 and Brand_3 publish then) and never on a day this profile
 // already has a post. Other profiles (Brand_1, Brand_3) are never touched. Every video put
 // on the calendar is written down in video/schedule.json (commit it).
 import { existsSync, readFileSync, writeFileSync, statSync } from "node:fs";
@@ -27,7 +27,7 @@ const flag = n => process.argv.includes(n);
 const optDate = (() => { const i = process.argv.indexOf("--date"); return i < 0 ? null : process.argv[i + 1]; })();
 
 const [HH, MM] = UP.timeUTC.split(":").map(Number);
-if (HH >= 14 && HH <= 20) throw new Error(`timeUTC ${UP.timeUTC} is too close to 17:00 UTC (other profiles): not allowed`);
+if (HH >= 14 && HH <= 21) throw new Error(`timeUTC ${UP.timeUTC} is too close to the other profiles (16:52 and 20:00 UTC): not allowed`);
 const dayOf = d => d.toISOString().slice(0, 10);
 const when = day => new Date(`${day}T${UP.timeUTC}:00Z`);
 

@@ -104,7 +104,7 @@ video `<id>-v2`. Without a pose: the old cut-out `narrator/teacher.png` with a d
 - `list`: everything scheduled on the account (look before scheduling) and our next free day.
 - `preview <id>`, then, **only after the owner's yes**, `add <id> --approved`: one video a day
   at **23:00 UTC** on Brand_2_BibleFun (YouTube, TikTok, Instagram, Facebook, Pinterest).
-  Never at or near 17:00 UTC; never a day that already has a Brand_2 post; never touch other
+  Never at or near 16:52 UTC (Brand_1, 17:52 in Spain) or 20:00 UTC (Brand_3, 21:00 in Spain): 23:00 UTC is evening in America; never a day that already has a Brand_2 post; never touch other
   profiles. Description: hook, summary, citation, the Steam link (TikTok and Instagram add
   "link in bio"), hashtags.
 - Each scheduled video is written in `video/schedule.json` (commit it). `cancel <id>` takes

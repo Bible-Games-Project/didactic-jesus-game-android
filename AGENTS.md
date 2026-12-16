@@ -77,7 +77,7 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   `/review/` of the preview site (`video/review/`, copied into dist on Preview builds or
   `BGP_REVIEW=1`). Facts only from the Bible, checked; if unsure, leave it out. **Never
   schedule before the owner approved the video in the chat.** `bun video/schedule.mjs`: only
-  profile Brand_2_BibleFun, one a day at 23:00 UTC, never near 17:00 UTC, never on a taken day,
+  profile Brand_2_BibleFun, one a day at 23:00 UTC, never near 16:52 or 20:00 UTC (the other two profiles), never on a taken day,
   never touch Brand_1/Brand_3 or the Exodus posts up to 19 Dec; record in `video/schedule.json`.
 - Comments (from 20 Dec 2026, nightly task from the console's Videos page):
   `bun video/comments.mjs list`, then for each: `reply <key> "<text>"` or `discard <key> <why>`;
