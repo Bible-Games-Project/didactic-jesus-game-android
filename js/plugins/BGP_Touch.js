@@ -97,8 +97,9 @@
     x: Math.max(MARGIN, edges().left + 16) + PAD_R,
     y: Graphics.height - Math.max(MARGIN, edges().bottom + 16) - PAD_R,
   });
-  let padAt = null; // where the joystick is while a thumb holds it away from home
-  const padCenter = () => padAt || padHome();
+  let padAt = null; // where the thumb landed (the joystick's centre while it is held)
+  // where it is drawn (kept on the screen; directions still count from where the thumb landed)
+  const padCenter = () => (padAt ? clampPad(padAt) : padHome());
   const buttonCenter = () => ({
     x: Graphics.width - Math.max(MARGIN, edges().right + 16) - BUTTON_R - 10,
     y: Graphics.height - Math.max(MARGIN, edges().bottom + 16) - BUTTON_R - 10,
@@ -236,13 +237,17 @@
     return doesSomething.get(list);
   }
   const startableAt = (x, y) => $gameMap.eventsXy(x, y).some(startable);
+  // someone behind a counter next to the player, that way (a shop, an inn)
+  function acrossCounter(x, y, d) {
+    const cx = $gameMap.roundXWithDirection(x, d), cy = $gameMap.roundYWithDirection(y, d);
+    return $gameMap.isCounter(cx, cy) && startableAt($gameMap.roundXWithDirection(cx, d), $gameMap.roundYWithDirection(cy, d));
+  }
   // Is there anything the button would start now? (in front, across a counter, beside, behind,
   // on a corner, or under the player)
   function somethingToDo(player) {
     if (player.isInVehicle()) return true;
-    const x = player.x, y = player.y, d = player.direction();
-    const fx = $gameMap.roundXWithDirection(x, d), fy = $gameMap.roundYWithDirection(y, d);
-    if ($gameMap.isCounter(fx, fy) && startableAt($gameMap.roundXWithDirection(fx, d), $gameMap.roundYWithDirection(fy, d))) return true;
+    const x = player.x, y = player.y;
+    for (const d of [2, 4, 6, 8]) if (acrossCounter(x, y, d)) return true;
     if ($gameMap.eventsXy(x, y).some(e => e.page() && !e._erased && e.isTriggerIn([0]) && !e.isNormalPriority() &&
         e.list().length > 1)) return true;
     for (let dy = -1; dy <= 1; dy++) {
@@ -266,7 +271,7 @@
     for (const d of order) {
       if (d === front || this.isInVehicle()) continue;
       const x2 = $gameMap.roundXWithDirection(this.x, d), y2 = $gameMap.roundYWithDirection(this.y, d);
-      if (!startableAt(x2, y2)) continue;
+      if (!startableAt(x2, y2) && !acrossCounter(this.x, this.y, d)) continue;
       this.setDirection(d);
       this.checkEventTriggerThere([0, 1, 2]);
       if ($gameMap.setupStartingEvent()) return true;
@@ -313,14 +318,9 @@
         setButton(true);
       } else if (state.padId == null && inPadZone(p.x, p.y)) {
         state.padId = t.identifier;
-        // outside the drawn joystick: it comes to the thumb (kept on the screen)
-        const home = padHome();
-        if (Math.hypot(p.x - home.x, p.y - home.y) > PAD_R) {
-          padAt = {
-            x: Math.max(PAD_R + 8, Math.min(Graphics.width - PAD_R - 8, p.x)),
-            y: Math.max(PAD_R + 8, Math.min(Graphics.height - PAD_R - 8, p.y)),
-          };
-        }
+        // the joystick comes to where the thumb lands, so it walks only where the thumb is
+        // then dragged (landing on one side of it does not walk that way)
+        padAt = { x: p.x, y: p.y };
         movePad(p);
       } else {
         all = false;
@@ -331,13 +331,27 @@
       event.stopImmediatePropagation();
     }
   }
+  function clampPad(p) { return {
+    x: Math.max(PAD_R + 8, Math.min(Graphics.width - PAD_R - 8, p.x)),
+    y: Math.max(PAD_R + 8, Math.min(Graphics.height - PAD_R - 8, p.y)),
+  }; }
   function movePad(p) {
-    const c = padCenter();
+    let c = padAt || padHome();
     let dx = p.x - c.x, dy = p.y - c.y;
     const d = Math.hypot(dx, dy);
     if (d > PAD_R) {
-      dx *= PAD_R / d;
-      dy *= PAD_R / d;
+      // dragged past its edge: the joystick follows the thumb (turning back is then quick)
+      if (padAt) {
+        padAt = { x: p.x - (dx * PAD_R) / d, y: p.y - (dy * PAD_R) / d };
+        c = padAt;
+        dx = p.x - c.x;
+        dy = p.y - c.y;
+      }
+      const d2 = Math.hypot(dx, dy);
+      if (d2 > PAD_R) {
+        dx *= PAD_R / d2;
+        dy *= PAD_R / d2;
+      }
     }
     state.padX = dx;
     state.padY = dy;
@@ -544,6 +558,7 @@
     this.opacity += show ? 24 : -40;
     this.visible = this.opacity > 0;
     const p = padCenter();
+    this._pad.move(p.x, p.y);
     this._knob.move(p.x + state.padX, p.y + state.padY);
     const pressed = state.buttonId != null;
     // faded when there is nothing to start near the player (it still works)
