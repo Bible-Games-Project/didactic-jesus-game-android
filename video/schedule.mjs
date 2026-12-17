@@ -6,6 +6,7 @@
 //   bun video/schedule.mjs preview <id>       -> the day, title and texts it would send
 //   bun video/schedule.mjs add <id> --approved [--date 2026-12-20]
 //                                             -> uploads video/out/<id>/<id>.mp4 for that day
+//                                                (first comment: the video's question)
 //   bun video/schedule.mjs cancel <id>        -> takes back one of OUR scheduled videos
 //
 // Only with the owner's yes in the chat after seeing the video (--approved says so).
@@ -33,6 +34,12 @@ const when = day => new Date(`${day}T${UP.timeUTC}:00Z`);
 
 async function loadStory(id) {
   return (await import(join(VIDEO, "stories", id + ".mjs"))).default;
+}
+
+// the first comment: the question asked at the end of the video, without "Tell us below!"
+function firstComment(story) {
+  const line = story.lines.find(l => l.role === "ask");
+  return line ? line.say.replace(/\s*Tell us below!?\s*$/i, "").trim() : "";
 }
 
 // the line of the post that goes with the video's last card (story.cta, lib/plan.mjs CTA_KINDS):
@@ -102,6 +109,8 @@ if (cmd === "list") {
   const t = texts(story);
   console.log(`Day: ${day} ${UP.timeUTC} UTC on ${PROFILE} (${UP.platforms.join(", ")})`);
   console.log(`Video: ${file} (${(statSync(file).size / 1e6).toFixed(1)} MB)`);
+  const ask = firstComment(story);
+  console.log(`First comment: ${ask || "(none)"}`);
   console.log(`Title: ${t.title}\nYouTube title: ${t.youtubeTitle}\n--- description ---\n${t.description}\n--- TikTok / Instagram ---\n${t.bioDescription}`);
   if (cmd === "preview") process.exit(0);
   if (!flag("--approved")) throw new Error("Only after the owner approved this video in the chat: add --approved");
@@ -119,6 +128,8 @@ if (cmd === "list") {
   f.append("pinterest_description", t.description);
   f.append("tiktok_title", t.bioDescription);
   f.append("instagram_title", t.bioDescription);
+  // the video's own question as the first comment, to start the talk below it
+  if (ask) f.append("first_comment", ask);
   f.append("scheduled_date", when(day).toISOString().replace(".000Z", "Z"));
   // the same settings as the profile's earlier posts
   const fields = {
