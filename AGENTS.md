@@ -71,7 +71,7 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   Laura (GZ4Pp…, stability 0.5, style 0.2), chosen by the owner on 15 Dec after rejecting Jessica and Lily Wolff, still unsure about a female voice; key `ELEVENLABS_API_KEY` = the jsmsabe account, set in video/config.json; the other
   key `ELEVENLABS_API_KEY_2` was pasted "Sk_…": lowercase its first letter). The teacher: the owner's drawn poses
   (`video/narrator/poses/`, closed + open mouth, `--pose v1|v2|v3`). Music: the owner's songs in `video/music/`. Last cards: play / community / donate / games / follow, in turn. Owner wants
-  pictures, not reading: no message boxes or long quotes, only small references. **All agreed criteria
+  pictures, not reading: no message boxes or long quotes, only small references. Weekly briefs from the console's Videos page: finished reels in `public/shorts/` (served at `/shorts/<id>.mp4` on the preview), never scheduled (README "Weekly reels"). **All agreed criteria
   (topics, suspense thumbnail with the teacher, voiced ask, songs, CTA turns), also for automatic
   reels: `video/README.md` "Criteria agreed with the owner".** Owner reviews at
   `/review/` of the preview site (`video/review/`, copied into dist on Preview builds or

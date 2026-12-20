@@ -4,7 +4,7 @@
 //
 // Files ending in "_" (e.g. "Battle1.ogg_", "IconSet.png_") are the game's
 // encrypted assets, not leftovers: an encrypted RPG Maker export needs them all.
-import { cpSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 
 const GAME_ENTRIES = ["index.html", "audio", "css", "data", "effects", "fonts", "icon", "img", "js"];
 
@@ -54,4 +54,6 @@ if (Object.keys(creator).length) {
 if ((env.GITHUB_WORKFLOW || "").startsWith("Preview") || env.BGP_REVIEW === "1") {
   cpSync("video/review", "dist/review", { recursive: true });
   console.log("Added the videos to review: dist/review/");
+  // the weekly reels made from the console's Videos page (served at /shorts/<id>.mp4)
+  if (existsSync("public/shorts")) cpSync("public/shorts", "dist/shorts", { recursive: true });
 }

@@ -35,7 +35,7 @@ one without the owner in the chat (16 Dec 2026):
   and written in the story's header comment; never invent; if unsure, leave it out. Don't
   repeat a topic (made so far: john8-writing, magi-how-many, coin-in-fish, blind-two-steps,
   cana-jars, storm-cushion, boy-jesus-lost, fish-153, shepherds-first, joseph-silent,
-  simeon-promise). Filmed on the game's own map of that
+  simeon-promise, zacchaeus-tree, leftovers-baskets, peter-walks, widow-coins, mountain-shine). Filmed on the game's own map of that
   scene when there is one (scout with `--stills` and `PROBE`).
 - **Shape**: hook question (spoken) → the answer in 4–6 short lines, shown with the game's
   people, balloons, light and props, a small `ref` label per fact, `pop` for the big number
@@ -99,6 +99,15 @@ owner's drawn poses in `narrator/poses/`: `<pose>-closed.png` + `<pose>-open.png
 fades in and grows from the upper lip as her voice gets louder (smoothed, no snapping), its box,
 shift and lip line in `poses.json`; `story.pose` or `--pose v2`, which names the
 video `<id>-v2`. Without a pose: the old cut-out `narrator/teacher.png` with a drawn mouth) and the cards.
+
+## Weekly reels from the console (Videos page)
+
+The console's Videos page sends a weekly brief: one reel per day it names, never for a day that
+already has a post on Brand_2 (check `video/schedule.json` and `bun video/schedule.mjs list`),
+nothing moved or cancelled. Make them as above, then copy `review/<id>.mp4` to
+`public/shorts/<id>.mp4` (the preview build serves it at `/shorts/<id>.mp4`) and answer with the
+```reels block the brief asks for. **Do not schedule or post them**: the owner reviews them on
+the Videos page first.
 
 ## Publishing (`bun video/schedule.mjs`)
 

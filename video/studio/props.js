@@ -6,8 +6,8 @@
 //   Props.bend(who, on, frames)             someone bends down (and back up)
 //   Props.light(name, x, y, {r, color})     a soft light on the ground; Props.lightTo(name, a, frames, wait)
 //   Props.thing(name, kind, x, y, {scale})   a small pixel thing over the people: "coin", "star",
-//                                           "cushion", "net"; Props.show(name, on, frames) pops it in/out,
-//                                           Props.move(name, x, y, frames) moves it (tiles)
+//                                           "cushion", "net", "bread", "fish"; Props.show(name, on, frames) pops it in/out,
+//                                           Props.move(name, x, y, frames, wait) moves it (tiles)
 //   Props.blur(amount, frames)              the whole scene goes blurred (amount in pixels) and back
 // Everything is drawn in the game's pixel style and moves with the game's frames.
 (() => {
@@ -20,11 +20,18 @@
     constructor(v) { this.from = this.to = v; this.t = this.n = 0; }
     // (after `wait` frames)
     go(to, frames, wait = 0) {
-      if (wait > 0) { this.later = [to, frames, wait]; return; }
-      this.later = null; this.from = this.now; this.to = to; this.n = frames || 0; this.t = 0;
+      // (several waiting changes may be queued: a show and a later hide)
+      if (wait > 0) { (this.later = this.later || []).push([to, frames, wait]); return; }
+      this.later = null; this.start(to, frames);
     }
+    start(to, frames) { this.from = this.now; this.to = to; this.n = frames || 0; this.t = 0; }
     step() {
-      if (this.later && --this.later[2] <= 0) this.go(this.later[0], this.later[1]);
+      if (this.later) {
+        for (const l of this.later) l[2]--;
+        for (const l of this.later.filter(l => l[2] <= 0)) this.start(l[0], l[1]);
+        this.later = this.later.filter(l => l[2] > 0);
+        if (!this.later.length) this.later = null;
+      }
       if (this.t < this.n) this.t++;
     }
     get now() {
@@ -250,12 +257,19 @@
       "..oooooooooooo..", ".oRRRRRRRRRRRRo.", "oRrrrrrrrrrrrrRo", "oRrrsrrrrrrsrrRo", "oRrrrrrrrrrrrrRo",
       "oRrrrrrrrrrrrrRo", "oRrrsrrrrrrsrrRo", ".oRRRRRRRRRRRRo.", "..oooooooooooo..",
     ],
+    bread: [
+      "....oooooo....", "..ookKKKKkoo..", ".okKKcKKcKKko.", "okKKKcKKcKKKko", "okkKKKKKKKKkko", "okkkkkkkkkkkko", ".okkkkkkkkkko.", "..oooooooooo..",
+    ],
+    fish: [
+      "....ooooo.......", "..oobbbbboo..oo.", ".obbbbbbbbbo.obo", "obobbbbbbbbbobbo", "obbbbbbbbbbbbbo.", ".oggggggggggo.ob", "..oogggggoo..oo.", "....ooooo.......",
+    ],
   };
   // a fishing net: rope in diamonds, a thicker rope round its edge
   PIXELS.net = Array.from({ length: 36 }, (_, j) => Array.from({ length: 48 }, (_, i) =>
     j === 0 || j === 35 || i === 0 || i === 47 ? "N" : (i + j) % 8 === 0 || (i - j + 64) % 8 === 0 ? "n" : ".").join(""));
   const COLORS = { o: "#3a2408", y: "#c98d1c", Y: "#f3c34a", w: "#fffbe0", b: "#dff1ff", B: "#ffffff",
-    r: "#b8423a", R: "#7d2722", s: "#e2c27a", n: "#e8dcb4", N: "#8a6a3a" };
+    r: "#b8423a", R: "#7d2722", s: "#e2c27a", n: "#e8dcb4", N: "#8a6a3a",
+    k: "#b5682a", K: "#e3a456", c: "#8a4a1c", g: "#9fb7c9" };
   P.thing = (name, kind, x, y, o = {}) => {
     const rows = PIXELS[kind];
     const s = new MapSprite(x, y, 5);
@@ -293,7 +307,7 @@
     return s;
   };
   P.show = (name, on, frames = 18, wait = 0) => P.items[name].pop.go(on ? 1 : 0, frames, wait);
-  P.move = (name, x, y, frames = 40) => { const s = P.items[name]; s.pos.x.go(x, frames); s.pos.y.go(y, frames); };
+  P.move = (name, x, y, frames = 40, wait = 0) => { const s = P.items[name]; s.pos.x.go(x, frames, wait); s.pos.y.go(y, frames, wait); };
 
   //---------------------------------------------------------------------------
   // The whole scene blurred (what the blind man saw first) and clear again
