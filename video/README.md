@@ -109,6 +109,13 @@ video `<id>-v2`. Without a pose: the old cut-out `narrator/teacher.png` with a d
   profiles. Description: hook, summary, citation, the Steam link (TikTok and Instagram add
   "link in bio"), hashtags. **First comment**: the video's ask question without "Tell us
   below!" (owner, 17 Dec 2026), sent as `first_comment`.
+- **YouTube is its own post** (20 Dec 2026): Upload-Post shares one daily YouTube quota among all
+  its users and it runs out at night (our midnight videos came out on YouTube the next morning).
+  So `add` sends two posts: YouTube at `youtubeUploadUTC` (11:00 UTC), private, made public by
+  YouTube at 23:00 (`youtube_publish_at`), and the other four networks at 23:00 with the first
+  comment. A private video takes no comments: `bun video/comments.mjs firsts` posts the YouTube
+  first comment once it is public (the nightly comments task runs it first). `split <id>` did
+  this to the posts made before; never cancel an old post before the new ones are accepted.
 - Each scheduled video is written in `video/schedule.json` (commit it). `cancel <id>` takes
   one of ours back.
 

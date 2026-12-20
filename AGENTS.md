@@ -78,9 +78,9 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   `BGP_REVIEW=1`). Facts only from the Bible, checked; if unsure, leave it out. **Never
   schedule before the owner approved the video in the chat.** `bun video/schedule.mjs`: only
   profile Brand_2_BibleFun, one a day at 23:00 UTC, never near 16:52 or 20:00 UTC (the other two profiles), never on a taken day,
-  never touch Brand_1/Brand_3 or the Exodus posts up to 19 Dec; record in `video/schedule.json`.
+  never touch Brand_1/Brand_3 or the Exodus posts up to 19 Dec (the owner had the 19th's YouTube moved to 30 Dec); YouTube goes as its own post in the morning, public at 23:00 (README); record in `video/schedule.json`.
 - Comments (from 20 Dec 2026, nightly task from the console's Videos page):
-  `bun video/comments.mjs list`, then for each: `reply <key> "<text>"` or `discard <key> <why>`;
+  `bun video/comments.mjs firsts` (YouTube first comments, see video/README.md), then `bun video/comments.mjs list`, then for each: `reply <key> "<text>"` or `discard <key> <why>`;
   commit `video/comments.json`. If the list is empty, stop at once. Write the replies yourself
   (no OpenAI or other AI service), in the commenter's language, one or two warm short sentences,
   at most one emoji, no links; never argue, judge or preach; at most 40 a night. Discard

@@ -70,6 +70,37 @@ export function texts(story) {
   return { title, youtubeTitle: yt, description: body(false), bioDescription: body(true) };
 }
 
+// YouTube's own post. Upload-Post shares one daily YouTube upload quota among all its users and
+// it runs out at night (posts waited until the next morning, Dec 2026): so the video goes up at
+// UP.youtubeUploadUTC, private, and YouTube itself makes it public at our time (youtube_publish_at)
+const YT_ONLY = /^(youtube_|privacyStatus|categoryId|selfDeclaredMadeForKids|containsSyntheticMedia|tags\[\])/;
+const COMMON = new Set(["user", "title", "description", "thumb_offset", "cover_timestamp", "is_aigc", "external_id"]);
+async function send(fields, platforms, video, at, label) {
+  const f = new FormData();
+  for (const [k, v] of Object.entries(fields)) for (const one of String(v).split(k.endsWith("[]") ? "," : "\u0000")) f.append(k, one);
+  for (const p of platforms) f.append("platform[]", p);
+  if (typeof video === "string") f.append("video", video); // the copy kept by Upload-Post
+  else f.append("video", video, String(fields.external_id || "video") + ".mp4");
+  f.append("scheduled_date", at);
+  const res = await call("/upload", { method: "POST", form: f });
+  const cal = await scheduled();
+  const job = cal.find(s => s.job_id === res.job_id) ||
+    cal.find(s => s.profile_username === PROFILE && s.scheduled_date.startsWith(at.slice(0, 16)) && s.platforms.join() === platforms.join());
+  if (!job) throw new Error(`${label}: sent but not on the calendar: ${JSON.stringify(res).slice(0, 200)}`);
+  console.log(`${label}: ${job.scheduled_date} UTC, job ${job.job_id}`);
+  return job.job_id;
+}
+async function sendYouTube(fields, video, day) {
+  const own = Object.fromEntries(Object.entries(fields).filter(([k]) => YT_ONLY.test(k) || COMMON.has(k)));
+  own.external_id = String(own.external_id || "") + "-yt";
+  own.youtube_publish_at = `${day}T${UP.timeUTC}:00Z`;
+  return send(own, ["youtube"], video, `${day}T${UP.youtubeUploadUTC}:00Z`, "YouTube (public at " + UP.timeUTC + ")");
+}
+async function sendRest(fields, video, day) {
+  const own = Object.fromEntries(Object.entries(fields).filter(([k]) => !YT_ONLY.test(k) && k !== "youtube_publish_at"));
+  return send(own, UP.platforms.filter(p => p !== "youtube"), video, `${day}T${UP.timeUTC}:00Z`, "Other networks");
+}
+
 async function nextFreeDay(all) {
   const taken = new Set(all.filter(s => s.profile_username === PROFILE).map(s => s.day).concat(book.map(b => b.date)));
   let d = new Date(Math.max(Date.now() + 3600e3, Date.parse(UP.firstDay + "T00:00:00Z")));
@@ -86,7 +117,7 @@ if (cmd === "list") {
   for (const day of days) {
     console.log(day);
     for (const s of all.filter(s => s.day === day).sort((a, b) => a.scheduled_date.localeCompare(b.scheduled_date))) {
-      const ours = book.find(b => b.job_id === s.job_id);
+      const ours = book.find(b => b.job_id === s.job_id || b.yt_job_id === s.job_id);
       console.log(`  ${s.scheduled_date.slice(11, 16)} ${s.profile_username}${ours ? " [ours: " + ours.id + "]" : ""}  ${String(s.title).slice(0, 60)}`);
     }
   }
@@ -115,43 +146,44 @@ if (cmd === "list") {
   if (cmd === "preview") process.exit(0);
   if (!flag("--approved")) throw new Error("Only after the owner approved this video in the chat: add --approved");
 
-  const f = new FormData();
-  f.append("user", PROFILE);
-  for (const p of UP.platforms) f.append("platform[]", p);
-  f.append("video", new Blob([readFileSync(file)], { type: "video/mp4" }), id + ".mp4");
-  f.append("title", t.title);
-  f.append("description", t.description);
-  f.append("youtube_title", t.youtubeTitle);
-  f.append("youtube_description", t.description);
-  f.append("facebook_title", t.title);
-  f.append("pinterest_title", t.title);
-  f.append("pinterest_description", t.description);
-  f.append("tiktok_title", t.bioDescription);
-  f.append("instagram_title", t.bioDescription);
-  // the video's own question as the first comment, to start the talk below it
-  if (ask) f.append("first_comment", ask);
-  f.append("scheduled_date", when(day).toISOString().replace(".000Z", "Z"));
-  // the same settings as the profile's earlier posts
-  const fields = {
+  const video = new Blob([readFileSync(file)], { type: "video/mp4" });
+  const fields = { user: PROFILE, title: t.title, description: t.description, youtube_title: t.youtubeTitle,
+    youtube_description: t.description, facebook_title: t.title, pinterest_title: t.title,
+    pinterest_description: t.description, tiktok_title: t.bioDescription, instagram_title: t.bioDescription,
+    // the same settings as the profile's earlier posts
     privacy_level: "PUBLIC_TO_EVERYONE", thumb_offset: "0", is_aigc: "true", cover_timestamp: "0",
     media_type: "REELS", share_to_feed: "true", facebook_media_type: "REELS", facebook_page_id: UP.facebookPageId,
     categoryId: "20", privacyStatus: "public", selfDeclaredMadeForKids: "false", containsSyntheticMedia: "false",
     pinterest_board_id: UP.pinterestBoardId, pinterest_link: LINKS.steam, pinterest_cover_image_key_frame_time: "0",
-    external_id: "djg-" + id,
-  };
-  for (const [k, v] of Object.entries(fields)) f.append(k, v);
-  const res = await call("/upload", { method: "POST", form: f });
-  // find it on the calendar to keep its job id (needed to take it back)
-  const after = await scheduled();
-  const job = after.find(s => s.profile_username === PROFILE && s.day === day);
-  book.push({ date: day, time: UP.timeUTC, id, title: t.title, job_id: job?.job_id || res.job_id || null, at: new Date().toISOString() });
+    external_id: "djg-" + id };
+  // the video's own question as the first comment, to start the talk below it (not on YouTube:
+  // it is still private when uploaded; comments.mjs firsts adds it there once it is public)
+  if (ask) fields.first_comment = ask;
+  const rest = await sendRest(fields, video, day);
+  const yt = await sendYouTube(fields, video, day);
+  book.push({ date: day, time: UP.timeUTC, id, title: t.title, job_id: rest, yt_job_id: yt, yt_comment: ask || null, at: new Date().toISOString() });
   save();
-  console.log(job ? `Scheduled: ${job.scheduled_date} UTC, job ${job.job_id}` : "Sent, but not on the calendar yet: " + JSON.stringify(res).slice(0, 300));
-  if (job && !job.scheduled_date.startsWith(`${day}T${UP.timeUTC}`)) console.log(`WARNING: it is at ${job.scheduled_date}, not ${day} ${UP.timeUTC}: cancel it and check.`);
+} else if (cmd === "split") {
+  // an old post of ours with YouTube inside it: YouTube on its own in the morning, the rest as before
+  const b = book.find(x => x.id === id);
+  if (!b || !b.job_id) throw new Error(`${id} is not one of ours in video/schedule.json`);
+  if (b.yt_job_id) throw new Error(`${id} is already split`);
+  const old = await call("/uploadposts/schedule/" + b.job_id);
+  if (!old.platforms.includes("youtube")) throw new Error(`${id}: its post has no YouTube`);
+  const form = Object.fromEntries(Object.entries(old.form).filter(([k]) => k !== "platform[]" && k !== "scheduled_date"));
+  const ask = firstComment(await loadStory(id));
+  const yt = await sendYouTube(form, old.media_urls[0], b.date);
+  const rest = await sendRest(form, old.media_urls[0], b.date);
+  // only now that both new ones are on the calendar, the old one goes
+  await call(`/uploadposts/schedule/${b.job_id}`, { method: "DELETE" });
+  Object.assign(b, { job_id: rest, yt_job_id: yt, yt_comment: ask || null });
+  save();
+  console.log(`Split: ${id} (${b.date}); old post ${old.job_id} taken back`);
 } else if (cmd === "cancel") {
   const b = book.find(x => x.id === id);
   if (!b || !b.job_id) throw new Error(`${id} is not one of ours in video/schedule.json`);
   await call(`/uploadposts/schedule/${b.job_id}`, { method: "DELETE" });
+  if (b.yt_job_id) await call(`/uploadposts/schedule/${b.yt_job_id}`, { method: "DELETE" });
   book.splice(book.indexOf(b), 1);
   save();
   console.log(`Taken back: ${id} (${b.date})`);
