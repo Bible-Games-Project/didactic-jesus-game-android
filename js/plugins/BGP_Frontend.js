@@ -971,6 +971,15 @@
   };
   // The title and the game menu open this one.
   window.Scene_Options = Scene_BgpSettings;
+  // VisuMZ_1_OptionsCore refreshes "its" options screen after full screen / stretch changes and
+  // calls methods this screen does not have ("reading bind"): only keep its saved values.
+  for (const name of ["_fullScreenOptionsCore", "_stretchScreenOptionsCore"]) {
+    if (typeof Graphics[name] !== "function") continue;
+    Graphics[name] = function() {
+      if ("fullScreen" in ConfigManager) ConfigManager.fullScreen = !!this._isFullScreen();
+      if ("stretchScreen" in ConfigManager) ConfigManager.stretchScreen = !!this._stretchEnabled;
+    };
+  }
 
   //---------------------------------------------------------------------------
   // Credits
