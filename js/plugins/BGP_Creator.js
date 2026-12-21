@@ -32,7 +32,7 @@
  *
  * @param donate
  * @text Donate
- * @default https://www.paypal.com/donate?campaign_id=5MYZAE9BRQXQ2
+ * @default https://www.biblegamesproject.com/donate?donate=monthly
  * @desc The Donate button of biblegamesproject.com.
  *
  * @param discord

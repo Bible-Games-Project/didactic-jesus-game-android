@@ -52,7 +52,7 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
 - Joan Sabé (Dec 2026): `js/plugins/BGP_Creator.js` replaces page 1 of every event named
   "Joan Sabé" with one short talk (14 languages): rate the game (store of the platform:
   Capacitor android/ios, NW.js or `BGP_PLATFORM=steam` = Steam, browser = Google Play), donate
-  (PayPal button of the website), Discord. On Steam (NW.js) links open in Steam's browser (`steam://openurl/`): the system browser lost the address the first time. Links are plugin settings; `BGP_RATE_ANDROID` at
+  (the website's donate page, `?donate=monthly`: the website should open its "Support our mission" popup from that), Discord. On Steam (NW.js) links open in Steam's browser (`steam://openurl/`): the system browser lost the address the first time. Links are plugin settings; `BGP_RATE_ANDROID` at
   build time for an app with another Google Play page (demo builds default to
   com.biblegamesproject.didacticjesusgame, the demo app). The old talk's text in
   `i18n/` is no longer shown.
