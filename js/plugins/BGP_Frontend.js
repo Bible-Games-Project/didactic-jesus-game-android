@@ -699,7 +699,59 @@
       if (window.Video && Video.setVolume) Video.setVolume(v / 100);
     },
   };
-  const canFullScreen = () => !isNative() && !isPhone() && !isIOS() && !!document.fullscreenEnabled && window.self === window.top;
+  // On computers (NW.js: Steam) full screen is the window's own (nw.Window), on by default and
+  // remembered (ConfigManager.bgpFullscreen); F4 and the Settings row switch it there too.
+  const nwWindow = () => {
+    try { return Utils.isNwjs() && window.nw && nw.Window && nw.Window.get ? nw.Window.get() : null; } catch (e) { return null; }
+  };
+  const canFullScreen = () => !!nwWindow() ||
+    (!isNative() && !isPhone() && !isIOS() && !!document.fullscreenEnabled && window.self === window.top);
+  const isFullScreenNow = () => { const w = nwWindow(); return w ? !!w.isFullscreen : !!document.fullscreenElement; };
+  if (Utils.isNwjs()) {
+    ConfigManager.bgpFullscreen = true;
+    const _makeData = ConfigManager.makeData;
+    ConfigManager.makeData = function() {
+      const config = _makeData.call(this);
+      config.bgpFullscreen = this.bgpFullscreen;
+      return config;
+    };
+    const _applyData = ConfigManager.applyData;
+    ConfigManager.applyData = function(config) {
+      _applyData.call(this, config);
+      this.bgpFullscreen = config.bgpFullscreen !== false;
+    };
+    const setWindowFull = on => {
+      const w = nwWindow();
+      if (!w) return false;
+      try { if (on && !w.isFullscreen) w.enterFullscreen(); else if (!on && w.isFullscreen) w.leaveFullscreen(); } catch (e) { return false; }
+      return true;
+    };
+    const _request = Graphics._requestFullScreen, _cancel = Graphics._cancelFullScreen, _isFull = Graphics._isFullScreen;
+    Graphics._requestFullScreen = function() {
+      ConfigManager.bgpFullscreen = true;
+      if (!setWindowFull(true)) _request.call(this);
+    };
+    Graphics._cancelFullScreen = function() {
+      ConfigManager.bgpFullscreen = false;
+      if (!setWindowFull(false)) _cancel.call(this);
+    };
+    Graphics._isFullScreen = function() {
+      const w = nwWindow();
+      return w ? !!w.isFullscreen : _isFull.call(this);
+    };
+    // F4 / the Settings row: remember the choice at once
+    const _switch = Graphics._switchFullScreen;
+    Graphics._switchFullScreen = function() {
+      _switch.call(this);
+      ConfigManager.save();
+    };
+    // once the options file is read: the window as the player left it (full screen the first time)
+    const _bootStart = Scene_Boot.prototype.start;
+    Scene_Boot.prototype.start = function() {
+      _bootStart.call(this);
+      setWindowFull(ConfigManager.bgpFullscreen !== false);
+    };
+  }
 
   // Text speed (the message plugin: 1-10 = frames per letter 11 - n, above 10 instant).
   // Normal is the speed the game always had.
@@ -717,7 +769,7 @@
     ];
     if (canFullScreen()) {
       items.push({
-        key: "fullscreen", type: "toggle", get: () => !!document.fullscreenElement,
+        key: "fullscreen", type: "toggle", get: isFullScreenNow,
         set: v => (v ? Graphics._requestFullScreen() : Graphics._cancelFullScreen()),
       });
     }
