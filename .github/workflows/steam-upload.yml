@@ -185,8 +185,8 @@ jobs:
           desc="${INPUT_DESCRIPTION:-}"
           [ -n "$desc" ] || desc="Didactic Jesus Game from the console"" (${GITHUB_SHA::7})"
           desc="${desc//\"/}"
-          vdf="$RUNNER_TEMP/app_build.vdf"
-          cat > "$vdf" <<VDF
+          desc="$(printf "%s" "$desc" | tr "\r\n" "  ")"
+          cat > "$RUNNER_TEMP/app_build.vdf" <<VDF
           "AppBuild"
           {
             "AppID" "2138140"
@@ -201,13 +201,43 @@ jobs:
             }
           }
           VDF
+          cat > "$RUNNER_TEMP/app_build_nolive.vdf" <<VDF
+          "AppBuild"
+          {
+            "AppID" "2138140"
+            "Desc" "$desc"
+            "ContentRoot" "$root"
+            "BuildOutput" "$RUNNER_TEMP/steam-output"
+            "Depots"
+            {
+              "2138141" { "FileMapping" { "LocalPath" "windows/*" "DepotPath" "." "recursive" "1" } }
+              "2138142" { "FileMapping" { "LocalPath" "mac/*" "DepotPath" "." "recursive" "1" } }
+            }
+          }
+          VDF
+          upload() {
+            timeout 3000 steamcmd +@ShutdownOnFailedCommand 1 +@NoPromptForPassword 1 +login "$STEAM_USERNAME" +run_app_build "$1" +quit </dev/null 2>&1 | tee "$2" || true
+            printf '\033[0m\n'
+          }
+          took() { grep -q "Successfully finished AppID" "$1" && ! grep -qE "^ERROR|ERROR!" "$1"; }
+          why() { grep -E "ERROR|Failed|FAILED" "$1" | tail -n 3 | sed "s/\x1b\[[0-9;]*m//g" | tr "\n" " "; }
           log="$RUNNER_TEMP/upload.log"
-          timeout 3000 steamcmd +@ShutdownOnFailedCommand 1 +@NoPromptForPassword 1 +login "$STEAM_USERNAME" +run_app_build "$vdf" +quit </dev/null 2>&1 | tee "$log"
-          printf '\033[0m\n'
+          upload "$RUNNER_TEMP/app_build.vdf" "$log"
+          live=1
+          if ! took "$log" && grep -q "Failed to commit build" "$log"; then
+            echo "Steam would not commit the build on the ${INPUT_BRANCH} branch: uploading it again without setting it live."
+            live=0
+            log="$RUNNER_TEMP/upload-nolive.log"
+            upload "$RUNNER_TEMP/app_build_nolive.vdf" "$log"
+          fi
           build=$(grep -oE "BuildID [0-9]+" "$log" | tail -n 1 | grep -oE "[0-9]+" || true)
-          if ! grep -q "Successfully finished AppID" "$log" || grep -qE "^ERROR|ERROR!" "$log"; then
-            why=$(grep -E "ERROR|Failed|FAILED" "$log" | tail -n 3 | sed "s/\x1b\[[0-9;]*m//g" | tr "\n" " ")
-            echo "::error title=steam-upload::Steam did not take the build. ${why}"
+          if ! took "$log"; then
+            echo "::error title=steam-upload::Steam did not take the build. $(why "$log")"
             exit 1
           fi
-          echo "::notice title=steam-build::BuildID ${build} is live on the ${INPUT_BRANCH} branch."
+          if [ "$live" = 0 ]; then
+            echo "::warning title=steam-not-live::BuildID ${build} is on Steamworks, but Steam did not set it live on the ${INPUT_BRANCH} branch."
+            echo "::notice title=steam-build::BuildID ${build} is on Steamworks, not live on a branch."
+          else
+            echo "::notice title=steam-build::BuildID ${build} is live on the ${INPUT_BRANCH} branch."
+          fi
