@@ -191,10 +191,15 @@
   }
 
   // Outside the game: the app hands the address to the system (browser, store app);
-  // NW.js (desktop) to the default browser; a browser opens a new tab.
+  // NW.js (desktop, Steam) to Steam's browser; a browser opens a new tab.
   function openURL(url) {
     if (!url) return;
-    if (Utils.isNwjs() && window.nw && nw.Shell) nw.Shell.openExternal(url);
+    // NW.js = the Steam version: Steam's own browser (steam://openurl/), which is always
+    // running. The system browser, when closed, opened on its home page the first time
+    // and lost the address (owner, 21 Dec 2026).
+    if (Utils.isNwjs() && window.nw && nw.Shell) {
+      nw.Shell.openExternal(/^https?:/.test(url) ? "steam://openurl/" + url : url);
+    }
     else if (isNative()) window.location.href = url;
     else window.open(url, "_blank", "noopener");
   }

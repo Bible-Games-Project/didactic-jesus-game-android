@@ -1101,6 +1101,9 @@
   };
 
   Input.keyMapper[8] = "bgpBackspace";
+  // Computer keyboards: WASD walk too (two at once: diagonal, as with the arrows). W was
+  // "next page" (Q/W): that moves to E, so Q/E switch tabs (the shop's Buy/Sell).
+  Object.assign(Input.keyMapper, { 87: "up", 65: "left", 83: "down", 68: "right", 69: "pagedown" });
   const _Window_NameInput_processHandling = Window_NameInput.prototype.processHandling;
   Window_NameInput.prototype.processHandling = function() {
     _Window_NameInput_processHandling.call(this);

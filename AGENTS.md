@@ -29,7 +29,7 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   credits, and screen filling: the game size follows the window's shape (4:3–2.4, height 720),
   the 1280x720 UI and pictures stay centred. Phones: first touch asks for full screen +
   landscape lock (not on iPhone/iPad: iOS shows warnings), and a "rotate" notice in portrait.
-  The engine's phone stretch (90% height off file://) is replaced by the full window. Computers (NW.js, Steam): full screen by default with the window's own nw.Window calls (F4 and the Settings row too), remembered as `ConfigManager.bgpFullscreen`. Small screens: message box, name box and choices grow (`textScale`, text ~19 screen px). Do not edit android/ or ios/ files: the
+  The engine's phone stretch (90% height off file://) is replaced by the full window. Computers (NW.js, Steam): full screen by default with the window's own nw.Window calls (F4 and the Settings row too), remembered as `ConfigManager.bgpFullscreen`. Keyboards: WASD walk like the arrows (two keys = diagonal, EventsMoveCore Dir8); E = next tab (was W). VisuMZ_0_CoreEngine is off, so its settings (WASD…) do nothing. Small screens: message box, name box and choices grow (`textScale`, text ~19 screen px). Do not edit android/ or ios/ files: the
   console manages them and refuses commits that change them.
 - Guide arrow (Dec 2026, all sessions): `js/plugins/BGP_Guide.js` + `data/Guide.json` from
   `scripts/guide/build.mjs`; objectives by hand in `scripts/guide/steps.mjs` (see its README).
@@ -52,7 +52,7 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
 - Joan Sabé (Dec 2026): `js/plugins/BGP_Creator.js` replaces page 1 of every event named
   "Joan Sabé" with one short talk (14 languages): rate the game (store of the platform:
   Capacitor android/ios, NW.js or `BGP_PLATFORM=steam` = Steam, browser = Google Play), donate
-  (PayPal button of the website), Discord. Links are plugin settings; `BGP_RATE_ANDROID` at
+  (PayPal button of the website), Discord. On Steam (NW.js) links open in Steam's browser (`steam://openurl/`): the system browser lost the address the first time. Links are plugin settings; `BGP_RATE_ANDROID` at
   build time for an app with another Google Play page (demo builds default to
   com.biblegamesproject.didacticjesusgame, the demo app). The old talk's text in
   `i18n/` is no longer shown.
