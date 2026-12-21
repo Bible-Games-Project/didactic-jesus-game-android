@@ -32,7 +32,7 @@
  *
  * @param donate
  * @text Donate
- * @default https://www.biblegamesproject.com/donate?donate=monthly
+ * @default https://www.biblegamesproject.com/donate#support
  * @desc The Donate button of biblegamesproject.com.
  *
  * @param discord
