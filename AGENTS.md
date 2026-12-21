@@ -71,12 +71,12 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
   Laura (GZ4Pp…, stability 0.5, style 0.2), chosen by the owner on 15 Dec after rejecting Jessica and Lily Wolff, still unsure about a female voice; key `ELEVENLABS_API_KEY` = the jsmsabe account, set in video/config.json; the other
   key `ELEVENLABS_API_KEY_2` was pasted "Sk_…": lowercase its first letter). The teacher: the owner's drawn poses
   (`video/narrator/poses/`, closed + open mouth, `--pose v1|v2|v3`). Music: the owner's songs in `video/music/`. Last cards: play / community / donate / games / follow, in turn. Owner wants
-  pictures, not reading: no message boxes or long quotes, only small references. Weekly briefs from the console's Videos page: finished reels in `public/shorts/` (served at `/shorts/<id>.mp4` on the preview), never scheduled (README "Weekly reels"). **All agreed criteria
+  pictures, not reading: no message boxes or long quotes, only small references. Weekly briefs from the console's Videos page: finished reels in `public/shorts/` (served at `/shorts/<id>.mp4` on the preview), scheduled by Claude without asking (owner, 21 Dec 2026; README "Weekly reels"), the owner checks them afterwards. **All agreed criteria
   (topics, suspense thumbnail with the teacher, voiced ask, songs, CTA turns), also for automatic
   reels: `video/README.md` "Criteria agreed with the owner".** Owner reviews at
   `/review/` of the preview site (`video/review/`, copied into dist on Preview builds or
-  `BGP_REVIEW=1`). Facts only from the Bible, checked; if unsure, leave it out. **Never
-  schedule before the owner approved the video in the chat.** `bun video/schedule.mjs`: only
+  `BGP_REVIEW=1`). Facts only from the Bible, checked; if unsure, leave it out. Weekly reels:
+  scheduled without asking; other videos only after the owner's yes in the chat. `bun video/schedule.mjs`: only
   profile Brand_2_BibleFun, one a day at 23:00 UTC, never near 16:52 or 20:00 UTC (the other two profiles), never on a taken day,
   never touch Brand_1/Brand_3 or the Exodus posts up to 19 Dec (the owner had the 19th's YouTube moved to 30 Dec); YouTube goes as its own post in the morning, public at 23:00 (README); record in `video/schedule.json`.
 - Comments (from 20 Dec 2026, nightly task from the console's Videos page):

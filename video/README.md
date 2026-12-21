@@ -52,8 +52,9 @@ one without the owner in the chat (16 Dec 2026):
 - **Voice** Laura (config.json). **Poses** v1, v2, v3 in turn. **Music**: the owner's six songs
   in `music/`, in turn, each from a lively moment (`from`).
 - **CTA** in turn: play, follow, games, play, community, follow, donate (then again).
-- **Never schedule** before the owner said yes in the chat to that video; then the rules of
-  Publishing below.
+- **Scheduling** (owner, 21 Dec 2026): reels made for the console's weekly brief are scheduled
+  by Claude without asking, following the rules of Publishing below; the owner looks at them on
+  the console afterwards and says which one to change or take back (`cancel <id>`).
 
 Tricks learnt: `pop: ["*153*", 0.9]` or a list `[["*6*", 0.4], ["*20-30*", 2.3]]` (big word
 after n s); `Props.thing(name, "coin"|"star"|"cushion"|"net", x, y, {scale})` with
@@ -106,13 +107,15 @@ The console's Videos page sends a weekly brief: one reel per day it names, never
 already has a post on Brand_2 (check `video/schedule.json` and `bun video/schedule.mjs list`),
 nothing moved or cancelled. Make them as above, then copy `review/<id>.mp4` to
 `public/shorts/<id>.mp4` (the preview build serves it at `/shorts/<id>.mp4`) and answer with the
-```reels block the brief asks for. **Do not schedule or post them**: the owner reviews them on
-the Videos page first.
+```reels block the brief asks for. **Then schedule them yourself** (owner, 21 Dec 2026: "tú los
+programas, no me lo preguntes"): `bun video/schedule.mjs add <id> --approved --date <day>` for
+each day of the brief, with all the rules of Publishing; the owner reviews them afterwards. If a
+brief says not to post, its words were written before this; the owner's chat decision wins.
 
 ## Publishing (`bun video/schedule.mjs`)
 
 - `list`: everything scheduled on the account (look before scheduling) and our next free day.
-- `preview <id>`, then, **only after the owner's yes**, `add <id> --approved`: one video a day
+- `preview <id>`, then `add <id> --approved` (the weekly reels: without asking, see above; any other video: after the owner's yes): one video a day
   at **23:00 UTC** on Brand_2_BibleFun (YouTube, TikTok, Instagram, Facebook, Pinterest).
   Never at or near 16:52 UTC (Brand_1, 17:52 in Spain) or 20:00 UTC (Brand_3, 21:00 in Spain): 23:00 UTC is evening in America; never a day that already has a Brand_2 post; never touch other
   profiles. Description: hook, summary, citation, the Steam link (TikTok and Instagram add
