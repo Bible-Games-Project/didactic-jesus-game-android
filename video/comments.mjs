@@ -23,7 +23,7 @@ const MAX = config.comments?.maxPerNight || 40;
 const START = Date.parse(config.uploadPost.firstDay + "T00:00:00Z"); // before this, another project answered
 const PLATFORMS = ["youtube", "tiktok", "instagram", "facebook"];
 // our own accounts on the platforms (a reply by one of them = already answered)
-const OURS = ["biblequiz.truechrist", "biblequiz-b5j", "@biblequiz-b5j", "bible quiz", "johan sabé"];
+const OURS = ["biblequiz.truechrist", "biblequiz-b5j", "@biblequiz-b5j", "bible quiz", "bible quiz true christ", "johan sabé"];
 
 const pick = (o, ...names) => { for (const n of names) { const v = n.split(".").reduce((a, k) => (a == null ? a : a[k]), o); if (v != null && v !== "") return v; } return null; };
 function when(c) {
