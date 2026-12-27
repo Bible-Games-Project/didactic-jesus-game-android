@@ -6,7 +6,7 @@
 //   Props.bend(who, on, frames)             someone bends down (and back up)
 //   Props.light(name, x, y, {r, color})     a soft light on the ground; Props.lightTo(name, a, frames, wait)
 //   Props.thing(name, kind, x, y, {scale})   a small pixel thing over the people: "coin", "star",
-//                                           "cushion", "net", "bread", "fish"; Props.show(name, on, frames) pops it in/out,
+//                                           "cushion", "net", "bread", "fish", "well", "jar"; Props.show(name, on, frames) pops it in/out,
 //                                           Props.move(name, x, y, frames, wait) moves it (tiles)
 //   Props.blur(amount, frames)              the whole scene goes blurred (amount in pixels) and back
 // Everything is drawn in the game's pixel style and moves with the game's frames.
@@ -263,13 +263,26 @@
     fish: [
       "....ooooo.......", "..oobbbbboo..oo.", ".obbbbbbbbbo.obo", "obobbbbbbbbbobbo", "obbbbbbbbbbbbbo.", ".oggggggggggo.ob", "..oogggggoo..oo.", "....ooooo.......",
     ],
+    // a stone well with dark water (well-jar), and a clay water jar
+    // (18 x 19 and 10 x 13 pixels)
+    well: [
+      ".oooooooooooooooo.", ".okKKKKKKKKKKKKko.", ".oooooooonooooooo.", "..ok.....n....ko..", "..ok.....n....ko..", "..ok....okko..ko..",
+      "..ok....okko..ko..", "..ok....oooo..ko..", ".oohhhhhhhhhhhhoo.", "ohhGGGGGGGGGGGGhho", "ohGddddddddddddGho", "ohGdDDddddDDdddGho",
+      "ohhGGGGGGGGGGGGhho", "oGhhhhhhhhhhhhhhGo", "oGGhGGGhGGGhGGGhGo", "oGGGGhGGGGhGGGGGGo", "oGGhGGGhGGGhGGGhGo", ".oGGGGGGGGGGGGGGo.",
+      "..oooooooooooooo..",
+    ],
+    jar: [
+      "..oooooo..", "..okKKko..", "...okko...", "..okKKko..", ".okKKKKKo.", "okKKKKKKko", "okKcccccKo",
+      "okKKKKKKko", "okKKKKKKko", "okkKKKKkko", ".okkkkkko.", "..okkkko..", "...oooo...",
+    ],
   };
   // a fishing net: rope in diamonds, a thicker rope round its edge
   PIXELS.net = Array.from({ length: 36 }, (_, j) => Array.from({ length: 48 }, (_, i) =>
     j === 0 || j === 35 || i === 0 || i === 47 ? "N" : (i + j) % 8 === 0 || (i - j + 64) % 8 === 0 ? "n" : ".").join(""));
   const COLORS = { o: "#3a2408", y: "#c98d1c", Y: "#f3c34a", w: "#fffbe0", b: "#dff1ff", B: "#ffffff",
     r: "#b8423a", R: "#7d2722", s: "#e2c27a", n: "#e8dcb4", N: "#8a6a3a",
-    k: "#b5682a", K: "#e3a456", c: "#8a4a1c", g: "#9fb7c9" };
+    k: "#b5682a", K: "#e3a456", c: "#8a4a1c", g: "#9fb7c9",
+    G: "#8e8a80", h: "#c4bfb2", d: "#1d3b52", D: "#3f86a8" };
   P.thing = (name, kind, x, y, o = {}) => {
     const rows = PIXELS[kind];
     const s = new MapSprite(x, y, 5);
@@ -293,7 +306,7 @@
       up();
       const k = s.pop.now;
       // a little bounce as it comes, then it floats and (a star, a coin) twinkles
-      const still = kind === "cushion" || kind === "net";
+      const still = kind === "cushion" || kind === "net" || kind === "well" || kind === "jar";
       const pulse = still ? 1 : 1 + 0.06 * Math.sin(s.age / 9);
       s.scale.set(size * k * pulse, size * k * pulse);
       s.y += Math.round(Math.sin(s.age / 14) * (still ? 0 : 2));

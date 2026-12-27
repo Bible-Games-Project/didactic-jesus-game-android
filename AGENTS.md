@@ -68,8 +68,7 @@ for Android/iOS. `bun run build` copies the game into `dist/`.
 - Videos (Dec 2026): short English reels for the channel, made and published from here
   (`video/README.md`: how to make, review and publish one). Filming mode `js/plugins/BGP_Film.js`
   (`?film=1` only), recorder `node video/render.mjs <id>`, voice `bun video/voice.mjs <id>` (ElevenLabs, voice
-  Laura (GZ4Pp…, stability 0.5, style 0.2), chosen by the owner on 15 Dec after rejecting Jessica and Lily Wolff, still unsure about a female voice; key `ELEVENLABS_API_KEY` = the jsmsabe account, set in video/config.json; the other
-  key `ELEVENLABS_API_KEY_2` was pasted "Sk_…": lowercase its first letter). The teacher: the owner's drawn poses
+  Laura (GZ4Pp…, stability 0.5, style 0.2), chosen by the owner on 15 Dec after rejecting Jessica and Lily Wolff, still unsure about a female voice; key in video/config.json `voice.keyEnv`: since 27 Dec 2026 `ELEVENLABS_API_KEY_2` (pasted "Sk_…": voice.mjs lowercases its first letter), because `ELEVENLABS_API_KEY` (jsmsabe, "bible-rpg") used up its 30,000-character quota). The teacher: the owner's drawn poses
   (`video/narrator/poses/`, closed + open mouth, `--pose v1|v2|v3`). Music: the owner's songs in `video/music/`. Last cards: play / community / donate / games / follow, in turn. Owner wants
   pictures, not reading: no message boxes or long quotes, only small references. Weekly briefs from the console's Videos page: finished reels in `public/shorts/` (served at `/shorts/<id>.mp4` on the preview), scheduled by Claude without asking (owner, 21 Dec 2026; README "Weekly reels"), the owner checks them afterwards. **All agreed criteria
   (topics, suspense thumbnail with the teacher, voiced ask, songs, CTA turns), also for automatic

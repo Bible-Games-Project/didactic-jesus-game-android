@@ -2,7 +2,7 @@
   "voice": {
     "name": "Laura",
     "id": "GZ4PpFJV8ikEGUtBrjK7",
-    "keyEnv": "ELEVENLABS_API_KEY",
+    "keyEnv": "ELEVENLABS_API_KEY_2",
     "model": "eleven_multilingual_v2",
     "settings": {
       "stability": 0.5,

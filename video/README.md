@@ -35,7 +35,8 @@ one without the owner in the chat (16 Dec 2026):
   and written in the story's header comment; never invent; if unsure, leave it out. Don't
   repeat a topic (made so far: john8-writing, magi-how-many, coin-in-fish, blind-two-steps,
   cana-jars, storm-cushion, boy-jesus-lost, fish-153, shepherds-first, joseph-silent,
-  simeon-promise, zacchaeus-tree, leftovers-baskets, peter-walks, widow-coins, mountain-shine). Filmed on the game's own map of that
+  simeon-promise, zacchaeus-tree, leftovers-baskets, peter-walks, widow-coins, mountain-shine, pool-38-years, baptism-thirty, talitha-twelve, well-jar,
+  lazarus-four-days, malchus-ear, emmaus-seven-miles). Filmed on the game's own map of that
   scene when there is one (scout with `--stills` and `PROBE`).
 - **Shape**: hook question (spoken) → the answer in 4–6 short lines, shown with the game's
   people, balloons, light and props, a small `ref` label per fact, `pop` for the big number
@@ -118,7 +119,8 @@ brief says not to post, its words were written before this; the owner's chat dec
 - `preview <id>`, then `add <id> --approved` (the weekly reels: without asking, see above; any other video: after the owner's yes): one video a day
   at **23:00 UTC** on Brand_2_BibleFun (YouTube, TikTok, Instagram, Facebook, Pinterest).
   Never at or near 16:52 UTC (Brand_1, 17:52 in Spain) or 20:00 UTC (Brand_3, 21:00 in Spain): 23:00 UTC is evening in America; never a day that already has a Brand_2 post; never touch other
-  profiles. Description: hook, summary, citation, the Steam link (TikTok and Instagram add
+  profiles. Pinterest refuses descriptions over 800 characters: keep `post.summary` under ~350.
+  Description: hook, summary, citation, the Steam link (TikTok and Instagram add
   "link in bio"), hashtags. **First comment**: the video's ask question without "Tell us
   below!" (owner, 17 Dec 2026), sent as `first_comment`.
 - **YouTube is its own post** (20 Dec 2026): Upload-Post shares one daily YouTube quota among all
